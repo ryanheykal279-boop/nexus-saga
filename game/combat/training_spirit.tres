@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="HeroProfile" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://game/combat/hero_profile.gd" id="1"]
+[ext_resource type="Script" path="res://game/combat/ability.gd" id="2"]
+
+[sub_resource type="Resource" id="Strike"]
+script = ExtResource("2")
+kind = 0
+power = 48
+cooldown = 0.7
+reach = 6.5
+
+[sub_resource type="Resource" id="Pulse"]
+script = ExtResource("2")
+kind = 1
+power = 115
+cooldown = 4.0
+reach = 6.0
+
+[sub_resource type="Resource" id="Step"]
+script = ExtResource("2")
+kind = 2
+power = 0
+cooldown = 3.0
+reach = 3.8
+
+[sub_resource type="Resource" id="Restore"]
+script = ExtResource("2")
+kind = 3
+power = 155
+cooldown = 9.0
+reach = 0.0
+
+[resource]
+script = ExtResource("1")
+id = &"spirit_00"
+max_health = 600
+armor = 12
+speed = 5.5
+basic = SubResource("Strike")
+skills = Array[ExtResource("2")]([SubResource("Pulse"), SubResource("Step"), SubResource("Restore")])
