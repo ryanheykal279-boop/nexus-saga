@@ -1,0 +1,33 @@
+# Godot-generated files
+.godot/
+.import/
+.mono/
+/android/build/.gradle/
+/android/build/build/
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+export_credentials.cfg
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.pk8
+*.jwk
+local.properties
+secrets/
+
+# Outputs and separately retained evidence
+*.apk
+*.aab
+*.apks
+/artifacts/
+/test-evidence/
+/build/
+/.nexus-android/
+*.blend[0-9]
+.DS_Store

@@ -1,0 +1,72 @@
+name: Build Android debug APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      preset:
+        description: Name of the Android preset in export_presets.cfg
+        required: true
+        default: Android
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  debug-apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Check migrated project
+        run: |
+          if [[ ! -f project.godot || ! -f export_presets.cfg ]]; then
+            echo "::error::Import the original project.godot and a sanitized export_presets.cfg before running this workflow."
+            exit 1
+          fi
+
+      - name: Install Android build tools
+        run: |
+          sdkmanager --install 'platform-tools' 'build-tools;35.0.1' 'platforms;android-35' 'build-tools;36.0.0' 'platforms;android-36'
+
+      - name: Install Blender if the project includes Blender source files
+        run: |
+          if [[ -n "$(find . -type f -iname '*.blend' -print -quit)" ]]; then
+            sudo apt-get update
+            sudo apt-get install -y blender
+          fi
+
+      - name: Install Godot 4.7.2 and Android templates
+        run: |
+          version=4.7.2-stable
+          release="https://github.com/godotengine/godot-builds/releases/download/$version"
+          engine="Godot_v${version}_linux.x86_64"
+          templates="Godot_v${version}_export_templates.tpz"
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 3 --output "$engine.zip" "$release/$engine.zip"
+          curl --fail --silent --show-error --location --retry 3 --output "$templates" "$release/$templates"
+          sha256sum --check <<EOF
+          cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4  $engine.zip
+          f298490b8d44d934be425a5a65a51bf15f422428b229a06a6e11d9ffea248011  $templates
+          EOF
+          unzip -q "$engine.zip"
+          echo "GODOT_BIN=$RUNNER_TEMP/$engine" >> "$GITHUB_ENV"
+          echo "XDG_DATA_HOME=$RUNNER_TEMP/godot-data" >> "$GITHUB_ENV"
+          destination="$RUNNER_TEMP/godot-data/godot/export_templates/4.7.2.stable"
+          mkdir -p "$destination"
+          unzip -q -j "$templates" 'templates/android_*' 'templates/version.txt' -d "$destination"
+
+      - name: Export and verify signed debug APK
+        env:
+          ANDROID_PRESET: ${{ inputs.preset }}
+        run: bash tools/export-android-debug.sh . "$ANDROID_PRESET" "$RUNNER_TEMP/nexus-apk/nexus-saga-debug.apk"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: nexus-saga-debug
+          path: ${{ runner.temp }}/nexus-apk/
+          if-no-files-found: error
+          retention-days: 1
