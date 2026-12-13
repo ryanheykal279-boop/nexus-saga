@@ -10,10 +10,10 @@ project_dir=$(realpath "$1")
 preset=$2
 output=$(realpath -m "$3")
 if [[ ! -f "$project_dir/project.godot" || ! -f "$project_dir/export_presets.cfg" ]]; then
-    echo "The original Godot project and its export_presets.cfg are required." >&2
+    echo "Missing project.godot or export_presets.cfg." >&2
     exit 2
 fi
-if [[ "$output" != *.apk || -e "$output" || -e "$(dirname "$output")/SHA256SUMS" ]]; then
+if [[ "$output" != *.apk || -e "$output" || -e "$(dirname "$output")/SHA256SUMS" || -e "$(dirname "$output")/verification.txt" ]]; then
     echo "Choose a new .apk output path to avoid overwriting an APK or checksum." >&2
     exit 2
 fi
@@ -53,11 +53,43 @@ with settings_file.open("w", encoding="utf-8") as file:
         file.write(f"{name} = {json.dumps(value, ensure_ascii=False)}\n")
 PY
 
-"$godot_bin" --headless --path "$project_dir" --editor --import
-"$godot_bin" --headless --path "$project_dir" --export-debug "$preset" "$output"
+# Some Godot import failures only appear on stderr, even with a zero exit code.
+run_godot() {
+    "$godot_bin" --headless --path "$project_dir" "$@" 2>&1 | tee "$settings_root/godot.log"
+    if grep -Eq '^(SCRIPT )?ERROR:' "$settings_root/godot.log"; then
+        echo "Godot reported an error" >&2
+        exit 1
+    fi
+}
+
+run_godot --editor --import
+report=$(dirname "$output")/verification.txt
+"$godot_bin" --version > "$settings_root/report"
+for suite in combat arena; do
+    run_godot --script "res://tests/$suite.gd"
+    grep -E '^[[:alpha:]]+: [1-9][0-9]*/[1-9][0-9]* passed$' "$settings_root/godot.log" >> "$settings_root/report"
+done
+run_godot --export-debug "$preset" "$output"
 test -s "$output"
-"$apksigner" verify "$output"
+"$apksigner" verify --verbose "$output" >> "$settings_root/report"
+python3 - "$output" >> "$settings_root/report" <<'PY'
+from sys import argv
+from zipfile import ZipFile
+
+with ZipFile(argv[1]) as apk:
+    corrupt = apk.testzip()
+    if corrupt:
+        raise SystemExit(f"APK CRC error: {corrupt}")
+    for member in ("AndroidManifest.xml", "classes.dex", "lib/arm64-v8a/libgodot_android.so",
+                   "assets/project.binary"):
+        if not apk.getinfo(member).file_size:
+            raise SystemExit(f"Empty file in APK: {member}")
+        print(f"OK: {member}")
+PY
+cp "$settings_root/report" "$report"
+cat "$report"
 (
     cd "$(dirname "$output")"
     sha256sum "$(basename "$output")" > SHA256SUMS
+    sha256sum --check SHA256SUMS
 )

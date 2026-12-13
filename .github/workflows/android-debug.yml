@@ -15,29 +15,22 @@ permissions:
 jobs:
   debug-apk:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
 
-      - name: Check migrated project
+      - name: Check project
         run: |
           if [[ ! -f project.godot || ! -f export_presets.cfg ]]; then
-            echo "::error::Import the original project.godot and a sanitized export_presets.cfg before running this workflow."
+            echo "::error::Missing project.godot or export_presets.cfg."
             exit 1
           fi
 
       - name: Install Android build tools
         run: |
           sdkmanager --install 'platform-tools' 'build-tools;35.0.1' 'platforms;android-35' 'build-tools;36.0.0' 'platforms;android-36'
-
-      - name: Install Blender if the project includes Blender source files
-        run: |
-          if [[ -n "$(find . -type f -iname '*.blend' -print -quit)" ]]; then
-            sudo apt-get update
-            sudo apt-get install -y blender
-          fi
 
       - name: Install Godot 4.7.2 and Android templates
         run: |
@@ -59,7 +52,7 @@ jobs:
           mkdir -p "$destination"
           unzip -q -j "$templates" 'templates/android_*' 'templates/version.txt' -d "$destination"
 
-      - name: Export and verify signed debug APK
+      - name: Run combat and arena tests, export and verify native APK
         env:
           ANDROID_PRESET: ${{ inputs.preset }}
         run: bash tools/export-android-debug.sh . "$ANDROID_PRESET" "$RUNNER_TEMP/nexus-apk/nexus-saga-debug.apk"
@@ -67,6 +60,9 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: nexus-saga-debug
-          path: ${{ runner.temp }}/nexus-apk/
+          path: |
+            ${{ runner.temp }}/nexus-apk/nexus-saga-debug.apk
+            ${{ runner.temp }}/nexus-apk/SHA256SUMS
+            ${{ runner.temp }}/nexus-apk/verification.txt
           if-no-files-found: error
           retention-days: 1
