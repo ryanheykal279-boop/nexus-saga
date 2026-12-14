@@ -1,0 +1,447 @@
+{
+  "file": "mechanic.blend",
+  "bytes": 3670566,
+  "style": "C",
+  "blender": "4.3.2",
+  "sha256": "96775a0f558ebc0845cda9a22d7f4faf2a461de36d9db73916dcd8cd541269c7",
+  "source_sha256": "f1ea514b38f09682e851b22d9ad65e38fb073c2328aca45b0ae91e7ad20d6a6b",
+  "packed_maps": {
+    "Hana | Clavicles jaw and tendon": {
+      "size": [
+        512,
+        640
+      ],
+      "sha256": "80035a34ae36fe7652c83ceaddb70bce6cf3c48ca606b6430ce9744087526328"
+    },
+    "Hana | Hatching orbital wash accent": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "3df4fa987e586a847eebae4d308f280bd319d50f298bb2c0b133882dabcb52ca"
+    },
+    "Hana | Lock casts key mirror rake": {
+      "size": [
+        480,
+        576
+      ],
+      "sha256": "72d51793185a3e029a2d013fd3987e2270600e127790e3ced17643db323e3104"
+    },
+    "Hana | Nose fringe cheeks": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "8301149679d18bd9a710970357348ae7a710a75e0458c15cc08ab127876a847e"
+    },
+    "Hana | Signed distances 32 64 92": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "3ba5c40d2b52141312b7264db913f59fa525380facf6986c5052e13fd6547c32"
+    }
+  },
+  "objects": 297,
+  "materials_used": 69,
+  "evaluated_geometry": {
+    "vertices": 110408,
+    "triangles": 194410,
+    "faces": 97065,
+    "quads": 94848,
+    "ngons": 475,
+    "boundary_edges": 23842,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 29765,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 29765,
+    "base_vertices": 83050,
+    "base_triangles": 139450,
+    "MESH": 172,
+    "CURVE": 92
+  },
+  "geometry_sha256": "381a2ec84c387a082f8125cfc9dd145e211518413fb5b95ae29630d5beac7843",
+  "render_only_hulls": {
+    "objects": 31,
+    "triangles": 64900
+  },
+  "face_custom_normals": true,
+  "shape_keys": {
+    "Hana • expression contours": [
+      "Basis",
+      "Focused",
+      "Determined",
+      "Calm",
+      "Blink",
+      "Mouth"
+    ]
+  },
+  "threshold_cm2": 1e-08,
+  "findings": {},
+  "isolated_states": {
+    "Hana • expression contours": {
+      "Basis@0": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.1": {
+        "triangles": 6212,
+        "min_area": 1.3189127457735594e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.2": {
+        "triangles": 6212,
+        "min_area": 1.3030368791078217e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.3": {
+        "triangles": 6212,
+        "min_area": 1.2840566341765225e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.4": {
+        "triangles": 6212,
+        "min_area": 1.2666655493376311e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.5": {
+        "triangles": 6212,
+        "min_area": 1.2493311260186601e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.6": {
+        "triangles": 6212,
+        "min_area": 1.2304285519348923e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.7": {
+        "triangles": 6212,
+        "min_area": 1.2130620234529488e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.8": {
+        "triangles": 6212,
+        "min_area": 1.1941337106691208e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.9": {
+        "triangles": 6212,
+        "min_area": 1.1783094123529736e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@1.0": {
+        "triangles": 6212,
+        "min_area": 1.1594488569244277e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.1": {
+        "triangles": 6212,
+        "min_area": 1.302715918427566e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.2": {
+        "triangles": 6212,
+        "min_area": 1.2675930520344991e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.3": {
+        "triangles": 6212,
+        "min_area": 1.2324430826993193e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.4": {
+        "triangles": 6212,
+        "min_area": 1.1973652362939902e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.5": {
+        "triangles": 6212,
+        "min_area": 1.1623425962170586e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.6": {
+        "triangles": 6212,
+        "min_area": 1.1285671462246682e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.7": {
+        "triangles": 6212,
+        "min_area": 1.093428727472201e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.8": {
+        "triangles": 6212,
+        "min_area": 1.058799352904316e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.9": {
+        "triangles": 6212,
+        "min_area": 1.02385647551273e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@1.0": {
+        "triangles": 6212,
+        "min_area": 9.889477951219305e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.1": {
+        "triangles": 6212,
+        "min_area": 1.2061844245181419e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.2": {
+        "triangles": 6212,
+        "min_area": 1.0726707841968164e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.3": {
+        "triangles": 6212,
+        "min_area": 9.428329576621763e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.4": {
+        "triangles": 6212,
+        "min_area": 8.111046554404311e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.5": {
+        "triangles": 6212,
+        "min_area": 6.791849500586977e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.6": {
+        "triangles": 6212,
+        "min_area": 5.467952632898232e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.7": {
+        "triangles": 6212,
+        "min_area": 4.154443104198435e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.8": {
+        "triangles": 6212,
+        "min_area": 2.8311287678661756e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.9": {
+        "triangles": 6212,
+        "min_area": 1.5154223547142465e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@1.0": {
+        "triangles": 6212,
+        "min_area": 2.014500921632134e-07,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.1": {
+        "triangles": 6212,
+        "min_area": 1.2061844245181419e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.2": {
+        "triangles": 6212,
+        "min_area": 1.0726707841968164e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.3": {
+        "triangles": 6212,
+        "min_area": 9.428329576621763e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.4": {
+        "triangles": 6212,
+        "min_area": 8.111046554404311e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.5": {
+        "triangles": 6212,
+        "min_area": 6.791849500586977e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.6": {
+        "triangles": 6212,
+        "min_area": 5.467952632898232e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.7": {
+        "triangles": 6212,
+        "min_area": 4.154443104198435e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.8": {
+        "triangles": 6212,
+        "min_area": 2.8311287678661756e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.9": {
+        "triangles": 6212,
+        "min_area": 1.5154223547142465e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@1.0": {
+        "triangles": 6212,
+        "min_area": 2.014500921632134e-07,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.1": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.2": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.3": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.4": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.5": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.6": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.7": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.8": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.9": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@1.0": {
+        "triangles": 6212,
+        "min_area": 1.337858793704072e-05,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      }
+    }
+  }
+}
