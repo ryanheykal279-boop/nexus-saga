@@ -140,3 +140,16 @@ def throat(obj):
     plane=np.sqrt((x-.27)**2+.39)
     under=z-(144.23+.46*plane+.33*np.sin(plane*1.2)+.155*x)
     return store('Hana | Clavicles jaw and tendon',[line,np.clip(.5+under/5,0,1),tendon])
+
+
+def eye_wash():
+    """Hand-authored UV shapes. Keep the lash itself on the moving contour."""
+    x,z=canvas()
+    a=np.abs(x)
+    light=shape(a,z,[(2.49,155.22),(3.77,155.25),(4.16,155.37),(3.98,155.21),(3.41,155.16)])
+    light+=shape(a,z,[(2.18,157.12),(2.95,157.48),(3.74,157.60),(3.08,157.44)])
+    light+=shape(x,z,[(-.20,152.78),(-.11,153.15),(-.07,152.95)])
+    line=shape(a,z,[(1.41,156.60),(2.02,157.79),(3.0,158.01),(2.11,157.67)])
+    line+=shape(x,z,[(-.77,149.56),(-.13,149.51),(.32,149.55),(-.08,149.46)])
+    warmth=np.exp(-((a-5)/2.42)**2-((z-154.49)/1.38)**2)
+    return store('Hana | Brush accents',[light,line,warmth])

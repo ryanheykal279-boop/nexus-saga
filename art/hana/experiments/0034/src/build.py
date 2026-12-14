@@ -49,7 +49,7 @@ def create(scene,src,style):
             if ob.name.startswith('Hana • auricle'):
                 ob.data.materials[0]=bpy.data.materials['Skin']
         bpy.context.view_layer.update()
-        maps=(*paint.masks(),paint.occlusion(npr.SUN),paint.throat(scene.objects['Hana • neck']))
+        maps=(*paint.masks(),paint.occlusion(npr.SUN),paint.throat(scene.objects['Hana • neck']),paint.eye_wash())
         scene.objects['Hana • expression contours'].visible_shadow=False
     else:
         maps=None
@@ -94,7 +94,7 @@ def main():
         if args.save or scene['HANA_001 | NPR']!='003.4':
             raise ValueError('Unexpected source')
     else:
-        create(scene,src,'B')
+        create(scene,src,'BC')
         if args.save:
             bpy.context.preferences.filepaths.save_version=0
             dest=ROOT/(variant+'_0034.blend')
