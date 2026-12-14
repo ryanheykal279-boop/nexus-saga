@@ -269,7 +269,9 @@ def low_bun(surface):
             z = 2.79*sin(v)*rho
             point = (x, 11+4.02*sin(u)+0.51*sin(2*a), 151.47+z)
             width = (1.39+.27*cos(j*3.55))*sin(pi*t)**.64
-            pts.append((*point,.12+width))
+            # Narrow the inside of the tight upper turn before the knot.
+            taper = .90 if j == 2 and i >= 6 else 1.
+            pts.append((*point,(.12+width)*taper))
         lock(surface,pts,[BASE,MID,BASE,NAVY][j%4],.62,.69+0.028*sin(j),center=KNOT,steps=18)
     for j in range(5):
         pts = []

@@ -1,7 +1,7 @@
 {
   "file": "masked.blend",
-  "bytes": 1273853,
-  "sha256": "cf117ff1923a0e69df8bc7d755c51c1cb73d5cdc899481df12b4467f31907cc6",
+  "bytes": 1272987,
+  "sha256": "8c3801353c662eca291ddd6de46f8be3a617338afba74dbb8fa63b35573d33a0",
   "blender": "4.3.2",
   "objects": 267,
   "types": {
@@ -25,16 +25,16 @@
     "loose_vertices": 0,
     "tiny_triangles": 0,
     "invalid_materials": 0,
-    "self_overlap_pairs": 1627,
-    "same_island_pairs": 3,
-    "separate_island_pairs": 1624,
+    "self_overlap_pairs": 1623,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 1623,
     "base_vertices": 43255,
     "base_triangles": 74660
   },
   "shape_keys": {},
   "external_libraries": 0,
-  "contact_object_pairs": 603,
-  "contact_triangle_pairs": 65275,
+  "contact_object_pairs": 602,
+  "contact_triangle_pairs": 64297,
   "min_area_threshold_cm2": 1e-08,
   "morph_checks": {},
   "by_collection": {
@@ -70,9 +70,9 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 151,
-      "same_island_pairs": 3,
-      "separate_island_pairs": 148,
+      "self_overlap_pairs": 147,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 147,
       "base_vertices": 8295,
       "base_triangles": 15128
     },
@@ -213,8 +213,8 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 3,
-      "same_island_pairs": 3,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
       "separate_island_pairs": 0,
       "base_vertices": 473,
       "base_triangles": 840
@@ -1761,9 +1761,9 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 3,
+      "self_overlap_pairs": 2,
       "same_island_pairs": 0,
-      "separate_island_pairs": 3
+      "separate_island_pairs": 2
     },
     "Fold • piping.002": {
       "collection": "Mantle",
@@ -5491,7 +5491,7 @@
     [
       "Battle mantle • gathered pleat",
       "Battle mantle • gathered pleat.001",
-      1420
+      1305
     ],
     [
       "Boot • eyelet rings",
@@ -5511,32 +5511,32 @@
     [
       "Battle mantle • gathered pleat",
       "Mantle • torn fall.001",
-      722
-    ],
-    [
-      "Mantle • torn fall",
-      "Mantle • weathered hem",
-      698
+      712
     ],
     [
       "Battle mantle • gathered pleat.001",
       "Mantle • torn fall.001",
-      696
+      680
+    ],
+    [
+      "Mantle • torn fall",
+      "Mantle • weathered hem",
+      646
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Battle mantle • gathered pleat.002",
+      621
     ],
     [
       "Mantle • torn fall.001",
       "Mantle • weathered hem.001",
-      673
+      620
     ],
     [
       "Boot • ankle strap.001",
       "Boot • side piping.001",
       614
-    ],
-    [
-      "Battle mantle • gathered pleat.001",
-      "Battle mantle • gathered pleat.002",
-      612
     ],
     [
       "Boot • ankle strap",
@@ -5551,12 +5551,7 @@
     [
       "Battle mantle • gathered pleat.002",
       "Mantle • clasp backing",
-      573
-    ],
-    [
-      "Battle mantle • gathered pleat.001",
-      "Fold • piping.002",
-      560
+      561
     ],
     [
       "Pauldron • lacquer glint.002",
@@ -5572,16 +5567,6 @@
       "Pauldron • lacquer glint",
       "Pauldron • tiger stripe 1",
       531
-    ],
-    [
-      "Battle mantle • gathered pleat",
-      "Fold • piping.001",
-      525
-    ],
-    [
-      "Fold • piping",
-      "Mantle • clasp backing",
-      523
     ],
     [
       "Pauldron • articulated underlay",
@@ -5619,11 +5604,6 @@
       501
     ],
     [
-      "Battle mantle • gathered pleat.001",
-      "Mantle • clasp backing",
-      497
-    ],
-    [
       "Pauldron • rolled bevel.002",
       "Pauldron • tiger stripe 2",
       497
@@ -5632,6 +5612,11 @@
       "Pauldron • rolled bevel",
       "Pauldron • tiger stripe 1",
       491
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • clasp backing",
+      473
     ],
     [
       "Boot • fitted upper.001",
@@ -5649,11 +5634,6 @@
       446
     ],
     [
-      "Battle mantle • gathered pleat.002",
-      "Fold • piping.003",
-      437
-    ],
-    [
       "Harem trouser • bias folds",
       "Outer trouser seam.001",
       430
@@ -5666,7 +5646,7 @@
     [
       "Battle mantle • gathered pleat",
       "Battle mantle • gathered pleat.002",
-      426
+      425
     ],
     [
       "Boot • leather quarters.003",
@@ -5699,6 +5679,11 @@
       388
     ],
     [
+      "Battle mantle • gathered pleat.002",
+      "Fold • piping.003",
+      386
+    ],
+    [
       "Cowl | bias-cut outer and lining",
       "Cowl | dart",
       382
@@ -5714,9 +5699,9 @@
       376
     ],
     [
-      "Mantle • selvedge.001",
-      "Mantle • torn fall",
-      372
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping.002",
+      366
     ],
     [
       "Boot • eyelet rings",
@@ -5724,14 +5709,24 @@
       359
     ],
     [
+      "Mantle • selvedge.001",
+      "Mantle • torn fall",
+      357
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.001",
+      353
+    ],
+    [
       "Pauldron • collar binding",
       "Pauldron • inner binding",
       351
     ],
     [
-      "Mantle • selvedge.003",
-      "Mantle • torn fall.001",
-      348
+      "Fold • piping",
+      "Mantle • clasp backing",
+      347
     ],
     [
       "Bronze piping.001",
@@ -5739,9 +5734,9 @@
       345
     ],
     [
-      "Mantle • selvedge.002",
+      "Mantle • selvedge.003",
       "Mantle • torn fall.001",
-      344
+      342
     ],
     [
       "Flat fell seam.002",
@@ -5749,14 +5744,14 @@
       339
     ],
     [
-      "Mantle • selvedge",
-      "Mantle • torn fall",
-      329
+      "Mantle • selvedge.002",
+      "Mantle • torn fall.001",
+      338
     ],
     [
-      "Battle mantle • gathered pleat",
-      "Mantle • clasp backing",
-      325
+      "Mantle • selvedge",
+      "Mantle • torn fall",
+      331
     ],
     [
       "Flat fell seam",
@@ -5782,6 +5777,11 @@
       "Inlaid shadow.002",
       "Tiger rib 3",
       312
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • clasp backing",
+      311
     ],
     [
       "Inlaid shadow.001",
@@ -5886,7 +5886,7 @@
     [
       "Battle mantle • gathered pleat.001",
       "Mantle • torn fall",
-      260
+      262
     ],
     [
       "Bound edge",
@@ -5921,7 +5921,7 @@
     [
       "Battle mantle • gathered pleat",
       "Sleeve • gathered.L",
-      224
+      226
     ],
     [
       "Baldric · back",
@@ -5934,11 +5934,6 @@
       219
     ],
     [
-      "Battle mantle • gathered pleat.001",
-      "Fold • piping.003",
-      209
-    ],
-    [
       "Cowl | bias-cut outer and lining",
       "Cowl | crown seam",
       206
@@ -5946,7 +5941,12 @@
     [
       "Battle mantle • gathered pleat.001",
       "Sleeve • gathered.L",
-      200
+      202
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping.003",
+      199
     ],
     [
       "Baldric · back",
@@ -6094,11 +6094,6 @@
       162
     ],
     [
-      "Battle mantle • gathered pleat.001",
-      "Mantle • leather tab.001",
-      160
-    ],
-    [
       "Glove • high cuff • seam",
       "Glove • high cuff.R",
       160
@@ -6107,6 +6102,16 @@
       "Glove • high cuff • seam.001",
       "Glove • high cuff.L",
       160
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • leather tab.001",
+      156
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.002",
+      152
     ],
     [
       "Topstitch.003",
@@ -6127,11 +6132,6 @@
       "Topstitch.002",
       "Tunic · crossing bias",
       145
-    ],
-    [
-      "Battle mantle • gathered pleat",
-      "Fold • piping.002",
-      144
     ],
     [
       "Glove • high cuff.L",
@@ -6319,11 +6319,6 @@
       110
     ],
     [
-      "Mantle • clasp backing",
-      "Wrapped throat",
-      110
-    ],
-    [
       "Lower right wrap",
       "Tunic · crossing bias",
       109
@@ -6339,8 +6334,8 @@
       108
     ],
     [
-      "Mantle • loose yarn.031",
-      "Mantle • torn fall.001",
+      "Mantle • clasp backing",
+      "Wrapped throat",
       108
     ],
     [
@@ -6381,6 +6376,11 @@
     [
       "Lower left wrap",
       "Panel edge",
+      104
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • torn fall.001",
       104
     ],
     [
@@ -6479,11 +6479,6 @@
       92
     ],
     [
-      "Battle mantle • gathered pleat.001",
-      "Mantle • leather tab",
-      90
-    ],
-    [
       "Folded hem.001",
       "Tunic · crossing bias",
       90
@@ -6497,6 +6492,11 @@
       "Mantle • loose yarn.032",
       "Mantle • weathered hem.001",
       90
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • leather tab",
+      88
     ],
     [
       "Clasp edge",
@@ -6541,11 +6541,6 @@
     [
       "Mantle • loose yarn.034",
       "Mantle • weathered hem.001",
-      84
-    ],
-    [
-      "Mantle • rear tab",
-      "Mantle • torn fall.001",
       84
     ],
     [
@@ -6594,8 +6589,8 @@
       78
     ],
     [
-      "Mantle • clasp backing",
-      "Stand collar",
+      "Mantle • rear tab",
+      "Mantle • torn fall.001",
       78
     ],
     [
@@ -6624,6 +6619,11 @@
       72
     ],
     [
+      "Mantle • clasp backing",
+      "Stand collar",
+      72
+    ],
+    [
       "Pauldron • inset rivet.004",
       "Pauldron • tiger stripe 3",
       72
@@ -6632,6 +6632,11 @@
       "Pauldron • inset rivet.003",
       "Pauldron • tiger stripe 2",
       71
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping",
+      70
     ],
     [
       "Tiger rib 1",
@@ -6657,11 +6662,6 @@
       "Pauldron • inset rivet.005",
       "Pauldron • tiger stripe 3",
       69
-    ],
-    [
-      "Battle mantle • gathered pleat.001",
-      "Fold • piping",
-      68
     ],
     [
       "Harness welt",
@@ -6709,11 +6709,6 @@
       65
     ],
     [
-      "Mantle • loose yarn.017",
-      "Mantle • torn fall",
-      65
-    ],
-    [
       "Battle mantle • gathered pleat.002",
       "Mantle • leather tab.001",
       64
@@ -6736,6 +6731,11 @@
     [
       "Boot • heel counter.001",
       "Boot • rear stay.001",
+      61
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • torn fall",
       61
     ],
     [
@@ -6764,19 +6764,9 @@
       58
     ],
     [
-      "Mantle • loose yarn.001",
-      "Mantle • torn fall",
-      58
-    ],
-    [
       "Tunic · fitted wool",
       "Tunic · inner pleat",
       58
-    ],
-    [
-      "Mantle • loose yarn.034",
-      "Mantle • torn fall.001",
-      57
     ],
     [
       "Battle mantle • gathered pleat",
@@ -6794,9 +6784,9 @@
       56
     ],
     [
-      "Battle mantle • gathered pleat.002",
-      "Mantle • rear rivet",
-      54
+      "Mantle • loose yarn.001",
+      "Mantle • torn fall",
+      55
     ],
     [
       "Boot • lug.007",
@@ -6824,17 +6814,17 @@
       54
     ],
     [
-      "Mantle • clasp backing",
-      "Mantle • torn fall",
-      54
-    ],
-    [
       "Mantle • loose yarn.010",
       "Mantle • weathered hem",
       54
     ],
     [
       "Mantle • loose yarn.033",
+      "Mantle • torn fall.001",
+      53
+    ],
+    [
+      "Mantle • loose yarn.034",
       "Mantle • torn fall.001",
       53
     ],
@@ -6851,6 +6841,16 @@
     [
       "Battle mantle • gathered pleat.002",
       "Fold • piping",
+      52
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • rear rivet",
+      52
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • torn fall",
       52
     ],
     [
@@ -6974,11 +6974,6 @@
       44
     ],
     [
-      "Mantle • loose yarn.027",
-      "Mantle • torn fall.001",
-      44
-    ],
-    [
       "Mask | cranium",
       "Mask | pressed jaw and recessed visor",
       44
@@ -7094,6 +7089,11 @@
       38
     ],
     [
+      "Mantle • loose yarn.027",
+      "Mantle • torn fall.001",
+      38
+    ],
+    [
       "Peened rivet.004",
       "Reinforced skirt.001",
       38
@@ -7184,11 +7184,6 @@
       34
     ],
     [
-      "Mantle • clasp backing",
-      "Mantle • torn fall.001",
-      34
-    ],
-    [
       "Panel edge.004",
       "Tiger rib 2",
       34
@@ -7219,12 +7214,7 @@
       33
     ],
     [
-      "Mantle • loose yarn.015",
-      "Mantle • torn fall",
-      33
-    ],
-    [
-      "Mantle • loose yarn.020",
+      "Mantle • loose yarn.032",
       "Mantle • torn fall.001",
       33
     ],
@@ -7284,7 +7274,7 @@
       31
     ],
     [
-      "Mantle • loose yarn.032",
+      "Mantle • loose yarn.024",
       "Mantle • torn fall.001",
       31
     ],
@@ -7329,6 +7319,11 @@
       30
     ],
     [
+      "Mantle • clasp backing",
+      "Mantle • torn fall.001",
+      30
+    ],
+    [
       "Pauldron • articulated underlay",
       "Pauldron • rolled bevel",
       30
@@ -7344,8 +7339,8 @@
       29
     ],
     [
-      "Mantle • loose yarn.024",
-      "Mantle • torn fall.001",
+      "Mantle • loose yarn.015",
+      "Mantle • torn fall",
       29
     ],
     [
@@ -7384,11 +7379,6 @@
       28
     ],
     [
-      "Mantle • clasp backing",
-      "Mantle • rear tab",
-      28
-    ],
-    [
       "Mantle • loose yarn.013",
       "Mantle • weathered hem",
       28
@@ -7424,6 +7414,11 @@
       27
     ],
     [
+      "Mantle • loose yarn.020",
+      "Mantle • torn fall.001",
+      27
+    ],
+    [
       "Baldric stitching",
       "Tiger rib 2",
       26
@@ -7431,11 +7426,6 @@
     [
       "Baldric · back",
       "Inlaid shadow.001",
-      26
-    ],
-    [
-      "Battle mantle • gathered pleat.001",
-      "Mantle • selvedge.001",
       26
     ],
     [
@@ -7505,6 +7495,11 @@
     ],
     [
       "Battle mantle • gathered pleat.001",
+      "Mantle • selvedge.001",
+      24
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
       "Mantle • selvedge.003",
       24
     ],
@@ -7546,6 +7541,11 @@
     [
       "Fold • piping.001",
       "Mantle • torn fall.001",
+      24
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • rear tab",
       24
     ],
     [
@@ -7804,6 +7804,11 @@
       20
     ],
     [
+      "Mantle • loose yarn.035",
+      "Mantle • torn fall.001",
+      20
+    ],
+    [
       "Peened rivet.001",
       "Stand collar",
       20
@@ -7836,6 +7841,11 @@
     [
       "Folded hem.004",
       "Pressed edge.004",
+      19
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • torn fall",
       19
     ],
     [
@@ -7899,18 +7909,8 @@
       18
     ],
     [
-      "Mantle • loose yarn.026",
-      "Mantle • torn fall.001",
-      18
-    ],
-    [
       "Mantle • loose yarn.030",
       "Mantle • weathered hem.001",
-      18
-    ],
-    [
-      "Mantle • loose yarn.035",
-      "Mantle • torn fall.001",
       18
     ],
     [
@@ -7927,11 +7927,6 @@
       "Peened rivet",
       "Stand collar",
       18
-    ],
-    [
-      "Battle mantle • gathered pleat.001",
-      "Sleeve • outer seam.L",
-      17
     ],
     [
       "Bound edge.001",
@@ -7954,13 +7949,13 @@
       17
     ],
     [
-      "Mantle • loose yarn.011",
-      "Mantle • torn fall",
-      17
-    ],
-    [
       "Baldric stitching",
       "Inlaid shadow",
+      16
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Sleeve • outer seam.L",
       16
     ],
     [
@@ -8009,6 +8004,11 @@
       16
     ],
     [
+      "Mantle • loose yarn.026",
+      "Mantle • torn fall.001",
+      16
+    ],
+    [
       "Mantle • selvedge.001",
       "Mantle • weathered hem",
       16
@@ -8046,16 +8046,6 @@
     [
       "Flat fell seam.002",
       "Turned hem",
-      15
-    ],
-    [
-      "Mantle • loose yarn.002",
-      "Mantle • torn fall",
-      15
-    ],
-    [
-      "Mantle • loose yarn.009",
-      "Mantle • torn fall",
       15
     ],
     [
@@ -8169,13 +8159,13 @@
       13
     ],
     [
-      "Mantle • loose yarn",
+      "Mantle • loose yarn.002",
       "Mantle • torn fall",
       13
     ],
     [
-      "Mantle • loose yarn.023",
-      "Mantle • torn fall.001",
+      "Mantle • loose yarn.009",
+      "Mantle • torn fall",
       13
     ],
     [
@@ -8264,6 +8254,11 @@
       11
     ],
     [
+      "Mantle • loose yarn.023",
+      "Mantle • torn fall.001",
+      11
+    ],
+    [
       "Panel edge.005",
       "Tunic · fitted wool",
       11
@@ -8279,8 +8274,8 @@
       10
     ],
     [
-      "Mantle • loose yarn.018",
-      "Mantle • torn fall.001",
+      "Mantle • loose yarn.004",
+      "Mantle • torn fall",
       10
     ],
     [
@@ -8309,6 +8304,11 @@
       9
     ],
     [
+      "Mantle • loose yarn",
+      "Mantle • torn fall",
+      9
+    ],
+    [
       "Battle mantle • gathered pleat.002",
       "Sleeve • gathered.L",
       8
@@ -8334,12 +8334,7 @@
       8
     ],
     [
-      "Mantle • loose yarn.004",
-      "Mantle • torn fall",
-      8
-    ],
-    [
-      "Mantle • loose yarn.030",
+      "Mantle • loose yarn.018",
       "Mantle • torn fall.001",
       8
     ],
@@ -8364,11 +8359,6 @@
       7
     ],
     [
-      "Mantle • loose yarn.008",
-      "Mantle • torn fall",
-      7
-    ],
-    [
       "Battle mantle • gathered pleat",
       "Sleeve • outer seam.L",
       6
@@ -8384,13 +8374,13 @@
       6
     ],
     [
-      "Mantle • loose yarn.007",
+      "Mantle • loose yarn.006",
       "Mantle • torn fall",
       6
     ],
     [
-      "Mantle • loose yarn.016",
-      "Mantle • torn fall",
+      "Mantle • loose yarn.030",
+      "Mantle • torn fall.001",
       6
     ],
     [
@@ -8424,14 +8414,24 @@
       5
     ],
     [
-      "Mantle • loose yarn.022",
-      "Mantle • torn fall.001",
+      "Mantle • loose yarn.007",
+      "Mantle • torn fall",
       5
     ],
     [
-      "Battle mantle • gathered pleat.001",
-      "Mantle • rear tab",
-      4
+      "Mantle • loose yarn.008",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • torn fall.001",
+      5
     ],
     [
       "Bound edge.001",
@@ -8451,11 +8451,6 @@
     [
       "Glove • wrapped wrist • topstitch.R",
       "Glove • wrapped wrist.R.001",
-      4
-    ],
-    [
-      "Mantle • loose yarn.006",
-      "Mantle • torn fall",
       4
     ],
     [

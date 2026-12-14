@@ -1,7 +1,7 @@
 {
   "file": "mechanic.blend",
-  "bytes": 2093072,
-  "sha256": "0d75d919f4250da16156658dc60ebf0a4b2000f894daa296b81cc1d438af258e",
+  "bytes": 2092163,
+  "sha256": "f1ea514b38f09682e851b22d9ad65e38fb073c2328aca45b0ae91e7ad20d6a6b",
   "blender": "4.3.2",
   "objects": 258,
   "types": {
@@ -13,10 +13,10 @@
   "materials_used": 63,
   "materials_total": 63,
   "geometry": {
-    "vertices": 99485,
-    "triangles": 178360,
-    "faces": 88843,
-    "quads": 87297,
+    "vertices": 99917,
+    "triangles": 179224,
+    "faces": 89275,
+    "quads": 87729,
     "ngons": 356,
     "boundary_edges": 18532,
     "overfull_edges": 0,
@@ -25,9 +25,9 @@
     "loose_vertices": 0,
     "tiny_triangles": 0,
     "invalid_materials": 0,
-    "self_overlap_pairs": 22973,
-    "same_island_pairs": 41,
-    "separate_island_pairs": 22932,
+    "self_overlap_pairs": 22915,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 22915,
     "base_vertices": 72559,
     "base_triangles": 124264
   },
@@ -42,8 +42,8 @@
     ]
   },
   "external_libraries": 0,
-  "contact_object_pairs": 597,
-  "contact_triangle_pairs": 76226,
+  "contact_object_pairs": 594,
+  "contact_triangle_pairs": 75670,
   "min_area_threshold_cm2": 1e-08,
   "morph_checks": {
     "Hana • expression contours": {
@@ -465,10 +465,10 @@
       "base_triangles": 31912
     },
     "Mantle": {
-      "vertices": 25984,
-      "triangles": 50476,
-      "faces": 25422,
-      "quads": 24934,
+      "vertices": 26416,
+      "triangles": 51340,
+      "faces": 25854,
+      "quads": 25366,
       "ngons": 24,
       "boundary_edges": 1272,
       "overfull_edges": 0,
@@ -477,9 +477,9 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 178,
-      "same_island_pairs": 40,
-      "separate_island_pairs": 138,
+      "self_overlap_pairs": 140,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 140,
       "base_vertices": 9693,
       "base_triangles": 17644
     },
@@ -496,9 +496,9 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 21347,
-      "same_island_pairs": 1,
-      "separate_island_pairs": 21346,
+      "self_overlap_pairs": 21327,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 21327,
       "base_vertices": 22905,
       "base_triangles": 38208
     },
@@ -2629,9 +2629,9 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 2,
+      "self_overlap_pairs": 4,
       "same_island_pairs": 0,
-      "separate_island_pairs": 2
+      "separate_island_pairs": 4
     },
     "Fold • piping.005": {
       "collection": "Mantle",
@@ -2920,9 +2920,9 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 10361,
-      "same_island_pairs": 1,
-      "separate_island_pairs": 10360,
+      "self_overlap_pairs": 10341,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 10341,
       "base_vertices": 5626,
       "base_triangles": 9020
     },
@@ -4071,8 +4071,8 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 4,
-      "same_island_pairs": 4,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
       "separate_island_pairs": 0,
       "base_vertices": 1898,
       "base_triangles": 3566
@@ -4101,10 +4101,10 @@
     "Mantle • weathered hem": {
       "collection": "Mantle",
       "type": "CURVE",
-      "vertices": 450,
-      "triangles": 872,
-      "faces": 440,
-      "quads": 432,
+      "vertices": 882,
+      "triangles": 1736,
+      "faces": 872,
+      "quads": 864,
       "ngons": 0,
       "boundary_edges": 24,
       "overfull_edges": 0,
@@ -4113,8 +4113,8 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 7,
-      "same_island_pairs": 6,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
       "separate_island_pairs": 1
     },
     "Mantle • weathered hem.001": {
@@ -5028,8 +5028,8 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 10,
-      "same_island_pairs": 10,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
       "separate_island_pairs": 0,
       "base_vertices": 473,
       "base_triangles": 840
@@ -5049,8 +5049,8 @@
       "loose_vertices": 0,
       "tiny_triangles": 0,
       "invalid_materials": 0,
-      "self_overlap_pairs": 20,
-      "same_island_pairs": 20,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
       "separate_island_pairs": 0,
       "base_vertices": 473,
       "base_triangles": 840
@@ -5743,19 +5743,19 @@
       1756
     ],
     [
-      "Hair Coiled bun",
-      "Hair Flyaways",
-      1403
+      "Mantle • torn fall",
+      "Mantle • weathered hem",
+      1568
     ],
     [
-      "Shawl • gathered pleat",
-      "Shawl • gathered pleat.001",
-      904
+      "Hair Coiled bun",
+      "Hair Flyaways",
+      1405
     ],
     [
       "Cowl • trailing fold",
       "Mantle • torn fall.001",
-      880
+      882
     ],
     [
       "Boot • eyelet rings",
@@ -5773,19 +5773,14 @@
       803
     ],
     [
-      "Mantle • torn fall",
-      "Mantle • weathered hem",
-      710
-    ],
-    [
-      "Mantle • torn fall.001",
-      "Mantle • weathered hem.001",
-      625
+      "Shawl • gathered pleat",
+      "Shawl • gathered pleat.001",
+      682
     ],
     [
       "Cowl • trailing fold",
       "Cowl • trailing fold.001",
-      621
+      617
     ],
     [
       "Boot • ankle strap.001",
@@ -5803,9 +5798,9 @@
       608
     ],
     [
-      "Cowl • trailing fold.001",
-      "Cowl • trailing fold.002",
-      581
+      "Mantle • torn fall.001",
+      "Mantle • weathered hem.001",
+      593
     ],
     [
       "Belt topstitch",
@@ -5813,24 +5808,14 @@
       574
     ],
     [
+      "Cowl • trailing fold.001",
+      "Cowl • trailing fold.002",
+      571
+    ],
+    [
       "Tunic · fitted wool",
       "Utility belt",
       556
-    ],
-    [
-      "Fold • piping.007",
-      "Shawl • gathered pleat",
-      541
-    ],
-    [
-      "Fold • piping.010",
-      "Shawl • diagonal tail",
-      541
-    ],
-    [
-      "Fold • piping",
-      "Mantle • clasp backing",
-      523
     ],
     [
       "Belt topstitch.001",
@@ -5841,11 +5826,6 @@
       "Hair Coiled bun",
       "Hair Scalp",
       483
-    ],
-    [
-      "Cowl • trailing fold.002",
-      "Fold • piping.003",
-      479
     ],
     [
       "Hair Fringe",
@@ -5868,24 +5848,14 @@
       458
     ],
     [
-      "Cowl • trailing fold",
-      "Cowl • trailing fold.002",
-      457
-    ],
-    [
       "Belt seam",
       "Utility belt",
       452
     ],
     [
-      "Cowl • trailing fold.001",
-      "Fold • piping.002",
+      "Cowl • trailing fold",
+      "Cowl • trailing fold.002",
       449
-    ],
-    [
-      "Fold • piping.004",
-      "Shawl • lower",
-      447
     ],
     [
       "Harem trouser • bias folds",
@@ -5908,21 +5878,6 @@
       424
     ],
     [
-      "Fold • piping.009",
-      "Shawl • gathered pleat.002",
-      424
-    ],
-    [
-      "Cowl • trailing fold",
-      "Fold • piping.001",
-      423
-    ],
-    [
-      "Fold • piping.008",
-      "Shawl • gathered pleat.001",
-      423
-    ],
-    [
       "Tunic · inner pleat",
       "Wrap · top fold",
       420
@@ -5931,11 +5886,6 @@
       "Boot • rear stay.001",
       "Boot • side piping.001",
       419
-    ],
-    [
-      "Fold • piping.005",
-      "Shawl • middle",
-      417
     ],
     [
       "Tunic · crossing bias",
@@ -5948,14 +5898,29 @@
       409
     ],
     [
-      "Fold • piping.006",
-      "Shawl • neck",
-      396
+      "Shawl • lower",
+      "Shawl • middle",
+      404
     ],
     [
-      "Mantle • selvedge.003",
-      "Mantle • torn fall.001",
-      392
+      "Fold • piping.008",
+      "Shawl • gathered pleat.001",
+      403
+    ],
+    [
+      "Shawl • middle",
+      "Shawl • neck",
+      394
+    ],
+    [
+      "Fold • piping.004",
+      "Shawl • lower",
+      393
+    ],
+    [
+      "Fold • piping.010",
+      "Shawl • diagonal tail",
+      393
     ],
     [
       "Tunic · fitted wool",
@@ -5963,14 +5928,24 @@
       392
     ],
     [
-      "Shawl • middle",
-      "Shawl • neck",
-      391
-    ],
-    [
       "Boot • leather quarters.002",
       "Boot • side piping.001",
       388
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • torn fall.001",
+      386
+    ],
+    [
+      "Fold • piping.009",
+      "Shawl • gathered pleat.002",
+      385
+    ],
+    [
+      "Fold • piping.005",
+      "Shawl • middle",
+      384
     ],
     [
       "Boot • leather quarters.001",
@@ -5978,24 +5953,29 @@
       379
     ],
     [
-      "Shawl • lower",
-      "Shawl • middle",
-      378
-    ],
-    [
       "Boot • eyelet rings.001",
       "Boot • saddle stitches.001",
       376
     ],
     [
-      "Mantle • selvedge.001",
-      "Mantle • torn fall",
-      371
+      "Fold • piping.007",
+      "Shawl • gathered pleat",
+      368
     ],
     [
       "Mantle • clasp backing",
       "Shawl • gathered pleat.002",
       366
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • torn fall",
+      365
+    ],
+    [
+      "Fold • piping.006",
+      "Shawl • neck",
+      363
     ],
     [
       "Hair Fringe",
@@ -6013,14 +5993,29 @@
       359
     ],
     [
-      "Mantle • selvedge",
-      "Mantle • torn fall",
+      "Cowl • trailing fold.002",
+      "Fold • piping.003",
       354
     ],
     [
-      "Mantle • selvedge.002",
-      "Mantle • torn fall.001",
-      339
+      "Mantle • selvedge",
+      "Mantle • torn fall",
+      348
+    ],
+    [
+      "Fold • piping",
+      "Mantle • clasp backing",
+      347
+    ],
+    [
+      "Cowl • trailing fold",
+      "Fold • piping.001",
+      344
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Fold • piping.002",
+      344
     ],
     [
       "Flat fell seam.003",
@@ -6033,9 +6028,9 @@
       331
     ],
     [
-      "Mantle • clasp backing",
-      "Shawl • gathered pleat",
-      328
+      "Mantle • selvedge.002",
+      "Mantle • torn fall.001",
+      329
     ],
     [
       "Bias-cut lapel.001",
@@ -6049,18 +6044,23 @@
     ],
     [
       "Mantle • clasp backing",
-      "Shawl • gathered pleat.001",
-      292
+      "Shawl • gathered pleat",
+      312
     ],
     [
+      "Mantle • clasp backing",
       "Shawl • gathered pleat.001",
-      "Shawl • gathered pleat.002",
-      290
+      286
     ],
     [
       "Tunic · crossing bias",
       "Utility belt",
       286
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • torn fall",
+      280
     ],
     [
       "Lower left wrap",
@@ -6083,11 +6083,6 @@
       274
     ],
     [
-      "Cowl • trailing fold",
-      "Mantle • torn fall",
-      274
-    ],
-    [
       "Boot • lace facing.001",
       "Boot • side piping",
       272
@@ -6101,6 +6096,11 @@
       "Stand collar",
       "Tunic · fitted wool",
       272
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Shawl • gathered pleat.002",
+      271
     ],
     [
       "Boot • lace facing.002",
@@ -6143,6 +6143,16 @@
       246
     ],
     [
+      "Fold • piping.008",
+      "Shawl • gathered pleat",
+      240
+    ],
+    [
+      "Cowl • trailing fold",
+      "Shawl • gathered pleat.001",
+      228
+    ],
+    [
       "Hair Coiled bun",
       "Hana • facial sculpt",
       227
@@ -6150,26 +6160,16 @@
     [
       "Shawl • gathered pleat",
       "Sleeve • gathered.L",
-      227
-    ],
-    [
-      "Fold • piping.009",
-      "Shawl • gathered pleat.001",
-      224
-    ],
-    [
-      "Cowl • trailing fold",
-      "Shawl • gathered pleat.001",
-      222
-    ],
-    [
-      "Fold • piping.008",
-      "Shawl • gathered pleat",
-      222
+      223
     ],
     [
       "Hair Flyaways",
       "Hana • facial sculpt",
+      212
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Sleeve • gathered.L",
       212
     ],
     [
@@ -6178,24 +6178,19 @@
       208
     ],
     [
-      "Shawl • gathered pleat.001",
-      "Sleeve • gathered.L",
-      208
-    ],
-    [
       "Cowl • trailing fold",
       "Shawl • gathered pleat",
+      206
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • torn fall.001",
       206
     ],
     [
       "Sleeve • lower roll.R",
       "Sleeve • outer roll.R",
       200
-    ],
-    [
-      "Cowl • trailing fold.001",
-      "Mantle • torn fall.001",
-      198
     ],
     [
       "Sleeve • lower roll.L",
@@ -6211,6 +6206,11 @@
       "Lower left wrap",
       "Pressed edge",
       192
+    ],
+    [
+      "Fold • piping.009",
+      "Shawl • gathered pleat.001",
+      190
     ],
     [
       "Pressed edge.003",
@@ -6263,14 +6263,9 @@
       180
     ],
     [
-      "Shawl • gathered pleat",
-      "Shawl • gathered pleat.002",
-      179
-    ],
-    [
       "Fold • piping.001",
       "Mantle • torn fall.001",
-      176
+      180
     ],
     [
       "Bias-cut lapel.001",
@@ -6278,13 +6273,13 @@
       175
     ],
     [
-      "Boot • fitted upper.001",
-      "Gathered rib knit.001",
-      174
+      "Shawl • gathered pleat",
+      "Shawl • gathered pleat.002",
+      175
     ],
     [
-      "Cowl • trailing fold.002",
-      "Mantle • clasp backing",
+      "Boot • fitted upper.001",
+      "Gathered rib knit.001",
       174
     ],
     [
@@ -6296,6 +6291,11 @@
       "Sleeve • lower roll • seam.001",
       "Sleeve • lower roll.L",
       174
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Mantle • clasp backing",
+      172
     ],
     [
       "Lower right wrap",
@@ -6378,11 +6378,6 @@
       146
     ],
     [
-      "Shawl • middle",
-      "Sleeve • gathered.R",
-      146
-    ],
-    [
       "Topstitch.002",
       "Tunic · crossing bias",
       145
@@ -6415,7 +6410,7 @@
     [
       "Cowl • trailing fold.001",
       "Shawl • gathered pleat.001",
-      138
+      136
     ],
     [
       "Boot • leather quarters",
@@ -6435,16 +6430,11 @@
     [
       "Brooch • leather loop",
       "Shawl • gathered pleat.002",
-      129
+      131
     ],
     [
       "Boot • laminated welt",
       "Boot • shaped sole",
-      128
-    ],
-    [
-      "Cowl • trailing fold.002",
-      "Shawl • gathered pleat",
       128
     ],
     [
@@ -6456,6 +6446,11 @@
       "Sleeve • gathered.L",
       "Sleeve • outer roll.L",
       126
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Shawl • gathered pleat",
+      124
     ],
     [
       "Boot • eyelet rings.001",
@@ -6493,11 +6488,6 @@
       114
     ],
     [
-      "Fold • piping.001",
-      "Mantle • torn fall",
-      114
-    ],
-    [
       "Tunic · crossing bias",
       "Tunic · inner pleat",
       114
@@ -6511,6 +6501,16 @@
       "Hanging lanyard",
       "Lanyard edging",
       113
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall",
+      112
+    ],
+    [
+      "Fold • piping.010",
+      "Shawl • gathered pleat.001",
+      111
     ],
     [
       "Boot • side piping.001",
@@ -6543,11 +6543,6 @@
       106
     ],
     [
-      "Fold • piping.010",
-      "Shawl • gathered pleat.001",
-      106
-    ],
-    [
       "Panel edge.004",
       "Wrap · top fold",
       106
@@ -6568,6 +6563,11 @@
       104
     ],
     [
+      "Shawl • middle",
+      "Sleeve • gathered.R",
+      104
+    ],
+    [
       "Boot • ankle strap.001",
       "Boot • eyelet rings.001",
       102
@@ -6580,11 +6580,6 @@
     [
       "Boot • lace facing.001",
       "Boot • saddle stitches",
-      100
-    ],
-    [
-      "Cowl • trailing fold",
-      "Shawl • gathered pleat.002",
       100
     ],
     [
@@ -6628,6 +6623,16 @@
       98
     ],
     [
+      "Cowl • trailing fold",
+      "Shawl • gathered pleat.002",
+      98
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • torn fall.001",
+      98
+    ],
+    [
       "Mantle • loose yarn.031",
       "Mantle • weathered hem.001",
       98
@@ -6655,11 +6660,6 @@
     [
       "Brooch • leather loop.001",
       "Shawl • gathered pleat",
-      96
-    ],
-    [
-      "Mantle • loose yarn.027",
-      "Mantle • torn fall.001",
       96
     ],
     [
@@ -6723,6 +6723,11 @@
       82
     ],
     [
+      "Shawl • gathered pleat",
+      "Shawl • neck",
+      82
+    ],
+    [
       "Brooch • leather loop.001",
       "Shawl • gathered pleat.001",
       80
@@ -6730,11 +6735,6 @@
     [
       "Cowl • trailing fold",
       "Shawl • middle",
-      80
-    ],
-    [
-      "Shawl • gathered pleat",
-      "Shawl • neck",
       80
     ],
     [
@@ -6748,8 +6748,8 @@
       78
     ],
     [
-      "Mantle • clasp backing",
-      "Stand collar",
+      "Mantle • loose yarn.010",
+      "Mantle • weathered hem",
       78
     ],
     [
@@ -6783,11 +6783,6 @@
       74
     ],
     [
-      "Brooch • leather loop.001",
-      "Shawl • gathered pleat.002",
-      73
-    ],
-    [
       "Belt loop.001",
       "Utility belt",
       72
@@ -6795,6 +6790,11 @@
     [
       "Brooch • leather loop",
       "Shawl • gathered pleat.001",
+      72
+    ],
+    [
+      "Mantle • clasp backing",
+      "Stand collar",
       72
     ],
     [
@@ -6813,6 +6813,11 @@
       70
     ],
     [
+      "Brooch • leather loop.001",
+      "Shawl • gathered pleat.002",
+      69
+    ],
+    [
       "Bellows gusset",
       "Wrap · top fold",
       68
@@ -6820,16 +6825,6 @@
     [
       "Belt loop.002",
       "Utility belt",
-      68
-    ],
-    [
-      "Brooch • leather loop",
-      "Shawl • gathered pleat",
-      68
-    ],
-    [
-      "Mantle • loose yarn.010",
-      "Mantle • weathered hem",
       68
     ],
     [
@@ -6853,6 +6848,11 @@
       67
     ],
     [
+      "Brooch • leather loop",
+      "Shawl • gathered pleat",
+      66
+    ],
+    [
       "Boot • heel counter",
       "Boot • saddle stitches",
       65
@@ -6870,11 +6870,6 @@
     [
       "Bellows gusset",
       "Utility pouch",
-      64
-    ],
-    [
-      "Mantle • loose yarn.001",
-      "Mantle • weathered hem",
       64
     ],
     [
@@ -6908,18 +6903,13 @@
       61
     ],
     [
-      "Mantle • loose yarn.031",
-      "Mantle • torn fall.001",
+      "Mantle • loose yarn.001",
+      "Mantle • weathered hem",
       61
     ],
     [
       "Boot • ankle strap.001",
       "Boot • saddle stitches.001",
-      60
-    ],
-    [
-      "Brooch • chased bronze.011",
-      "Shawl • gathered pleat.002",
       60
     ],
     [
@@ -6929,6 +6919,21 @@
     ],
     [
       "Cowl • trailing fold",
+      "Fold • piping.002",
+      60
+    ],
+    [
+      "Cowl • trailing fold",
+      "Fold • piping.003",
+      60
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • selvedge.003",
+      60
+    ],
+    [
+      "Cowl • trailing fold.001",
       "Fold • piping.003",
       60
     ],
@@ -6938,18 +6943,13 @@
       60
     ],
     [
-      "Cowl • trailing fold",
-      "Fold • piping.002",
-      58
+      "Mantle • loose yarn.031",
+      "Mantle • torn fall.001",
+      60
     ],
     [
-      "Cowl • trailing fold",
-      "Mantle • selvedge.003",
-      58
-    ],
-    [
-      "Cowl • trailing fold.001",
-      "Fold • piping.003",
+      "Brooch • chased bronze.011",
+      "Shawl • gathered pleat.002",
       58
     ],
     [
@@ -6963,14 +6963,19 @@
       58
     ],
     [
-      "Cowl • trailing fold.002",
-      "Shawl • gathered pleat.001",
-      58
-    ],
-    [
       "Fold • piping.002",
       "Mantle • torn fall",
       58
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • torn fall",
+      57
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Shawl • gathered pleat.001",
+      56
     ],
     [
       "Cowl • trailing fold.002",
@@ -7015,11 +7020,6 @@
     [
       "Boot • lug.016",
       "Boot • shaped sole.001",
-      54
-    ],
-    [
-      "Cowl • trailing fold.001",
-      "Shawl • gathered pleat.002",
       54
     ],
     [
@@ -7113,8 +7113,8 @@
       48
     ],
     [
-      "Mantle • loose yarn.001",
-      "Mantle • torn fall",
+      "Mantle • loose yarn.015",
+      "Mantle • weathered hem",
       48
     ],
     [
@@ -7130,11 +7130,6 @@
     [
       "Hair Scalp",
       "Hana • neck",
-      47
-    ],
-    [
-      "Mantle • loose yarn.011",
-      "Mantle • weathered hem",
       47
     ],
     [
@@ -7170,6 +7165,11 @@
     [
       "Boot • lug.002",
       "Boot • shaped sole",
+      44
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Shawl • gathered pleat.002",
       44
     ],
     [
@@ -7213,11 +7213,6 @@
       42
     ],
     [
-      "Mantle • loose yarn.015",
-      "Mantle • weathered hem",
-      42
-    ],
-    [
       "Turned hem",
       "Utility pouch",
       40
@@ -7240,11 +7235,6 @@
     [
       "Boot • lug.001",
       "Boot • shaped sole",
-      38
-    ],
-    [
-      "Mantle • loose yarn.020",
-      "Mantle • torn fall.001",
       38
     ],
     [
@@ -7273,14 +7263,14 @@
       36
     ],
     [
-      "Mantle • loose yarn.010",
-      "Mantle • torn fall",
-      36
-    ],
-    [
       "Mantle • loose yarn.035",
       "Mantle • weathered hem.001",
       36
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • torn fall",
+      35
     ],
     [
       "Bellows gusset",
@@ -7338,11 +7328,6 @@
       32
     ],
     [
-      "Mantle • loose yarn.015",
-      "Mantle • torn fall",
-      32
-    ],
-    [
       "Mantle • torn fall",
       "Shawl • gathered pleat",
       32
@@ -7365,11 +7350,6 @@
     [
       "Belt loop.002",
       "Wrap · top fold",
-      31
-    ],
-    [
-      "Mantle • loose yarn.007",
-      "Mantle • weathered hem",
       31
     ],
     [
@@ -7413,16 +7393,6 @@
       30
     ],
     [
-      "Mantle • loose yarn.006",
-      "Mantle • weathered hem",
-      30
-    ],
-    [
-      "Mantle • loose yarn.035",
-      "Mantle • torn fall.001",
-      30
-    ],
-    [
       "Bias-cut lapel",
       "Utility belt",
       28
@@ -7430,6 +7400,11 @@
     [
       "Boot • fitted upper",
       "Boot • saddle stitches",
+      28
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • selvedge.001",
       28
     ],
     [
@@ -7473,6 +7448,26 @@
       28
     ],
     [
+      "Mantle • loose yarn.003",
+      "Mantle • weathered hem",
+      28
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • torn fall",
+      28
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • torn fall.001",
+      28
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • torn fall.001",
+      28
+    ],
+    [
       "Mantle • selvedge.001",
       "Shawl • gathered pleat",
       28
@@ -7495,11 +7490,6 @@
     [
       "Fold • piping.001",
       "Fold • piping.008",
-      27
-    ],
-    [
-      "Mantle • loose yarn.029",
-      "Mantle • torn fall.001",
       27
     ],
     [
@@ -7588,11 +7578,6 @@
       26
     ],
     [
-      "Cowl • trailing fold",
-      "Mantle • selvedge.001",
-      26
-    ],
-    [
       "Cowl • trailing fold.002",
       "Fold • piping",
       26
@@ -7635,6 +7620,16 @@
     [
       "Folded hem.004",
       "Pressed edge.004",
+      25
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "Mantle • weathered hem",
+      25
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • torn fall.001",
       25
     ],
     [
@@ -7733,16 +7728,6 @@
       24
     ],
     [
-      "Mantle • loose yarn.013",
-      "Mantle • weathered hem",
-      24
-    ],
-    [
-      "Mantle • loose yarn.016",
-      "Mantle • weathered hem",
-      24
-    ],
-    [
       "Mantle • loose yarn.017",
       "Mantle • weathered hem",
       24
@@ -7750,11 +7735,6 @@
     [
       "Mantle • loose yarn.026",
       "Mantle • weathered hem.001",
-      24
-    ],
-    [
-      "Mantle • loose yarn.032",
-      "Mantle • torn fall.001",
       24
     ],
     [
@@ -7798,6 +7778,11 @@
       23
     ],
     [
+      "Mantle • loose yarn.007",
+      "Mantle • weathered hem",
+      23
+    ],
+    [
       "Bias-cut lapel",
       "Lapel seam.001",
       22
@@ -7823,6 +7808,31 @@
       22
     ],
     [
+      "Mantle • loose yarn",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
       "Mantle • loose yarn.018",
       "Mantle • weathered hem.001",
       22
@@ -7838,18 +7848,8 @@
       22
     ],
     [
-      "Mantle • loose yarn.024",
-      "Mantle • torn fall.001",
-      22
-    ],
-    [
       "Mantle • loose yarn.028",
       "Mantle • weathered hem.001",
-      22
-    ],
-    [
-      "Mantle • selvedge.001",
-      "Mantle • weathered hem",
       22
     ],
     [
@@ -7865,6 +7865,11 @@
     [
       "Flat fell seam",
       "Turned hem",
+      21
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • torn fall",
       21
     ],
     [
@@ -7918,16 +7923,6 @@
       20
     ],
     [
-      "Cowl • trailing fold",
-      "Shawl • lower",
-      20
-    ],
-    [
-      "Fold • piping.010",
-      "Shawl • gathered pleat",
-      20
-    ],
-    [
       "Hanging lanyard",
       "Peened rivet.013",
       20
@@ -7948,13 +7943,28 @@
       20
     ],
     [
-      "Mantle • loose yarn.011",
-      "Mantle • torn fall",
+      "Mantle • loose yarn.006",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • torn fall.001",
       20
     ],
     [
       "Mantle • loose yarn.030",
       "Mantle • weathered hem.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • torn fall.001",
       20
     ],
     [
@@ -7993,16 +8003,6 @@
       19
     ],
     [
-      "Mantle • loose yarn.002",
-      "Mantle • weathered hem",
-      19
-    ],
-    [
-      "Mantle • loose yarn.017",
-      "Mantle • torn fall",
-      19
-    ],
-    [
       "Mantle • loose yarn.019",
       "Mantle • torn fall.001",
       19
@@ -8023,32 +8023,32 @@
       18
     ],
     [
+      "Fold • piping.008",
+      "Shawl • diagonal tail",
+      18
+    ],
+    [
       "Folded hem",
       "Tunic · crossing bias",
       18
     ],
     [
-      "Mantle • loose yarn",
-      "Mantle • weathered hem",
-      18
-    ],
-    [
-      "Mantle • loose yarn.003",
-      "Mantle • weathered hem",
-      18
-    ],
-    [
-      "Mantle • loose yarn.005",
-      "Mantle • weathered hem",
-      18
-    ],
-    [
-      "Mantle • loose yarn.008",
+      "Mantle • loose yarn.004",
       "Mantle • weathered hem",
       18
     ],
     [
       "Mantle • loose yarn.009",
+      "Mantle • torn fall",
+      18
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • weathered hem",
+      18
+    ],
+    [
+      "Mantle • loose yarn.014",
       "Mantle • weathered hem",
       18
     ],
@@ -8093,6 +8093,16 @@
       17
     ],
     [
+      "Mantle • loose yarn.002",
+      "Mantle • weathered hem",
+      17
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • torn fall",
+      17
+    ],
+    [
       "Tunic · fitted wool",
       "Utility pouch",
       17
@@ -8108,13 +8118,8 @@
       16
     ],
     [
-      "Fold • piping.008",
-      "Shawl • diagonal tail",
-      16
-    ],
-    [
-      "Fold • piping.009",
-      "Shawl • diagonal tail",
+      "Cowl • trailing fold",
+      "Shawl • lower",
       16
     ],
     [
@@ -8128,23 +8133,13 @@
       16
     ],
     [
-      "Mantle • loose yarn.009",
-      "Mantle • torn fall",
-      16
-    ],
-    [
-      "Mantle • loose yarn.012",
-      "Mantle • weathered hem",
-      16
-    ],
-    [
-      "Mantle • loose yarn.014",
-      "Mantle • weathered hem",
-      16
-    ],
-    [
       "Mantle • loose yarn.022",
       "Mantle • weathered hem.001",
+      16
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • weathered hem",
       16
     ],
     [
@@ -8173,6 +8168,16 @@
       16
     ],
     [
+      "Shawl • gathered pleat.001",
+      "Sleeve • outer seam.L",
+      16
+    ],
+    [
+      "Shawl • lower",
+      "Sleeve • gathered.R",
+      16
+    ],
+    [
       "Topstitch.004",
       "Tunic · inner pleat",
       16
@@ -8185,16 +8190,6 @@
     [
       "Flat fell seam.002",
       "Turned hem",
-      15
-    ],
-    [
-      "Mantle • loose yarn.007",
-      "Mantle • torn fall",
-      15
-    ],
-    [
-      "Shawl • gathered pleat.001",
-      "Sleeve • outer seam.L",
       15
     ],
     [
@@ -8253,6 +8248,11 @@
       14
     ],
     [
+      "Fold • piping.010",
+      "Shawl • gathered pleat",
+      14
+    ],
+    [
       "Folded hem.004",
       "Utility belt",
       14
@@ -8300,6 +8300,11 @@
     [
       "Lapel seam.001",
       "Stand collar",
+      13
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • torn fall",
       13
     ],
     [
@@ -8363,11 +8368,6 @@
       12
     ],
     [
-      "Mantle • loose yarn.004",
-      "Mantle • weathered hem",
-      12
-    ],
-    [
       "Mantle • loose yarn.026",
       "Mantle • torn fall.001",
       12
@@ -8388,11 +8388,6 @@
       12
     ],
     [
-      "Shawl • lower",
-      "Sleeve • gathered.R",
-      12
-    ],
-    [
       "Belt loop.003",
       "Belt topstitch.001",
       11
@@ -8403,11 +8398,6 @@
       11
     ],
     [
-      "Shawl • middle",
-      "Sleeve • outer seam.R",
-      11
-    ],
-    [
       "Bias-cut lapel",
       "Stand collar",
       10
@@ -8415,6 +8405,11 @@
     [
       "Bias-cut lapel.001",
       "Stand collar",
+      10
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • torn fall",
       10
     ],
     [
@@ -8433,11 +8428,6 @@
       10
     ],
     [
-      "Shawl • diagonal tail",
-      "Shawl • lower",
-      10
-    ],
-    [
       "Boot • ankle strap",
       "Boot • lace facing.001",
       9
@@ -8450,6 +8440,11 @@
     [
       "Fold • piping.001",
       "Shawl • gathered pleat.001",
+      9
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • torn fall",
       9
     ],
     [
@@ -8478,28 +8473,13 @@
       8
     ],
     [
-      "Brooch • chased bronze",
-      "Shawl • gathered pleat.002",
-      8
-    ],
-    [
       "Brooch • leather loop.001",
       "Fold • piping",
       8
     ],
     [
-      "Mantle • loose yarn.006",
-      "Mantle • torn fall",
-      8
-    ],
-    [
-      "Mantle • loose yarn.018",
-      "Mantle • torn fall.001",
-      8
-    ],
-    [
-      "Mantle • loose yarn.021",
-      "Mantle • torn fall.001",
+      "Fold • piping.009",
+      "Shawl • diagonal tail",
       8
     ],
     [
@@ -8533,21 +8513,6 @@
       7
     ],
     [
-      "Mantle • loose yarn.004",
-      "Mantle • torn fall",
-      7
-    ],
-    [
-      "Mantle • loose yarn.030",
-      "Mantle • torn fall.001",
-      7
-    ],
-    [
-      "Shawl • gathered pleat.001",
-      "Shawl • neck",
-      7
-    ],
-    [
       "Topstitch.004",
       "Utility pouch",
       7
@@ -8563,13 +8528,23 @@
       6
     ],
     [
-      "Mantle • loose yarn.003",
+      "Mantle • loose yarn.002",
       "Mantle • torn fall",
       6
     ],
     [
-      "Mantle • loose yarn.005",
+      "Mantle • loose yarn.013",
       "Mantle • torn fall",
+      6
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • torn fall.001",
+      6
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "Mantle • torn fall.001",
       6
     ],
     [
@@ -8588,7 +8563,7 @@
       6
     ],
     [
-      "Shawl • lower",
+      "Shawl • middle",
       "Sleeve • outer seam.R",
       6
     ],
@@ -8603,28 +8578,43 @@
       5
     ],
     [
-      "Fold • piping.005",
-      "Shawl • lower",
-      4
+      "Mantle • loose yarn.003",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • torn fall.001",
+      5
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • torn fall.001",
+      5
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Shawl • neck",
+      5
     ],
     [
       "Lower right wrap",
       "Panel edge.002",
-      4
-    ],
-    [
-      "Mantle • loose yarn.002",
-      "Mantle • torn fall",
-      4
-    ],
-    [
-      "Mantle • loose yarn.008",
-      "Mantle • torn fall",
-      4
-    ],
-    [
-      "Mantle • loose yarn.013",
-      "Mantle • torn fall",
       4
     ],
     [
@@ -8640,6 +8630,11 @@
     [
       "Panel edge.004",
       "Tunic · crossing bias",
+      4
+    ],
+    [
+      "Shawl • lower",
+      "Sleeve • outer seam.R",
       4
     ],
     [
@@ -8660,16 +8655,6 @@
     [
       "Boot • eyelet rings.001",
       "Boot • leather quarters.002",
-      3
-    ],
-    [
-      "Mantle • loose yarn.012",
-      "Mantle • torn fall",
-      3
-    ],
-    [
-      "Mantle • loose yarn.022",
-      "Mantle • torn fall.001",
       3
     ],
     [

@@ -76,10 +76,10 @@ def torn_panel(masked, layer):
         y = depth + (1.03+.85*fall)*(sin(phase)+.36*cos(phase*2.1))
         y += .38*cos(phase*.47-6*fall) + .24*sin(phase*2.4+8*fall+layer)
         return Vector((x, y, z))
-    strip('Mantle • torn fall',cloth,N,M,plum if layer else violet,.052,cut=cut)
-    # Follow the actual hem vertices, without a Bezier overshoot at tears.
+    strip('Mantle • torn fall',cloth,N,M,plum if layer else violet,.04,cut=cut)
+    # Subdivide the sharpest turn so the hem does not double back on itself.
     hem = [cloth(i/N,1) for i in range(N+1)]
-    path('Mantle • weathered hem',hem,worn,.071,resolution=1)
+    path('Mantle • weathered hem',hem,worn,.071,resolution=2 if not masked and layer==0 else 1)
     for sign in (0,1):
         edge('Mantle • selvedge',lambda v: cloth(sign,v),worn,.075)
     for i in range(18):
@@ -135,9 +135,34 @@ def drape(rows, material, name, depth, scallop=0, ridge=1):
             p.z += .82*exp(-((p.x+17)/6)**2)
             p.x -= 1.04*exp(-((p.x+19)/4)**2-(p.y/6)**2)
         return p
-    strip(name,cloth,42,10,material,.074,reverse=depth>0)
-    path('Fold • piping',[cloth(i/42,1) for i in range(43)],worn,.081,resolution=1)
-    return cloth
+    # Ease tension at the pinched armpit and clasp. Relax along the weft
+    # and preserve the dart endpoints. The hem binding follows the same grid.
+    pts = [[cloth(i/42,j/10) for j in range(11)] for i in range(43)]
+    zones = {
+        'Shawl • lower': [(16,1,3,2), (37,8,3,2)],
+        'Shawl • middle': [(10,1,4,3), (37,8,3,2)],
+        'Battle mantle • gathered pleat': [(10,9,3,2)],
+    }
+    for _ in range(3):
+        prior = [row[:] for row in pts]
+        for a,b,s,t in zones.get(name, []):
+            for i in range(a-s,a+s+1):
+                for j in range(max(0,b-t),min(10,b+t)+1):
+                    avg = (prior[i-1][j]+prior[i+1][j])*.5
+                    amount = .77*exp(-((i-a)/s)**2-((j-b)/t)**2)
+                    pts[i][j] = prior[i][j].lerp(avg,amount)
+    if name == 'Shawl • middle':
+        prior = [row[:] for row in pts]
+        for i in range(1,42):
+            for j in range(1,10):
+                avg = (prior[i][j-1]+prior[i][j+1])*.5
+                amount = .8*max(exp(-((i-a)/s)**2-((j-b)/t)**2) for a,b,s,t in zones[name])
+                pts[i][j] = prior[i][j].lerp(avg,amount)
+
+    def tailored(u,v):
+        return pts[round(42*u)][round(10*v)]
+    strip(name,tailored,42,10,material,.058,reverse=depth>0)
+    path('Fold • piping',[row[-1] for row in pts],worn,.081,resolution=1)
 
 
 def shawl():

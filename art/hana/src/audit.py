@@ -170,7 +170,7 @@ def main():
     args.out.write_text(json.dumps(result, indent=2, ensure_ascii=False)+'\n')
     if not args.baseline:
         for field in ('overfull_edges','inconsistent_edges','wire_edges','loose_vertices',
-                      'tiny_triangles','invalid_materials'):
+                      'tiny_triangles','invalid_materials','same_island_pairs'):
             require(stats[field] == 0, f'{field} = {stats[field]}')
         for checks in result['morph_checks'].values():
             for label, state in checks.items():
