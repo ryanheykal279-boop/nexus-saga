@@ -1,0 +1,111 @@
+"""Reproducible Blender studio. Run via command line as documented in README.md."""
+import argparse
+import sys
+import math
+import json
+from pathlib import Path
+import bpy
+from mathutils import Vector
+from math import sin, cos, radians
+sys.path.insert(0, str(Path(__file__).parent))
+import kit
+import lower, torso, arms, face, hair, hood, mantle
+
+ROOT = Path(__file__).resolve().parents[1]
+ANGLES = {
+    'front': (0, 0, 84, 190), 'right': (-90, 0, 84, 190),
+    'left': (90, 0, 84, 190), 'back': (180, 0, 84, 190),
+    'three_quarter': (38, 2, 84, 190), 'back_turn': (143, 3, 84, 190),
+    'portrait': (0, 0, 151.4, 44), 'profile': (90, 0, 151.4, 44),
+    'close_turn': (-37, 1, 151.4, 44), 'wireframe': (28, 4, 84, 190),
+    'isometric': (37, 48, 84, 175), 'showcase': (-23, -3, 100, 167),
+}
+
+def construct(masked):
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    scene = bpy.context.scene
+    scene.unit_settings.system = 'METRIC'
+    scene.unit_settings.scale_length = .01
+    for part in [lower, torso, arms, mantle] + ([hood] if masked else [face,hair]):
+        before = set(bpy.data.objects)
+        if part in [lower, torso, arms, mantle]:
+            part.build(masked)
+        else:
+            part.build()
+        section = bpy.data.collections.new(part.__name__.capitalize())
+        scene.collection.children.link(section)
+        for obj in set(bpy.data.objects) - before:
+            for parent in list(obj.users_collection):
+                parent.objects.unlink(obj)
+            section.objects.link(obj)
+    bpy.context.view_layer.update()
+    return scene
+
+
+def studio(scene, samples):
+    scene.render.engine = 'CYCLES'
+    scene.cycles.samples = samples
+    scene.cycles.use_denoising = False
+    scene.cycles.max_bounces = 1
+    scene.render.image_settings.file_format = 'PNG'
+    scene.view_settings.view_transform = 'Standard'
+    scene.render.resolution_percentage = 100
+    scene.world = bpy.data.worlds.new("Rice paper")
+    scene.world.color = (.87,.85,.82)
+    cam = bpy.data.cameras.new("Turntable")
+    cam.type = 'ORTHO'
+    cam.clip_end = 1600
+    scene.camera = bpy.data.objects.new(cam.name,cam)
+    scene.collection.objects.link(scene.camera)
+    scene.use_nodes = True
+    nodes = scene.node_tree.nodes
+    nodes.clear()
+    layer = nodes.new('CompositorNodeRLayers')
+    glare = nodes.new('CompositorNodeGlare')
+    glare.glare_type = 'FOG_GLOW'
+    glare.quality = 'HIGH'
+    glare.threshold = 1.35
+    glare.size = 6
+    glare.location.x = 300
+    final = nodes.new('CompositorNodeComposite')
+    final.location.x = 600
+    scene.node_tree.links.new(layer.outputs[0],glare.inputs[0])
+    scene.node_tree.links.new(glare.outputs[0],final.inputs[0])
+
+
+def aim(scene, view, height):
+    angle,elevation,target,field = ANGLES[view]
+    a,b = radians(angle),radians(elevation)
+    cam = scene.camera
+    ray = Vector((sin(a)*cos(b),-cos(a)*cos(b),sin(b)))
+    cam.location = Vector((0,0,target)) + 450*ray
+    cam.rotation_euler = (-ray).to_track_quat('-Z','Y').to_euler()
+    cam.data.ortho_scale = field
+    aspect = 1 if view in ['portrait','profile','close_turn','isometric'] else .64
+    scene.render.resolution_x = round(height * aspect)
+    scene.render.resolution_y = height
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("variant", choices=['masked','mechanic'])
+    parser.add_argument('--output', type=Path, default=ROOT/'review')
+    parser.add_argument('--views', nargs='+', default=['front','back','three_quarter','portrait'])
+    parser.add_argument('--height', type=int, default=1024)
+    parser.add_argument('--samples', type=int, default=4)
+    parser.add_argument('--save',action='store_true')
+    args = parser.parse_args(sys.argv[sys.argv.index('--')+1:])
+    args.output.mkdir(exist_ok=True, parents=True)
+    scene = construct(args.variant=='masked')
+    studio(scene,args.samples)
+    aim(scene,'front',args.height)
+    if args.save:
+        bpy.context.preferences.filepaths.save_version = 0
+        bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'models'/(args.variant+'.blend')),compress=True)
+    for view in args.views:
+        aim(scene,view,args.height)
+        scene.render.filepath = str(args.output / f'{args.variant}-{view}.png')
+        bpy.ops.render.render(write_still=True)
+
+if __name__ == '__main__':
+    main()

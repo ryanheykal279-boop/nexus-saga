@@ -1,0 +1,8 @@
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/agent/.config/blender/4.3/extensions').
+boundary sample: []
+degenerate 0
+non manifold 0
+TRI 30276
+Blender 4.3.2
+
+Blender quit
