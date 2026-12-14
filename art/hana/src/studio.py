@@ -94,14 +94,24 @@ def main():
     parser.add_argument('--height', type=int, default=1024)
     parser.add_argument('--samples', type=int, default=4)
     parser.add_argument('--save',action='store_true')
+    parser.add_argument('--save-only', action='store_true', help='Save the editable scene and skip rendering')
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:])
     args.output.mkdir(exist_ok=True, parents=True)
     scene = construct(args.variant=='masked')
     studio(scene,args.samples)
     aim(scene,'front',args.height)
-    if args.save:
+    if args.save or args.save_only:
+        (ROOT / 'models').mkdir(exist_ok=True)
+        for screen in bpy.data.screens:
+            for area in screen.areas:
+                if area.type == 'VIEW_3D':
+                    viewport = area.spaces.active.region_3d
+                    viewport.view_location = (0, 0, 85)
+                    viewport.view_distance = 265
         bpy.context.preferences.filepaths.save_version = 0
         bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'models'/(args.variant+'.blend')),compress=True)
+    if args.save_only:
+        return
     for view in args.views:
         aim(scene,view,args.height)
         scene.render.filepath = str(args.output / f'{args.variant}-{view}.png')

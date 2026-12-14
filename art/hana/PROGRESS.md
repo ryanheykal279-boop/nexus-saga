@@ -2,9 +2,33 @@
 
 **14 Disember 2026 · NEOFRAME STUDIO · HANA_001 · ALTERRA SAGA**
 
-Status semasa ialah semakan visual oleh founder. Sumber pemodelan prosedur dan bukti render ditemui dalam workspace asal. Checkpoint ini mengarkibkan fail sedia ada. Tiada skrip Blender dijalankan semasa pemulihan.
+Status pada checkpoint 728a892 ialah semakan visual oleh founder. Sumber pemodelan prosedur dan bukti render ditemui dalam workspace asal. Checkpoint ini mengarkibkan fail sedia ada. Tiada skrip Blender dijalankan semasa pemulihan.
 
-## Versi yang dilindungi
+## Fasa 003.1 · Fail Blender boleh disunting
+
+Pada 14 Disember 2026, kedua-dua adegan disimpan daripada sembilan skrip checkpoint `728a892`. Perubahan pada `studio.py` menambah pilihan `--save-only`, penciptaan direktori model dan pembingkaian viewport editor. Lapan modul pembinaan dan material kekal sepadan dengan checkpoint. Binaan menggunakan Blender 4.3.2 dengan `--height 960 --samples 3` seperti A1.
+
+| Metrik | [Mechanic](models/mechanic.blend) | [Masked](models/masked.blend) |
+| --- | ---: | ---: |
+| Saiz dalam bait | 1,752,484 | 1,043,400 |
+| Objek termasuk satu kamera | 245 | 308 |
+| Objek mesh | 148 | 138 |
+| Objek lengkung | 96 | 169 |
+| Bucu mesh asas | 64,115 | 37,920 |
+| Segi tiga mesh asas | 110,808 | 67,190 |
+| Bucu selepas modifier dan penukaran lengkung | 92,472 | 71,185 |
+| Segi tiga selepas modifier dan penukaran lengkung | 167,332 | 131,116 |
+| Material digunakan | 61 | 50 |
+| Shape keys wajah termasuk Basis | 6 | 0 |
+| Tepi sempadan | 15,892 | 10,262 |
+
+Setiap fail dibuka semula dalam proses Blender berasingan dengan autoexec dimatikan. Semua koordinat geometri dan shape keys bernilai terhingga. Tiada objek geometri kosong, indeks material rosak atau pautan perpustakaan luaran. Pada mekanik, `Hana • expression contours` mengandungi Basis, Focused, Determined, Calm, Blink dan Mouth. Hanya satu render hadapan setiap fail dibuka semula untuk perbandingan. Kedua-duanya sepadan dengan A1 pada kesemua 589,440 piksel RGBA setiap imej (614 × 960). Sudut lain dan deformasi belum diuji semula.
+
+**Penemuan audit geometri.** Setiap varian mempunyai dua bucu terasing, satu bagi setiap tangan atau sarung tangan. Pada setiap varian, dua tepi pada `Mantle • torn fall.001` dikongsi lebih daripada dua muka. Mekanik turut mempunyai 198 segi tiga berkeluasan kurang daripada 10⁻⁸ unit Blender persegi pada kontur ekspresi. Tepi sempadan termasuk permukaan terbuka dan lengkung yang ditukar kepada mesh. Tiada pembetulan geometri dibuat. Kedua-dua kiraan segi tiga selepas penilaian melebihi sasaran percubaan showcase 100,000.
+
+[Audit mekanik](review/persistence/mechanic.json) dan [audit bertopeng](review/persistence/masked.json) merekodkan hash fail, hash piksel, statistik dan pemerhatian mengikut objek. Semak semua fail dari direktori `art/hana` dengan `sha256sum --check SHA256SUMS`. Status semasa ialah semakan founder.
+
+## Rekod terdahulu · Versi yang dilindungi
 
 - Cabang pembangunan ialah `phase-003-hana`. Sebelum pemulihan, komit terakhir ialah `a2212fb6f66bf006c1d64d788965946e2bdada38`. Komit itu hanya menyimpan `references.md` dan `src/kit.py` untuk Hana.
 - `main` dan tag `phase-002.3-stable` menunjuk kepada `92ba39b66e623dba11f2a40e06312b164f4f7694`. Untuk kembali kepada binaan yang diuji, pilih tag tersebut dalam checkout bersih.
@@ -40,13 +64,13 @@ Kedua-dua log A1 merekodkan lima simpanan PNG setiap satu dan tamat dengan `Blen
 - [recovery/scripts](recovery/scripts) mengandungi 16 draf dan skrip ujian terdahulu dalam bentuk asal. Skrip arkib menggunakan laluan sementara atau laluan mutlak. `lower_changes.py` ialah skrip suntingan lama yang menulis semula sumber seluar. Simpan sebagai rekod sahaja.
 - [recovery/logs](recovery/logs) mengandungi 13 log asal, termasuk [masked-a1](recovery/logs/masked-a1.log) dan [mechanic-a1](recovery/logs/mechanic-a1.log). Beberapa log mengandungi amaran cache sambungan Blender pada sistem fail baca sahaja.
 
-## Had pemulihan
+## Had pemulihan pada 728a892
 
 - Direktori `models/` kosong semasa audit. Tiada `masked.blend`, `mechanic.blend`, fail sandaran Blender atau eksport GLB Hana ditemukan. Arahan A1 terdahulu merender tanpa pilihan `--save` yang diperlukan oleh `studio.py` untuk menyimpan adegan. Adegan 3D tersunting secara langsung belum tersedia sebagai fail binari.
 - Tiada fail tekstur imej luaran atau atlas Hana ditemukan. Imej rujukan founder tersedia dalam mesej terdahulu. Catatan analisis disimpan dalam repositori.
 - Set A1 belum meliputi sisi kiri badan penuh, wireframe, pandangan rig, kamera arena atau pencahayaan showcase khusus. Tiada keputusan ujian rig, animasi, integrasi Godot atau prestasi Android Hana dalam checkpoint ini.
 - Kerja dihentikan untuk semakan founder. Tiada penjanaan semula, pembetulan visual, eksport baharu atau larian GitHub Actions dibuat semasa pemulihan.
 
-## Integriti
+## Integriti pada 728a892
 
 Sebanyak 79 fail dari direktori sementara disahkan sepadan bait demi bait dengan salinan dalam repositori. Semua 50 imej berjaya dibaca dan 25 skrip Python berjaya dihuraikan tanpa melaksanakan kod. Cache Python terjana dikecualikan. Manifest meliputi semua fail dalam direktori ini kecuali manifest itu sendiri dan cache. Untuk mengesahkan salinan, jalankan `sha256sum --check SHA256SUMS` dari `art/hana/`.

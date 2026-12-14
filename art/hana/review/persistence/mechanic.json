@@ -1,0 +1,485 @@
+{
+  "file": "mechanic.blend",
+  "bytes": 1752484,
+  "sha256": "5f80f1b6436132d7a112aaf0c43f01fe8b4ef7a1cc4fceb91b8bdf17ce52645c",
+  "blender": "4.3.2",
+  "objects": 245,
+  "types": {
+    "CAMERA": 1,
+    "MESH": 148,
+    "CURVE": 96
+  },
+  "materials_used": 61,
+  "materials_total": 61,
+  "shape_keys": {
+    "Hana • expression contours": [
+      "Basis",
+      "Focused",
+      "Determined",
+      "Calm",
+      "Blink",
+      "Mouth"
+    ]
+  },
+  "geometry": {
+    "base_vertices": 64115,
+    "base_triangles": 110808,
+    "vertices": 92472,
+    "triangles": 167332,
+    "invalid_coordinates": 0,
+    "boundary_edges": 15892,
+    "wire_edges": 0,
+    "overfull_edges": 2,
+    "inconsistent_edges": 0,
+    "tiny_triangles": 198,
+    "loose_vertices": 2,
+    "empty_objects": 0,
+    "invalid_materials": 0
+  },
+  "external_libraries": 0,
+  "observations": {
+    "Boot • lace facing": {
+      "boundary_edges": 46
+    },
+    "Boot • lace facing.003": {
+      "boundary_edges": 46
+    },
+    "Boot • saddle stitches.001": {
+      "boundary_edges": 1542
+    },
+    "Boot • ankle strap.001": {
+      "boundary_edges": 56
+    },
+    "Boot • lace facing.001": {
+      "boundary_edges": 46
+    },
+    "Boot • saddle stitches": {
+      "boundary_edges": 1542
+    },
+    "Outer trouser seam": {
+      "boundary_edges": 10
+    },
+    "Boot • ankle strap": {
+      "boundary_edges": 56
+    },
+    "Boot • eyelet rings.001": {
+      "boundary_edges": 180
+    },
+    "Boot • heel counter.001": {
+      "boundary_edges": 56
+    },
+    "Outer trouser seam.001": {
+      "boundary_edges": 10
+    },
+    "Boot • eyelet rings": {
+      "boundary_edges": 180
+    },
+    "Boot • heel counter": {
+      "boundary_edges": 56
+    },
+    "Boot • side piping.001": {
+      "boundary_edges": 88
+    },
+    "Boot • side piping": {
+      "boundary_edges": 88
+    },
+    "Gathered rib knit": {
+      "boundary_edges": 192
+    },
+    "Boot • leather quarters.002": {
+      "boundary_edges": 76
+    },
+    "Boot • waxed cross laces.001": {
+      "boundary_edges": 240
+    },
+    "Gathered rib knit.001": {
+      "boundary_edges": 192
+    },
+    "Boot • leather quarters": {
+      "boundary_edges": 76
+    },
+    "Boot • leather quarters.003": {
+      "boundary_edges": 76
+    },
+    "Boot • waxed cross laces": {
+      "boundary_edges": 240
+    },
+    "Harem trouser • bias folds": {
+      "boundary_edges": 120
+    },
+    "Boot • lace facing.002": {
+      "boundary_edges": 46
+    },
+    "Boot • leather quarters.001": {
+      "boundary_edges": 76
+    },
+    "Panel edge": {
+      "boundary_edges": 24
+    },
+    "Flat fell seam": {
+      "boundary_edges": 24
+    },
+    "Lapel seam.001": {
+      "boundary_edges": 24
+    },
+    "Collar welt.001": {
+      "boundary_edges": 24
+    },
+    "Pressed edge.004": {
+      "boundary_edges": 24
+    },
+    "Flat fell seam.001": {
+      "boundary_edges": 24
+    },
+    "Pressed edge.003": {
+      "boundary_edges": 24
+    },
+    "Tunic · fitted wool": {
+      "boundary_edges": 112
+    },
+    "Pressed edge.002": {
+      "boundary_edges": 24
+    },
+    "Folded hem.004": {
+      "boundary_edges": 24
+    },
+    "Pressed edge.001": {
+      "boundary_edges": 24
+    },
+    "Folded hem.003": {
+      "boundary_edges": 24
+    },
+    "Flat fell seam.002": {
+      "boundary_edges": 24
+    },
+    "Pressed edge": {
+      "boundary_edges": 24
+    },
+    "Folded hem.002": {
+      "boundary_edges": 24
+    },
+    "Lanyard edging": {
+      "boundary_edges": 24
+    },
+    "Buckle pin": {
+      "boundary_edges": 24
+    },
+    "Collar welt.002": {
+      "boundary_edges": 24
+    },
+    "Folded hem.001": {
+      "boundary_edges": 24
+    },
+    "Lapel seam": {
+      "boundary_edges": 24
+    },
+    "Folded hem": {
+      "boundary_edges": 24
+    },
+    "Topstitch.004": {
+      "boundary_edges": 24
+    },
+    "Flat fell seam.003": {
+      "boundary_edges": 24
+    },
+    "Topstitch.003": {
+      "boundary_edges": 24
+    },
+    "Topstitch.002": {
+      "boundary_edges": 24
+    },
+    "Panel edge.004": {
+      "boundary_edges": 24
+    },
+    "Topstitch.001": {
+      "boundary_edges": 24
+    },
+    "Panel edge.003": {
+      "boundary_edges": 24
+    },
+    "Topstitch": {
+      "boundary_edges": 24
+    },
+    "Panel edge.002": {
+      "boundary_edges": 24
+    },
+    "Panel edge.001": {
+      "boundary_edges": 24
+    },
+    "Collar welt": {
+      "boundary_edges": 24
+    },
+    "Natural nail.L": {
+      "boundary_edges": 14
+    },
+    "Natural nail.R": {
+      "boundary_edges": 14
+    },
+    "Natural nail.R.003": {
+      "boundary_edges": 14
+    },
+    "Bare hand and forearm.R": {
+      "loose_vertices": 1
+    },
+    "Natural nail.L.002": {
+      "boundary_edges": 14
+    },
+    "Thumb • nail.L": {
+      "boundary_edges": 14
+    },
+    "Natural nail.R.002": {
+      "boundary_edges": 14
+    },
+    "Natural nail.L.003": {
+      "boundary_edges": 14
+    },
+    "Natural nail.L.001": {
+      "boundary_edges": 14
+    },
+    "Sleeve • outer seam": {
+      "boundary_edges": 24
+    },
+    "Sleeve • outer seam.001": {
+      "boundary_edges": 24
+    },
+    "Natural nail.R.001": {
+      "boundary_edges": 14
+    },
+    "Bare hand and forearm.L": {
+      "loose_vertices": 1
+    },
+    "Thumb • nail.R": {
+      "boundary_edges": 14
+    },
+    "Mantle • loose yarn.022": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.007": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.035": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.008": {
+      "boundary_edges": 30
+    },
+    "Mantle • selvedge.002": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.001": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.029": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.002": {
+      "boundary_edges": 30
+    },
+    "Mantle • loose yarn.014": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.023": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.008": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.009": {
+      "boundary_edges": 30
+    },
+    "Fold • piping.006": {
+      "boundary_edges": 24
+    },
+    "Mantle • selvedge.003": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.002": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.030": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.003": {
+      "boundary_edges": 30
+    },
+    "Fold • piping.003": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.015": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.024": {
+      "boundary_edges": 24
+    },
+    "Fold • piping": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.009": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.010": {
+      "boundary_edges": 30
+    },
+    "Mantle • loose yarn.018": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.003": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.031": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.004": {
+      "boundary_edges": 30
+    },
+    "Mantle • loose yarn.016": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.025": {
+      "boundary_edges": 24
+    },
+    "Mantle • weathered hem": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.010": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.011": {
+      "boundary_edges": 30
+    },
+    "Fold • piping.007": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.019": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.004": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.032": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.005": {
+      "boundary_edges": 30
+    },
+    "Fold • piping.004": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.017": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.026": {
+      "boundary_edges": 24
+    },
+    "Mantle • selvedge": {
+      "boundary_edges": 24
+    },
+    "Fold • piping.001": {
+      "boundary_edges": 24
+    },
+    "Fold • piping.009": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.011": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.020": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.005": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.033": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.006": {
+      "boundary_edges": 30
+    },
+    "Mantle • torn fall.001": {
+      "overfull_edges": 2
+    },
+    "Mantle • loose yarn.027": {
+      "boundary_edges": 24
+    },
+    "Mantle • selvedge.001": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze": {
+      "boundary_edges": 30
+    },
+    "Mantle • loose yarn.012": {
+      "boundary_edges": 24
+    },
+    "Fold • piping.008": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.021": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.006": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.034": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.007": {
+      "boundary_edges": 30
+    },
+    "Fold • piping.005": {
+      "boundary_edges": 24
+    },
+    "Mantle • weathered hem.001": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.028": {
+      "boundary_edges": 24
+    },
+    "Brooch • chased bronze.001": {
+      "boundary_edges": 30
+    },
+    "Fold • piping.002": {
+      "boundary_edges": 24
+    },
+    "Mantle • loose yarn.013": {
+      "boundary_edges": 24
+    },
+    "Hana • neck": {
+      "boundary_edges": 64
+    },
+    "Hana • expression contours": {
+      "boundary_edges": 1968,
+      "tiny_triangles": 198
+    },
+    "Hana • auricle.001": {
+      "boundary_edges": 60
+    },
+    "Hana • auricle": {
+      "boundary_edges": 60
+    },
+    "Hair Swept crown": {
+      "boundary_edges": 2420
+    },
+    "Hair Fringe": {
+      "boundary_edges": 1422
+    },
+    "Hair Coiled bun": {
+      "boundary_edges": 1798
+    },
+    "Hair Scalp": {
+      "boundary_edges": 112
+    }
+  },
+  "front_comparison": {
+    "A1_pixels_sha256": "bc11ada824b0e14b7a68fae7efdfe67c4fc6f831602f871d82203495db0be2c8",
+    "reopened_pixels_sha256": "bc11ada824b0e14b7a68fae7efdfe67c4fc6f831602f871d82203495db0be2c8",
+    "size": [
+      614,
+      960
+    ],
+    "different_pixels": 0,
+    "max_channel_difference": 0
+  }
+}
