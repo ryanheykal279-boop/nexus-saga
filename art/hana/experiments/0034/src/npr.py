@@ -3,7 +3,7 @@ from math import atan2, degrees
 from mathutils import Vector
 import bpy
 from kit import linear
-import locks, bronze
+import locks, bronze, tailor
 
 GROUP='Hana | Light in head space'
 SUN={'key':(-.43,-.68,.62),'mirror':(.43,-.68,.62),'rake':(.76,-.24,.62)}
@@ -325,5 +325,5 @@ def material(m,style,maps):
             paint=g.mix(paint,'AD5F47',g.step(jaw,.39,.03),label='Occlusion')
             paint=g.mix(paint,'783C36',g.step(jaw,.56,.044),label='Jaw cast shadow')
     else:
-        paint=cloth(g,k,base,key)
+        paint=tailor.apply_ink(g,k,cloth(g,k,base,key))
     finish(g,paint,.15 if skin else .105,.79 if skin else 1.46)

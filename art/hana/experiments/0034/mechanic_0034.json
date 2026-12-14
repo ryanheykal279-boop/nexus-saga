@@ -1,0 +1,4274 @@
+{
+  "file": "mechanic_0034.blend",
+  "bytes": 4260722,
+  "style": "003.4",
+  "blender": "4.3.2",
+  "sha256": "153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b",
+  "source_sha256": "f1ea514b38f09682e851b22d9ad65e38fb073c2328aca45b0ae91e7ad20d6a6b",
+  "packed_maps": {
+    "Hana | Brush accents": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "22bee29a0f0f011189bd46467e1b79b6b21dcf412d8edae48c041a80df4165f9"
+    },
+    "Hana | Clavicles jaw and tendon": {
+      "size": [
+        512,
+        640
+      ],
+      "sha256": "2c7165705a85235eb7411667cea02f481c5af5a4fefada7d6adac528bf523205"
+    },
+    "Hana | Hatching orbital wash accent": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "a24cbcf594c78edd574b1e027109be2defc11b0be0cf6043bad042c0d8da70eb"
+    },
+    "Hana | Indigo folds, abrasion, ink": {
+      "size": [
+        1024,
+        2304
+      ],
+      "sha256": "5fa93cc800e6247b89fcf7216f8dc9c2131aefc8a2bf7f076f2c5cff9443b9e9"
+    },
+    "Hana | Lock casts key mirror rake": {
+      "size": [
+        480,
+        576
+      ],
+      "sha256": "c5ff44391a8e85f1ed9e7029e00e152f63ac7ef20f745e7ca6ee61352a247c57"
+    },
+    "Hana | Nose fringe cheeks": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "e89491f3b63997ce079b7b79c2b17c407a5a8ebd54dd44ed09408a6dd73c635e"
+    },
+    "Hana | Signed distances 32 64 92": {
+      "size": [
+        640,
+        768
+      ],
+      "sha256": "3ba5c40d2b52141312b7264db913f59fa525380facf6986c5052e13fd6547c32"
+    }
+  },
+  "objects": 300,
+  "materials_used": 73,
+  "evaluated_geometry": {
+    "vertices": 121068,
+    "triangles": 204276,
+    "faces": 102614,
+    "quads": 99067,
+    "ngons": 513,
+    "boundary_edges": 32310,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 31012,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 31012,
+    "base_vertices": 93710,
+    "base_triangles": 149316,
+    "MESH": 182,
+    "CURVE": 92
+  },
+  "geometry_sha256": "8dab12d092be4ad7743640e661c6d5ef1c21f43797c56ad72166ed845ed22dad",
+  "render_only_hulls": {
+    "vertices": 20752,
+    "triangles": 41152,
+    "faces": 20888,
+    "quads": 19333,
+    "ngons": 163,
+    "boundary_edges": 0,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 12033,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 12033,
+    "base_vertices": 20752,
+    "base_triangles": 41152,
+    "objects": 24
+  },
+  "face_custom_normals": true,
+  "shape_keys": {
+    "Hana • expression contours": [
+      "Basis",
+      "Focused",
+      "Determined",
+      "Calm",
+      "Blink",
+      "Mouth"
+    ]
+  },
+  "triangles_with_ink": 245428,
+  "contact_pairs": [
+    [
+      "Bare hand and forearm.L",
+      "Sleeve • gathered.L",
+      88
+    ],
+    [
+      "Bare hand and forearm.R",
+      "Sleeve • gathered.R",
+      88
+    ],
+    [
+      "Bellows gusset",
+      "Catch",
+      25
+    ],
+    [
+      "Bellows gusset",
+      "Folded hem.004",
+      32
+    ],
+    [
+      "Bellows gusset",
+      "Pouch lid",
+      63
+    ],
+    [
+      "Bellows gusset",
+      "Saddle seam",
+      88
+    ],
+    [
+      "Bellows gusset",
+      "Tunic · crossing bias",
+      52
+    ],
+    [
+      "Bellows gusset",
+      "Utility pouch",
+      64
+    ],
+    [
+      "Bellows gusset",
+      "Wrap · top fold",
+      68
+    ],
+    [
+      "Belt hole",
+      "Utility belt",
+      20
+    ],
+    [
+      "Belt hole.001",
+      "Utility belt",
+      25
+    ],
+    [
+      "Belt hole.002",
+      "Utility belt",
+      23
+    ],
+    [
+      "Belt hole.003",
+      "Utility belt",
+      20
+    ],
+    [
+      "Belt hole.004",
+      "Tool ring loop",
+      23
+    ],
+    [
+      "Belt hole.004",
+      "Utility belt",
+      21
+    ],
+    [
+      "Belt loop",
+      "Belt seam",
+      26
+    ],
+    [
+      "Belt loop",
+      "Belt seam.001",
+      26
+    ],
+    [
+      "Belt loop",
+      "Belt topstitch",
+      14
+    ],
+    [
+      "Belt loop",
+      "Belt topstitch.001",
+      14
+    ],
+    [
+      "Belt loop",
+      "Peened rivet.002",
+      25
+    ],
+    [
+      "Belt loop",
+      "Utility belt",
+      70
+    ],
+    [
+      "Belt loop.001",
+      "Belt seam",
+      26
+    ],
+    [
+      "Belt loop.001",
+      "Belt seam.001",
+      24
+    ],
+    [
+      "Belt loop.001",
+      "Belt topstitch",
+      14
+    ],
+    [
+      "Belt loop.001",
+      "Belt topstitch.001",
+      14
+    ],
+    [
+      "Belt loop.001",
+      "Peened rivet.003",
+      24
+    ],
+    [
+      "Belt loop.001",
+      "Utility belt",
+      72
+    ],
+    [
+      "Belt loop.002",
+      "Belt seam",
+      26
+    ],
+    [
+      "Belt loop.002",
+      "Belt seam.001",
+      24
+    ],
+    [
+      "Belt loop.002",
+      "Peened rivet.004",
+      24
+    ],
+    [
+      "Belt loop.002",
+      "Pouch · belt mount",
+      67
+    ],
+    [
+      "Belt loop.002",
+      "Utility belt",
+      68
+    ],
+    [
+      "Belt loop.002",
+      "Wrap · top fold",
+      31
+    ],
+    [
+      "Belt loop.003",
+      "Belt seam",
+      26
+    ],
+    [
+      "Belt loop.003",
+      "Belt seam.001",
+      26
+    ],
+    [
+      "Belt loop.003",
+      "Belt topstitch",
+      14
+    ],
+    [
+      "Belt loop.003",
+      "Belt topstitch.001",
+      12
+    ],
+    [
+      "Belt loop.003",
+      "Peened rivet.005",
+      23
+    ],
+    [
+      "Belt loop.003",
+      "Tool ring loop",
+      50
+    ],
+    [
+      "Belt loop.003",
+      "Utility belt",
+      70
+    ],
+    [
+      "Belt loop.004",
+      "Belt seam",
+      26
+    ],
+    [
+      "Belt loop.004",
+      "Belt seam.001",
+      26
+    ],
+    [
+      "Belt loop.004",
+      "Belt topstitch",
+      14
+    ],
+    [
+      "Belt loop.004",
+      "Belt topstitch.001",
+      12
+    ],
+    [
+      "Belt loop.004",
+      "Peened rivet.006",
+      24
+    ],
+    [
+      "Belt loop.004",
+      "Utility belt",
+      74
+    ],
+    [
+      "Belt loop.005",
+      "Belt seam",
+      26
+    ],
+    [
+      "Belt loop.005",
+      "Belt seam.001",
+      26
+    ],
+    [
+      "Belt loop.005",
+      "Peened rivet.007",
+      24
+    ],
+    [
+      "Belt loop.005",
+      "Utility belt",
+      70
+    ],
+    [
+      "Belt seam",
+      "Belt tongue",
+      34
+    ],
+    [
+      "Belt seam",
+      "Pouch · belt mount",
+      50
+    ],
+    [
+      "Belt seam",
+      "Tool ring loop",
+      26
+    ],
+    [
+      "Belt seam",
+      "Utility belt",
+      468
+    ],
+    [
+      "Belt seam.001",
+      "Belt tongue",
+      24
+    ],
+    [
+      "Belt seam.001",
+      "Peened rivet.002",
+      20
+    ],
+    [
+      "Belt seam.001",
+      "Peened rivet.003",
+      20
+    ],
+    [
+      "Belt seam.001",
+      "Peened rivet.004",
+      20
+    ],
+    [
+      "Belt seam.001",
+      "Peened rivet.005",
+      18
+    ],
+    [
+      "Belt seam.001",
+      "Peened rivet.006",
+      16
+    ],
+    [
+      "Belt seam.001",
+      "Peened rivet.007",
+      20
+    ],
+    [
+      "Belt seam.001",
+      "Utility belt",
+      612
+    ],
+    [
+      "Belt tongue",
+      "Belt topstitch",
+      8
+    ],
+    [
+      "Belt tongue",
+      "Belt topstitch.001",
+      10
+    ],
+    [
+      "Belt tongue",
+      "Utility belt",
+      55
+    ],
+    [
+      "Belt topstitch",
+      "Tool ring loop",
+      12
+    ],
+    [
+      "Belt topstitch",
+      "Utility belt",
+      572
+    ],
+    [
+      "Belt topstitch.001",
+      "Utility belt",
+      497
+    ],
+    [
+      "Bias-cut lapel",
+      "Bias-cut lapel.001",
+      55
+    ],
+    [
+      "Bias-cut lapel",
+      "Lapel seam",
+      183
+    ],
+    [
+      "Bias-cut lapel",
+      "Lapel seam.001",
+      22
+    ],
+    [
+      "Bias-cut lapel",
+      "Stand collar",
+      10
+    ],
+    [
+      "Bias-cut lapel",
+      "Tunic · fitted wool",
+      159
+    ],
+    [
+      "Bias-cut lapel",
+      "Utility belt",
+      28
+    ],
+    [
+      "Bias-cut lapel.001",
+      "Lapel seam.001",
+      173
+    ],
+    [
+      "Bias-cut lapel.001",
+      "Lower right wrap",
+      8
+    ],
+    [
+      "Bias-cut lapel.001",
+      "Panel edge.001",
+      26
+    ],
+    [
+      "Bias-cut lapel.001",
+      "Stand collar",
+      10
+    ],
+    [
+      "Bias-cut lapel.001",
+      "Tunic · fitted wool",
+      316
+    ],
+    [
+      "Bias-cut lapel.001",
+      "Utility belt",
+      50
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • eyelet rings",
+      98
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • lace facing",
+      7
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • lace facing.001",
+      9
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • leather quarters",
+      38
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • leather quarters.001",
+      37
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • rear stay",
+      23
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • saddle stitches",
+      62
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • side piping",
+      612
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • waxed cross laces",
+      26
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • eyelet rings.001",
+      102
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • lace facing.002",
+      7
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • lace facing.003",
+      9
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • leather quarters.002",
+      38
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • leather quarters.003",
+      37
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • rear stay.001",
+      23
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • saddle stitches.001",
+      60
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • side piping.001",
+      614
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • waxed cross laces.001",
+      24
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • lace facing",
+      141
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • lace facing.001",
+      96
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • leather quarters",
+      3
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • leather quarters.001",
+      19
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • saddle stitches",
+      359
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • side piping",
+      276
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • waxed cross laces",
+      872
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • lace facing.002",
+      122
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • lace facing.003",
+      143
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • leather quarters.002",
+      3
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • leather quarters.003",
+      16
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • saddle stitches.001",
+      376
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • side piping.001",
+      274
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • waxed cross laces.001",
+      872
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • laminated welt",
+      186
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • leather quarters",
+      8
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • saddle stitches",
+      28
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • shaped sole",
+      98
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • side piping",
+      463
+    ],
+    [
+      "Boot • fitted upper",
+      "Gathered rib knit",
+      180
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • laminated welt.001",
+      182
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • leather quarters.002",
+      8
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • saddle stitches.001",
+      44
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • shaped sole.001",
+      98
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • side piping.001",
+      472
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Gathered rib knit.001",
+      176
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • rear stay",
+      61
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • saddle stitches",
+      65
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • side piping",
+      254
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • rear stay.001",
+      61
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • saddle stitches.001",
+      30
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • side piping.001",
+      246
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • saddle stitches",
+      96
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • side piping",
+      264
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • waxed cross laces",
+      20
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • leather quarters.001",
+      2
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • saddle stitches",
+      100
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • side piping",
+      272
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • waxed cross laces",
+      24
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • saddle stitches.001",
+      106
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • side piping.001",
+      270
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • waxed cross laces.001",
+      19
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • leather quarters.003",
+      2
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • saddle stitches.001",
+      98
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • side piping.001",
+      272
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • waxed cross laces.001",
+      22
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • saddle stitches",
+      19
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • shaped sole",
+      128
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • side piping",
+      26
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • saddle stitches.001",
+      14
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • shaped sole.001",
+      131
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • side piping.001",
+      20
+    ],
+    [
+      "Boot • leather quarters",
+      "Boot • saddle stitches",
+      135
+    ],
+    [
+      "Boot • leather quarters",
+      "Boot • side piping",
+      409
+    ],
+    [
+      "Boot • leather quarters.001",
+      "Boot • saddle stitches",
+      131
+    ],
+    [
+      "Boot • leather quarters.001",
+      "Boot • side piping",
+      379
+    ],
+    [
+      "Boot • leather quarters.002",
+      "Boot • saddle stitches.001",
+      139
+    ],
+    [
+      "Boot • leather quarters.002",
+      "Boot • side piping.001",
+      388
+    ],
+    [
+      "Boot • leather quarters.003",
+      "Boot • saddle stitches.001",
+      146
+    ],
+    [
+      "Boot • leather quarters.003",
+      "Boot • side piping.001",
+      424
+    ],
+    [
+      "Boot • lug",
+      "Boot • shaped sole",
+      30
+    ],
+    [
+      "Boot • lug.001",
+      "Boot • shaped sole",
+      38
+    ],
+    [
+      "Boot • lug.002",
+      "Boot • shaped sole",
+      44
+    ],
+    [
+      "Boot • lug.003",
+      "Boot • shaped sole",
+      45
+    ],
+    [
+      "Boot • lug.004",
+      "Boot • shaped sole",
+      47
+    ],
+    [
+      "Boot • lug.005",
+      "Boot • shaped sole",
+      50
+    ],
+    [
+      "Boot • lug.006",
+      "Boot • shaped sole",
+      50
+    ],
+    [
+      "Boot • lug.007",
+      "Boot • shaped sole",
+      54
+    ],
+    [
+      "Boot • lug.008",
+      "Boot • shaped sole",
+      42
+    ],
+    [
+      "Boot • lug.009",
+      "Boot • shaped sole.001",
+      30
+    ],
+    [
+      "Boot • lug.010",
+      "Boot • shaped sole.001",
+      43
+    ],
+    [
+      "Boot • lug.011",
+      "Boot • shaped sole.001",
+      47
+    ],
+    [
+      "Boot • lug.012",
+      "Boot • shaped sole.001",
+      50
+    ],
+    [
+      "Boot • lug.013",
+      "Boot • shaped sole.001",
+      49
+    ],
+    [
+      "Boot • lug.014",
+      "Boot • shaped sole.001",
+      45
+    ],
+    [
+      "Boot • lug.015",
+      "Boot • shaped sole.001",
+      54
+    ],
+    [
+      "Boot • lug.016",
+      "Boot • shaped sole.001",
+      54
+    ],
+    [
+      "Boot • lug.017",
+      "Boot • shaped sole.001",
+      42
+    ],
+    [
+      "Boot • rear stay",
+      "Boot • saddle stitches",
+      14
+    ],
+    [
+      "Boot • rear stay",
+      "Boot • side piping",
+      427
+    ],
+    [
+      "Boot • rear stay.001",
+      "Boot • side piping.001",
+      419
+    ],
+    [
+      "Boot • saddle stitches",
+      "Boot • side piping",
+      196
+    ],
+    [
+      "Boot • saddle stitches.001",
+      "Boot • side piping.001",
+      186
+    ],
+    [
+      "Boot • side piping",
+      "Boot • waxed cross laces",
+      114
+    ],
+    [
+      "Boot • side piping.001",
+      "Boot • waxed cross laces.001",
+      110
+    ],
+    [
+      "Brooch • chased bronze",
+      "Brooch • leather loop",
+      45
+    ],
+    [
+      "Brooch • chased bronze",
+      "Shawl • gathered pleat.002",
+      6
+    ],
+    [
+      "Brooch • chased bronze.001",
+      "Brooch • leather loop",
+      52
+    ],
+    [
+      "Brooch • chased bronze.001",
+      "Brooch • leather loop.001",
+      21
+    ],
+    [
+      "Brooch • chased bronze.002",
+      "Brooch • leather loop.001",
+      66
+    ],
+    [
+      "Brooch • chased bronze.011",
+      "Fold • brush / Shawl • gathered pleat.002",
+      8
+    ],
+    [
+      "Brooch • chased bronze.011",
+      "Shawl • gathered pleat.002",
+      56
+    ],
+    [
+      "Brooch • leather loop",
+      "Brooch • pin",
+      65
+    ],
+    [
+      "Brooch • leather loop",
+      "Fold • brush / Shawl • gathered pleat.002",
+      12
+    ],
+    [
+      "Brooch • leather loop",
+      "Shawl • gathered pleat",
+      66
+    ],
+    [
+      "Brooch • leather loop",
+      "Shawl • gathered pleat.001",
+      72
+    ],
+    [
+      "Brooch • leather loop",
+      "Shawl • gathered pleat.002",
+      131
+    ],
+    [
+      "Brooch • leather loop.001",
+      "Brooch • pin.001",
+      60
+    ],
+    [
+      "Brooch • leather loop.001",
+      "Mantle • clasp backing",
+      34
+    ],
+    [
+      "Brooch • leather loop.001",
+      "Shawl • gathered pleat",
+      96
+    ],
+    [
+      "Brooch • leather loop.001",
+      "Shawl • gathered pleat.001",
+      80
+    ],
+    [
+      "Brooch • leather loop.001",
+      "Shawl • gathered pleat.002",
+      69
+    ],
+    [
+      "Buckle",
+      "Buckle pin",
+      16
+    ],
+    [
+      "Catch",
+      "Flap stitching",
+      14
+    ],
+    [
+      "Catch",
+      "Lid edge",
+      26
+    ],
+    [
+      "Catch",
+      "Peened rivet.011",
+      14
+    ],
+    [
+      "Catch",
+      "Pouch lid",
+      37
+    ],
+    [
+      "Collar welt",
+      "Collar welt.001",
+      19
+    ],
+    [
+      "Collar welt",
+      "Collar welt.002",
+      18
+    ],
+    [
+      "Collar welt",
+      "Stand collar",
+      267
+    ],
+    [
+      "Collar welt.001",
+      "Stand collar",
+      97
+    ],
+    [
+      "Collar welt.002",
+      "Stand collar",
+      97
+    ],
+    [
+      "Cowl • trailing fold",
+      "Cowl • trailing fold.001",
+      617
+    ],
+    [
+      "Cowl • trailing fold",
+      "Cowl • trailing fold.002",
+      449
+    ],
+    [
+      "Cowl • trailing fold",
+      "Fold • piping.001",
+      347
+    ],
+    [
+      "Cowl • trailing fold",
+      "Fold • piping.002",
+      54
+    ],
+    [
+      "Cowl • trailing fold",
+      "Fold • piping.003",
+      56
+    ],
+    [
+      "Cowl • trailing fold",
+      "Fold • piping.008",
+      23
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • clasp backing",
+      88
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • folded lining",
+      14
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • frayed bias / Cowl • trailing fold",
+      146
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • frayed bias / Cowl • trailing fold.001",
+      8
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • frayed bias / Cowl • trailing fold.002",
+      20
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • selvedge",
+      26
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • selvedge.001",
+      28
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • selvedge.003",
+      60
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • torn fall",
+      282
+    ],
+    [
+      "Cowl • trailing fold",
+      "Mantle • torn fall.001",
+      880
+    ],
+    [
+      "Cowl • trailing fold",
+      "Shawl • gathered pleat",
+      206
+    ],
+    [
+      "Cowl • trailing fold",
+      "Shawl • gathered pleat.001",
+      228
+    ],
+    [
+      "Cowl • trailing fold",
+      "Shawl • gathered pleat.002",
+      98
+    ],
+    [
+      "Cowl • trailing fold",
+      "Shawl • lower",
+      16
+    ],
+    [
+      "Cowl • trailing fold",
+      "Shawl • middle",
+      80
+    ],
+    [
+      "Cowl • trailing fold",
+      "Sleeve • gathered.L",
+      52
+    ],
+    [
+      "Cowl • trailing fold",
+      "Sleeve • gathered.R",
+      32
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Cowl • trailing fold.002",
+      571
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Fold • piping",
+      24
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Fold • piping.002",
+      349
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Fold • piping.003",
+      54
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • clasp backing",
+      162
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • folded lining",
+      12
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • frayed bias / Cowl • trailing fold.001",
+      152
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • frayed bias / Cowl • trailing fold.002",
+      23
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • selvedge",
+      30
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • selvedge.001",
+      28
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • selvedge.003",
+      24
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • torn fall",
+      60
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Mantle • torn fall.001",
+      206
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Shawl • gathered pleat",
+      152
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Shawl • gathered pleat.001",
+      136
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Shawl • gathered pleat.002",
+      44
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Shawl • lower",
+      44
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Sleeve • gathered.L",
+      56
+    ],
+    [
+      "Cowl • trailing fold.001",
+      "Sleeve • gathered.R",
+      48
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Fold • piping",
+      26
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Fold • piping.003",
+      359
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Mantle • clasp backing",
+      172
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Mantle • folded lining",
+      10
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Mantle • frayed bias / Cowl • trailing fold.002",
+      152
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Shawl • gathered pleat",
+      124
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Shawl • gathered pleat.001",
+      56
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Shawl • gathered pleat.002",
+      52
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Sleeve • gathered.L",
+      56
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Sleeve • gathered.R",
+      44
+    ],
+    [
+      "Cowl • trailing fold.002",
+      "Tunic · fitted wool",
+      9
+    ],
+    [
+      "Flap stitching",
+      "Peened rivet.009",
+      7
+    ],
+    [
+      "Flap stitching",
+      "Peened rivet.010",
+      6
+    ],
+    [
+      "Flap stitching",
+      "Pouch lid",
+      83
+    ],
+    [
+      "Flat fell seam",
+      "Sleeve • gathered.L",
+      24
+    ],
+    [
+      "Flat fell seam",
+      "Stand collar",
+      34
+    ],
+    [
+      "Flat fell seam",
+      "Tunic · fitted wool",
+      325
+    ],
+    [
+      "Flat fell seam",
+      "Turned hem",
+      21
+    ],
+    [
+      "Flat fell seam",
+      "Utility belt",
+      24
+    ],
+    [
+      "Flat fell seam.001",
+      "Stand collar",
+      28
+    ],
+    [
+      "Flat fell seam.001",
+      "Tunic · fitted wool",
+      315
+    ],
+    [
+      "Flat fell seam.001",
+      "Turned hem",
+      24
+    ],
+    [
+      "Flat fell seam.001",
+      "Utility belt",
+      52
+    ],
+    [
+      "Flat fell seam.002",
+      "Mantle • folded lining",
+      16
+    ],
+    [
+      "Flat fell seam.002",
+      "Sleeve • gathered.R",
+      28
+    ],
+    [
+      "Flat fell seam.002",
+      "Stand collar",
+      32
+    ],
+    [
+      "Flat fell seam.002",
+      "Tunic · fitted wool",
+      353
+    ],
+    [
+      "Flat fell seam.002",
+      "Turned hem",
+      15
+    ],
+    [
+      "Flat fell seam.002",
+      "Utility belt",
+      64
+    ],
+    [
+      "Flat fell seam.003",
+      "Mantle • folded lining",
+      14
+    ],
+    [
+      "Flat fell seam.003",
+      "Stand collar",
+      30
+    ],
+    [
+      "Flat fell seam.003",
+      "Tunic · fitted wool",
+      333
+    ],
+    [
+      "Flat fell seam.003",
+      "Turned hem",
+      24
+    ],
+    [
+      "Flat fell seam.003",
+      "Utility belt",
+      28
+    ],
+    [
+      "Fold • brush / Shawl • diagonal tail",
+      "Mantle • frayed bias / Shawl • lower",
+      4
+    ],
+    [
+      "Fold • brush / Shawl • gathered pleat.001",
+      "Shawl • gathered pleat.002",
+      1
+    ],
+    [
+      "Fold • brush / Shawl • middle",
+      "Shawl • lower",
+      56
+    ],
+    [
+      "Fold • brush / Shawl • neck",
+      "Mantle • frayed bias / Shawl • neck",
+      1
+    ],
+    [
+      "Fold • brush / Shawl • neck",
+      "Shawl • middle",
+      45
+    ],
+    [
+      "Fold • piping",
+      "Mantle • clasp backing",
+      346
+    ],
+    [
+      "Fold • piping",
+      "Shawl • gathered pleat",
+      24
+    ],
+    [
+      "Fold • piping",
+      "Shawl • gathered pleat.001",
+      26
+    ],
+    [
+      "Fold • piping",
+      "Shawl • gathered pleat.002",
+      52
+    ],
+    [
+      "Fold • piping",
+      "Sleeve • gathered.L",
+      28
+    ],
+    [
+      "Fold • piping.001",
+      "Fold • piping.008",
+      4
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • frayed bias / Cowl • trailing fold",
+      20
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall",
+      106
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall.001",
+      128
+    ],
+    [
+      "Fold • piping.001",
+      "Shawl • gathered pleat",
+      24
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • frayed bias / Cowl • trailing fold.001",
+      23
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • selvedge.003",
+      24
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • torn fall",
+      50
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • torn fall.001",
+      24
+    ],
+    [
+      "Fold • piping.002",
+      "Shawl • gathered pleat",
+      28
+    ],
+    [
+      "Fold • piping.002",
+      "Sleeve • gathered.L",
+      12
+    ],
+    [
+      "Fold • piping.002",
+      "Sleeve • gathered.R",
+      12
+    ],
+    [
+      "Fold • piping.003",
+      "Mantle • frayed bias / Cowl • trailing fold.002",
+      67
+    ],
+    [
+      "Fold • piping.003",
+      "Shawl • gathered pleat",
+      24
+    ],
+    [
+      "Fold • piping.003",
+      "Sleeve • gathered.L",
+      14
+    ],
+    [
+      "Fold • piping.003",
+      "Sleeve • gathered.R",
+      12
+    ],
+    [
+      "Fold • piping.004",
+      "Mantle • frayed bias / Shawl • lower",
+      67
+    ],
+    [
+      "Fold • piping.004",
+      "Shawl • lower",
+      377
+    ],
+    [
+      "Fold • piping.005",
+      "Mantle • frayed bias / Shawl • middle",
+      75
+    ],
+    [
+      "Fold • piping.005",
+      "Shawl • middle",
+      359
+    ],
+    [
+      "Fold • piping.006",
+      "Mantle • frayed bias / Shawl • neck",
+      87
+    ],
+    [
+      "Fold • piping.006",
+      "Shawl • diagonal tail",
+      20
+    ],
+    [
+      "Fold • piping.006",
+      "Shawl • neck",
+      355
+    ],
+    [
+      "Fold • piping.007",
+      "Mantle • frayed bias / Shawl • gathered pleat",
+      64
+    ],
+    [
+      "Fold • piping.007",
+      "Shawl • gathered pleat",
+      368
+    ],
+    [
+      "Fold • piping.008",
+      "Fold • piping.010",
+      24
+    ],
+    [
+      "Fold • piping.008",
+      "Mantle • frayed bias / Cowl • trailing fold",
+      12
+    ],
+    [
+      "Fold • piping.008",
+      "Mantle • frayed bias / Shawl • gathered pleat.001",
+      49
+    ],
+    [
+      "Fold • piping.008",
+      "Shawl • diagonal tail",
+      8
+    ],
+    [
+      "Fold • piping.008",
+      "Shawl • gathered pleat",
+      136
+    ],
+    [
+      "Fold • piping.008",
+      "Shawl • gathered pleat.001",
+      361
+    ],
+    [
+      "Fold • piping.009",
+      "Mantle • frayed bias / Shawl • gathered pleat.002",
+      74
+    ],
+    [
+      "Fold • piping.009",
+      "Shawl • gathered pleat.001",
+      78
+    ],
+    [
+      "Fold • piping.009",
+      "Shawl • gathered pleat.002",
+      370
+    ],
+    [
+      "Fold • piping.010",
+      "Mantle • frayed bias / Shawl • diagonal tail",
+      6
+    ],
+    [
+      "Fold • piping.010",
+      "Shawl • diagonal tail",
+      387
+    ],
+    [
+      "Fold • piping.010",
+      "Shawl • gathered pleat",
+      4
+    ],
+    [
+      "Fold • piping.010",
+      "Shawl • gathered pleat.001",
+      106
+    ],
+    [
+      "Folded hem",
+      "Lower left wrap",
+      106
+    ],
+    [
+      "Folded hem",
+      "Pressed edge",
+      19
+    ],
+    [
+      "Folded hem",
+      "Tunic · crossing bias",
+      18
+    ],
+    [
+      "Folded hem",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Folded hem",
+      "Utility belt",
+      34
+    ],
+    [
+      "Folded hem",
+      "Utility pouch",
+      24
+    ],
+    [
+      "Folded hem.001",
+      "Lower left wrap",
+      52
+    ],
+    [
+      "Folded hem.001",
+      "Lower right wrap",
+      107
+    ],
+    [
+      "Folded hem.001",
+      "Pressed edge.001",
+      17
+    ],
+    [
+      "Folded hem.001",
+      "Tunic · crossing bias",
+      92
+    ],
+    [
+      "Folded hem.001",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Folded hem.001",
+      "Utility belt",
+      28
+    ],
+    [
+      "Folded hem.001",
+      "Wrap · top fold",
+      6
+    ],
+    [
+      "Folded hem.002",
+      "Pressed edge.002",
+      17
+    ],
+    [
+      "Folded hem.002",
+      "Tunic · crossing bias",
+      104
+    ],
+    [
+      "Folded hem.002",
+      "Utility belt",
+      12
+    ],
+    [
+      "Folded hem.002",
+      "Utility pouch",
+      28
+    ],
+    [
+      "Folded hem.003",
+      "Pressed edge.003",
+      23
+    ],
+    [
+      "Folded hem.003",
+      "Tunic · crossing bias",
+      36
+    ],
+    [
+      "Folded hem.003",
+      "Tunic · inner pleat",
+      109
+    ],
+    [
+      "Folded hem.003",
+      "Utility belt",
+      12
+    ],
+    [
+      "Folded hem.003",
+      "Wrap · top fold",
+      78
+    ],
+    [
+      "Folded hem.004",
+      "Pouch · belt mount",
+      22
+    ],
+    [
+      "Folded hem.004",
+      "Pressed edge.004",
+      25
+    ],
+    [
+      "Folded hem.004",
+      "Tunic · crossing bias",
+      36
+    ],
+    [
+      "Folded hem.004",
+      "Utility belt",
+      14
+    ],
+    [
+      "Folded hem.004",
+      "Utility pouch",
+      24
+    ],
+    [
+      "Folded hem.004",
+      "Wrap · top fold",
+      110
+    ],
+    [
+      "Gathered rib knit",
+      "Harem trouser • bias folds",
+      117
+    ],
+    [
+      "Gathered rib knit.001",
+      "Harem trouser • bias folds",
+      142
+    ],
+    [
+      "Hair Coiled bun",
+      "Hair Flyaways",
+      2269
+    ],
+    [
+      "Hair Coiled bun",
+      "Hair Scalp",
+      329
+    ],
+    [
+      "Hair Coiled bun",
+      "Hair Swept crown",
+      2520
+    ],
+    [
+      "Hair Coiled bun",
+      "Hana • facial sculpt",
+      144
+    ],
+    [
+      "Hair Flyaways",
+      "Hair Fringe",
+      2417
+    ],
+    [
+      "Hair Flyaways",
+      "Hair Scalp",
+      573
+    ],
+    [
+      "Hair Flyaways",
+      "Hair Swept crown",
+      2604
+    ],
+    [
+      "Hair Flyaways",
+      "Hana • facial sculpt",
+      286
+    ],
+    [
+      "Hair Flyaways",
+      "Shawl • neck",
+      20
+    ],
+    [
+      "Hair Fringe",
+      "Hair Scalp",
+      593
+    ],
+    [
+      "Hair Fringe",
+      "Hair Swept crown",
+      3272
+    ],
+    [
+      "Hair Fringe",
+      "Hana • facial sculpt",
+      292
+    ],
+    [
+      "Hair Scalp",
+      "Hair Swept crown",
+      4476
+    ],
+    [
+      "Hair Scalp",
+      "Hana • auricle",
+      8
+    ],
+    [
+      "Hair Scalp",
+      "Hana • auricle.001",
+      6
+    ],
+    [
+      "Hair Scalp",
+      "Hana • facial sculpt",
+      333
+    ],
+    [
+      "Hair Scalp",
+      "Hana • neck",
+      50
+    ],
+    [
+      "Hair Swept crown",
+      "Hana • facial sculpt",
+      1758
+    ],
+    [
+      "Hana • auricle",
+      "Hana • facial sculpt",
+      133
+    ],
+    [
+      "Hana • auricle.001",
+      "Hana • facial sculpt",
+      129
+    ],
+    [
+      "Hana • facial sculpt",
+      "Hana • neck",
+      254
+    ],
+    [
+      "Hanging lanyard",
+      "Lanyard edging",
+      113
+    ],
+    [
+      "Hanging lanyard",
+      "Peened rivet.013",
+      20
+    ],
+    [
+      "Hanging lanyard",
+      "Tool ring",
+      50
+    ],
+    [
+      "Hanging lanyard",
+      "Tool ring loop",
+      20
+    ],
+    [
+      "Harem trouser • bias folds",
+      "Outer trouser seam",
+      446
+    ],
+    [
+      "Harem trouser • bias folds",
+      "Outer trouser seam.001",
+      430
+    ],
+    [
+      "Lapel seam",
+      "Stand collar",
+      20
+    ],
+    [
+      "Lapel seam",
+      "Utility belt",
+      12
+    ],
+    [
+      "Lapel seam.001",
+      "Stand collar",
+      13
+    ],
+    [
+      "Lapel seam.001",
+      "Utility belt",
+      24
+    ],
+    [
+      "Lid edge",
+      "Pouch lid",
+      84
+    ],
+    [
+      "Lower left wrap",
+      "Lower right wrap",
+      212
+    ],
+    [
+      "Lower left wrap",
+      "Panel edge",
+      104
+    ],
+    [
+      "Lower left wrap",
+      "Pressed edge",
+      192
+    ],
+    [
+      "Lower left wrap",
+      "Pressed edge.002",
+      22
+    ],
+    [
+      "Lower left wrap",
+      "Topstitch",
+      142
+    ],
+    [
+      "Lower left wrap",
+      "Tunic · crossing bias",
+      28
+    ],
+    [
+      "Lower left wrap",
+      "Tunic · fitted wool",
+      183
+    ],
+    [
+      "Lower left wrap",
+      "Turned hem",
+      66
+    ],
+    [
+      "Lower left wrap",
+      "Utility belt",
+      282
+    ],
+    [
+      "Lower left wrap",
+      "Utility pouch",
+      78
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge",
+      82
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge.001",
+      102
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge.002",
+      4
+    ],
+    [
+      "Lower right wrap",
+      "Pressed edge.001",
+      181
+    ],
+    [
+      "Lower right wrap",
+      "Pressed edge.003",
+      22
+    ],
+    [
+      "Lower right wrap",
+      "Tool ring",
+      16
+    ],
+    [
+      "Lower right wrap",
+      "Tool ring loop",
+      82
+    ],
+    [
+      "Lower right wrap",
+      "Topstitch.001",
+      168
+    ],
+    [
+      "Lower right wrap",
+      "Topstitch.003",
+      14
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · crossing bias",
+      97
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · fitted wool",
+      171
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · inner pleat",
+      78
+    ],
+    [
+      "Lower right wrap",
+      "Turned hem",
+      54
+    ],
+    [
+      "Lower right wrap",
+      "Utility belt",
+      278
+    ],
+    [
+      "Mantle • clasp backing",
+      "Shawl • gathered pleat",
+      312
+    ],
+    [
+      "Mantle • clasp backing",
+      "Shawl • gathered pleat.001",
+      286
+    ],
+    [
+      "Mantle • clasp backing",
+      "Shawl • gathered pleat.002",
+      366
+    ],
+    [
+      "Mantle • clasp backing",
+      "Sleeve • gathered.L",
+      20
+    ],
+    [
+      "Mantle • clasp backing",
+      "Stand collar",
+      72
+    ],
+    [
+      "Mantle • clasp backing",
+      "Tunic · fitted wool",
+      76
+    ],
+    [
+      "Mantle • folded lining",
+      "Shawl • neck",
+      7
+    ],
+    [
+      "Mantle • folded lining",
+      "Stand collar",
+      134
+    ],
+    [
+      "Mantle • folded lining",
+      "Tunic · fitted wool",
+      86
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold",
+      "Mantle • torn fall",
+      42
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold",
+      "Mantle • torn fall.001",
+      37
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold",
+      "Shawl • gathered pleat",
+      2
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold",
+      "Shawl • gathered pleat.001",
+      4
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold.001",
+      "Mantle • torn fall",
+      10
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold.001",
+      "Shawl • gathered pleat",
+      15
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold.001",
+      "Sleeve • gathered.L",
+      3
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold.002",
+      "Shawl • gathered pleat",
+      2
+    ],
+    [
+      "Mantle • frayed bias / Cowl • trailing fold.002",
+      "Sleeve • gathered.L",
+      7
+    ],
+    [
+      "Mantle • frayed bias / Shawl • diagonal tail",
+      "Shawl • diagonal tail",
+      66
+    ],
+    [
+      "Mantle • frayed bias / Shawl • gathered pleat",
+      "Shawl • gathered pleat",
+      50
+    ],
+    [
+      "Mantle • frayed bias / Shawl • gathered pleat.001",
+      "Shawl • gathered pleat",
+      29
+    ],
+    [
+      "Mantle • frayed bias / Shawl • gathered pleat.001",
+      "Shawl • gathered pleat.001",
+      58
+    ],
+    [
+      "Mantle • frayed bias / Shawl • gathered pleat.002",
+      "Shawl • gathered pleat",
+      23
+    ],
+    [
+      "Mantle • frayed bias / Shawl • gathered pleat.002",
+      "Shawl • gathered pleat.001",
+      57
+    ],
+    [
+      "Mantle • frayed bias / Shawl • gathered pleat.002",
+      "Shawl • gathered pleat.002",
+      48
+    ],
+    [
+      "Mantle • frayed bias / Shawl • lower",
+      "Shawl • diagonal tail",
+      67
+    ],
+    [
+      "Mantle • frayed bias / Shawl • lower",
+      "Shawl • lower",
+      84
+    ],
+    [
+      "Mantle • frayed bias / Shawl • middle",
+      "Shawl • lower",
+      1
+    ],
+    [
+      "Mantle • frayed bias / Shawl • middle",
+      "Shawl • middle",
+      62
+    ],
+    [
+      "Mantle • frayed bias / Shawl • neck",
+      "Shawl • middle",
+      1
+    ],
+    [
+      "Mantle • frayed bias / Shawl • neck",
+      "Shawl • neck",
+      57
+    ],
+    [
+      "Mantle • loose yarn",
+      "Mantle • torn fall",
+      14
+    ],
+    [
+      "Mantle • loose yarn",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • torn fall",
+      50
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • weathered hem",
+      54
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • loose yarn.005",
+      87
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • weathered hem",
+      25
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • weathered hem",
+      12
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "Mantle • weathered hem",
+      25
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • torn fall",
+      10
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • torn fall",
+      15
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • weathered hem",
+      24
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • torn fall",
+      10
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • weathered hem",
+      18
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • torn fall",
+      16
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • torn fall",
+      38
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • weathered hem",
+      74
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • torn fall",
+      35
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.014",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.014",
+      "Mantle • weathered hem",
+      12
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • torn fall",
+      28
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • weathered hem",
+      40
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • torn fall",
+      4
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • torn fall",
+      15
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • weathered hem",
+      24
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • torn fall.001",
+      8
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • weathered hem.001",
+      16
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "Mantle • torn fall.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "Mantle • weathered hem.001",
+      37
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • torn fall.001",
+      30
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • weathered hem.001",
+      100
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "Mantle • torn fall.001",
+      7
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "Mantle • weathered hem.001",
+      18
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • torn fall.001",
+      5
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • weathered hem.001",
+      29
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "Mantle • torn fall.001",
+      18
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "Mantle • weathered hem.001",
+      24
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • loose yarn.032",
+      76
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • torn fall.001",
+      21
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • weathered hem.001",
+      58
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "Mantle • torn fall.001",
+      28
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "Mantle • weathered hem.001",
+      48
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "Mantle • torn fall.001",
+      12
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "Mantle • weathered hem.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • torn fall.001",
+      81
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • weathered hem.001",
+      106
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "Mantle • torn fall.001",
+      9
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "Mantle • weathered hem.001",
+      18
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • torn fall.001",
+      25
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • weathered hem.001",
+      56
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • torn fall.001",
+      5
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • weathered hem.001",
+      24
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • torn fall.001",
+      62
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • weathered hem.001",
+      80
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • torn fall.001",
+      19
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • weathered hem.001",
+      56
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • loose yarn.034",
+      87
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • torn fall.001",
+      48
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • weathered hem.001",
+      74
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "Mantle • torn fall.001",
+      36
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "Mantle • weathered hem.001",
+      70
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • torn fall.001",
+      30
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • weathered hem.001",
+      48
+    ],
+    [
+      "Mantle • selvedge",
+      "Mantle • torn fall",
+      344
+    ],
+    [
+      "Mantle • selvedge",
+      "Mantle • weathered hem",
+      27
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • torn fall",
+      361
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Shawl • gathered pleat",
+      28
+    ],
+    [
+      "Mantle • selvedge.002",
+      "Mantle • torn fall.001",
+      330
+    ],
+    [
+      "Mantle • selvedge.002",
+      "Mantle • weathered hem.001",
+      43
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • torn fall.001",
+      385
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • weathered hem.001",
+      47
+    ],
+    [
+      "Mantle • torn fall",
+      "Mantle • weathered hem",
+      1613
+    ],
+    [
+      "Mantle • torn fall",
+      "Shawl • gathered pleat",
+      32
+    ],
+    [
+      "Mantle • torn fall.001",
+      "Mantle • weathered hem.001",
+      613
+    ],
+    [
+      "Panel edge",
+      "Pressed edge",
+      14
+    ],
+    [
+      "Panel edge",
+      "Topstitch",
+      10
+    ],
+    [
+      "Panel edge",
+      "Tunic · crossing bias",
+      18
+    ],
+    [
+      "Panel edge",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Panel edge",
+      "Utility belt",
+      30
+    ],
+    [
+      "Panel edge.001",
+      "Pressed edge.001",
+      18
+    ],
+    [
+      "Panel edge.001",
+      "Topstitch.001",
+      6
+    ],
+    [
+      "Panel edge.001",
+      "Tunic · fitted wool",
+      14
+    ],
+    [
+      "Panel edge.001",
+      "Utility belt",
+      32
+    ],
+    [
+      "Panel edge.002",
+      "Pressed edge.002",
+      21
+    ],
+    [
+      "Panel edge.002",
+      "Topstitch.002",
+      10
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · crossing bias",
+      104
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · fitted wool",
+      14
+    ],
+    [
+      "Panel edge.002",
+      "Utility belt",
+      23
+    ],
+    [
+      "Panel edge.003",
+      "Pressed edge.003",
+      16
+    ],
+    [
+      "Panel edge.003",
+      "Topstitch.003",
+      8
+    ],
+    [
+      "Panel edge.003",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Panel edge.003",
+      "Tunic · inner pleat",
+      99
+    ],
+    [
+      "Panel edge.003",
+      "Utility belt",
+      12
+    ],
+    [
+      "Panel edge.004",
+      "Pressed edge.004",
+      22
+    ],
+    [
+      "Panel edge.004",
+      "Topstitch.004",
+      6
+    ],
+    [
+      "Panel edge.004",
+      "Tunic · crossing bias",
+      4
+    ],
+    [
+      "Panel edge.004",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Panel edge.004",
+      "Tunic · inner pleat",
+      84
+    ],
+    [
+      "Panel edge.004",
+      "Utility belt",
+      19
+    ],
+    [
+      "Panel edge.004",
+      "Wrap · top fold",
+      104
+    ],
+    [
+      "Peened rivet",
+      "Stand collar",
+      18
+    ],
+    [
+      "Peened rivet.001",
+      "Stand collar",
+      20
+    ],
+    [
+      "Peened rivet.002",
+      "Utility belt",
+      6
+    ],
+    [
+      "Peened rivet.004",
+      "Utility belt",
+      8
+    ],
+    [
+      "Peened rivet.005",
+      "Utility belt",
+      12
+    ],
+    [
+      "Peened rivet.006",
+      "Utility belt",
+      6
+    ],
+    [
+      "Peened rivet.007",
+      "Utility belt",
+      10
+    ],
+    [
+      "Peened rivet.008",
+      "Pouch · belt mount",
+      20
+    ],
+    [
+      "Peened rivet.008",
+      "Utility belt",
+      8
+    ],
+    [
+      "Peened rivet.009",
+      "Pouch lid",
+      18
+    ],
+    [
+      "Peened rivet.010",
+      "Pouch lid",
+      18
+    ],
+    [
+      "Peened rivet.012",
+      "Tool ring loop",
+      16
+    ],
+    [
+      "Pouch buckle",
+      "Pouch pin",
+      18
+    ],
+    [
+      "Pouch lid",
+      "Saddle seam",
+      24
+    ],
+    [
+      "Pouch lid",
+      "Utility pouch",
+      67
+    ],
+    [
+      "Pouch · belt mount",
+      "Utility belt",
+      55
+    ],
+    [
+      "Pouch · belt mount",
+      "Utility pouch",
+      24
+    ],
+    [
+      "Pouch · belt mount",
+      "Wrap · top fold",
+      48
+    ],
+    [
+      "Pressed edge.002",
+      "Tunic · crossing bias",
+      185
+    ],
+    [
+      "Pressed edge.003",
+      "Tunic · inner pleat",
+      190
+    ],
+    [
+      "Pressed edge.004",
+      "Tunic · crossing bias",
+      34
+    ],
+    [
+      "Pressed edge.004",
+      "Tunic · inner pleat",
+      39
+    ],
+    [
+      "Pressed edge.004",
+      "Wrap · top fold",
+      186
+    ],
+    [
+      "Shawl • diagonal tail",
+      "Shawl • gathered pleat.001",
+      162
+    ],
+    [
+      "Shawl • diagonal tail",
+      "Shawl • lower",
+      4
+    ],
+    [
+      "Shawl • diagonal tail",
+      "Shawl • neck",
+      12
+    ],
+    [
+      "Shawl • gathered pleat",
+      "Shawl • gathered pleat.001",
+      753
+    ],
+    [
+      "Shawl • gathered pleat",
+      "Shawl • gathered pleat.002",
+      175
+    ],
+    [
+      "Shawl • gathered pleat",
+      "Shawl • neck",
+      82
+    ],
+    [
+      "Shawl • gathered pleat",
+      "Sleeve • gathered.L",
+      231
+    ],
+    [
+      "Shawl • gathered pleat",
+      "Sleeve • outer seam.L",
+      11
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Shawl • gathered pleat.002",
+      304
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Shawl • neck",
+      5
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Sleeve • gathered.L",
+      174
+    ],
+    [
+      "Shawl • gathered pleat.001",
+      "Sleeve • outer seam.L",
+      4
+    ],
+    [
+      "Shawl • gathered pleat.002",
+      "Sleeve • gathered.L",
+      54
+    ],
+    [
+      "Shawl • lower",
+      "Shawl • middle",
+      466
+    ],
+    [
+      "Shawl • middle",
+      "Shawl • neck",
+      394
+    ],
+    [
+      "Shawl • middle",
+      "Sleeve • gathered.R",
+      52
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Sleeve • lower roll.L",
+      152
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Sleeve • outer roll.L",
+      132
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Sleeve • outer seam.L",
+      4
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Tunic · fitted wool",
+      140
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Sleeve • lower roll.R",
+      152
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Sleeve • outer roll.R",
+      126
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Sleeve • outer seam.R",
+      4
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Tunic · fitted wool",
+      146
+    ],
+    [
+      "Sleeve • lower roll • seam",
+      "Sleeve • lower roll.R",
+      160
+    ],
+    [
+      "Sleeve • lower roll • seam.001",
+      "Sleeve • lower roll.L",
+      160
+    ],
+    [
+      "Sleeve • lower roll.L",
+      "Sleeve • outer roll.L",
+      194
+    ],
+    [
+      "Sleeve • lower roll.L",
+      "Sleeve • outer seam.L",
+      2
+    ],
+    [
+      "Sleeve • lower roll.R",
+      "Sleeve • outer roll.R",
+      198
+    ],
+    [
+      "Sleeve • lower roll.R",
+      "Sleeve • outer seam.R",
+      2
+    ],
+    [
+      "Sleeve • outer roll • seam",
+      "Sleeve • outer roll.R",
+      162
+    ],
+    [
+      "Sleeve • outer roll • seam.001",
+      "Sleeve • outer roll.L",
+      162
+    ],
+    [
+      "Sleeve • outer roll.L",
+      "Sleeve • outer seam.L",
+      3
+    ],
+    [
+      "Sleeve • outer roll.R",
+      "Sleeve • outer seam.R",
+      3
+    ],
+    [
+      "Stand collar",
+      "Tunic · fitted wool",
+      272
+    ],
+    [
+      "Tool ring",
+      "Tool ring loop",
+      67
+    ],
+    [
+      "Tool ring loop",
+      "Tunic · fitted wool",
+      18
+    ],
+    [
+      "Tool ring loop",
+      "Utility belt",
+      47
+    ],
+    [
+      "Topstitch.002",
+      "Tunic · crossing bias",
+      145
+    ],
+    [
+      "Topstitch.003",
+      "Tunic · inner pleat",
+      148
+    ],
+    [
+      "Topstitch.004",
+      "Tunic · crossing bias",
+      6
+    ],
+    [
+      "Topstitch.004",
+      "Tunic · inner pleat",
+      16
+    ],
+    [
+      "Topstitch.004",
+      "Utility pouch",
+      7
+    ],
+    [
+      "Topstitch.004",
+      "Wrap · top fold",
+      154
+    ],
+    [
+      "Tunic · crossing bias",
+      "Tunic · fitted wool",
+      94
+    ],
+    [
+      "Tunic · crossing bias",
+      "Tunic · inner pleat",
+      114
+    ],
+    [
+      "Tunic · crossing bias",
+      "Utility belt",
+      292
+    ],
+    [
+      "Tunic · crossing bias",
+      "Utility pouch",
+      114
+    ],
+    [
+      "Tunic · crossing bias",
+      "Wrap · top fold",
+      415
+    ],
+    [
+      "Tunic · fitted wool",
+      "Tunic · inner pleat",
+      44
+    ],
+    [
+      "Tunic · fitted wool",
+      "Turned hem",
+      392
+    ],
+    [
+      "Tunic · fitted wool",
+      "Utility belt",
+      614
+    ],
+    [
+      "Tunic · fitted wool",
+      "Utility pouch",
+      17
+    ],
+    [
+      "Tunic · fitted wool",
+      "Wrap · top fold",
+      32
+    ],
+    [
+      "Tunic · inner pleat",
+      "Utility belt",
+      117
+    ],
+    [
+      "Tunic · inner pleat",
+      "Wrap · top fold",
+      422
+    ],
+    [
+      "Turned hem",
+      "Utility pouch",
+      34
+    ],
+    [
+      "Utility belt",
+      "Wrap · top fold",
+      213
+    ],
+    [
+      "Utility pouch",
+      "Wrap · top fold",
+      120
+    ]
+  ],
+  "paired_states": {
+    "Focused@0.1+Determined@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.25+Determined@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Determined@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.75+Determined@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.9+Determined@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Determined@1.0": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@1.0+Determined@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@1.0+Determined@1.0": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.1+Calm@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.25+Calm@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Calm@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.75+Calm@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.9+Calm@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 15,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Focused@1.0+Calm@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@1.0+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 205,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Focused@0.1+Blink@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.25+Blink@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Blink@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.75+Blink@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.9+Blink@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 15,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Focused@1.0+Blink@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@1.0+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 205,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Focused@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Focused@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.1+Calm@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.25+Calm@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.5+Calm@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.75+Calm@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.9+Calm@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.5+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 152,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Determined@1.0+Calm@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@1.0+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 470,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Determined@0.1+Blink@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.25+Blink@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.5+Blink@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.75+Blink@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.9+Blink@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.5+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 152,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Determined@1.0+Blink@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@1.0+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 470,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Determined@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Determined@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.1+Blink@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.25+Blink@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.5+Blink@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.75+Blink@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.9+Blink@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.5+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 384,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Calm@1.0+Blink@0.5": {
+      "in_range": false,
+      "self_overlap": 384,
+      "contacts": {},
+      "tiny": 0,
+      "passed": false
+    },
+    "Calm@1.0+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 479,
+      "contacts": {
+        "Hana • facial sculpt": 198
+      },
+      "tiny": 0,
+      "passed": false
+    },
+    "Calm@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Calm@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    },
+    "Blink@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "passed": true
+    }
+  },
+  "threshold_cm2": 1e-08,
+  "findings": {},
+  "isolated_states": {
+    "Hana • expression contours": {
+      "Basis@0": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.1": {
+        "triangles": 6440,
+        "min_area": 7.625822945556138e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.2": {
+        "triangles": 6440,
+        "min_area": 7.5359084803494625e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.3": {
+        "triangles": 6440,
+        "min_area": 7.446712061209837e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.4": {
+        "triangles": 6440,
+        "min_area": 7.356567948590964e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.5": {
+        "triangles": 6440,
+        "min_area": 7.267153250722913e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.6": {
+        "triangles": 6440,
+        "min_area": 7.1753015618014615e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.7": {
+        "triangles": 6440,
+        "min_area": 7.0863393375475425e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.8": {
+        "triangles": 6440,
+        "min_area": 7.009031833149493e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@0.9": {
+        "triangles": 6440,
+        "min_area": 6.919904990354553e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Focused@1.0": {
+        "triangles": 6440,
+        "min_area": 6.832010967627866e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.1": {
+        "triangles": 6440,
+        "min_area": 7.545694188593188e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.2": {
+        "triangles": 6440,
+        "min_area": 7.360898507613456e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.3": {
+        "triangles": 6440,
+        "min_area": 7.191387339844368e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.4": {
+        "triangles": 6440,
+        "min_area": 7.010693025222281e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.5": {
+        "triangles": 6440,
+        "min_area": 6.838516583229648e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.6": {
+        "triangles": 6440,
+        "min_area": 6.671491973975208e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.7": {
+        "triangles": 6440,
+        "min_area": 6.499058144981973e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.8": {
+        "triangles": 6440,
+        "min_area": 6.325689810182666e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@0.9": {
+        "triangles": 6440,
+        "min_area": 6.150217359390808e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Determined@1.0": {
+        "triangles": 6440,
+        "min_area": 5.984290510241408e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.1": {
+        "triangles": 6440,
+        "min_area": 6.947555903025204e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.2": {
+        "triangles": 6440,
+        "min_area": 6.1896889747004025e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.3": {
+        "triangles": 6440,
+        "min_area": 5.422487447503954e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.4": {
+        "triangles": 6440,
+        "min_area": 4.665407232096186e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.5": {
+        "triangles": 6440,
+        "min_area": 3.90866171073867e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.6": {
+        "triangles": 6440,
+        "min_area": 3.147309371342999e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.7": {
+        "triangles": 6440,
+        "min_area": 2.389879000475048e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.8": {
+        "triangles": 6440,
+        "min_area": 1.6276944734272547e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@0.9": {
+        "triangles": 6440,
+        "min_area": 8.700343414602685e-07,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Calm@1.0": {
+        "triangles": 6440,
+        "min_area": 1.1310240211059863e-07,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.1": {
+        "triangles": 6440,
+        "min_area": 6.947555903025204e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.2": {
+        "triangles": 6440,
+        "min_area": 6.1896889747004025e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.3": {
+        "triangles": 6440,
+        "min_area": 5.422487447503954e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.4": {
+        "triangles": 6440,
+        "min_area": 4.665407232096186e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.5": {
+        "triangles": 6440,
+        "min_area": 3.90866171073867e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.6": {
+        "triangles": 6440,
+        "min_area": 3.147309371342999e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.7": {
+        "triangles": 6440,
+        "min_area": 2.389879000475048e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.8": {
+        "triangles": 6440,
+        "min_area": 1.6276944734272547e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@0.9": {
+        "triangles": 6440,
+        "min_area": 8.700343414602685e-07,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Blink@1.0": {
+        "triangles": 6440,
+        "min_area": 1.1310240211059863e-07,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.1": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.2": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.3": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.4": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.5": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.6": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.7": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.8": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@0.9": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      },
+      "Mouth@1.0": {
+        "triangles": 6440,
+        "min_area": 7.715892024862114e-06,
+        "tiny_triangles": 0,
+        "self_overlap_pairs": 0,
+        "other_contacts": {}
+      }
+    }
+  }
+}

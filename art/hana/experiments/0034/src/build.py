@@ -17,6 +17,8 @@ ANGLES.update({'bust':(0,0,144,60),'back_hair':(144,0,151.4,44)})
 VIEWS={'front':('portrait','key'),'turn':('close_turn','key'),'profile':('profile','key'),
        'mirror':('portrait','mirror'),'rake':('portrait','rake'),'bust':('bust','key'),
        'bun':('back_hair','key')}
+VIEWS.update({v:(v,'key') for v in ['back','left','right','three_quarter']})
+VIEWS['body']=('front','key')
 
 
 def swap(name, module):
@@ -54,6 +56,12 @@ def create(scene,src,style):
     else:
         maps=None
     drape.refine(masked)
+    import tailor, gesture, shawl
+    gesture.refine(masked)
+    if not masked:
+        shawl.refine()
+    bpy.context.view_layer.update()
+    tailor.refine(masked)
     npr.controls()
     for m in list(bpy.data.materials):
         if m.use_nodes and m.users:
@@ -67,14 +75,14 @@ def create(scene,src,style):
     scene.render.filepath='//review/'
     scene.cycles.samples=8
     scene.render.use_persistent_data=True
-    aim(scene,'portrait',1024)
+    aim(scene,'front',1440)
     npr.light(scene,'key')
     bpy.context.view_layer.update()
     for area in bpy.context.screen.areas if bpy.context.screen else ():
         if area.type=='VIEW_3D':
             viewport=area.spaces.active.region_3d
-            viewport.view_location=(0,0,150)
-            viewport.view_distance=56
+            viewport.view_location=(0,0,85)
+            viewport.view_distance=260
 
 
 def main():
@@ -105,7 +113,8 @@ def main():
     for label in args.views:
         view,light=VIEWS[label]
         aim(scene,view,args.height)
-        scene.render.resolution_x=args.height
+        if label in ("front","turn","profile","bust","mirror","rake","bun"):
+            scene.render.resolution_x=args.height
         npr.light(scene,light)
         bpy.context.view_layer.update()
         scene.render.filepath=str(folder/f'{variant}-{label}.png')
