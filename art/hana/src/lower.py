@@ -68,8 +68,8 @@ def _cloth(side, fabric, seam, rib):
         (28.1, 12.8, 0.5, 5.1, 5.5), (29.3, 12.7, 0.5, 6.4, 6.5),
         (31.8, 12.6, 0.5, 8.13, 8.22), (34.8, 12.3, 0.6, 8.3, 8.3),
         (38, 11.9, 0.4, 7.6, 8.2), (42, 11.7, 0, 7.8, 8.2),
-        (46, 11.6,-0.7, 7.4, 8.3), (49.6,11.1,-1, 7.9, 8.1),
-        (54, 10.7,-0.5, 7.9, 8.4), (59,10.3,0,8.0,8.55),
+        (46, 11.6,-0.7, 7.65, 8.3), (49.6,11.1,-1, 8.2, 8.5),
+        (54, 10.7,-0.5, 8.15, 8.4), (59,10.3,0,8.0,8.55),
         (68, 9.5,0,8.1,9.1), (76, 8.6,0,8.1,9.2), (78,8.1,0,8.1,9.5),
         (83, 8,0.35,8,10.7), (89,8,0.5,8,11.5), (94,7.4,0.4,7.4,10.4),
         (101,6,0,6,9),
@@ -85,9 +85,9 @@ def _cloth(side, fabric, seam, rib):
             (32.3, -2.4, 0.9, 1.65, 0.107),
             (36.7, 4.6, -0.9, 1.4, 0.107),
             (42.2, -5.5, 1.2, 1.4, 0.145),
-            (48.2, 5, -0.9, 1.7, 0.12),
-            (55.3, -7.1, 1.7, 1.9, 0.126),
-            (64.2, 10, -0.9, 2.0, 0.10),
+            (48.2, 5, -0.9, 1.7, 0.158),
+            (55.3, -7.1, 1.7, 1.9, 0.156),
+            (64.2, 10, -0.9, 2.0, 0.14),
             (71, -10.8, 2.1, 2.4, 0.056),
         ]:
             d = (z-height-slope*sin(a+phase)-skew*cos(a*2)-phase*2)/radius
@@ -97,7 +97,9 @@ def _cloth(side, fabric, seam, rib):
         width = rx * (1+delta)
         depth = ry * (1+delta)
         if z >= 56:
-            width, depth = min(width, rx+0.47), min(depth, ry+0.43)
+            slack = max(0,1-(z-56)/11)
+            width = min(width, rx+.47+.75*slack)
+            depth = min(depth, ry+.43+.75*slack)
             tuck = exp(-((sin(a-0.22+z*0.051)-0.25)/0.19)**2)*exp(-((z-66)/14.6)**2)
             width -= tuck*0.88
             depth -= tuck*1.25
@@ -116,18 +118,19 @@ def _cloth(side, fabric, seam, rib):
         return (side*xx, yy, z)
 
     angles = [-pi/2 + tau*i/30 for i in range(31)]
-    zs = [28.1 + 0.8*i for i in range(31)] + [54,56,58,60,63,66,69,72,75,77,79,81,84,89,94,101]
+    zs = [28.1 + 0.8*i for i in range(37)] + [58,59,60,61.5,63,65,67,69,72,75,77,79,81,84,89,94,101]
     rings = [[cloth_point(z, a) for a in angles] for z in zs]
     # Inner edges bifurcate at the crotch. The upper open edges meet the other leg.
     leg = _surface("Harem trouser • bias folds", rings, fabric, wrap=False, flip=side<0)
-    _cord("Outer trouser seam", [[cloth_point(z, pi/2+0.08,0.056) for z in zs]], seam, 0.065)
+    # Trace the same longitudinal cut line as the cloth to keep the seam attached.
+    _cord("Outer trouser seam", [[cloth_point(z,pi/2,0.024) for z in zs]], seam, 0.071)
     # Ribbing is sculpted into the elastic rather than laid out as separate cylinders.
     cuff = []
-    for height, radius in [(22.8,4.55),(23.6,4.96),(27.7,5.28),(28.6,5.55),(29.8,5.64)]:
+    for height, radius in [(22.8,4.55),(23.6,4.96),(27.7,5.28),(28.6,5.39),(29.8,5.47)]:
         ring = []
-        for i in range(96):
-            angle = tau*i/96
-            r = radius - (0.125 if i%3 == 0 else 0)
+        for i in range(72):
+            angle = tau*i/72
+            r = radius - (0.162 if i%3 == 0 else 0)
             ring.append((side*(13.25 - 0.07*(height-22))+r*sin(angle),
                          0.28-1.04*r*cos(angle),height))
         cuff.append(ring)
@@ -164,7 +167,7 @@ def _boot(side, masked):
 
     def skin(z,a,margin=0):
         w, fore, aft, exponent = _section(levels,z)
-        flex = 0.21*sin(z*3 + 3*a)*exp(-((z-13.6)/3.8)**2)
+        flex = 0.16*sin(z*1.52 + 2.2*sin(a))*exp(-((z-13.6)/3.8)**2)
         radius = w+margin+flex
         x = radius*_power(sin(a),exponent)
         y = (aft+fore)/2 - ((aft-fore)/2+margin+flex)*_power(cos(a),exponent)
@@ -194,7 +197,7 @@ def _boot(side, masked):
         h = max(0,-y-12)**2 * 0.019
         length = 0.58 if y>4 else 0.92
         tread = []
-        for z,scale in [(h,0.96),(0.94+h,1.0)]:
+        for z,scale in [(h,0.95),(1.04+h,1.0)]:
             tread.append([world(scale*x,y+scale*b*length,z) for x,b in [
                 (-w,-0.6),(-w*0.86,-1),(0,-0.67),(w*0.86,-1),(w,-0.6),
                 (w,0.6),(w*0.84,1),(0,0.68),(-w*0.84,1),(-w,0.6)]])
@@ -208,12 +211,12 @@ def _boot(side, masked):
             a0 = 0.39 + 0.85*max(0,1-t*3.2)
             a1 = 2.95
             return skin(z, s*(a0+(a1-a0)*u), bias)
-        _surface("Boot • leather quarters", [[side_panel(t/26,i/12,0.17) for i in range(13)]
-                  for t in range(27)], counter,wrap=False,flip=s<0)
+        _surface("Boot • leather quarters", [[side_panel(t/28,i/12,0.215) for i in range(13)]
+                  for t in range(29)], counter,wrap=False,flip=s<0)
         for u in (0,0.74):
-            piping.append([side_panel(t/20,u,0.22) for t in range(21)])
+            piping.append([side_panel(t/28,u,0.255) for t in range(29)])
             for j in range(18):
-                stitches.append([side_panel((j+q)/18,u+0.033,0.279) for q in (0,0.5)])
+                stitches.append([side_panel((j+q)/18,u+0.033,0.292) for q in (0,0.6)])
 
         # Dark lace-facing strips and dual rows of stitching.
         def guard(t,u,bias):
@@ -231,13 +234,13 @@ def _boot(side, masked):
             center = hole(z,0.085)
             right = (skin(z,s*0.52) - skin(z,s*0.41)).normalized()
             up = (hole(z+0.14)-hole(z-0.14)).normalized()
-            eyelets.append([center + 0.37*(right*cos(tau*i/10) + up*sin(tau*i/10)) for i in range(11)])
+            eyelets.append([center + 0.38*(right*cos(tau*i/8) + up*sin(tau*i/8)) for i in range(9)])
             if j:
                 lace=[]
                 for i in range(6):
                     t=i/5
                     h=z*t + heights[j-1]*(1-t)
-                    lace.append(skin(h,s*0.465*(2*t-1),0.46+0.07*s+0.06*sin(t*pi)))
+                    lace.append(skin(h,s*0.465*(2*t-1),0.48+(0.18+0.17*s)*sin(t*pi)))
                 cords.append(lace)
 
     def heel(t,u,bias):
@@ -249,6 +252,17 @@ def _boot(side, masked):
     piping.append([heel(1,i/24,0.39) for i in range(25)])
     for i in range(28):
         stitches.append([heel(0.935,(i+q)/28,0.45) for q in (0,0.5)])
+    # Rear stay bridges the gap between both quarters and overlaps the counter.
+    def stay(t,u):
+        z = 3.25 + 18*t
+        half_angle = .264 + .14*exp(-((z-5)/3.5)**2)
+        return skin(z,pi+(u*2-1)*half_angle,.46-.20*t)
+    _surface("Boot • rear stay",[[stay(t/24,u/4) for u in range(5)]
+              for t in range(25)],counter,wrap=False)
+    for u in (.08,.92):
+        piping.append([stay(t/24,u) for t in range(25)])
+        for i in range(20):
+            stitches.append([stay((i+q)/20,.16+.68*u)+Vector((0,.055,0)) for q in (0,.6)])
 
     # Rolled collar, strap and a stitched toe.
     _surface("Boot • ankle strap",[[skin(z,tau*i/28,off) for i in range(28)]
@@ -278,8 +292,8 @@ def _boot(side, masked):
         cords.append([anchor, anchor+Vector((s*1,-0.12,-1.1)),anchor+Vector((s*2.1,0.05,-2.4)),
                       anchor+Vector((s*2.4,0.3,-3.3)),anchor+Vector((s*2.7,0.6,-5.1-s*0.75))])
     _cord("Boot • side piping",piping,edge,0.079,4)
-    _cord("Boot • saddle stitches",stitches,welt,0.038,3)
-    _cord("Boot • eyelet rings",eyelets,metal,0.095,5)
+    _cord("Boot • saddle stitches",stitches,welt,0.052,3)
+    _cord("Boot • eyelet rings",eyelets,metal,0.105,4)
     _cord("Boot • waxed cross laces",cords,wax,0.146,6)
 
 

@@ -1,14 +1,13 @@
-"""Reproducible Blender studio. Run via command line as documented in README.md."""
+"""Reproducible Blender studio. Run via command line as documented in PROGRESS.md."""
 import argparse
 import sys
 import math
-import json
 from pathlib import Path
 import bpy
 from mathutils import Vector
 from math import sin, cos, radians
 sys.path.insert(0, str(Path(__file__).parent))
-import kit
+from presentation import lighting
 import lower, torso, arms, face, hair, hood, mantle
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,7 +17,8 @@ ANGLES = {
     'three_quarter': (38, 2, 84, 190), 'back_turn': (143, 3, 84, 190),
     'portrait': (0, 0, 151.4, 44), 'profile': (90, 0, 151.4, 44),
     'close_turn': (-37, 1, 151.4, 44), 'wireframe': (28, 4, 84, 190),
-    'isometric': (37, 48, 84, 175), 'showcase': (-23, -3, 100, 167),
+    'isometric': (37, 48, 84, 175), 'showcase': (-23, 6, 84, 192),
+    'beauty': (-24, -2, 144, 60),
 }
 
 def construct(masked):
@@ -93,7 +93,7 @@ def aim(scene, view, height):
     cam.location = Vector((0,0,target)) + 450*ray
     cam.rotation_euler = (-ray).to_track_quat('-Z','Y').to_euler()
     cam.data.ortho_scale = field
-    aspect = 1 if view in ['portrait','profile','close_turn','isometric'] else .64
+    aspect = 1 if view in ['beauty','portrait','profile','close_turn','isometric'] else .64
     scene.render.resolution_x = round(height * aspect)
     scene.render.resolution_y = height
 
@@ -102,15 +102,22 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("variant", choices=['masked','mechanic'])
     parser.add_argument('--output', type=Path, default=ROOT/'review'/'refined')
-    parser.add_argument('--views', nargs='+', default=['front','back','three_quarter','portrait'])
+    parser.add_argument('--reopen',action='store_true', help='Render the already-loaded master without rebuilding')
+    parser.add_argument('--views', choices=list(ANGLES), nargs='+', default=['front','back','three_quarter','portrait'])
     parser.add_argument('--height', type=int, default=1024)
     parser.add_argument('--samples', type=int, default=4)
     parser.add_argument('--save',action='store_true')
     parser.add_argument('--save-only', action='store_true', help='Save the editable scene and skip rendering')
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:])
     args.output.mkdir(exist_ok=True, parents=True)
-    scene = construct(args.variant=='masked')
-    studio(scene,args.samples)
+    if args.reopen:
+        if args.save or args.save_only or Path(bpy.data.filepath).stem != args.variant:
+            parser.error('--reopen requires a matching .blend and cannot be used with --save or --save-only')
+        scene = bpy.context.scene
+        scene.cycles.samples = args.samples
+    else:
+        scene = construct(args.variant=='masked')
+        studio(scene,args.samples)
     aim(scene,'front',args.height)
     if args.save or args.save_only:
         (ROOT / 'models' / 'refined').mkdir(exist_ok=True, parents=True)
@@ -127,7 +134,8 @@ def main():
     for view in args.views:
         aim(scene,view,args.height)
         scene.render.filepath = str(args.output / f'{args.variant}-{view}.png')
-        bpy.ops.render.render(write_still=True)
+        with lighting(scene,view):
+            bpy.ops.render.render(write_still=True)
 
 if __name__ == '__main__':
     main()

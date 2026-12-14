@@ -29,7 +29,7 @@ WRIST = Vector((36, -2, 92))
 DOWN = Vector((.339, -.067, -.939)).normalized()
 OUTER = Vector((-DOWN.z, 0, DOWN.x)).normalized()
 FRONT = DOWN.cross(OUTER)
-TWIST = .59
+TWIST = .73
 WIDTH = OUTER*cos(TWIST) - FRONT*sin(TWIST)
 BACK = OUTER*sin(TWIST) + FRONT*cos(TWIST)
 
@@ -39,8 +39,8 @@ def palm(s, lateral, depth):
 
 
 def hand(side, masked):
-    skin = mat('Skin', SKIN)
-    material = mat('Glove • storm kid leather', '322B38', rough=.72) if masked else skin
+    material = (mat('Glove • storm kid leather', '322B38', rough=.72)
+                if masked else mat('Skin', SKIN))
     # Each hand shares one continuous quad surface with its five digits.
     verts, faces, rows = [], [], []
     padding = .14 if masked else 0
@@ -59,6 +59,11 @@ def hand(side, masked):
         d += padding
         ring = []
         for i in range(20):
+            if row == 9 and i == 0:
+                # The centre of the thumb socket is empty. Keep the ring
+                # indices aligned, without generating an isolated vertex.
+                ring.append(None)
+                continue
             angle = i*pi/10
             a = -cos(angle)
             b = sin(angle)
@@ -70,6 +75,9 @@ def hand(side, masked):
                 u = shift + w*((1-k)*a + k*max(-1.0, min(1.0, (min(i,20-i)-5)/4.0)))
                 h = d*math.copysign(abs(b)**(1-.55*k), b)
                 h -= .57*a*a*k
+                # Four metacarpal heads and shallow valleys between tendons.
+                if 2 <= i <= 8:
+                    h += (.17 if i % 2 == 0 else -.09) * k**2
             contour = (.8*a*a + .5*a) * max(0, (s-4)/4.45)
             ring.append(len(verts))
             if s < 0:
@@ -87,10 +95,11 @@ def hand(side, masked):
         webs.append(len(verts))
         verts.append((verts[rows[-1][i]] + verts[rows[-1][20-i]]) * .5 + DOWN*.52)
     webs.append(rows[-1][10])
-    nail_mat = mat('Natural nail', 'F0B597')
+    if not masked:
+        nail_mat = mat('Natural nail', 'EBB295')
     for digit, (length, w, drift, bend) in enumerate([
-            (7.35, .87, -.45, 1.04), (7.99, .90, -.08, 1.64),
-            (7.37, .82, .12, 2.03), (5.89, .72, .53, 2.31)]):
+            (7.35, .87, -.55, 1.34), (7.99, .90, -.10, 2.14),
+            (7.37, .82, .06, 2.81), (5.89, .72, .42, 3.10)]):
         i = 2 + 2*digit
         root = rows[-1]
         last = [webs[digit], root[i-1], root[i], root[i+1],
@@ -103,7 +112,7 @@ def hand(side, masked):
             return (center + DOWN*(length*t - .17*bend*t*t)
                     + WIDTH*(drift*t + offset) + BACK*(depth + .18*t - bend*curl))
 
-        for t, scale in [(0.11, 1), (.32,.89), (.46,.94), (.55,.88),
+        for t, scale in [(0.11, 1), (.32,.88), (.46,1.0), (.55,.85),
                          (.70,.76), (.77,.78), (.90,.72), (.978,.53), (1,.24)]:
             ring = []
             for j in range(8):
@@ -113,7 +122,16 @@ def hand(side, masked):
             join(faces, last, ring)
             last = ring
         faces.append(tuple(reversed(last)))
-        if not masked:
+        if masked:
+            # The raised leather seam follows the bent knuckle.
+            arc = []
+            for t in (.420, .438):
+                for j in range(-2, 3):
+                    a = j*.49
+                    arc.append(point(t+.023*cos(a), .89*radial*sin(a), 1.01*radial*cos(a)+.025))
+            surface('Glove • flex seam', side, arc,
+                    [(i, i+5, i+6, i+1) for i in range(4)], INK)
+        else:
             nail, quads = [], []
             for r, (t, scale, width) in enumerate([(.80,.758,.34), (.83,.75,.51), (.916,.69,.48), (.955,.596,.36)]):
                 for c in range(5):
@@ -126,17 +144,19 @@ def hand(side, masked):
 
     last = [rows[-5][-1], rows[-5][0], rows[-5][1], rows[-4][1],
             rows[-3][1], rows[-3][0], rows[-3][-1], rows[-4][-1]]
-    for s, lateral, depth, r in [
-        (4.42,-3.65,-.31,1.43), (5.35,-4.21,-.51,1.21), (6.4,-4.69,-.78,1.05),
-        (7.75,-5.05,-1.16,.93), (8.18,-5.03,-1.39,.96), (9.25,-4.92,-1.89,.83),
-        (9.94,-4.69,-2.22,.63), (10.21,-4.58,-2.31,.25)]:
+    # Tilt each cross section from the side of the palm into the opposed
+    # thumb. This keeps the web clear of the palm, even with padding.
+    for s, lateral, depth, r, tilt in [
+        (4.03,-4.11,-.31,1.31,1.21), (5.05,-4.69,-.59,1.18,.82),
+        (6.4,-5.12,-.86,1.03,.29), (7.75,-5.23,-1.21,.93,-.08),
+        (8.18,-5.18,-1.42,.96,-.24), (9.25,-4.98,-1.89,.83,-.29),
+        (9.94,-4.69,-2.22,.63,-.29), (10.21,-4.58,-2.31,.25,-.29)]:
         ring = []
         for j in range(8):
             a = (j-1)*pi/4
             radius = r + padding
             ring.append(len(verts))
-            tilt = max(-.3, min(.58, (7.2-s)*.26))
-            verts.append(palm(s-radius*tilt*cos(a), lateral-radius*cos(a),
+            verts.append(palm(s-radius*sin(tilt)*cos(a), lateral-radius*cos(tilt)*cos(a),
                               depth+radius*1.13*sin(a)))
         join(faces, last, ring)
         last = ring
@@ -147,11 +167,11 @@ def hand(side, masked):
     else:
         nail, quads = [], []
         for r, (s, x, d, radius, fraction) in enumerate([
-            (8.39,-5.01,-1.5,.913,.25), (8.64,-4.98,-1.61,.875,.54),
-            (9.28,-4.89,-1.90,.796,.51), (9.68,-4.79,-2.08,.701,.33)]):
+            (8.39,-5.14,-1.5,.913,.25), (8.64,-5.09,-1.61,.875,.54),
+            (9.28,-4.95,-1.90,.796,.51), (9.68,-4.79,-2.08,.701,.33)]):
             for i in range(5):
                 angle = .47 + fraction * (i-2)/2
-                nail.append(palm(s+.25*radius*cos(angle), x-radius*cos(angle),
+                nail.append(palm(s+.28*radius*cos(angle), x-.96*radius*cos(angle),
                                  d+radius*1.13*sin(angle)))
                 if i and r:
                     n = len(nail)-1
@@ -160,7 +180,7 @@ def hand(side, masked):
 
 
 def gauntlet(side):
-    # Applied reinforcement on the dorsal plane with two embossed chevrons.
+    # Applied reinforcement on the dorsal plane with inset bronze inlays.
     bronze = mat('Glove • stamped bronze', BRONZE, metal=.45)
     pad = mat('Glove • reinforcement', '4B4048')
     seam = mat('Glove • piping', '645057')
@@ -169,7 +189,7 @@ def gauntlet(side):
         h = 2.25 - max(0, s-3)*.090 - .063*x*x
         return palm(s, x, h)
     rows, verts, faces = [], [], []
-    for s, w in [(1.0,1.54), (2.2,2.38), (5.1,2.45), (6.63,1.92), (7.0,.65)]:
+    for s, w in [(1.58,1.54), (2.2,2.38), (5.1,2.45), (6.63,1.92), (7.0,.65)]:
         row = []
         for i in (-2,-1,0,1,2):
             row.append(len(verts))
@@ -180,12 +200,19 @@ def gauntlet(side):
                 faces.append((last[i], row[i], row[i+1], last[i+1]))
         rows.append(row)
     surface('Glove • pad', side, verts, faces, pad, solid=.06)
-    for s, w in [(2.4,1.00), (3.34,1.38), (4.37,1.52)]:
-        mark = [on_glove(s+(.78 if x==0 else 0), x)+BACK*.096 for x in [-w,0,w]]
-        path('Glove • chevron', [handed(p, side) for p in mark], bronze, .096, resolution=1)
-    for direction in (-1,1):
-        edge = [verts[row[direction*2+2]]+BACK*.05 for row in rows]
-        path('Glove • piping', [handed(p, side) for p in edge], seam, .055, resolution=1)
+    emblem = []
+    for s, w, thickness in [(2.92,1.55,.17), (4.12,1.80,.44)]:
+        for x in [-w, 0, w]:
+            for d in (-.5,.5):
+                z = s + (.94 if x == 0 else 0) + d * (thickness if x == 0 else .12)
+                emblem.append(on_glove(z, x) + BACK*.082)
+    emblem.extend(on_glove(z, x) + BACK*.08 for z,x in [(2.56,-.50),(3.24,0),(2.56,.50)])
+    surface('Glove • chevrons', side, emblem,
+            [(i,i+1,i+3,i+2) for i in (0,2,6,8)] + [(12,13,14)], bronze, solid=.04)
+    edge = [row[0] for row in rows] + rows[-1][1:-1] + [row[-1] for row in reversed(rows)]
+    edge.extend(reversed(rows[0][1:-1]))
+    path('Glove • piping', [handed(verts[i]+BACK*.03, side) for i in edge],
+         seam, .056, resolution=1, cyclic=True)
 
 
 def axis(z):
@@ -208,7 +235,12 @@ def garment(side, label, material, profile, pleat, seam=None, tilt=0, hollow=Fal
         ids = []
         for i in range(20):
             a = i*pi/10
-            pinch = .31*sin(5*a+z*.24) + .26*sin(3*a-z*.43)
+            pinch = .38*sin(5*a+z*.24) + .31*sin(3*a-z*.43)
+            # Short diagonal pinch folds converge on the inside elbow.
+            if label == 'Sleeve • gathered':
+                pinch -= .69 * max(0, cos(2*a + z*.79))**5 * max(0, 1-abs(z-115)/13)
+                # Flatten the last two rows where they tuck into the glove.
+                pinch *= max(0, min(1, (z-95.5)/3))
             rise = bias*(.76*cos(a+.62) + .38*sin(3*a))
             rise += tilt*cos(a-.7) + pleat*.34*sin(3*a+z*.17)
             r = radius + pleat*pinch
@@ -228,14 +260,31 @@ def garment(side, label, material, profile, pleat, seam=None, tilt=0, hollow=Fal
              cyclic=True, resolution=1)
     if label == 'Sleeve • gathered':
         # The tailor's outer seam tracks each fold of the draped sleeve.
-        edge = [handed(verts[row[9]], side) for row in rows[2:-1]]
-        path('Sleeve • outer seam', edge, '312A34', .068, resolution=1)
+        tape = []
+        for row in rows[2:-1]:
+            for t in (.02,.10):
+                p = verts[row[9]].lerp(verts[row[8]], t)
+                tape.append(p + (verts[row[9]]-verts[row[19]]).normalized()*.036)
+        surface('Sleeve • outer seam', side, tape,
+                [(i, i+1, i+3, i+2) for i in range(0,len(tape)-2,2)], INK)
+    if label in ('Sleeve • outer roll', 'Glove • wrapped wrist'):
+        # Short individual topstitches, grouped into one narrow mesh strip.
+        index = 5 if label.startswith('Sleeve') else 3
+        row = rows[index]
+        along = axis(profile[index][0])[1]
+        stitches = []
+        for i, v in enumerate(row):
+            normal = (verts[v] - verts[row[(i+10)%20]]).normalized()
+            for t in (.09,.41,.59,.91):
+                p = verts[v].lerp(verts[row[(i+1)%20]], t) + normal*.054
+                stitches.extend((p - along*.035, p + along*.035))
+        surface(label + ' • topstitch', side, stitches,
+                [(i,i+1,i+3,i+2) for i in range(0,len(stitches),4)], 'CA9D78')
     surface(label, side, verts, faces, material)
 
 
 def sleeve(side, masked):
     shade = mat('Sleeve • charcoal', CLOTH if masked else '4C4149')
-    binding = mat('Sleeve • folded edge', '6F5B59')
     pleats = [
         (140.4,1.0,0), (139.6,3.7,.14), (137.6,5.31,.2), (134.2,6.39,.36),
         (131,6.21,.4), (127,5.85,1.65), (125.1,5.7,1.43), (124.2,5.0,.75),
@@ -253,8 +302,8 @@ def sleeve(side, masked):
     garment(side, 'Sleeve • gathered', shade, pleats, .89)
     if masked:
         leather = mat('Glove • high cuff', '2F2832')
-        aged = mat('Glove • ochre winding', 'B48153')
-        faded = mat('Glove • outer wrap', '9A6542')
+        aged = mat('Glove • ochre winding', 'AC7C53')
+        faded = mat('Glove • outer wrap', '86583E')
         garment(side, 'Glove • high cuff', leather,
                 [(97.8,3,0),(97.5,3.85,.04),(96.1,3.86,.06),(92.7,3.34,.01),
                  (91.55,3.37,.02),(90.9,3.13,0),(90.85,2.34,0),(97.8,2.58,0)],
@@ -266,8 +315,9 @@ def sleeve(side, masked):
                      (z-.76,r-.09,.05),(z-.98,r-.19,.04),(z-.92,r-.79,0)],
                     .13, tilt=tilt, hollow=True)
     else:
-        cuff = mat('Sleeve • linen facing', 'A4887F')
-        welt = mat('Sleeve • inner fold', '89736F')
+        binding = mat('Sleeve • folded edge', '665452')
+        cuff = mat('Sleeve • linen facing', '958079')
+        welt = mat('Sleeve • inner fold', '786665')
         garment(side, 'Sleeve • lower roll', welt,
                 [(111,5.05,0), (110.6,6.38,.2), (108.4,6.04,.73), (104.5,5.64,-.34),
                  (103.9,5.30,-.48), (104.2,4.05,-.46), (106.3,3.79,0)],

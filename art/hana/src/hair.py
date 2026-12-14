@@ -3,20 +3,20 @@
 Coordinates in cm. Strokes are arranged relative to the forehead part and
 the nape. The open ends and asymmetric flyaways are intentional.
 """
-from math import atan2, cos, sin, pi, tau, sqrt
+from math import atan2, cos, sin, pi, tau, sqrt, exp
 from mathutils import Vector
 import kit
 
 
 CROWN = Vector((0, 0.8, 158))
 KNOT = Vector((0, 10, 151.6))
-NAVY = "17121F"
+NAVY = "18121F"
 INK = "100C17"
-BASE = "271D31"
-MID = "32253D"
-LIGHT = "45324F"
-GLOSS = "664A70"
-GLINT = "8A688C"
+BASE = "241B2C"
+MID = "34253D"
+LIGHT = "4D3756"
+GLOSS = "73537B"
+GLINT = "A480A6"
 
 
 def spline(points, t):
@@ -57,6 +57,9 @@ def lock(surface, path, color=BASE, thickness=0.43, light=0, *,
     """Create a loft. Keep its broad side facing outwards even at a bend."""
     data = [Vector(p) for p in path]
     points = [spline(data,i/steps) for i in range(steps+1)]
+    # Stable clump-specific phase. Every section has a raised off-centre
+    # ridge and a low crease on the opposite side, like a folded fan.
+    phase = data[0].x*1.8 + data[-1].z + data[1].y
     cross = []
     for i, point in enumerate(points):
         tangent = (points[min(i+1,steps)].xyz - points[max(0,i-1)].xyz).normalized()
@@ -65,12 +68,15 @@ def lock(surface, path, color=BASE, thickness=0.43, light=0, *,
         if i and side.dot(cross[-1][1]) < 0:
             side.negate()
         up = side.cross(tangent)
+        twist = 0.23*sin(phase + 5.2*i/steps)
+        side, up = side*cos(twist)+up*sin(twist), up*cos(twist)-side*sin(twist)
         width = max(point.w, 0.009)
         cross.append((point.xyz, side*width, up*width*thickness))
 
     def sample(section, angle):
         p, side, up = section
-        return p + side*sin(angle) + up*cos(angle)
+        ridge = .17*cos(3*angle+phase) + .09*sin(5*angle+phase)
+        return p + side*sin(angle) + up*(cos(angle)*(1+ridge))
 
     rows = [[sample(r, tau*j/sides) for j in range(sides)] for r in cross]
     surface.grid(rows,color,close=True,caps=True)
@@ -84,27 +90,30 @@ def lock(surface, path, color=BASE, thickness=0.43, light=0, *,
         band = []
         for i in range(lo,hi+1):
             t = (i-lo) / (hi-lo)
-            half = width*(0.012+sin(t*pi)**0.8)
+            # Long underpaint trails away from a broken wedge of sheen.
+            half = width*(0.022+sin(t*pi)**.76*(1+.32*cos(phase+t*8)))
+            drift = .13*sin(t*5.8+phase)*sin(t*pi)
             section = []
             for a in (-half,half):
-                idx = (offset + a + skew*(t-0.5)) * sides / tau
+                idx = (offset + drift + a + skew*(t-0.5)) * sides / tau
                 j = int(idx // 1)
                 v = rows[i][j%sides].lerp(rows[i][(j+1)%sides],idx-j)
-                section.append(v+(v-cross[i][0]).normalized()*0.014)
+                section.append(v+(v-cross[i][0]).normalized()*0.023)
             band.append(section)
         surface.grid(band,pigment)
-    mark(0.10,0.93,-0.72,0.05,INK,0.17)
-    mark(0.08,0.80,0.39,0.075,LIGHT,0.21)
+    mark(.10,.94,-.68,.072,INK,.26)
+    mark(.06,.79,.53,.096,LIGHT,.16)
     if light:
-        mark(light-0.14,light+0.14,-0.19,0.18,GLOSS,0.19)
-        mark(light-0.06,light+0.06,0.13,0.08,GLINT,0.06)
+        glint = light + .023*sin(phase)
+        mark(glint-.13,glint+.14,-.19,.225,GLOSS,.13)
+        mark(glint-.06,glint+.057,.156,.105,GLINT,.08)
 
 
 def cap(surface):
     # Irregular temple line clears the ear rim and descends to the nape.
     rows = []
     edges = [(0,162.1),(.38,162.4),(.70,161),(.98,159.6),
-             (1.18,156.8),(1.40,158.1),(1.61,157.7),(1.8,153),
+             (1.18,156.6),(1.40,157.35),(1.61,156.9),(1.8,154.8),
              (1.98,150.7),(2.38,148.3),(pi+0.01,147.3)]
     for i in range(18):
         row = []
@@ -121,6 +130,10 @@ def cap(surface):
             depth = 10.06*cos(a) + .50*max(cos(a),0)**.5
             row.append(Vector((8.68*sin(a)*cos(t),0.8-depth*cos(t),158+11.2*sin(t))))
         rows.append(row)
+    # Roll the edge into the scalp under the fringe. This covers the
+    # shallow gap between the hair shell and forehead at oblique angles.
+    root = [Vector((p.x*.82,.8+(p.y-.8)*.82,p.z+.18)) for p in rows[0]]
+    rows.insert(0,root)
     surface.grid(rows,NAVY,close=True)
 
 
@@ -135,6 +148,9 @@ def swept(surface):
                 tilt = 0.432
                 b = s*(0.125+0.258*j + 0.12*sin(7*v+0.67*j) + .08*cos(v*8+j))
                 b += 0.108*sin(5.67*v-0.47*j)
+                # Make room for the ear helix under the outermost sections.
+                if j >= 4:
+                    b -= s*(j-3)*.13*exp(-((v-.466)/.177)**2)
                 scale = sin(pi*v)
                 x = 8.7*cos(a)*sin(b) + 0.8*(1-v)**2
                 y = 0.8 + 10.22*(sin(a)*cos(tilt)+cos(b)*cos(a)*sin(tilt))
@@ -142,7 +158,7 @@ def swept(surface):
                 w = (1.62+0.34*sin(1.4*j+0.5*s))*scale**0.78
                 path.append((x,y,z,w+0.11))
             lock(surface,path,[BASE,MID,BASE,NAVY,MID,BASE,MID][j],
-                 thickness=.38,light=.35+0.05*sin(2.4*j+s),steps=26)
+                 thickness=.39,light=.35+0.05*sin(2.4*j+s),steps=24)
         # Overlapping diagonal ribbons catch the light across the crown.
         for j in range(3):
             pts = []
@@ -158,28 +174,42 @@ def swept(surface):
             lock(surface,pts,MID if j == 1 else BASE,.46,.4,steps=15)
         for j in range(4):
             # Nape strands converge under the tie, behind the ear.
-            x = j*0.33
-            lock(surface,[(s*7.65,0,158+x,0.1),(s*8.16,2.5,156.9-x,0.95),
-                  (s*7.42,5,155-x*2.7,1.22),(s*5.35,7.23,153-x*3.7,1.04),
-                  (s*2.8,9.4,153-x*3.2,0.27)], MID if j%2 else BASE, light=.46, steps=14)
+            x = j*.33
+            lock(surface,[(s*7.13,1.1*x,158.6-2*x,.09),(s*8.06,2.85,157.9-3*x,.89),
+                  (s*7.42,5.23,155.45-x*3.9,1.15),(s*5.35,7.5,153.7-x*4.5,.98),
+                  (s*2.8,9.4,153.35-x*3.4,.27)], MID if j%2 else BASE, light=.46, steps=14)
+        # A taper over the temple frames the helix. The tip then follows
+        # the sideburn down and away from the cheek.
+        lock(surface,[(s*6.32,-4.11,161.8,.1),(s*8.19,-3.3,160.18,.78),
+             (s*8.62,-2.23,158.23,1.01),(s*8.34,-2.67,156.86,.78),
+             (s*7.84,-3.15,155.43,.45),(s*7.62,-3.04,153.88,.024)],
+             BASE,.53,.37,normal=(s,-.15,.03),steps=15,sides=6)
+        lock(surface,[(s*7.29,-4.41,159.37,.1),(s*8.78,-3.09,158.39,.37),
+             (s*8.92,-2.42,156.88,.33),(s*8.13,-2.92,155.75,.23),
+             (s*7.92,-3.28,154.38,.08),(s*7.76,-3.15,153.15,.02)],
+             MID,.57,.41,normal=(s,-.15,.03),steps=12,sides=6)
+        # A finer wave over the temple, cresting above the ear.
+        lock(surface,[(s*6.8,-4.82,161.1,.15),(s*8.91,-2.2,159.3,.67),
+             (s*9.12,1.51,158.07,.86),(s*8.13,4.85,156.6,.49),
+             (s*5.09,7.47,154.92,.12)],BASE,.49,.42,steps=14)
 
 
 def fringe(surface):
     # Asymmetric forehead sweeps. Widths are half the lock span.
     locks = [
-        ([(1,-6,164,.16),(-.6,-8.3,165.5,1),(-3.7,-8.5,163.9,1.75),
-          (-6.4,-7.4,160.6,1.75),(-9.3,-6.4,156.8,1.1),(-12.7,-5.3,154.4,.27),
+        ([(1,-6,164,.16),(-.6,-8.3,166.1,1.27),(-3.7,-8.5,164.4,2.07),
+          (-6.4,-7.4,160.6,1.75),(-9.3,-6.4,157.1,1.11),(-12.7,-5.3,154.4,.46),
           (-14.6,-4.8,152.3,.01)], MID,.36),
-        ([(1,-7.2,163.6,.19),(-1.1,-8.55,165.1,.92),(-3.24,-9.14,163.8,1.21),
+        ([(1,-7.2,163.6,.19),(-1.1,-8.55,165.5,1.19),(-3.24,-9.14,163.8,1.44),
           (-5.41,-9.7,160.1,.9),(-8.1,-9.03,156.3,.76),(-10.7,-8.45,153.37,.39),
-          (-11.5,-8.15,150.2,.015)], LIGHT,.33),
-        ([(.9,-7.4,162.6,.13),(-.9,-8.9,164,.67),(-2.9,-9.48,162.7,.86),
+          (-11.5,-8.15,150.2,.015)], MID,.33),
+        ([(.9,-7.4,162.5,.13),(-.9,-8.9,163.58,.88),(-2.9,-9.48,162.4,.99),
           (-4.8,-9.4,159.96,.55),(-6.56,-8.7,158.3,.1),(-7.83,-8.1,156.4,.012)], MID,.38),
         ([(-1.73,-5.63,166.58,.08),(-5,-6.85,165.5,1.03),(-7.25,-5.9,163.2,1.43),
           (-8.8,-4.2,159.2,1.07),(-10.43,-4,157.25,.32),(-12.7,-4.7,155.34,.01)], BASE,.34),
         ([(-5.2,-5,161.9,.03),(-7.6,-5.65,158.8,.9),(-8.1,-5.35,156.27,.62),
           (-7.52,-5.95,153.84,.4),(-6.99,-6.3,151.94,.2),(-7.3,-6.7,150,.008)], BASE,.26),
-        ([(.3,-6.83,163.6,.12),(1.84,-8.2,165,1.18),(4.35,-8.33,163.85,1.62),
+        ([(.3,-6.83,163.6,.12),(1.84,-8.2,165.21,1.37),(4.35,-8.33,163.85,1.83),
           (6.52,-7.12,160.3,1.45),(8.01,-4.83,157.64,.95),(8.61,-3.93,155.33,.33),
           (8.24,-4.22,152.9,.01)], BASE,.3),
         ([(.84,-7.9,162.67,.05),(2.3,-8.8,164.46,.56),(4.3,-8.87,163.22,1.15),
@@ -211,10 +241,18 @@ def fringe(surface):
         lock(surface,points,BASE,.59,.29,normal=(0,-1,.2),steps=15,sides=6)
     # Small vertical roots break up a symmetrical or combed part.
     for s in (-1,1):
-        lock(surface,[(1,-8.7,162.3,.015),(1+s*.4,-8.8,164.3,.25),
-                      (1+s*1.9,-7.3,166.9,.61),(1+s*4.19,-4.92,167.4,.81),
-                      (1+s*6.21,-.94,165.3,.37),(1+s*5.82,2.8,163.2,.08)],
-             BASE,.59,.35,steps=18)
+        lock(surface,[(1,-8.7,162.3,.05),(1+s*.42,-8.8,164.3,.46),
+                      (1+s*2.02,-7.24,166.52,.96),(1+s*4.18,-4.92,167.12,1.14),
+                      (1+s*6.21,-.94,165.3,.58),(1+s*5.82,2.8,163.2,.08)],
+             BASE,.61,.35,steps=18)
+        lock(surface,[(.96,-7.92,164.95,.10),(1+s*1.58,-7.13,166.88,.50),
+                 (1+s*3.57,-5.84,167.73,.69),(1+s*5.06,-3.45,166.47,.51),
+                 (1+s*6.93,-1.21,162.95,.044)],
+             MID,.47,.43,steps=14,sides=6)
+        lock(surface,[(.89,-8.97,162.23,.04),(1+s*.73,-9.08,163.04,.33),
+                  (1+s*1.91,-9.28,163.19,.39),(1+s*3,-9.05,162.7,.27),
+                  (1+s*4.49,-8.59,160.98,.015)],NAVY,.54,.52,
+             normal=(0,-1,.21),steps=12,sides=6)
 
 
 def low_bun(surface):
@@ -226,11 +264,12 @@ def low_bun(surface):
             t = i/9
             u = -1.45 + t*2.96
             v = a + 0.49*sin(u) - 0.22*cos(u*3+0.28*j)
-            rho = .46+cos(u)+.07*sin(a*5.3+u)
-            x = 3.3*cos(v)*rho
-            z = 2.78*sin(v)*rho
-            point = (x, 11+3.65*sin(u)+0.24*sin(2*a), 151.4+z)
-            pts.append((*point, .12+1.49*sin(pi*t)**.64))
+            rho = .46+cos(u)+.112*sin(a*5.3+u)
+            x = 3.45*cos(v)*rho + .14*sin(j*3.84)
+            z = 2.79*sin(v)*rho
+            point = (x, 11+4.02*sin(u)+0.51*sin(2*a), 151.47+z)
+            width = (1.39+.27*cos(j*3.55))*sin(pi*t)**.64
+            pts.append((*point,.12+width))
         lock(surface,pts,[BASE,MID,BASE,NAVY][j%4],.62,.69+0.028*sin(j),center=KNOT,steps=18)
     for j in range(5):
         pts = []
@@ -251,9 +290,20 @@ def low_bun(surface):
         pts = []
         for i in range(9):
             a = pi*i/8
-            pts.append((3.4*cos(a), 9.97+2.41*sin(a)+0.48*j,
-                        153.82+3.24*sin(a)-0.32*j,0.16+0.72*sin(a)))
+            pts.append(((3.21+.47*sin(j))*cos(a)+.15, 9.75+2.83*sin(a)+.58*j,
+                        153.66+3.27*sin(a)-.32*j+.66*sin(a*2+j),.14+.72*sin(a)))
         lock(surface,pts,[NAVY,MID,BASE,NAVY][j],.74,.48,center=KNOT,steps=15)
+
+
+    # One broad folded loop emerging from beneath the wrap. Several finer
+    # curls break free of the roll to soften the nape in profile.
+    lock(surface,[(1.54,10.95,154.89,.4),(3.14,13.57,155.26,.73),
+                  (4.93,13.14,153.16,.99),(3.6,14.52,150.79,.88),
+                  (1.1,14.59,149.23,.53),(-2.86,13.29,148.74,.032)],
+         MID,.54,.37,center=KNOT,steps=17)
+    lock(surface,[(-2.76,10.46,153.93,.14),(-4.98,12.88,155.49,.52),
+                  (-6.29,12.54,153.39,.45),(-5.2,13.43,151.36,.34),
+                  (-2.28,15.31,150.75,.026)],BASE,.58,.56,center=KNOT,steps=14,sides=6)
 
 
 def tendrils(surface):
@@ -275,9 +325,12 @@ def tendrils(surface):
          (11.18,-2.51,155.4),(10.36,-2.12,154.4),(9.6,-2.15,153.42)],
         [(7.22,-4.48,158.6),(8.11,-5.1,155.7),(8.23,-5.5,153.38),
          (7.32,-6.66,151.7),(7.68,-6.21,149.62)],
-        [(1.1,-7.34,164.1),(2.93,-6.4,167.91),(5.41,-4.6,167.34),(7.43,-3.83,164.93)],
-        [(1,-6.03,164.98),(.11,-5,168.55),(-2.34,-3.91,169.51),(-5.06,-2.69,167.56)],
-        [(-.2,-5,165.48),(2.19,-3.34,169.28),(3.4,-.75,170.06),(4.71,1.11,167.54)],
+        [(1.1,-7.34,164.1),(2.23,-6.4,167.72),(4.67,-4.08,167.93),
+         (6.54,-3.22,166.57),(7.43,-3.83,164.93)],
+        [(1,-6.03,164.98),(.11,-5,168.97),(-2.82,-4.52,169.73),
+         (-4.59,-2.85,168.22),(-5.69,-1.21,166.58)],
+        [(-.2,-5,165.48),(2.97,-4.48,169.83),(5.39,-2.99,169.19),
+         (6.82,-1.56,166.86),(6.71,1.11,164.54)],
     ]
     strands.extend([
         [(-5.5,-8.44,159.05),(-9,-9.58,157.07),(-13.82,-6,153.3),(-15.23,-5,151.17),(-14.01,-4.5,149.0)],
@@ -305,12 +358,51 @@ def tendrils(surface):
             [(s*2.7,4.67,165.7),(s*2.3,7.01,166.33),(s*3.3,10.27,163.29),
              (s*2.83,10.4,160.43),(s*1.23,10.32,155.63)],
         ])
+    strands.extend([
+        [(-1.11,-7.53,164.8),(-1.98,-6.2,168.99),(-5.18,-2.27,168.22),(-7.91,-.84,163.8)],
+        [(1,-6.1,165.15),(1.03,-6.9,168.56),(-1.2,-5.97,170.28),
+         (-3.86,-3.34,169.19),(-4.83,-1,166.17)],
+        [(-2.05,-7.9,165.11),(-5.48,-8.02,163.22),(-9.72,-7.85,158.98),
+         (-13.03,-5.94,155.29),(-15.7,-4.85,154.09),(-16.73,-4.82,151.72)],
+        [(-4.26,-7,161.55),(-7.92,-9.68,158.57),(-10.51,-8.26,154.03),
+         (-11.63,-6.34,150.25),(-10.52,-6.2,146.94)],
+        [(8.01,-4.43,160.12),(9.52,-4.1,159.57),(11.52,-2,157.76),
+         (10.66,-1.68,155.61),(8.93,-1.2,154.55),(8.81,-.51,152.46)],
+        [(6.42,-6.31,159.9),(6.22,-6.8,156.83),(7.51,-6.3,154.41),
+         (6.57,-6.93,151.76),(6.24,-6.58,150.41)],
+        [(-1.09,8.56,156.84),(-4.64,10.44,155.58),(-7.63,11.95,154.36),
+         (-6.94,13.41,151.43),(-5.44,13.99,149.97)],
+        [(1.64,8.37,154.88),(4.03,12.81,156.11),(6.7,14.31,154.56),
+         (7.33,13.94,151.64),(6.63,13,149.93),(4.46,13.17,149.37)],
+        [(4.12,10.49,151.3),(6.04,11.87,149.17),(4.24,13.17,147.19),
+         (.77,13.27,146.03),(-2.79,11.91,147.35)],
+        [(1.72,10.01,155.71),(.19,13.68,157.39),(-1.57,15.52,155.21),(-2.75,15.15,153.62)],
+    ])
+    strands.extend([
+        [(-.97,11.51,154.95),(-3.27,14.29,156.92),(-5.51,15.17,156.29),
+         (-6.44,14.88,153.62),(-4.48,14.65,151.59),(-2.87,14.15,150.14)],
+        [(-1.35,9.25,155.44),(-2.96,10.85,154.97),(-5.17,11.28,153.24),
+         (-5.6,10.02,150.17),(-4.64,9.21,147.48),(-4.61,9.76,145.96)],
+        [(1.11,12.19,153.26),(4.6,13.7,155.96),(6.68,12.78,153.43),
+         (7.87,12.05,150.66),(7.16,11.92,148.14),(5.73,12.35,147.36)],
+        [(5.39,8.73,155.92),(7.11,10.17,154.36),(6.51,12.69,149.47),
+         (5.95,11.53,147.16),(6.58,10.1,145.02)],
+        [(7.76,-1.94,159.98),(9.48,-1.48,158.09),(10.64,1.2,155.79),
+         (9.64,3.21,153.47),(6.87,5.27,152.25),(6.3,5.01,150.98)],
+        [(-7.1,1.29,159.45),(-9.41,3.04,156.79),(-10.09,3.29,153.64),
+         (-8.81,3.17,151.51),(-6.47,3.44,149.86),(-5.31,4.84,147.04)],
+        [(-6.95,.59,158.35),(-8.38,2.27,157.58),(-9.16,3.78,154.52),
+         (-8.01,4.26,153.19),(-6.83,3.72,152.21),(-6.56,3.09,150.6)],
+    ])
     for j, points in enumerate(strands):
         path = []
         for i,p in enumerate(points):
-            w = (0.14 + 0.064*cos(1.9*j))*(1-i/(len(points)-1))**.68
+            w = (.102+.029*cos(1.9*j))*(1-i/(len(points)-1))**.63
+            if j in (0,1,3,6,8,15,16,17):
+                w *= 1.62
             path.append((*p,max(.008,w)))
-        lock(surface,path,NAVY if j%3 else BASE,.88,steps=15,sides=5,stripe=False)
+        lock(surface,path,NAVY if j%3 else BASE,.82,
+             steps=max(12,len(points)*2+1),sides=5,stripe=False)
 
 
 def build():

@@ -61,6 +61,25 @@ def stud(loc, size=.29):
     oval("Peened rivet", loc, (size, size, size), brass, seg=8, rings=4)
 
 
+def stitch(name, seams, material=None, radius=.052):
+    """One mesh of short three-sided stitches, following the cut of the leather."""
+    verts, faces = [], []
+    for curve, count in seams:
+        for i in range(count):
+            p, q = (curve((i+k)/count) for k in (.17,.82))
+            axis = (q-p).normalized()
+            tangent = axis.orthogonal().normalized()
+            normal = axis.cross(tangent)
+            start = len(verts)
+            for end in (p,q):
+                for a in (0,tau/3,2*tau/3):
+                    verts.append(end + radius*(cos(a)*tangent + sin(a)*normal))
+            for k in range(3):
+                a, b = start+k, start+(k+1)%3
+                faces.append((a,b,b+3,a+3))
+    mesh(name,verts,faces,material or seam)
+
+
 def undercoat(masked):
     def shell(u, v):
         a = u*tau
@@ -70,6 +89,9 @@ def undercoat(masked):
         pinch = exp(-((z-105)/9)**2) * (0.26*sin(11*a-.5*z)+0.26*sin(.8*z+5*a))
         tail = clamp((104-z)/15)
         gathers = tail * (.26*sin(11*a+.1*z) + .16*sin(18*a-.26*z))
+        # Folds radiate from the top of the belt and move toward the armhole.
+        pull = (sin(13*a-.53*z) + .46*sin(21*a-.84*z+.4))
+        ease += (.1 if masked else .42) * exp(-((z-109)/8)**2)*pull
         return body(a, z, ease+pinch+gathers)
     panel("Tunic · fitted wool", shell, coal if masked else ash, 56, 30, True)
     piping("Turned hem",lambda t:shell(t,0),seam,.079,48,True)
@@ -94,16 +116,16 @@ def undercoat(masked):
         def gorget(u,v):
             a = u*tau
             z = 133 + v*(12+1.4*sin(2*a))
-            return body(a,z, 0.39 + .35*sin(15*v+2*a))
+            return body(a,z, .84 + .36*sin(15*v+2*a))
         panel("Wrapped throat", gorget, inkcloth, 32,12,True)
     else:
         for s in (-1,1):
             def yoke(u,v):
                 a = s*mix(1.39, .01, v) + .22*(u-.5)
                 z = mix(99,134.2,v)+s*1.7*(u-.5)
-                return body(a,z,.71+.14*sin(pi*u))
-            panel("Bias-cut lapel",yoke,coal,3,14,thickness=.59)
-            piping("Lapel seam",lambda t:yoke(.1,t),seam,.065)
+                return body(a,z,1.16-.57*v+.18*sin(pi*u))
+            panel("Bias-cut lapel",yoke,coal,3,18,thickness=.59)
+            piping("Lapel seam",lambda t:yoke(.1,t),seam,.065,18)
 
 
 def skirts(masked):
@@ -115,27 +137,38 @@ def skirts(masked):
             az = mix(mix(a,b,u), mix(left,right,u), v**.84)
             z = mix(mix(z1,z2,u), top, v)
             az += fall*.045*sin(5*u+v*4)
-            crease = .59*sin(11*u+3*v+a)+.33*sin(21*u-3*v)
-            crease += .33*exp(-((u-.27*v-.16)/.10)**2)
-            lift = .45+layer + (fall**.8)*(1.1+crease+.44*sin(5*u+2*v))
+            crease = .57*sin(11*u+3*v+a)+.36*sin(21*u-3*v)
+            # Two distinct pressed pleats, each narrowing toward the belt.
+            for channel in (.16+.28*v,.84-.19*v):
+                d = (u-channel)/(.056+.036*fall)
+                crease += .74*exp(-d*d)-.62*exp(-((d-.96)/.76)**2)
+            lift = .45+layer + (fall**.8)*(1.1+crease+.35*sin(5*u+2*v))
             if top > 105:
-                lift *= 1 - clamp((v-.59)/.41)
+                lift = .45+layer + (fall**.8)*(.82+.55*crease)
+                lift *= 1 - clamp((v-.52)/.48)
             else:
-                lift += .14*sin(7*v+u*3)
+                lift += .18*sin(7*v+u*3)
+                # Skirts turn inward below the hips, following the narrower thigh.
+                lift -= clamp((88-z)/15) * (.45+.85*sin(az)**2)
+                # Tuck the cloth into the waist facing, including its rolled edge.
+                lift *= 1-.69*clamp((z-(88 if masked else 96))/(13 if masked else 6))
             return body(az,z,lift)
-        panel(name,flap,fabric,16,10,thickness=.16)
-        piping("Pressed edge",lambda t:flap(t,0), seam,.073,12)
-        piping("Folded hem",lambda t:flap(0,t), inkcloth,.066,8)
-        piping("Topstitch",lambda t:flap(t,.025),seam,.043,14)
+        panel(name,flap,fabric,20,12,thickness=.16)
+        piping("Pressed edge",lambda t:flap(t,0), inkcloth,.104,20)
+        piping("Folded hem",lambda t:flap(0,t), inkcloth,.095,12)
         piping("Panel edge",lambda t:flap(1,t),inkcloth,.099,12)
+        stitch("Topstitch", [(lambda t:flap(t,.036),26)])
+        if top > 105:
+            for x in (.044,.956):
+                stud(flap(x,.068),.31)
 
     cut("Lower left wrap",-.99,-.15,61,75,-.98,.41,.15,coal)
     cut("Lower right wrap",.28,1.1,65,76,-.06,1.26,.24,ash)
-    cut("Tunic · crossing bias", -1.35,-.02,69,83,-1.1,.42,.64,ash)
-    cut("Tunic · inner pleat", .08,.4,69,79,-.24,.36,1.19,coal)
+    cut("Tunic · crossing bias", -1.068,-.02,69,83,-1.1,.42,.8,ash)
+    cut("Tunic · inner pleat", .08,.4,69,79,-.24,.36,1.41,coal)
     if masked:
-        cut("Reinforced skirt", -.03,1.64,86,91,-.18,1.85,1.05,coal,111)
-        cut("Reinforced skirt", -1.98,.29,91,100,-1.72,.36,1.34,ash,107)
+        cut("Reinforced skirt", -.03,2.46,86,90,-.18,2.48,1.27,coal,111)
+        cut("Reinforced skirt", -2.58,.29,90,100,-2.41,.36,1.34,ash,107)
     else:
         cut("Wrap · top fold", -.94,.12,80,91,-.81,.29,1.12,ash)
 
@@ -145,11 +178,12 @@ def harness():
     def band(u,v):
         a = mix(-1.66,1.14,u)
         z = 113.2 + u*22.5 + 3.4*sin(pi*u) + (v-.5)*6.6
-        return body(a,z,1.02+.23*sin(v*pi))
+        return body(a,z,1.02+.23*sin(v*pi)+.38*clamp((z-129)/4))
     panel("Diagonal leather baldric", band, suede, 32,6,thickness=.65)
     for side in (0,1):
         piping("Bound edge",lambda t:band(t,side),inkcloth,.125,26)
         piping("Bronze piping",lambda t:band(t,.04+.92*side), brass,.06,28)
+        stitch("Baldric stitching",[(lambda t:band(t,.104+.792*side),52)])
     for t in (.18,.78,.9):
         stud(band(t,.16),.24)
         stud(band(t,.84),.24)
@@ -163,28 +197,31 @@ def harness():
     for index in range(3):
         # Nested bronze ribs, narrowing into a riveted point on the right.
         def rib(u,v):
-            a = mix(-3.36, .34-.045*index, u)
+            a = mix(-3.36, .49-.11*index, u) - .47*clamp(1-3*u)**2
             sweep = max(0,(u-.54)/.46)
-            z = 115.9 - index*4.23 + 1.38*sin(u*pi) - 8.7*sweep**1.96
+            z = 115.9 - index*4.23 + 1.38*sin(u*pi) - 8.36*sweep**1.96
             z -= 2.9*max(0,(.5-u)*2)
             w = 2.35 + .5*sin(pi*u) - 1.19*sweep**2
-            depth = 1.14 + clamp((109-z)/7)*2 + .3*sin(v*pi)
-            depth += .36*exp(-((u-.455)/.14)**2)
+            # The front sweeps over the reinforced flaps. At the spine the
+            # ribs sit directly against the back instead of standing proud.
+            depth = .88 + clamp((109-z)/8)*2.02*clamp((u-.15)/.35) + .34*sin(v*pi)
+            depth += .27*exp(-((u-.455)/.14)**2)
+            depth -= .74*clamp((.12-u)/.12)
             return body(a,z+w*(v-.5),depth)
-        panel("Tiger rib %d" % (index+1),rib,copper,36,4,thickness=.44)
-        piping("Bronze glint",lambda t:rib(t,.93),brass,.087,30)
-        piping("Inlaid shadow",lambda t:rib(t,.04),deep,.11,30)
-        stud(rib(.986,.5),.27)
+        # Lined bronze plates. The inner wall sits inside the tunic at the back.
+        panel("Tiger rib %d" % (index+1),rib,copper,36,4,thickness=.99)
+        piping("Bronze glint",lambda t:rib(t,.93),brass,.086,36)
+        piping("Inlaid shadow",lambda t:rib(t,.04),deep,.14,36)
+        for u in (.056,.53,.949):
+            stud(rib(u,.5),.22)
     # Small diagonal locking strip caps the three ribs.
     def clasp(u,v):
-        return body(.203 + .09*u + .32*v, 98.3 + 10.6*v + .91*u,
-                    3.52-2.19*v*v)
-    panel("Tiger rib clasp",clasp,suede,3,9,thickness=.33)
+        return body(.166 + .16*u + .286*v, 98.3 + 10.6*v + .91*u,
+                    3.66-2.24*v**1.4+.11*sin(pi*u))
+    panel("Tiger rib clasp",clasp,suede,3,9,thickness=.64)
     piping("Clasp edge",lambda t:clasp(1,t),brass,.08,10)
     for v in [.095,.86]:
         stud(clasp(.5,v))
-    stud(body(.03,88,2.65),.29)
-    stud(body(-1.12,92.8,2.41),.29)
 
 
 def frame(a,z,depth,tilt=0):
@@ -231,6 +268,7 @@ def webbing():
     panel("Utility belt",belt,leather,56,4,True,1.67)
     for side in (.08,.92):
         piping("Belt seam",lambda t:belt(t,side),deep,.072,44,True)
+        stitch("Belt topstitch",[(lambda t:belt(t,.14+.72*(side>.5)),94)])
     for anchor in [-2.45,-1.5,-.67,.65,1.63,2.48]:
         def loop(u,v):
             a = anchor+.14*(u-.5)
@@ -247,13 +285,19 @@ def webbing():
         return body(-.89+.22*u+.02*v, 94+8*v, 2.54-.23*v)
     panel("Pouch · belt mount",mount,leather,4,8,thickness=.37)
     stud(mount(.5,.69))
-    pocket = frame(-.79,90.25,2.15,-.2)
+    pocket = frame(-.87,90.25,2.33,-.16)
     pad("Utility pouch",pocket,deep,9.6,13.9,1.16,-1.6,3.5)
     pad("Bellows gusset",pocket,leather,9.3,13.55,.96,1.1,3.9)
     path("Saddle seam",roundrect(pocket,0,0,8.3,12.4,.92,3.94),seam,.072,cyclic=True,resolution=1)
     pad("Pouch lid",pocket,leather,9.82,5.42,.96,2.45,4.54,z=4.13)
     pad("Catch",pocket,deep,2.15,6.4,.5,3.86,5,z=.7)
+    lid = roundrect(pocket,0,4.13,8.69,4.46,.68,4.56)
+    path("Lid edge",lid,deep,.085,cyclic=True,resolution=1)
+    stitch("Flap stitching",[(lambda t,z=z:pocket(7.64*(t-.5),4.59,z),12) for z in (2.22,6.01)],
+           radius=.066)
+    stitch("Gusset stitching",[(lambda t,x=x:pocket(x,3.98,-5.65+6.8*t),12) for x in (-3.78,3.78)])
     path("Pouch buckle",roundrect(pocket,0,.65,2.88,2.99,.27,5.21),brass,.2,cyclic=True,resolution=1)
+    path("Pouch pin",[pocket(0,5.19,2.14),pocket(0,5.3,.46)],brass,.135,resolution=1)
     for x in [-3.8,3.8]:
         stud(pocket(x,4.66,2.42),.25)
     stud(pocket(0,5.15,-1.44),.22)

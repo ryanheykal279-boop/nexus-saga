@@ -12,15 +12,15 @@ import bpy
 
 # Height, half breadth, lip/forehead plane, Y at the cheek edge, occipital Y.
 PROFILE = [
-    (146.80, 0.12, -6.15, -6.09, -6.00),
-    (146.89, 0.62, -6.53, -6.10, -5.23),
-    (147.10, 1.12, -6.85, -5.47, -3.27),
-    (147.52, 1.84, -7.02, -4.30, -1.07),
-    (148.35, 3.02, -7.30, -2.64,  1.53),
-    (149.05, 3.92, -7.53, -1.56,  3.05),
-    (150.25, 5.13, -7.98, -0.43,  4.80),
-    (151.90, 6.13, -8.09, -0.08,  6.39),
-    (153.70, 7.13, -7.98,  0.01,  7.66),
+    (146.80, 0.12, -6.35, -6.29, -6.22),
+    (146.89, 0.57, -6.77, -6.26, -5.55),
+    (147.10, 1.03, -7.11, -5.65, -3.72),
+    (147.52, 1.73, -7.37, -4.48, -1.50),
+    (148.35, 2.89, -7.56, -2.94,  1.15),
+    (149.05, 3.76, -7.55, -1.83,  2.78),
+    (150.25, 4.93, -7.94, -0.70,  4.80),
+    (151.90, 6.15, -8.09, -0.18,  6.39),
+    (153.70, 7.05, -7.98,  0.01,  7.66),
     (155.15, 7.50, -8.02,  0.06,  8.43),
     (156.35, 7.55, -7.86,  0.08,  8.86),
     (157.80, 7.64, -8.09,  0.13,  9.20),
@@ -38,8 +38,8 @@ PROFILE = [
 # Height, nose projection, width. Deliberately narrow bridge and raised tip.
 BRIDGE = [
     (151.50, 0.0, 0.38), (151.79, 0.14, 0.54), (152.03, 0.56, 0.72),
-    (152.27, 1.16, 0.70), (152.53, 1.87, 0.61), (152.69, 1.97, 0.59),
-    (152.96, 1.84, 0.62), (153.48, 1.59, 0.65), (154.75, 1.08, 0.65),
+    (152.27, 1.19, 0.71), (152.48, 1.82, 0.65), (152.62, 1.94, 0.63),
+    (152.88, 1.85, 0.63), (153.48, 1.54, 0.66), (154.75, 1.03, 0.70),
     (156.00, 0.64, 0.74), (157.00, 0.20, 0.95), (158.60, 0.00, 1.15),
 ]
 
@@ -76,19 +76,23 @@ def front(x, z):
     # Fuller temples than an ellipsoid, with a taper through the mandible.
     curve = max(0.0, 1-(x/r)**2)**0.395
     depth = edge + (plane-edge)*curve
-    depth += 0.14*_falloff(x,3.55,2.3)*_falloff(z,156.32,0.83)
-    depth -= 0.29*_falloff(x,4.24,2.40)*_falloff(z,154.30,1.70)
+    depth += 0.23*_falloff(x,3.55,2.3)*_falloff(z,156.32,0.93)
+    depth -= 0.14*_falloff(x,3.75,2.45)*_falloff(z,157.92,0.58)
+    depth -= 0.34*_falloff(x,4.24,2.40)*_falloff(z,154.50,1.50)
+    depth += 0.10*_falloff(x,4.86,1.30)*_falloff(z,152.15,1.65)
     depth -= projection*_falloff(x,0,width)
     depth -= 0.31*_falloff(x,0.63,0.34)*_falloff(z,152.32,0.34)
     depth -= 0.30*_falloff(x,0,1.71)*_falloff(z,150.30,1.52)
-    depth -= 0.22*_falloff(x,0,1.39)*_falloff(z,150.55,0.22)
-    depth -= 0.20*_falloff(x,0,1.10)*_falloff(z,150.02,0.23)
+    depth -= 0.22*_falloff(x,0.22,1.25)*_falloff(z,150.55,0.22)
+    depth -= 0.25*_falloff(x,0,1.17)*_falloff(z,150.02,0.25)
+    depth += 0.07*_falloff(x,0,0.94)*_falloff(z,149.57,0.25)
     return depth
 
 
 def _head():
     levels = [row[0] for row in PROFILE] + [v[0] for v in BRIDGE]
-    levels += [149.59, 149.85, 150.02, 150.16, 150.35, 150.55, 150.75, 151.23]
+    levels += [149.59, 149.85, 150.02, 150.16, 150.35, 150.55, 150.75, 151.23,
+               154.22, 155.52, 156.81, 157.32, 158.18]
     levels = sorted(set(levels))
     levels = sorted(levels + [(a+b)/2 for a,b in zip(levels,levels[1:]) if b-a > 0.68])
     # Denser contour spacing in the nasolabial area and around the lips.
@@ -116,10 +120,10 @@ def _head():
 
 # Positive-x eye. Each column gives the upper lid, lower lid and lash weight.
 EYE = [
-    (1.81, 155.94, 155.94, 0.016), (2.17, 156.29, 155.81, 0.094),
-    (2.75, 156.63, 155.60, 0.158), (3.44, 156.84, 155.54, 0.186),
-    (4.17, 156.94, 155.69, 0.226), (4.74, 156.87, 155.96, 0.312),
-    (5.21, 156.71, 156.46, 0.221), (5.34, 156.66, 156.66, 0.150),
+    (1.81, 155.94, 155.94, 0.016), (2.17, 156.27, 155.80, 0.092),
+    (2.75, 156.60, 155.64, 0.163), (3.44, 156.80, 155.59, 0.219),
+    (4.17, 156.91, 155.74, 0.268), (4.74, 156.87, 155.98, 0.327),
+    (5.21, 156.77, 156.46, 0.258), (5.34, 156.72, 156.72, 0.176),
 ]
 MORPHS = ("Focused", "Determined", "Calm", "Blink", "Mouth")
 
@@ -146,20 +150,29 @@ class Features:
         self.palette = {}
 
     def patch(self, color, nu, nv, point, reverse=False):
-        first = len(self.points)
+        # A tapered stroke or iris ends at a single apex. Reuse that index
+        # down the column in every pose. Islands stay independent at overlaps.
+        grid = []
         idx = self.palette.setdefault(color,len(self.palette))
         for j in range(nv+1):
+            row = []
             for i in range(nu+1):
                 u,v = i/nu, j/nv
                 x,y,z,group = point(u,v)
-                self.points.append((x,y,z))
-                for name in MORPHS:
-                    self.keys[name].append(self.pose(x,y,z,group,name))
+                if j and math.dist(self.points[grid[-1][i]],(x,y,z)) < 1e-6:
+                    row.append(grid[-1][i])
+                else:
+                    row.append(len(self.points))
+                    self.points.append((x,y,z))
+                    for name in MORPHS:
+                        self.keys[name].append(self.pose(x,y,z,group,name))
                 if j and i:
-                    d = first+(nu+1)*j+i
-                    quad = (d-nu-2,d-nu-1,d,d-1)
-                    self.faces.append(tuple(reversed(quad)) if reverse else quad)
+                    cell = tuple(dict.fromkeys((grid[-1][i-1],grid[-1][i],row[i],row[i-1])))
+                    if len(cell)<3:
+                        continue
+                    self.faces.append(tuple(reversed(cell)) if reverse else cell)
                     self.indices.append(idx)
+            grid.append(row)
 
     @staticmethod
     def pose(x,y,z,group,key):
@@ -178,7 +191,7 @@ class Features:
                 elif group == "crease":
                     dz = (closed-upper)*0.76
                 else:
-                    dz = (closed-z)*0.998
+                    dz = (closed-z)*0.985
             elif key in ("Focused","Determined"):
                 weight = 0.20 if key=="Focused" else 0.39
                 dz = -weight * (z-lower)*(1-u)
@@ -213,21 +226,25 @@ def _eye(face, side):
     from kit import mat
     ink = mat("Eye • kohl", "191121")
     crease = mat("Skin • warm crease", "824436")
-    center = 3.45
+    center = 3.44
     def span(x,z,offset,part="eye"):
         return (side*x,_ocular_depth(x,z)-offset,z,part)
 
     def liner(u,v):
         x = 1.78+3.69*u
         hi,lo,_ = eye_contour(x)
-        return span(x,hi-0.07+0.45*v*sin(pi*u),-0.012,"crease")
-    face.patch(mat("Skin • socket accent","BF7A5C"),26,2,liner,side<0)
+        return span(x,hi-0.045+0.50*v*sin(pi*u),-0.032,"crease")
+    face.patch(mat("Skin • socket accent","BD755C"),26,2,liner,side<0)
 
     def globe(u,v):
         x = 1.81 + 3.53*u
         upper, lower, _ = eye_contour(x)
         return span(x, lower+(upper-lower)*v,0)
-    face.patch(mat("Eye • warm porcelain","FFF0E1"),32,6,globe,side<0)
+    # Upper lid casts a narrow violet shadow across the whites.
+    face.patch(mat("Eye • warm porcelain","F7E4D5"),32,4,
+               lambda u,v:globe(u,0.745*v),side<0)
+    face.patch(mat("Eye • canopy","C6A3A3"),32,2,
+               lambda u,v:globe(u,0.745+0.255*v),side<0)
 
     def iris_layer(name, color, radius, offset, height=1.0, center_z=156.35):
         def iris(u,v):
@@ -239,16 +256,16 @@ def _eye(face, side):
             hi = max(lo,min(top,center_z+dz))
             return span(x,lo + (hi-lo)*v, offset)
         face.patch(mat("Eye • "+name,color),24,6,iris,side<0)
-    iris_layer("limbal ink","311728",0.817,0.018)
-    iris_layer("burnt umber","91461C",0.755,0.034)
-    iris_layer("antique gold","DF8C20",0.717,0.047,0.84,156.255)
+    iris_layer("limbal ink","351722",0.788,0.018)
+    iris_layer("burnt umber","73341D",0.707,0.034)
+    iris_layer("antique gold","C47720",0.676,0.047,0.69,156.196)
 
     def crescent(u,v):
         a = pi*(1.04+0.92*u)
-        r = (0.51+0.14*v) * (1-0.045*sin(15*a))
-        return span(center + cos(a)*r, 156.35+sin(a)*r,0.060)
-    face.patch(mat("Eye • fire rim","FFCA4C",glow=1.12),38,2,crescent,side>0)
-    iris_layer("pupil","2C1422",0.323,0.077,1.58,156.37)
+        r = (0.42+0.19*v) * (1-0.060*sin(15*a))
+        return span(center + cos(a)*r, 156.29+sin(a)*r*0.85,0.060)
+    face.patch(mat("Eye • fire rim","FFC64A",glow=1.08),38,2,crescent,side>0)
+    iris_layer("pupil","2C1422",0.311,0.077,1.53,156.35)
 
     def glint(x0,z0,rx,rz,offset,color):
         def sample(u,v):
@@ -257,7 +274,7 @@ def _eye(face, side):
             return span(x,z,offset)
         face.patch(color,12,2,sample,side<0)
     white = mat("Eye • reflected sky","FFFDFC",glow=1.26)
-    glint(center-side*0.35,156.56,0.14,0.116,0.10,white)
+    glint(center-side*0.34,156.49,0.126,0.095,0.10,white)
     glint(center+side*0.41,156.01,0.058,0.053,0.10,white)
 
     def top_lash(u,v):
@@ -269,35 +286,40 @@ def _eye(face, side):
     def under_lash(u,v):
         x = 2.32+3.02*u
         hi,lo,_ = eye_contour(x)
-        width = 0.064+0.114*u**4
-        return span(x,lo+width*(v-0.50),0.123,"eye")
+        width = (0.047+0.127*u**4)*min(1,6*u)
+        return span(x,lo+width*(v-0.50),0.11,"eye")
     face.patch(mat("Eye • lash root","48222B"),28,1,under_lash,side<0)
 
     for k in range(3):
         def flick(u,v):
             x = 4.77+k*0.060+u*(0.94+0.07*k)
             hi,_,_ = eye_contour(x)
-            z = hi-0.034+0.067*k+u*(0.22+0.105*k)+0.23*(v-0.5)*(1-u)
-            return span(x,z,0.13,"lash")
+            z = hi-0.034+0.067*k+u*(0.12+0.145*k)+0.213*(v-0.5)*(1-u)
+            return span(x,z,0.14+k*0.011,"lash")
         face.patch(ink,10,1,flick,side<0)
 
     def lid_fold(u,v):
         x = 2.16+u*3.01
         hi,_,_ = eye_contour(x)
-        return span(x,hi+0.48+v*0.068*sin(pi*u),0.019,"crease")
+        return span(x,hi+0.49+v*0.081*sin(pi*u),0.019,"crease")
     face.patch(crease,20,1,lid_fold,side<0)
 
     def brow(u,v):
-        x = 1.57+4.61*u
-        z,w = _sample([(0.0,157.64,0.26),(0.13,157.87,0.51),(0.43,158.38,0.51),
-                       (0.71,158.68,0.39),(0.85,158.54,0.23),(1.0,158.02,0.015)],u)
-        z += (v-0.5)*w-0.12*(1-u)
+        x = 1.35+4.81*u-0.10*v*(1-u)**4
+        z,w = _sample([(0.0,157.63,0.082),(0.13,157.86,0.425),(0.43,158.29,0.50),
+                       (0.71,158.56,0.39),(0.85,158.49,0.23),(1.0,158.06,0.015)],u)
+        z += (v-0.5)*w-0.10*(1-u)
         return side*x,front(x,z)-0.086,z,"brow"
     face.patch(mat("Eye • violet brows","271726"),30,2,brow,side<0)
+    def feather(u,v):
+        x = 1.25+u*1.38
+        z = 157.54+0.27*u+0.097*v*sin(pi*u)
+        return side*x,front(x,z)-0.074,z,"brow"
+    face.patch(ink,8,1,feather,side<0)
 
 
 def _mouth_line(x):
-    return 150.37 + 0.035*sin(x*3.6) - 0.14*(x/1.94)**2
+    return 150.31 + 0.022*sin(x*3.6) - 0.097*(x/1.94)**2
 
 
 def _lips(face):
@@ -307,12 +329,12 @@ def _lips(face):
         z0 = _mouth_line(abs(x))
         shape = max(0.,1-(x/1.84)**2)
         if upper:
-            z = z0 + (0.11+0.09*_falloff(abs(x),0.42,0.32))*shape*v
+            z = z0 + (0.15+0.10*_falloff(abs(x),0.42,0.32))*shape*v
         else:
             z = z0 - 0.36*shape*(1-v)
-        return x,front(x,z)-0.034,z,"upperlip" if upper else "lowerlip"
-    face.patch(mat("Skin • upper vermilion","A55C52"),32,4,lambda u,v:lip(u,v,True))
-    face.patch(mat("Skin • lower vermilion","D7836D"),32,4,lambda u,v:lip(u,v,False))
+        return x,front(x,z)-(0.04 if upper else 0.028),z,"upperlip" if upper else "lowerlip"
+    face.patch(mat("Skin • upper vermilion","A35748"),32,4,lambda u,v:lip(u,v,True))
+    face.patch(mat("Skin • lower vermilion","D48063"),32,4,lambda u,v:lip(u,v,False))
 
     def line(u,v):
         x = (u-0.5)*3.86
@@ -330,7 +352,13 @@ def _lips(face):
         x = (u-0.5)*0.44
         z = 152.55 + v*0.15*sin(pi*u) + x*0.32
         return x,front(x,z)-0.045,z,"nose"
-    face.patch(mat("Eye • bridge glint","FFE0AF"),10,1,highlight)
+    glint = mat("Eye • bridge glint","FFE0AF")
+    face.patch(glint,10,1,highlight)
+    def lip_glint(u,v):
+        x = -0.56+0.65*u
+        z = 150.09+0.051*v*sin(pi*u)-0.03*u
+        return x,front(x,z)-0.062,z,"lowerlip"
+    face.patch(glint,9,1,lip_glint)
     for sign in [-1,1]:
         def nostril(u,v):
             x = 0.285 + 0.51*u
@@ -343,22 +371,38 @@ def _ear(side,skin):
     """Conchal bowl with a rolled helix, crus and tapered lobe."""
     from kit import mesh, mat
     points,faces,indices = [],[],[]
-    rings = [(0.01,-0.32), (0.32,-0.33), (0.49,-0.48), (0.67,-0.62),
-             (0.78,-0.55),(0.87,-0.76),(0.97,-0.59),(1.00,-0.27),(0.86,0.14),(0.01,0.30)]
-    segments = 30
+    rings = [(0.08,-0.25),(0.28,-0.30),(0.41,-0.42),(0.52,-0.65),
+             (0.62,-0.68),(0.71,-0.46),(0.79,-0.43),(0.87,-0.73),
+             (0.96,-0.71),(1.0,-0.47),(0.97,-0.18),(0.76,0.14),(0.29,0.32)]
+    segments = 32
     for row,(radius,depth) in enumerate(rings):
         for j in range(segments):
             angle = j*tau/segments
             u = radius*cos(angle)
             v = radius*sin(angle)
-            x = 7.42 + u*(1.36+0.21*v) + 0.37*v + depth*0.40
-            points.append((side*x,depth+0.77*u-0.85,154.87+2.29*v))
+            # Tilt the concha toward the camera. The lower lobe loses
+            # the secondary ridge as it merges into the rim.
+            fold = min(1.0,max(0.,(v+0.78)/0.46))
+            d = depth if row>8 else -0.55+fold*(depth+0.55)
+            if row < 7:
+                d -= 0.25*_falloff(u,-0.47,0.21)*_falloff(v,-0.12,0.21)
+                d -= 0.19*_falloff(u,0.12,0.38)*_falloff(v,0.31,0.09)
+            x = 7.42+u*(0.87+0.21*v) + 0.22*v - 0.79*d
+            y = -1.29 + (1.47+0.27*v)*u + 0.39*v + 0.63*d
+            # Draw the crus forward into the concha at the tragus.
+            if row < 7:
+                y -= 0.30*_falloff(u,0.42,0.23)*_falloff(v,0.06,0.24)
+            points.append((side*x,y,154.86+2.24*v))
             if row:
                 a = row*segments + j
                 b = row*segments + (j+1)%segments
                 quad = (a-segments,a,b,b-segments)
                 faces.append(quad if side==1 else tuple(reversed(quad)))
-                indices.append(int(row <= 3))
+                indices.append(int(row <= 3 or (row in (5,6) and v>-0.46)))
+    for row,winding in [(0,side), (len(rings)-1,-side)]:
+        ring = tuple(row*segments+j for j in range(segments))
+        faces.append(ring if winding==1 else tuple(reversed(ring)))
+        indices.append(int(row==0))
     ob = mesh("Hana • auricle",points,faces,[skin,mat("Skin • concha","A75B47")])
     for p,idx in zip(ob.data.polygons,indices):
         p.material_index = idx
@@ -368,29 +412,51 @@ def _neck(skin):
     from kit import mesh
     points,faces = [],[]
     # Fits under the open collar. The head overlaps this seam beneath the jaw.
-    for i,(z,width,depth,y) in enumerate([
-        (135,6.7,5.7,0.37),(137,5.94,5.13,0.37),(139,4.80,4.39,0.38),
+    profile = [
+        (135,6.7,5.7,0.37),(137,6.18,5.43,0.37),(139,5.15,4.64,0.38),
         (141.35,4.20,4.15,0.32),(144,4.04,4.32,0.22),(147,4.13,4.53,0.10),
-        (150,4.44,4.62,0),(152,4.66,4.78,0)]):
-        for j in range(32):
-            a = tau*j/32
-            tendon = 0.16*_falloff(abs(a-pi),2.42+(z-146)*0.045,0.18)
-            points.append(((width+tendon)*sin(a),y-(depth+tendon)*cos(a),z))
+        (150,4.44,4.62,0),(152,4.66,4.78,0)]
+    n = 52
+    levels = [135+i*0.35 for i in range(16)] + [141.35,142.6,144,145.5,147,150,152]
+    for i,z in enumerate(levels):
+        width,depth,y = _sample(profile,z)
+        for j in range(n):
+            a = tau*j/n
+            angle = pi-abs(a-pi)
+            tendon = 0.27*_falloff(angle,0.32+(z-139)*0.089,0.15)*_falloff(z,142.6,5.35)
+            # Sloping clavicles, dipping into the suprasternal notch.
+            outer = 1-_falloff(angle,0,0.22)
+            collar = 0.57*_falloff(z,137.35+2.26*angle,0.45)*outer*_falloff(angle,0,1.12)
+            notch = 0.29*_falloff(z,137.9,0.74)*_falloff(angle,0,0.19)
+            points.append(((width+tendon)*sin(a),y-(depth+tendon+collar-notch)*cos(a),z))
             if i:
-                k = i*32+j
-                h = i*32+(j+1)%32
-                faces.append((k-32,h-32,h,k))
-    from kit import mat
-    # Give the neck a painted V-shaped ambient shadow from the lower jaw.
-    for j in range(32):
-        idx = 4*32+j
-        x,y,z = points[idx]
-        points[idx] = (x, y, z+2.8*(1-cos(tau*j/32)**2))
-    occlusion = mat("Skin • under jaw","9B5646")
-    neck = mesh("Hana • neck",points,faces,[skin,occlusion])
-    for poly in neck.data.polygons:
-        if poly.index >= 4*32 and poly.center.y < 0:
-            poly.material_index=1
+                k = i*n+j
+                h = i*n+(j+1)%n
+                faces.append((k-n,h-n,h,k))
+    # A vertex wash under the chin keeps the actual key shadow free to
+    # move. Multiply the shared skin grade before splitting direct light.
+    neck_skin = skin.copy()
+    neck_skin.name = "Skin • neck"
+    ob = mesh("Hana • neck",points,faces,neck_skin)
+    tints = ob.data.color_attributes.new('Underjaw', 'FLOAT_COLOR', 'POINT')
+    for i,(x,y,z) in enumerate(points):
+        w = min(1.,max(0.,(z-141.35-0.12*x*x)/4.75))
+        tints.data[i].color = (1-0.27*w,1-0.46*w,1-0.43*w,1)
+    nodes = neck_skin.node_tree.nodes
+    tint = nodes.get('Key tint')
+    if tint:
+        wash = nodes.new('ShaderNodeVertexColor')
+        wash.layer_name = 'Underjaw'
+        wash.location = (860, -170)
+        grade = nodes.new('ShaderNodeMixRGB')
+        grade.blend_type = 'MULTIPLY'
+        grade.inputs[0].default_value = 1
+        grade.location = (1140,-90)
+        connect = neck_skin.node_tree.links.new
+        for link in list(tint.outputs[0].links):
+            connect(grade.outputs[0],link.to_socket)
+        connect(tint.outputs[0],grade.inputs[1])
+        connect(wash.outputs[0],grade.inputs[2])
 
 
 def build():
