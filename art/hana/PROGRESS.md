@@ -1,4 +1,16 @@
-# NEXUS SAGA · Hana — Sincerity · Fasa 003.2
+# NEXUS SAGA · Hana · Fasa 003.3
+
+**14 Disember 2026 · Pemulihan selesai · Menunggu semakan artistik founder**
+
+[Laporan, audit dan pautan model](experiments/0033/README.md) · [Perbandingan A/B/C](experiments/0033/review/overview.jpg) · [Manifest](SHA256SUMS)
+
+- Cabang `phase-003-hana` mengekalkan baseline `b1adc9e`. A `c01660a`, B `3e9226a` dan C `0f2f827` mengandungi enam model eksperimen dan 45 PNG termasuk kawalan.
+- Pemulihan `e976995` menyimpan enam helaian perbandingan, skrip, log dan tiga arkib draf. Kesemua 13 fail Blender boleh dibuka semula. Lima ilustrasi founder hanya tersedia dalam mesej.
+- Fasa 003.2 diterima secara teknikal. Gaya akhir belum dipilih. Tiada eksperimen diulang atau pembangunan lanjut dimulakan.
+
+---
+
+## Arkib · Hana — Sincerity · Fasa 003.2
 
 **14 Disember 2026 · NEOFRAME STUDIO · HANA_001 · ALTERRA SAGA**
 
