@@ -1,0 +1,42 @@
+{
+  "file": "masked.blend",
+  "bytes": 1516680,
+  "style": "B",
+  "blender": "4.3.2",
+  "sha256": "cbe00bfdd0ab83429a3ebded29819a4db0106ebb0561d7ff9b97f71e0954ac4b",
+  "source_sha256": "8c3801353c662eca291ddd6de46f8be3a617338afba74dbb8fa63b35573d33a0",
+  "packed_maps": {},
+  "objects": 280,
+  "materials_used": 55,
+  "evaluated_geometry": {
+    "vertices": 76347,
+    "triangles": 138970,
+    "faces": 70062,
+    "quads": 68071,
+    "ngons": 136,
+    "boundary_edges": 12380,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 1623,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 1623,
+    "base_vertices": 44813,
+    "base_triangles": 76286,
+    "MESH": 162,
+    "CURVE": 107
+  },
+  "geometry_sha256": "66092dbf476d6dca2ad12b0cc75cd1b9747b538fa0cfcf16bfd4c96790bcd793",
+  "render_only_hulls": {
+    "objects": 9,
+    "triangles": 18644
+  },
+  "face_custom_normals": false,
+  "shape_keys": {},
+  "threshold_cm2": 1e-08,
+  "findings": {},
+  "isolated_states": {}
+}
