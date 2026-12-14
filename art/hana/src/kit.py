@@ -72,13 +72,22 @@ def mat(name, color, metal=0.0, rough=0.65, glow=0.0):
     skin = name.lower().startswith('skin')
     hair = name.lower().startswith('hair')
     eyes = name.lower().startswith(('eye','iris'))
+    leather = 'leather' in name.lower() or 'suede' in name.lower()
+    fabric = name.startswith(('Mantle', 'Cowl', 'Wool', 'Field', 'Sleeve'))
     base = linear(color)
+    m["surface"] = ('enamel' if glow or eyes else 'complexion' if skin else
+                    'locks' if hair else 'metal' if metal > .22 else
+                    'hide' if leather else 'weave' if fabric else 'matte')
     if glow or eyes:
         paint = base
     else:
         key = dot((-0.43, -0.68, 0.62), 500)
         fill = dot((0.85, -0.21, 0.35), 250)
         rim = dot((0.64, 0.7, 0.3), 0)
+        cosine = key
+        key.node.name = "Key direction"
+        fill.node.name = "Fill direction"
+        rim.node.name = "Rim direction"
         key = calc('MULTIPLY', key, 0.48, -715, 550)
         key = calc('ADD', key, 0.5, -515, 550)
         ramp = node("ValToRGB", -290, 550)
@@ -87,15 +96,24 @@ def mat(name, color, metal=0.0, rough=0.65, glow=0.0):
         colors = ramp.color_ramp.elements
         colors.remove(colors[1])
         if metal > 0.22:
-            bands = [(0.12,(.27,.26,.35)), (.55,(.52,.43,.48)), (.56,(.98,.91,.9)),
-                     (.74,(1.05,.97,.96)),(.78,(1.8,1.82,1.72)),(.82,(1.4,1.25,1.2)),
-                     (.89,(1.03,.98,1.0)),(.97,(1.64,1.75,1.93))]
+            # A dark reflected horizon and a broken hot band across convex plates.
+            bands = [(.05,(.21,.17,.22)),(.38,(.49,.38,.42)),(.52,(.29,.22,.32)),
+                     (.535,(.72,.62,.62)),(.69,(.93,.85,.79)),(.71,(1.53,1.42,1.27)),
+                     (.745,(2.05,2.32,2.3)),(.76,(1.29,1.08,.91)),(.9,(.92,.8,.78)),
+                     (.925,(1.26,1.14,1.17)),(1,(1.81,1.88,1.92))]
         elif skin:
-            bands = [(.05,(.52,.37,.46)),(.48,(.72,.53,.59)),(.53,(1,.94,.91)),
-                     (.76,(1.09,1.05,1.04)),(.8,(1.18,1.15,1.14))]
+            bands = [(.05,(.46,.31,.38)),(.48,(.67,.46,.5)),(.55,(.96,.9,.9)),
+                     (.72,(1,.98,.97)),(.79,(1.066,1.08,1.08)),(1,(1.12,1.12,1.1))]
+        elif hair:
+            bands = [(.10,(.36,.32,.48)),(.56,(.68,.55,.71)),(.58,(.88,.85,.92)),
+                     (.72,(1.07,.98,1.02)),(.74,(1.40,1.30,1.39)),(.79,(1.06,1,1.13)),
+                     (.89,(1.15,1.1,1.15)),(1,(1.41,1.28,1.34))]
+        elif leather:
+            bands = [(.08,(.31,.28,.36)),(.49,(.56,.49,.58)),(.54,(.86,.8,.83)),
+                     (.83,(1.1,1.04,1)),(.85,(1.42,1.35,1.33)),(.975,(1.58,1.49,1.43))]
         else:
-            bands = [(.12,(.32,.33,.46)),(.51,(.48,.5,.62)),(.54,(.91,.9,.95)),
-                     (.77,(1,1,1)),(.8,(1.26,1.21,1.29)),(1,(1.39,1.31,1.39))]
+            bands = [(.10,(.26,.25,.37)),(.5,(.46,.4,.54)),(.53,(.76,.73,.82)),
+                     (.78,(.91,.89,.95)),(.8,(1.09,1.08,1.14)),(1,(1.29,1.21,1.29))]
         for i, (pos, tint) in enumerate(bands):
             elem = colors.new(pos) if i else colors[0]
             elem.position = pos
@@ -103,26 +121,79 @@ def mat(name, color, metal=0.0, rough=0.65, glow=0.0):
         ramp.label = "Key • stepped shadow"
         fill = calc("MAXIMUM", fill, 0.0, -710, 245)
         paint = mix("ADD", ramp.outputs[0], scale_rgb(base, (.13,.17,.27)), fill, 25, 475)
+        # The backlight is visible at a glancing angle only, including in rear views.
+        normal_view = node("VectorMath", -935, -230)
+        normal_view.operation = 'DOT_PRODUCT'
+        feed(normal_view.inputs[0], geom.outputs['Normal'])
+        feed(normal_view.inputs[1], geom.outputs['Incoming'])
+        grazing = calc('SUBTRACT', 1, normal_view.outputs[1], -710, -190)
+        grazing.node.use_clamp = True
         rim = calc("MAXIMUM", rim, 0, -710, 5)
-        rim = calc("POWER", rim, 7, -510, 5)
-        edge = (.22,.19,.27,1) if hair else (.18,.15,.20,1)
-        paint = mix("ADD", paint, edge, rim, 245, 455)
+        rim = calc("POWER", rim, 3.4, -510, 5)
+        silk = calc("POWER", grazing, 1.55, -510, -190)
+        rim = calc("MULTIPLY", rim, silk, -300, 5)
+        edge = ((.25,.18,.34,1) if hair else (.075,.067,.105,1) if fabric
+                else (.45,.31,.18,1) if metal > .22 else (.15,.13,.18,1))
+        rim_color = node("RGB", -300, -200)
+        rim_color.name = 'Edge tint'
+        rim_color.outputs[0].default_value = edge
+        paint = mix("ADD", paint, rim_color.outputs[0], rim, 245, 455)
         ao = node('AmbientOcclusion', 25, 35)
-        ao.samples = 4
-        ao.inputs['Distance'].default_value = 2.4 if skin else 4
-        paint = mix("MULTIPLY",paint,ao.outputs[0],0.30 if skin else 0.44,465,440)
-        if not (skin or hair) and rough >= .35:
+        ao.samples = 6
+        ao.inputs['Distance'].default_value = 2.8 if skin else 4.8
+        paint = mix("MULTIPLY", paint, ao.outputs[0], 0.35 if skin else 0.56, 465, 440)
+        if not (skin or hair):
+            # In model centimetres. Uneven vat dye, small hide pores, brushed alloy.
             grain = node("TexNoise", 250, 30)
-            grain.inputs["Scale"].default_value = 7
+            grain.inputs["Scale"].default_value = 1.8 if leather else 4
             grain.inputs["Detail"].default_value = 2
-            feed(grain.inputs[0], geom.outputs["Position"])
+            pos = geom.outputs["Position"]
+            if metal > .22:
+                brush = node("VectorMath", 15, -235)
+                brush.operation = 'MULTIPLY'
+                feed(brush.inputs[0], pos)
+                feed(brush.inputs[1], (.22,.3,2.5))
+                pos = brush.outputs[0]
+            feed(grain.inputs[0], pos)
             flecks = calc("MULTIPLY", grain.outputs[0], 2, 460, 15)
-            paint = mix("MULTIPLY",paint,flecks,0.14,680,410)
-    emission = node("Emission", 900, 440)
-    feed(emission.inputs[0], paint)
+            paint = mix("MULTIPLY", paint, flecks, .34 if leather else .24, 680, 410)
+            if fabric or leather or metal > .22:
+                dye = node('TexNoise', 465, -245)
+                dye.inputs['Scale'].default_value = .26
+                dye.inputs['Detail'].default_value = 4
+                feed(dye.inputs[0], geom.outputs['Position'])
+                wash = calc('MULTIPLY', dye.outputs[0], 2, 680, -225)
+                paint = mix('MULTIPLY', paint, wash, .38, 900, 405)
+        # Taper ink on curved edges. Keep the graphic eye layers unlit.
+        ink = calc("POWER", grazing, 4 if skin else 3, 920, 30)
+        paint = mix('MULTIPLY', paint, (.27,.19,.35,1), ink, 1130, 410)
+        # A separate warm key for the optional editorial lighting setup.
+        grade = node('RGB', 1130, 160)
+        grade.name = 'Key tint'
+        grade.outputs[0].default_value = (1,1,1,1)
+        paint = mix('MULTIPLY', paint, grade.outputs[0], 1, 1350, 410)
+    # Compensate the direct light in lit areas. Occluders remove just that
+    # component, leaving a cool painted shadow and preserving the bands.
+    m.cycles.emission_sampling = 'NONE'
+    emission = node("Emission", 1980, 440)
+    output = node("OutputMaterial", 2420, 440)
+    if glow or eyes:
+        feed(emission.inputs[0], paint)
+        shader = emission.outputs[0]
+    else:
+        weight = (.45,.59,.53,1) if skin else (.52,.54,.46,1)
+        bounce = mix('MULTIPLY', paint, weight, 1, 1560, 190)
+        lambert = calc('MAXIMUM', cosine, 0, 1350, -100)
+        indirect = mix('SUBTRACT', paint, bounce, lambert, 1770, 440)
+        feed(emission.inputs[0], indirect)
+        diffuse = node('BsdfDiffuse', 1980, 185)
+        feed(diffuse.inputs[0], bounce)
+        add = node('AddShader', 2210, 440)
+        feed(add.inputs[0], emission.outputs[0])
+        feed(add.inputs[1], diffuse.outputs[0])
+        shader = add.outputs[0]
     emission.inputs[1].default_value = glow if glow else 1.0
-    output = node("OutputMaterial", 1120, 440)
-    tree.links.new(emission.outputs[0], output.inputs['Surface'])
+    tree.links.new(shader, output.inputs['Surface'])
     return m
 
 

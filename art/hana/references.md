@@ -36,3 +36,12 @@ Nisbah sasaran sekitar 7.2 kepala termasuk rambut. Lebar antara sendi bahu 34 cm
 - Helaian 2 menunjukkan kain panjang terkibar ketika serangan. Helaian 4 dan 5 menjadi panduan jatuhan rehat. Hujung kain mekanik dipecahkan kepada beberapa lapisan dengan satu hujung panjang di kiri anatomi. Kekalkan perisai pada kanan anatomi dan kerongsang di kiri.
 - Helaian 3 menunjukkan ekspresi dan kontur wajah lebih jelas daripada pandangan seluruh badan. Utamakan butiran wajah di situ dan gunakan helaian 5 untuk skala.
 - Warna asas kerja di bawah cahaya neutral ialah kulit #D99773, jubah #503758, arang #39313D, gangsa #BB7446 dan kulit but #5D3D36. Nilai ini ialah padanan visual sementara. Jika ada percanggahan dengan gambar asal A, gambar itu mempunyai keutamaan.
+
+## Semakan visual kedua · Fasa 003.2
+
+Checkpoint rujukan ialah `9df7991871e268c5a6347a4ac0d58c3e2dc98a1f`. Lima helaian dilihat semula dalam mesej founder. Lukisan tunggal Anchor Reference A yang disebut pada helaian 1 masih tiada sebagai fail tersendiri. Bentuk dan identiti mengikut keputusan terdahulu. Sebarang perbezaan dengan A perlu disahkan founder.
+
+- **Helaian 1 dan 4.** Kesan kilat lebar di belakang kain A1 meratakan jatuhan jubah. Hadkan kilau mengikut sudut pandangan, pisahkan simpul, perkakasan, kulit dan lipatan, serta bina bayang terarah di celah lapisan. Kekalkan tiga jalur bahu kanan Hana.
+- **Helaian 3.** Kekalkan garis pandangan, bukaan mata badam, iris ambar, dagu runcing dan sanggul rendah. Semak unjuran hidung dari profil, pembingkaian dahi oleh helaian rambut serta garis bibir pada jarak potret. Pada varian bertopeng, pastikan V visor kelihatan di bawah lipatan hud.
+- **Helaian 5.** Gunakan skala badan A1 untuk putaran lima sudut, periksa sambungan pada bahu, sisi pinggul, hujung kain, buku lali dan tumit. Posisi tangan kekal terbuka bagi membolehkan pemeriksaan jari.
+- **Helaian 2.** Bentuk jubah dan ruang di sekitar tangan dalam ilustrasi aksi menjadi panduan siluet sahaja. Penilaian ini terhad kepada kedudukan rehat.

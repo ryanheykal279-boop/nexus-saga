@@ -46,12 +46,24 @@ def studio(scene, samples):
     scene.render.engine = 'CYCLES'
     scene.cycles.samples = samples
     scene.cycles.use_denoising = False
-    scene.cycles.max_bounces = 1
+    scene.cycles.max_bounces = 0
     scene.render.image_settings.file_format = 'PNG'
     scene.view_settings.view_transform = 'Standard'
     scene.render.resolution_percentage = 100
     scene.world = bpy.data.worlds.new("Rice paper")
     scene.world.color = (.87,.85,.82)
+    scene.world.cycles.sampling_method = 'NONE'
+    scene.world.cycles_visibility.diffuse = False
+    light = bpy.data.lights.new("Key", 'SUN')
+    light.angle = radians(4)
+    light.energy = math.pi
+    sun = bpy.data.objects.new(light.name, light)
+    scene.collection.objects.link(sun)
+    sun.location = (-125, -190, 265)
+    sun.rotation_euler = Vector((-.43,-.68,.62)).to_track_quat('Z','Y').to_euler()
+    for obj in scene.objects:
+        if obj.name.startswith("Hana • expression"):
+            obj.visible_shadow = False
     cam = bpy.data.cameras.new("Turntable")
     cam.type = 'ORTHO'
     cam.clip_end = 1600
@@ -89,7 +101,7 @@ def aim(scene, view, height):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("variant", choices=['masked','mechanic'])
-    parser.add_argument('--output', type=Path, default=ROOT/'review')
+    parser.add_argument('--output', type=Path, default=ROOT/'review'/'refined')
     parser.add_argument('--views', nargs='+', default=['front','back','three_quarter','portrait'])
     parser.add_argument('--height', type=int, default=1024)
     parser.add_argument('--samples', type=int, default=4)
@@ -101,7 +113,7 @@ def main():
     studio(scene,args.samples)
     aim(scene,'front',args.height)
     if args.save or args.save_only:
-        (ROOT / 'models').mkdir(exist_ok=True)
+        (ROOT / 'models' / 'refined').mkdir(exist_ok=True, parents=True)
         for screen in bpy.data.screens:
             for area in screen.areas:
                 if area.type == 'VIEW_3D':
@@ -109,7 +121,7 @@ def main():
                     viewport.view_location = (0, 0, 85)
                     viewport.view_distance = 265
         bpy.context.preferences.filepaths.save_version = 0
-        bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'models'/(args.variant+'.blend')),compress=True)
+        bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'models'/'refined'/(args.variant+'.blend')),compress=True)
     if args.save_only:
         return
     for view in args.views:
