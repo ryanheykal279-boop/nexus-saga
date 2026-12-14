@@ -1,0 +1,124 @@
+[control] Blender 4.3.2
+[control] Read blend: "../../models/refined/mechanic.blend"
+[control] Saved: 'control/mechanic-portrait.png'
+[control] Time: 00:09.27 (Saving: 00:00.14)
+[control] Saved: 'control/mechanic-close_turn.png'
+[control] Time: 00:12.28 (Saving: 00:00.18)
+[control] Saved: 'control/mechanic-profile.png'
+[control] Time: 00:16.02 (Saving: 00:00.23)
+[control] Blender 4.3.2
+[control] Read blend: "../../models/refined/masked.blend"
+[control] Saved: 'control/masked-portrait.png'
+[control] Time: 00:12.98 (Saving: 00:00.16)
+[control] Saved: 'control/masked-close_turn.png'
+[control] Time: 00:11.67 (Saving: 00:00.12)
+[control] Saved: 'control/masked-profile.png'
+[control] Time: 00:08.57 (Saving: 00:00.12)
+[A] Info: Saved "mechanic.blend"
+[A] Blender 4.3.2
+[A] Read blend: "../../models/refined/mechanic.blend"
+[A] Blender 4.3.2
+[A] Read blend: "A/mechanic.blend"
+[A] Saved: 'A/mechanic-front.png'
+[A] Time: 00:02.94 (Saving: 00:00.06)
+[A] Saved: 'A/mechanic-turn.png'
+[A] Time: 00:02.66 (Saving: 00:00.05)
+[A] Saved: 'A/mechanic-profile.png'
+[A] Time: 00:02.34 (Saving: 00:00.06)
+[A] Saved: 'A/mechanic-mirror.png'
+[A] Time: 00:02.46 (Saving: 00:00.06)
+[A] Saved: 'A/mechanic-rake.png'
+[A] Time: 00:02.32 (Saving: 00:00.07)
+[A] Saved: 'A/mechanic-bust.png'
+[A] Time: 00:01.95 (Saving: 00:00.07)
+[A] Saved: 'A/mechanic-bun.png'
+[A] Time: 00:02.20 (Saving: 00:00.06)
+[A] Info: Saved "masked.blend"
+[A] Blender 4.3.2
+[A] Read blend: "../../models/refined/masked.blend"
+[A] Blender 4.3.2
+[A] Read blend: "A/masked.blend"
+[A] Saved: 'A/masked-front.png'
+[A] Time: 00:02.24 (Saving: 00:00.08)
+[A] Saved: 'A/masked-turn.png'
+[A] Time: 00:02.20 (Saving: 00:00.05)
+[A] Saved: 'A/masked-profile.png'
+[A] Time: 00:02.57 (Saving: 00:00.08)
+[A] Saved: 'A/masked-mirror.png'
+[A] Time: 00:02.76 (Saving: 00:00.10)
+[A] Saved: 'A/masked-rake.png'
+[A] Time: 00:02.48 (Saving: 00:00.06)
+[A] Saved: 'A/masked-bust.png'
+[A] Time: 00:01.63 (Saving: 00:00.05)
+[B] Info: Saved "mechanic.blend"
+[B] Blender 4.3.2
+[B] Read blend: "../../models/refined/mechanic.blend"
+[B] Blender 4.3.2
+[B] Read blend: "B/mechanic.blend"
+[B] Saved: 'B/mechanic-front.png'
+[B] Time: 00:04.65 (Saving: 00:00.12)
+[B] Saved: 'B/mechanic-turn.png'
+[B] Time: 00:04.88 (Saving: 00:00.07)
+[B] Saved: 'B/mechanic-profile.png'
+[B] Time: 00:04.77 (Saving: 00:00.07)
+[B] Saved: 'B/mechanic-mirror.png'
+[B] Time: 00:03.43 (Saving: 00:00.15)
+[B] Saved: 'B/mechanic-rake.png'
+[B] Time: 00:04.24 (Saving: 00:00.11)
+[B] Saved: 'B/mechanic-bust.png'
+[B] Time: 00:03.70 (Saving: 00:00.07)
+[B] Saved: 'B/mechanic-bun.png'
+[B] Time: 00:03.82 (Saving: 00:00.07)
+[B] Info: Saved "masked.blend"
+[B] Blender 4.3.2
+[B] Read blend: "../../models/refined/masked.blend"
+[B] Blender 4.3.2
+[B] Read blend: "B/masked.blend"
+[B] Saved: 'B/masked-front.png'
+[B] Time: 00:04.35 (Saving: 00:00.08)
+[B] Saved: 'B/masked-turn.png'
+[B] Time: 00:04.45 (Saving: 00:00.07)
+[B] Saved: 'B/masked-profile.png'
+[B] Time: 00:04.46 (Saving: 00:00.05)
+[B] Saved: 'B/masked-mirror.png'
+[B] Time: 00:04.30 (Saving: 00:00.08)
+[B] Saved: 'B/masked-rake.png'
+[B] Time: 00:04.95 (Saving: 00:00.09)
+[B] Saved: 'B/masked-bust.png'
+[B] Time: 00:05.48 (Saving: 00:00.08)
+[C] Info: Saved "mechanic.blend"
+[C] Blender 4.3.2
+[C] Read blend: "../../models/refined/mechanic.blend"
+[C] Blender 4.3.2
+[C] Read blend: "C/mechanic.blend"
+[C] Saved: 'C/mechanic-front.png'
+[C] Time: 00:06.19 (Saving: 00:00.09)
+[C] Saved: 'C/mechanic-turn.png'
+[C] Time: 00:04.49 (Saving: 00:00.07)
+[C] Saved: 'C/mechanic-profile.png'
+[C] Time: 00:03.90 (Saving: 00:00.07)
+[C] Saved: 'C/mechanic-mirror.png'
+[C] Time: 00:05.03 (Saving: 00:00.11)
+[C] Saved: 'C/mechanic-rake.png'
+[C] Time: 00:04.04 (Saving: 00:00.07)
+[C] Saved: 'C/mechanic-bust.png'
+[C] Time: 00:04.79 (Saving: 00:00.07)
+[C] Saved: 'C/mechanic-bun.png'
+[C] Time: 00:04.72 (Saving: 00:00.07)
+[C] Info: Saved "masked.blend"
+[C] Blender 4.3.2
+[C] Read blend: "../../models/refined/masked.blend"
+[C] Blender 4.3.2
+[C] Read blend: "C/masked.blend"
+[C] Saved: 'C/masked-front.png'
+[C] Time: 00:05.12 (Saving: 00:00.10)
+[C] Saved: 'C/masked-turn.png'
+[C] Time: 00:05.80 (Saving: 00:00.08)
+[C] Saved: 'C/masked-profile.png'
+[C] Time: 00:04.81 (Saving: 00:00.08)
+[C] Saved: 'C/masked-mirror.png'
+[C] Time: 00:05.21 (Saving: 00:00.09)
+[C] Saved: 'C/masked-rake.png'
+[C] Time: 00:06.11 (Saving: 00:00.09)
+[C] Saved: 'C/masked-bust.png'
+[C] Time: 00:05.12 (Saving: 00:00.08)
