@@ -39,9 +39,17 @@ def _cord(name, segments, material, width, sides=5):
     """Thin leather laces, piping and short stitches in one mesh per finish."""
     vertices, faces = [], []
     for poly in segments:
+        poly = [Vector(p) for p in poly]
+        closed = (poly[0]-poly[-1]).length < .0001
+        if closed:
+            poly = poly[:-1]
+        first = len(vertices)
         previous = None
         for j, p in enumerate(poly):
-            axis = Vector(poly[min(len(poly)-1, j+1)]) - Vector(poly[max(0,j-1)])
+            if closed:
+                axis = poly[(j+1) % len(poly)] - poly[j-1]
+            else:
+                axis = poly[min(len(poly)-1, j+1)] - poly[max(0,j-1)]
             axis.normalize()
             if previous is None:
                 previous = Vector((1,0,0)) if abs(axis.x) < 0.94 else Vector((0,0,1))
@@ -55,6 +63,13 @@ def _cord(name, segments, material, width, sides=5):
                 if j:
                     a, b = start+i, start+(i+1)%sides
                     faces.append((a-sides,b-sides,b,a))
+        if closed:
+            # Weld the final ring to the closest oriented side at the seam.
+            last = len(vertices)-sides
+            shift = min(range(sides),key=lambda i:(vertices[first+i]-vertices[last]).length)
+            for i in range(sides):
+                faces.append((last+i,last+(i+1)%sides,
+                              first+(i+shift+1)%sides,first+(i+shift)%sides))
     return mesh(name, vertices, faces, material)
 
 

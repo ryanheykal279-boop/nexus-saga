@@ -70,7 +70,7 @@ def _falloff(x, center, width):
     return exp(-((x-center)/width)**2)
 
 
-def front(x, z):
+def front(x, z, lip_relief=0.25):
     r, plane, edge, _, projection, width = _section(z)
     x = abs(x)
     # Fuller temples than an ellipsoid, with a taper through the mandible.
@@ -84,7 +84,7 @@ def front(x, z):
     depth -= 0.31*_falloff(x,0.63,0.34)*_falloff(z,152.32,0.34)
     depth -= 0.30*_falloff(x,0,1.71)*_falloff(z,150.30,1.52)
     depth -= 0.22*_falloff(x,0.22,1.25)*_falloff(z,150.55,0.22)
-    depth -= 0.25*_falloff(x,0,1.17)*_falloff(z,150.02,0.25)
+    depth -= lip_relief*_falloff(x,0,1.17)*_falloff(z,150.02,0.25)
     depth += 0.07*_falloff(x,0,0.94)*_falloff(z,149.57,0.25)
     return depth
 
@@ -107,7 +107,9 @@ def _head():
         r, _, edge, back, _, _ = _section(z)
         for i, angle in enumerate(angles):
             x = r*sin(angle)
-            y = front(x, z) if abs(angle) <= pi/2 else edge - cos(angle)*(back-edge)
+            # Keep the visible lower-lip volume on the moving vermilion.
+            # The static support must clear the chord between mouth poses.
+            y = front(x,z,lip_relief=0.075) if abs(angle) <= pi/2 else edge - cos(angle)*(back-edge)
             points.append((x,y,z))
             if row:
                 k = row*n + i
@@ -153,8 +155,10 @@ class Features:
         # A tapered stroke or iris ends at a single apex. Reuse that index
         # down the column in every pose. Islands stay independent at overlaps.
         grid = []
-        idx = self.palette.setdefault(color,len(self.palette))
         for j in range(nv+1):
+            if j:
+                pigment = color[j-1] if isinstance(color,tuple) else color
+                idx = self.palette.setdefault(pigment,len(self.palette))
             row = []
             for i in range(nu+1):
                 u,v = i/nu, j/nv
@@ -239,12 +243,12 @@ def _eye(face, side):
     def globe(u,v):
         x = 1.81 + 3.53*u
         upper, lower, _ = eye_contour(x)
+        v = 0.745*1.5*v if v<=2/3 else 0.745+0.255*(3*v-2)
         return span(x, lower+(upper-lower)*v,0)
-    # Upper lid casts a narrow violet shadow across the whites.
-    face.patch(mat("Eye • warm porcelain","F7E4D5"),32,4,
-               lambda u,v:globe(u,0.745*v),side<0)
-    face.patch(mat("Eye • canopy","C6A3A3"),32,2,
-               lambda u,v:globe(u,0.745+0.255*v),side<0)
+    # Share the lid-shadow seam so intermediate keys cannot split it.
+    white = mat("Eye • warm porcelain","F7E4D5")
+    shadow = mat("Eye • canopy","C6A3A3")
+    face.patch((white,)*4+(shadow,)*2,32,6,globe,side<0)
 
     def iris_layer(name, color, radius, offset, height=1.0, center_z=156.35):
         def iris(u,v):

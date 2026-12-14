@@ -75,9 +75,9 @@ def cyclorama(scene, close):
     m.node_tree.links.new(field.outputs[0],m.node_tree.nodes.get('Emission').inputs[0])
     bright = ink('Set · gold leaf','E0B885')
     soft = ink('Set · patina','AE8274')
-    y = .102 if close else .265
-    radius = .365 if close else .193
-    for r,w,c in [(radius,.0008,bright),(radius+.012,.00036,soft)]:
+    y = .092 if close else .247
+    radius = .36 if close else .191
+    for r,w,c in [(radius,.00102,bright),(radius+.012,.00052,soft)]:
         pts = [at(r*cos(i*tau/64), y+r*sin(i*tau/64), 3) for i in range(64)]
         set_piece(kit.path('Set · orbit',pts,c,width*w,cyclic=True))
     for i in range(16):

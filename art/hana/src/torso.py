@@ -209,7 +209,7 @@ def harness():
             depth -= .74*clamp((.12-u)/.12)
             return body(a,z+w*(v-.5),depth)
         # Lined bronze plates. The inner wall sits inside the tunic at the back.
-        panel("Tiger rib %d" % (index+1),rib,copper,36,4,thickness=.99)
+        panel("Tiger rib %d" % (index+1),rib,copper,36,4,thickness=.29)
         piping("Bronze glint",lambda t:rib(t,.93),brass,.086,36)
         piping("Inlaid shadow",lambda t:rib(t,.04),deep,.14,36)
         for u in (.056,.53,.949):

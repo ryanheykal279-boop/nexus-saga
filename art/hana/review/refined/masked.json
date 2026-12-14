@@ -1,0 +1,8507 @@
+{
+  "file": "masked.blend",
+  "bytes": 1273853,
+  "sha256": "cf117ff1923a0e69df8bc7d755c51c1cb73d5cdc899481df12b4467f31907cc6",
+  "blender": "4.3.2",
+  "objects": 267,
+  "types": {
+    "LIGHT": 1,
+    "CAMERA": 1,
+    "MESH": 158,
+    "CURVE": 107
+  },
+  "materials_used": 51,
+  "materials_total": 51,
+  "geometry": {
+    "vertices": 74789,
+    "triangles": 137344,
+    "faces": 69112,
+    "quads": 67564,
+    "ngons": 52,
+    "boundary_edges": 10942,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 1627,
+    "same_island_pairs": 3,
+    "separate_island_pairs": 1624,
+    "base_vertices": 43255,
+    "base_triangles": 74660
+  },
+  "shape_keys": {},
+  "external_libraries": 0,
+  "contact_object_pairs": 603,
+  "contact_triangle_pairs": 65275,
+  "min_area_threshold_cm2": 1e-08,
+  "morph_checks": {},
+  "by_collection": {
+    "Torso": {
+      "vertices": 15376,
+      "triangles": 27808,
+      "faces": 14240,
+      "quads": 13568,
+      "ngons": 0,
+      "boundary_edges": 2648,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 114,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 114,
+      "base_vertices": 7077,
+      "base_triangles": 11454
+    },
+    "Mantle": {
+      "vertices": 25894,
+      "triangles": 50236,
+      "faces": 25448,
+      "quads": 24788,
+      "ngons": 0,
+      "boundary_edges": 1344,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 151,
+      "same_island_pairs": 3,
+      "separate_island_pairs": 148,
+      "base_vertices": 8295,
+      "base_triangles": 15128
+    },
+    "Lower": {
+      "vertices": 18727,
+      "triangles": 31912,
+      "faces": 15680,
+      "quads": 15632,
+      "ngons": 48,
+      "boundary_edges": 5424,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1362,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1362,
+      "base_vertices": 18727,
+      "base_triangles": 31912
+    },
+    "Hood": {
+      "vertices": 6988,
+      "triangles": 13472,
+      "faces": 6816,
+      "quads": 6656,
+      "ngons": 0,
+      "boundary_edges": 382,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 4744,
+      "base_triangles": 9080
+    },
+    "Arms": {
+      "vertices": 7804,
+      "triangles": 13916,
+      "faces": 6928,
+      "quads": 6920,
+      "ngons": 4,
+      "boundary_edges": 1144,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 4412,
+      "base_triangles": 7086
+    }
+  },
+  "by_object": {
+    "Baldric stitching": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 312,
+      "triangles": 312,
+      "faces": 156,
+      "quads": 156,
+      "ngons": 0,
+      "boundary_edges": 312,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 312,
+      "base_triangles": 312
+    },
+    "Baldric stitching.001": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 312,
+      "triangles": 312,
+      "faces": 156,
+      "quads": 156,
+      "ngons": 0,
+      "boundary_edges": 312,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 312,
+      "base_triangles": 312
+    },
+    "Baldric · back": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 200,
+      "triangles": 396,
+      "faces": 198,
+      "quads": 198,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 100,
+      "base_triangles": 144
+    },
+    "Battle mantle • gathered pleat": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 946,
+      "triangles": 1888,
+      "faces": 944,
+      "quads": 944,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 3,
+      "separate_island_pairs": 0,
+      "base_vertices": 473,
+      "base_triangles": 840
+    },
+    "Battle mantle • gathered pleat.001": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 946,
+      "triangles": 1888,
+      "faces": 944,
+      "quads": 944,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 473,
+      "base_triangles": 840
+    },
+    "Battle mantle • gathered pleat.002": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 946,
+      "triangles": 1888,
+      "faces": 944,
+      "quads": 944,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 473,
+      "base_triangles": 840
+    },
+    "Boot • ankle strap": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 140,
+      "triangles": 224,
+      "faces": 112,
+      "quads": 112,
+      "ngons": 0,
+      "boundary_edges": 56,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 140,
+      "base_triangles": 224
+    },
+    "Boot • ankle strap.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 140,
+      "triangles": 224,
+      "faces": 112,
+      "quads": 112,
+      "ngons": 0,
+      "boundary_edges": 56,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 140,
+      "base_triangles": 224
+    },
+    "Boot • eyelet rings": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 576,
+      "triangles": 1152,
+      "faces": 576,
+      "quads": 576,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 576,
+      "base_triangles": 1152
+    },
+    "Boot • eyelet rings.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 576,
+      "triangles": 1152,
+      "faces": 576,
+      "quads": 576,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 576,
+      "base_triangles": 1152
+    },
+    "Boot • fitted upper": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 576,
+      "triangles": 1148,
+      "faces": 546,
+      "quads": 544,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 576,
+      "base_triangles": 1148
+    },
+    "Boot • fitted upper.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 576,
+      "triangles": 1148,
+      "faces": 546,
+      "quads": 544,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 576,
+      "base_triangles": 1148
+    },
+    "Boot • heel counter": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 209,
+      "triangles": 360,
+      "faces": 180,
+      "quads": 180,
+      "ngons": 0,
+      "boundary_edges": 56,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 209,
+      "base_triangles": 360
+    },
+    "Boot • heel counter.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 209,
+      "triangles": 360,
+      "faces": 180,
+      "quads": 180,
+      "ngons": 0,
+      "boundary_edges": 56,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 209,
+      "base_triangles": 360
+    },
+    "Boot • lace facing": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 84,
+      "triangles": 120,
+      "faces": 60,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 46,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 84,
+      "base_triangles": 120
+    },
+    "Boot • lace facing.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 84,
+      "triangles": 120,
+      "faces": 60,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 46,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 84,
+      "base_triangles": 120
+    },
+    "Boot • lace facing.002": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 84,
+      "triangles": 120,
+      "faces": 60,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 46,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 84,
+      "base_triangles": 120
+    },
+    "Boot • lace facing.003": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 84,
+      "triangles": 120,
+      "faces": 60,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 46,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 84,
+      "base_triangles": 120
+    },
+    "Boot • laminated welt": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 128,
+      "triangles": 252,
+      "faces": 98,
+      "quads": 96,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 128,
+      "base_triangles": 252
+    },
+    "Boot • laminated welt.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 128,
+      "triangles": 252,
+      "faces": 98,
+      "quads": 96,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 128,
+      "base_triangles": 252
+    },
+    "Boot • leather quarters": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 377,
+      "triangles": 672,
+      "faces": 336,
+      "quads": 336,
+      "ngons": 0,
+      "boundary_edges": 80,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 377,
+      "base_triangles": 672
+    },
+    "Boot • leather quarters.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 377,
+      "triangles": 672,
+      "faces": 336,
+      "quads": 336,
+      "ngons": 0,
+      "boundary_edges": 80,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 377,
+      "base_triangles": 672
+    },
+    "Boot • leather quarters.002": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 377,
+      "triangles": 672,
+      "faces": 336,
+      "quads": 336,
+      "ngons": 0,
+      "boundary_edges": 80,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 377,
+      "base_triangles": 672
+    },
+    "Boot • leather quarters.003": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 377,
+      "triangles": 672,
+      "faces": 336,
+      "quads": 336,
+      "ngons": 0,
+      "boundary_edges": 80,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 377,
+      "base_triangles": 672
+    },
+    "Boot • lug": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.002": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.003": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.004": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.005": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.006": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.007": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.008": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.009": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.010": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.011": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.012": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.013": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.014": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.015": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.016": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • lug.017": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 20,
+      "triangles": 36,
+      "faces": 12,
+      "quads": 10,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 36
+    },
+    "Boot • rear stay": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 125,
+      "triangles": 192,
+      "faces": 96,
+      "quads": 96,
+      "ngons": 0,
+      "boundary_edges": 56,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 125,
+      "base_triangles": 192
+    },
+    "Boot • rear stay.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 125,
+      "triangles": 192,
+      "faces": 96,
+      "quads": 96,
+      "ngons": 0,
+      "boundary_edges": 56,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 125,
+      "base_triangles": 192
+    },
+    "Boot • saddle stitches": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 1782,
+      "triangles": 1782,
+      "faces": 891,
+      "quads": 891,
+      "ngons": 0,
+      "boundary_edges": 1782,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 20,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 20,
+      "base_vertices": 1782,
+      "base_triangles": 1782
+    },
+    "Boot • saddle stitches.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 1782,
+      "triangles": 1782,
+      "faces": 891,
+      "quads": 891,
+      "ngons": 0,
+      "boundary_edges": 1782,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 19,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 19,
+      "base_vertices": 1782,
+      "base_triangles": 1782
+    },
+    "Boot • shaped sole": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 128,
+      "triangles": 252,
+      "faces": 98,
+      "quads": 96,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 128,
+      "base_triangles": 252
+    },
+    "Boot • shaped sole.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 128,
+      "triangles": 252,
+      "faces": 98,
+      "quads": 96,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 128,
+      "base_triangles": 252
+    },
+    "Boot • side piping": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 1568,
+      "triangles": 3056,
+      "faces": 1528,
+      "quads": 1528,
+      "ngons": 0,
+      "boundary_edges": 80,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 199,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 199,
+      "base_vertices": 1568,
+      "base_triangles": 3056
+    },
+    "Boot • side piping.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 1568,
+      "triangles": 3056,
+      "faces": 1528,
+      "quads": 1528,
+      "ngons": 0,
+      "boundary_edges": 80,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 189,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 189,
+      "base_vertices": 1568,
+      "base_triangles": 3056
+    },
+    "Boot • waxed cross laces": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 780,
+      "triangles": 1344,
+      "faces": 672,
+      "quads": 672,
+      "ngons": 0,
+      "boundary_edges": 216,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 444,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 444,
+      "base_vertices": 780,
+      "base_triangles": 1344
+    },
+    "Boot • waxed cross laces.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 780,
+      "triangles": 1344,
+      "faces": 672,
+      "quads": 672,
+      "ngons": 0,
+      "boundary_edges": 216,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 491,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 491,
+      "base_vertices": 780,
+      "base_triangles": 1344
+    },
+    "Bound edge": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 174,
+      "triangles": 320,
+      "faces": 164,
+      "quads": 156,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Bound edge.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 174,
+      "triangles": 320,
+      "faces": 164,
+      "quads": 156,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Bronze glint": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 234,
+      "triangles": 440,
+      "faces": 224,
+      "quads": 216,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Bronze glint.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 234,
+      "triangles": 440,
+      "faces": 224,
+      "quads": 216,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Bronze glint.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 234,
+      "triangles": 440,
+      "faces": 224,
+      "quads": 216,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Bronze piping": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 186,
+      "triangles": 344,
+      "faces": 176,
+      "quads": 168,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Bronze piping.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 186,
+      "triangles": 344,
+      "faces": 176,
+      "quads": 168,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Clasp edge": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 78,
+      "triangles": 128,
+      "faces": 68,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Collar welt": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 174,
+      "triangles": 320,
+      "faces": 164,
+      "quads": 156,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Collar welt.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 78,
+      "triangles": 128,
+      "faces": 68,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Collar welt.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 78,
+      "triangles": 128,
+      "faces": 68,
+      "quads": 60,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Cowl | bias-cut outer and lining": {
+      "collection": "Hood",
+      "type": "MESH",
+      "vertices": 2990,
+      "triangles": 5976,
+      "faces": 2988,
+      "quads": 2988,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 2990,
+      "base_triangles": 5976
+    },
+    "Cowl | crown seam": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 150,
+      "triangles": 288,
+      "faces": 144,
+      "quads": 144,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | dart": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 294,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | dart.001": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 294,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | dart.002": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 294,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | dart.003": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 294,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | nape seam": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 186,
+      "triangles": 360,
+      "faces": 180,
+      "quads": 180,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | piping": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 366,
+      "triangles": 720,
+      "faces": 360,
+      "quads": 360,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | rim": {
+      "collection": "Hood",
+      "type": "CURVE",
+      "vertices": 366,
+      "triangles": 720,
+      "faces": 360,
+      "quads": 360,
+      "ngons": 0,
+      "boundary_edges": 12,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Cowl | running stitches": {
+      "collection": "Hood",
+      "type": "MESH",
+      "vertices": 208,
+      "triangles": 104,
+      "faces": 52,
+      "quads": 52,
+      "ngons": 0,
+      "boundary_edges": 208,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 208,
+      "base_triangles": 104
+    },
+    "Diagonal leather baldric": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 462,
+      "triangles": 920,
+      "faces": 460,
+      "quads": 460,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 231,
+      "base_triangles": 384
+    },
+    "Flat fell seam": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Flat fell seam.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Flat fell seam.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Flat fell seam.003": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Fold • piping": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 270,
+      "triangles": 512,
+      "faces": 260,
+      "quads": 252,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Fold • piping.001": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 270,
+      "triangles": 512,
+      "faces": 260,
+      "quads": 252,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Fold • piping.002": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 270,
+      "triangles": 512,
+      "faces": 260,
+      "quads": 252,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Fold • piping.003": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 270,
+      "triangles": 512,
+      "faces": 260,
+      "quads": 252,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Folded hem": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Folded hem.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 5,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 5
+    },
+    "Folded hem.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Folded hem.003": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Folded hem.004": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Folded hem.005": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Gathered rib knit": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 360,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 144,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 360,
+      "base_triangles": 576
+    },
+    "Gathered rib knit.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 360,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 144,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 360,
+      "base_triangles": 576
+    },
+    "Glove • chevrons.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 30,
+      "triangles": 48,
+      "faces": 25,
+      "quads": 23,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 15,
+      "base_triangles": 9
+    },
+    "Glove • chevrons.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 30,
+      "triangles": 48,
+      "faces": 25,
+      "quads": 23,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 15,
+      "base_triangles": 9
+    },
+    "Glove • flex seam.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.L.001": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.L.002": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.L.003": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.R.001": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.R.002": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • flex seam.R.003": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 10,
+      "triangles": 8,
+      "faces": 4,
+      "quads": 4,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 10,
+      "base_triangles": 8
+    },
+    "Glove • high cuff • seam": {
+      "collection": "Arms",
+      "type": "CURVE",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Glove • high cuff • seam.001": {
+      "collection": "Arms",
+      "type": "CURVE",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Glove • high cuff.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 320,
+      "faces": 160,
+      "quads": 160,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 320
+    },
+    "Glove • high cuff.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 320,
+      "faces": 160,
+      "quads": 160,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 320
+    },
+    "Glove • pad.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 50,
+      "triangles": 96,
+      "faces": 48,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 25,
+      "base_triangles": 32
+    },
+    "Glove • pad.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 50,
+      "triangles": 96,
+      "faces": 48,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 25,
+      "base_triangles": 32
+    },
+    "Glove • piping": {
+      "collection": "Arms",
+      "type": "CURVE",
+      "vertices": 96,
+      "triangles": 192,
+      "faces": 96,
+      "quads": 96,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Glove • piping.001": {
+      "collection": "Arms",
+      "type": "CURVE",
+      "vertices": 96,
+      "triangles": 192,
+      "faces": 96,
+      "quads": 96,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Glove • wrapped wrist • topstitch.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 80,
+      "faces": 40,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 160,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 80
+    },
+    "Glove • wrapped wrist • topstitch.L.001": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 80,
+      "faces": 40,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 160,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 80
+    },
+    "Glove • wrapped wrist • topstitch.L.002": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 80,
+      "faces": 40,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 160,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 80
+    },
+    "Glove • wrapped wrist • topstitch.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 80,
+      "faces": 40,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 160,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 80
+    },
+    "Glove • wrapped wrist • topstitch.R.001": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 80,
+      "faces": 40,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 160,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 80
+    },
+    "Glove • wrapped wrist • topstitch.R.002": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 160,
+      "triangles": 80,
+      "faces": 40,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 160,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 160,
+      "base_triangles": 80
+    },
+    "Glove • wrapped wrist.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 120,
+      "base_triangles": 240
+    },
+    "Glove • wrapped wrist.L.001": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 120,
+      "base_triangles": 240
+    },
+    "Glove • wrapped wrist.L.002": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 120,
+      "base_triangles": 240
+    },
+    "Glove • wrapped wrist.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 120,
+      "base_triangles": 240
+    },
+    "Glove • wrapped wrist.R.001": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 120,
+      "base_triangles": 240
+    },
+    "Glove • wrapped wrist.R.002": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 120,
+      "triangles": 240,
+      "faces": 120,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 120,
+      "base_triangles": 240
+    },
+    "Glove.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 1934,
+      "triangles": 3864,
+      "faces": 1932,
+      "quads": 1932,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 494,
+      "base_triangles": 984
+    },
+    "Glove.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 1934,
+      "triangles": 3864,
+      "faces": 1932,
+      "quads": 1932,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 494,
+      "base_triangles": 984
+    },
+    "Harem trouser • bias folds": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 3239,
+      "triangles": 6360,
+      "faces": 3180,
+      "quads": 3180,
+      "ngons": 0,
+      "boundary_edges": 120,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 3239,
+      "base_triangles": 6360
+    },
+    "Harness welt": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 126,
+      "triangles": 224,
+      "faces": 116,
+      "quads": 108,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Harness welt.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 126,
+      "triangles": 224,
+      "faces": 116,
+      "quads": 108,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Inlaid shadow": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 234,
+      "triangles": 440,
+      "faces": 224,
+      "quads": 216,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Inlaid shadow.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 234,
+      "triangles": 440,
+      "faces": 224,
+      "quads": 216,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Inlaid shadow.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 234,
+      "triangles": 440,
+      "faces": 224,
+      "quads": 216,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Lower left wrap": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 544,
+      "quads": 544,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 273,
+      "base_triangles": 480
+    },
+    "Lower right wrap": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 544,
+      "quads": 544,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 273,
+      "base_triangles": 480
+    },
+    "Mantle • bronze rivet": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 86,
+      "triangles": 168,
+      "faces": 96,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 86,
+      "base_triangles": 168
+    },
+    "Mantle • bronze rivet.001": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 86,
+      "triangles": 168,
+      "faces": 96,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 86,
+      "base_triangles": 168
+    },
+    "Mantle • clasp backing": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 946,
+      "triangles": 1888,
+      "faces": 944,
+      "quads": 944,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 473,
+      "base_triangles": 840
+    },
+    "Mantle • leather tab": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 40,
+      "triangles": 76,
+      "faces": 38,
+      "quads": 38,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 24
+    },
+    "Mantle • leather tab.001": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 40,
+      "triangles": 76,
+      "faces": 38,
+      "quads": 38,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 24
+    },
+    "Mantle • loose yarn": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Mantle • loose yarn.001": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.002": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.003": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.004": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.005": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.006": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.007": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.008": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.009": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.010": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.011": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.012": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.013": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.014": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Mantle • loose yarn.015": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.016": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.017": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Mantle • loose yarn.018": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.019": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.020": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.021": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.022": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.023": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.024": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.025": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.026": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.027": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Mantle • loose yarn.028": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.029": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.030": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.031": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • loose yarn.032": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Mantle • loose yarn.033": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.034": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • loose yarn.035": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 54,
+      "triangles": 80,
+      "faces": 44,
+      "quads": 36,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • rear rivet": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 52,
+      "triangles": 100,
+      "faces": 60,
+      "quads": 40,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 52,
+      "base_triangles": 100
+    },
+    "Mantle • rear tab": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 40,
+      "triangles": 76,
+      "faces": 38,
+      "quads": 38,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 20,
+      "base_triangles": 24
+    },
+    "Mantle • selvedge": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 342,
+      "triangles": 656,
+      "faces": 332,
+      "quads": 324,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • selvedge.001": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 342,
+      "triangles": 656,
+      "faces": 332,
+      "quads": 324,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • selvedge.002": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 342,
+      "triangles": 656,
+      "faces": 332,
+      "quads": 324,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Mantle • selvedge.003": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 342,
+      "triangles": 656,
+      "faces": 332,
+      "quads": 324,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • torn fall": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 3796,
+      "triangles": 7640,
+      "faces": 3820,
+      "quads": 3820,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 1898,
+      "base_triangles": 3566
+    },
+    "Mantle • torn fall.001": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 3796,
+      "triangles": 7644,
+      "faces": 3822,
+      "quads": 3822,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 1898,
+      "base_triangles": 3566
+    },
+    "Mantle • weathered hem": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 450,
+      "triangles": 872,
+      "faces": 440,
+      "quads": 432,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Mantle • weathered hem.001": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 450,
+      "triangles": 872,
+      "faces": 440,
+      "quads": 432,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Mask | cranium": {
+      "collection": "Hood",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 576,
+      "quads": 512,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 546,
+      "base_triangles": 1088
+    },
+    "Mask | neck": {
+      "collection": "Hood",
+      "type": "MESH",
+      "vertices": 314,
+      "triangles": 624,
+      "faces": 336,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 314,
+      "base_triangles": 624
+    },
+    "Mask | pressed jaw and recessed visor": {
+      "collection": "Hood",
+      "type": "MESH",
+      "vertices": 420,
+      "triangles": 760,
+      "faces": 380,
+      "quads": 380,
+      "ngons": 0,
+      "boundary_edges": 78,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 420,
+      "base_triangles": 760
+    },
+    "Mask | throat gasket": {
+      "collection": "Hood",
+      "type": "MESH",
+      "vertices": 266,
+      "triangles": 528,
+      "faces": 288,
+      "quads": 240,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 266,
+      "base_triangles": 528
+    },
+    "Outer trouser seam": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 270,
+      "triangles": 530,
+      "faces": 265,
+      "quads": 265,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 270,
+      "base_triangles": 530
+    },
+    "Outer trouser seam.001": {
+      "collection": "Lower",
+      "type": "MESH",
+      "vertices": 270,
+      "triangles": 530,
+      "faces": 265,
+      "quads": 265,
+      "ngons": 0,
+      "boundary_edges": 10,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 270,
+      "base_triangles": 530
+    },
+    "Panel edge": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 5,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 5
+    },
+    "Panel edge.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Panel edge.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1
+    },
+    "Panel edge.003": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 5,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 5
+    },
+    "Panel edge.004": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Panel edge.005": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 90,
+      "triangles": 152,
+      "faces": 80,
+      "quads": 72,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Pauldron • articulated underlay": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 1394,
+      "triangles": 2784,
+      "faces": 1392,
+      "quads": 1392,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 697,
+      "base_triangles": 1280
+    },
+    "Pauldron • collar binding": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 342,
+      "triangles": 656,
+      "faces": 332,
+      "quads": 324,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Pauldron • inner binding": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 348,
+      "triangles": 692,
+      "faces": 346,
+      "quads": 346,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 174,
+      "base_triangles": 280
+    },
+    "Pauldron • inset rivet": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 62,
+      "triangles": 120,
+      "faces": 72,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 62,
+      "base_triangles": 120
+    },
+    "Pauldron • inset rivet.001": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 62,
+      "triangles": 120,
+      "faces": 72,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 62,
+      "base_triangles": 120
+    },
+    "Pauldron • inset rivet.002": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 62,
+      "triangles": 120,
+      "faces": 72,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 62,
+      "base_triangles": 120
+    },
+    "Pauldron • inset rivet.003": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 62,
+      "triangles": 120,
+      "faces": 72,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 62,
+      "base_triangles": 120
+    },
+    "Pauldron • inset rivet.004": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 62,
+      "triangles": 120,
+      "faces": 72,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 62,
+      "base_triangles": 120
+    },
+    "Pauldron • inset rivet.005": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 62,
+      "triangles": 120,
+      "faces": 72,
+      "quads": 48,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 62,
+      "base_triangles": 120
+    },
+    "Pauldron • lacquer glint": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pauldron • lacquer glint.001": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pauldron • lacquer glint.002": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pauldron • rolled bevel": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pauldron • rolled bevel.001": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pauldron • rolled bevel.002": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pauldron • rolled bevel.003": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Pauldron • rolled bevel.004": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Pauldron • rolled bevel.005": {
+      "collection": "Mantle",
+      "type": "CURVE",
+      "vertices": 474,
+      "triangles": 920,
+      "faces": 464,
+      "quads": 456,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Pauldron • tiger stripe 1": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 720,
+      "triangles": 1436,
+      "faces": 718,
+      "quads": 718,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 360,
+      "base_triangles": 616
+    },
+    "Pauldron • tiger stripe 2": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 720,
+      "triangles": 1436,
+      "faces": 718,
+      "quads": 718,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 360,
+      "base_triangles": 616
+    },
+    "Pauldron • tiger stripe 3": {
+      "collection": "Mantle",
+      "type": "MESH",
+      "vertices": 720,
+      "triangles": 1436,
+      "faces": 718,
+      "quads": 718,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 360,
+      "base_triangles": 616
+    },
+    "Peened rivet": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.001": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.002": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.003": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.004": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.005": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.006": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.007": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.008": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.009": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.010": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.011": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.012": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.013": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.014": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.015": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.016": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.017": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.018": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.019": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.020": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.021": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Peened rivet.022": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 26,
+      "triangles": 48,
+      "faces": 32,
+      "quads": 16,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 26,
+      "base_triangles": 48
+    },
+    "Pressed edge": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pressed edge.001": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pressed edge.002": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 2,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 2
+    },
+    "Pressed edge.003": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 4,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 4
+    },
+    "Pressed edge.004": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 3,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 3
+    },
+    "Pressed edge.005": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 138,
+      "triangles": 248,
+      "faces": 128,
+      "quads": 120,
+      "ngons": 0,
+      "boundary_edges": 24,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 5,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 5
+    },
+    "Reinforced skirt": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 544,
+      "quads": 544,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 273,
+      "base_triangles": 480
+    },
+    "Reinforced skirt.001": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 544,
+      "quads": 544,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 273,
+      "base_triangles": 480
+    },
+    "Sleeve • gathered.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 580,
+      "triangles": 1156,
+      "faces": 562,
+      "quads": 560,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 580,
+      "base_triangles": 1156
+    },
+    "Sleeve • gathered.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 580,
+      "triangles": 1156,
+      "faces": 562,
+      "quads": 560,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 580,
+      "base_triangles": 1156
+    },
+    "Sleeve • outer seam.L": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 52,
+      "triangles": 50,
+      "faces": 25,
+      "quads": 25,
+      "ngons": 0,
+      "boundary_edges": 52,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 52,
+      "base_triangles": 50
+    },
+    "Sleeve • outer seam.R": {
+      "collection": "Arms",
+      "type": "MESH",
+      "vertices": 52,
+      "triangles": 50,
+      "faces": 25,
+      "quads": 25,
+      "ngons": 0,
+      "boundary_edges": 52,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 52,
+      "base_triangles": 50
+    },
+    "Stand collar": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 406,
+      "triangles": 808,
+      "faces": 404,
+      "quads": 404,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 203,
+      "base_triangles": 336
+    },
+    "Tiger rib 1": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 370,
+      "triangles": 736,
+      "faces": 368,
+      "quads": 368,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 185,
+      "base_triangles": 288
+    },
+    "Tiger rib 2": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 370,
+      "triangles": 736,
+      "faces": 368,
+      "quads": 368,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 185,
+      "base_triangles": 288
+    },
+    "Tiger rib 3": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 370,
+      "triangles": 736,
+      "faces": 368,
+      "quads": 368,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 185,
+      "base_triangles": 288
+    },
+    "Tiger rib clasp": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 80,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 40,
+      "base_triangles": 54
+    },
+    "Topstitch": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 156,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 156,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 156,
+      "base_triangles": 156
+    },
+    "Topstitch.001": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 156,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 156,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 156,
+      "base_triangles": 156
+    },
+    "Topstitch.002": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 156,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 156,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 156,
+      "base_triangles": 156
+    },
+    "Topstitch.003": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 156,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 156,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 156,
+      "base_triangles": 156
+    },
+    "Topstitch.004": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 156,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 156,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 156,
+      "base_triangles": 156
+    },
+    "Topstitch.005": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 156,
+      "triangles": 156,
+      "faces": 78,
+      "quads": 78,
+      "ngons": 0,
+      "boundary_edges": 156,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 156,
+      "base_triangles": 156
+    },
+    "Tunic · crossing bias": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 544,
+      "quads": 544,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 273,
+      "base_triangles": 480
+    },
+    "Tunic · fitted wool": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 1736,
+      "triangles": 3360,
+      "faces": 1680,
+      "quads": 1680,
+      "ngons": 0,
+      "boundary_edges": 112,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 1736,
+      "base_triangles": 3360
+    },
+    "Tunic · inner pleat": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 546,
+      "triangles": 1088,
+      "faces": 544,
+      "quads": 544,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 273,
+      "base_triangles": 480
+    },
+    "Turned hem": {
+      "collection": "Torso",
+      "type": "CURVE",
+      "vertices": 288,
+      "triangles": 576,
+      "faces": 288,
+      "quads": 288,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0
+    },
+    "Wrapped throat": {
+      "collection": "Torso",
+      "type": "MESH",
+      "vertices": 416,
+      "triangles": 768,
+      "faces": 384,
+      "quads": 384,
+      "ngons": 0,
+      "boundary_edges": 64,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 416,
+      "base_triangles": 768
+    }
+  },
+  "contact_pairs": [
+    [
+      "Battle mantle • gathered pleat",
+      "Battle mantle • gathered pleat.001",
+      1420
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • waxed cross laces",
+      872
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • waxed cross laces.001",
+      872
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • torn fall",
+      766
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • torn fall.001",
+      722
+    ],
+    [
+      "Mantle • torn fall",
+      "Mantle • weathered hem",
+      698
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • torn fall.001",
+      696
+    ],
+    [
+      "Mantle • torn fall.001",
+      "Mantle • weathered hem.001",
+      673
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • side piping.001",
+      614
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Battle mantle • gathered pleat.002",
+      612
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • side piping",
+      612
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | rim",
+      594
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • clasp backing",
+      573
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping.002",
+      560
+    ],
+    [
+      "Pauldron • lacquer glint.002",
+      "Pauldron • tiger stripe 3",
+      542
+    ],
+    [
+      "Pauldron • lacquer glint.001",
+      "Pauldron • tiger stripe 2",
+      540
+    ],
+    [
+      "Pauldron • lacquer glint",
+      "Pauldron • tiger stripe 1",
+      531
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.001",
+      525
+    ],
+    [
+      "Fold • piping",
+      "Mantle • clasp backing",
+      523
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • inner binding",
+      523
+    ],
+    [
+      "Stand collar",
+      "Wrapped throat",
+      521
+    ],
+    [
+      "Pauldron • rolled bevel.003",
+      "Pauldron • tiger stripe 2",
+      511
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | piping",
+      506
+    ],
+    [
+      "Pauldron • rolled bevel.005",
+      "Pauldron • tiger stripe 3",
+      506
+    ],
+    [
+      "Pauldron • rolled bevel.001",
+      "Pauldron • tiger stripe 1",
+      503
+    ],
+    [
+      "Pauldron • rolled bevel.004",
+      "Pauldron • tiger stripe 3",
+      501
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • clasp backing",
+      497
+    ],
+    [
+      "Pauldron • rolled bevel.002",
+      "Pauldron • tiger stripe 2",
+      497
+    ],
+    [
+      "Pauldron • rolled bevel",
+      "Pauldron • tiger stripe 1",
+      491
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • side piping.001",
+      472
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • side piping",
+      464
+    ],
+    [
+      "Harem trouser • bias folds",
+      "Outer trouser seam",
+      446
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Fold • piping.003",
+      437
+    ],
+    [
+      "Harem trouser • bias folds",
+      "Outer trouser seam.001",
+      430
+    ],
+    [
+      "Boot • rear stay",
+      "Boot • side piping",
+      427
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Battle mantle • gathered pleat.002",
+      426
+    ],
+    [
+      "Boot • leather quarters.003",
+      "Boot • side piping.001",
+      424
+    ],
+    [
+      "Boot • rear stay.001",
+      "Boot • side piping.001",
+      419
+    ],
+    [
+      "Boot • leather quarters",
+      "Boot • side piping",
+      409
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • torn fall.001",
+      392
+    ],
+    [
+      "Tunic · fitted wool",
+      "Turned hem",
+      392
+    ],
+    [
+      "Boot • leather quarters.002",
+      "Boot • side piping.001",
+      388
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart",
+      382
+    ],
+    [
+      "Boot • leather quarters.001",
+      "Boot • side piping",
+      379
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • saddle stitches.001",
+      376
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • torn fall",
+      372
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • saddle stitches",
+      359
+    ],
+    [
+      "Pauldron • collar binding",
+      "Pauldron • inner binding",
+      351
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • torn fall.001",
+      348
+    ],
+    [
+      "Bronze piping.001",
+      "Diagonal leather baldric",
+      345
+    ],
+    [
+      "Mantle • selvedge.002",
+      "Mantle • torn fall.001",
+      344
+    ],
+    [
+      "Flat fell seam.002",
+      "Tunic · fitted wool",
+      339
+    ],
+    [
+      "Mantle • selvedge",
+      "Mantle • torn fall",
+      329
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • clasp backing",
+      325
+    ],
+    [
+      "Flat fell seam",
+      "Tunic · fitted wool",
+      317
+    ],
+    [
+      "Flat fell seam.003",
+      "Tunic · fitted wool",
+      317
+    ],
+    [
+      "Inlaid shadow",
+      "Tiger rib 1",
+      314
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart.002",
+      312
+    ],
+    [
+      "Inlaid shadow.002",
+      "Tiger rib 3",
+      312
+    ],
+    [
+      "Inlaid shadow.001",
+      "Tiger rib 2",
+      311
+    ],
+    [
+      "Bronze glint",
+      "Tiger rib 1",
+      305
+    ],
+    [
+      "Bronze glint.001",
+      "Tiger rib 2",
+      305
+    ],
+    [
+      "Bronze glint.002",
+      "Tiger rib 3",
+      303
+    ],
+    [
+      "Bronze piping",
+      "Diagonal leather baldric",
+      303
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · fitted wool",
+      299
+    ],
+    [
+      "Flat fell seam.001",
+      "Tunic · fitted wool",
+      293
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart.001",
+      291
+    ],
+    [
+      "Baldric stitching",
+      "Diagonal leather baldric",
+      282
+    ],
+    [
+      "Bound edge.001",
+      "Diagonal leather baldric",
+      277
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • side piping",
+      276
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • side piping.001",
+      274
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • side piping",
+      272
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • side piping.001",
+      272
+    ],
+    [
+      "Stand collar",
+      "Tunic · fitted wool",
+      272
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • side piping.001",
+      270
+    ],
+    [
+      "Collar welt",
+      "Stand collar",
+      267
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • side piping",
+      264
+    ],
+    [
+      "Reinforced skirt",
+      "Tunic · fitted wool",
+      264
+    ],
+    [
+      "Baldric stitching.001",
+      "Diagonal leather baldric",
+      263
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • torn fall",
+      260
+    ],
+    [
+      "Bound edge",
+      "Diagonal leather baldric",
+      260
+    ],
+    [
+      "Baldric · back",
+      "Harness welt.001",
+      254
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • side piping",
+      254
+    ],
+    [
+      "Lower left wrap",
+      "Tunic · fitted wool",
+      249
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | nape seam",
+      247
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • side piping.001",
+      246
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Sleeve • gathered.L",
+      224
+    ],
+    [
+      "Baldric · back",
+      "Harness welt",
+      222
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tunic · fitted wool",
+      219
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping.003",
+      209
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | crown seam",
+      206
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Sleeve • gathered.L",
+      200
+    ],
+    [
+      "Baldric · back",
+      "Tiger rib 1",
+      198
+    ],
+    [
+      "Lower left wrap",
+      "Lower right wrap",
+      198
+    ],
+    [
+      "Boot • saddle stitches",
+      "Boot • side piping",
+      196
+    ],
+    [
+      "Lower left wrap",
+      "Pressed edge",
+      192
+    ],
+    [
+      "Pauldron • inner binding",
+      "Tunic · fitted wool",
+      190
+    ],
+    [
+      "Pressed edge.003",
+      "Tunic · inner pleat",
+      189
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Stand collar",
+      188
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • laminated welt",
+      186
+    ],
+    [
+      "Boot • saddle stitches.001",
+      "Boot • side piping.001",
+      186
+    ],
+    [
+      "Pressed edge.002",
+      "Tunic · crossing bias",
+      184
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • laminated welt.001",
+      182
+    ],
+    [
+      "Lower right wrap",
+      "Pressed edge.001",
+      181
+    ],
+    [
+      "Boot • fitted upper",
+      "Gathered rib knit",
+      180
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Wrapped throat",
+      180
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove • wrapped wrist.L",
+      180
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove • wrapped wrist.R",
+      178
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Gathered rib knit.001",
+      174
+    ],
+    [
+      "Pauldron • inner binding",
+      "Wrapped throat",
+      173
+    ],
+    [
+      "Pressed edge.005",
+      "Reinforced skirt.001",
+      173
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • leather tab",
+      172
+    ],
+    [
+      "Cowl | piping",
+      "Cowl | rim",
+      170
+    ],
+    [
+      "Lower right wrap",
+      "Topstitch.001",
+      168
+    ],
+    [
+      "Pauldron • inner binding",
+      "Stand collar",
+      168
+    ],
+    [
+      "Pressed edge.004",
+      "Reinforced skirt",
+      166
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart.003",
+      164
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove • wrapped wrist.L.001",
+      162
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove • wrapped wrist.L.002",
+      162
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove • wrapped wrist.R.001",
+      162
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove • wrapped wrist.R.002",
+      162
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • leather tab.001",
+      160
+    ],
+    [
+      "Glove • high cuff • seam",
+      "Glove • high cuff.R",
+      160
+    ],
+    [
+      "Glove • high cuff • seam.001",
+      "Glove • high cuff.L",
+      160
+    ],
+    [
+      "Topstitch.003",
+      "Tunic · inner pleat",
+      148
+    ],
+    [
+      "Boot • leather quarters.003",
+      "Boot • saddle stitches.001",
+      146
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove.R",
+      146
+    ],
+    [
+      "Topstitch.002",
+      "Tunic · crossing bias",
+      145
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.002",
+      144
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove.L",
+      144
+    ],
+    [
+      "Glove • wrapped wrist.R",
+      "Glove • wrapped wrist.R.001",
+      144
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • lace facing.003",
+      143
+    ],
+    [
+      "Reinforced skirt",
+      "Topstitch.004",
+      143
+    ],
+    [
+      "Glove • wrapped wrist.L",
+      "Glove • wrapped wrist.L.001",
+      142
+    ],
+    [
+      "Lower left wrap",
+      "Topstitch",
+      142
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • lace facing",
+      141
+    ],
+    [
+      "Gathered rib knit.001",
+      "Harem trouser • bias folds",
+      141
+    ],
+    [
+      "Boot • leather quarters.002",
+      "Boot • saddle stitches.001",
+      139
+    ],
+    [
+      "Glove • high cuff.L",
+      "Sleeve • gathered.L",
+      136
+    ],
+    [
+      "Glove • high cuff.R",
+      "Sleeve • gathered.R",
+      136
+    ],
+    [
+      "Boot • leather quarters",
+      "Boot • saddle stitches",
+      135
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • shaped sole.001",
+      133
+    ],
+    [
+      "Baldric · back",
+      "Tiger rib 2",
+      132
+    ],
+    [
+      "Boot • leather quarters.001",
+      "Boot • saddle stitches",
+      131
+    ],
+    [
+      "Reinforced skirt.001",
+      "Topstitch.005",
+      131
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Sleeve • gathered.R",
+      129
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • shaped sole",
+      128
+    ],
+    [
+      "Mask | cranium",
+      "Mask | throat gasket",
+      124
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • lace facing.002",
+      122
+    ],
+    [
+      "Glove • wrapped wrist.L.001",
+      "Glove • wrapped wrist.L.002",
+      122
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • weathered hem.001",
+      122
+    ],
+    [
+      "Glove • pad.L",
+      "Glove • piping.001",
+      121
+    ],
+    [
+      "Glove • pad.R",
+      "Glove • piping",
+      121
+    ],
+    [
+      "Glove • wrapped wrist.R.001",
+      "Glove • wrapped wrist.R.002",
+      120
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tiger rib 3",
+      118
+    ],
+    [
+      "Gathered rib knit",
+      "Harem trouser • bias folds",
+      117
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tiger rib 1",
+      116
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Tunic · fitted wool",
+      116
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Tunic · fitted wool",
+      116
+    ],
+    [
+      "Tunic · crossing bias",
+      "Tunic · inner pleat",
+      116
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tunic · fitted wool",
+      115
+    ],
+    [
+      "Boot • side piping",
+      "Boot • waxed cross laces",
+      114
+    ],
+    [
+      "Mask | cranium",
+      "Mask | neck",
+      112
+    ],
+    [
+      "Boot • side piping.001",
+      "Boot • waxed cross laces.001",
+      110
+    ],
+    [
+      "Folded hem.001",
+      "Lower right wrap",
+      110
+    ],
+    [
+      "Folded hem.003",
+      "Tunic · inner pleat",
+      110
+    ],
+    [
+      "Mantle • clasp backing",
+      "Wrapped throat",
+      110
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · crossing bias",
+      109
+    ],
+    [
+      "Glove • wrapped wrist.L",
+      "Sleeve • gathered.L",
+      108
+    ],
+    [
+      "Glove • wrapped wrist.R",
+      "Sleeve • gathered.R",
+      108
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • torn fall.001",
+      108
+    ],
+    [
+      "Tunic · crossing bias",
+      "Tunic · fitted wool",
+      108
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • saddle stitches.001",
+      106
+    ],
+    [
+      "Folded hem",
+      "Lower left wrap",
+      106
+    ],
+    [
+      "Folded hem.004",
+      "Reinforced skirt",
+      106
+    ],
+    [
+      "Folded hem.005",
+      "Reinforced skirt.001",
+      106
+    ],
+    [
+      "Diagonal leather baldric",
+      "Wrapped throat",
+      104
+    ],
+    [
+      "Folded hem.002",
+      "Tunic · crossing bias",
+      104
+    ],
+    [
+      "Lower left wrap",
+      "Panel edge",
+      104
+    ],
+    [
+      "Panel edge.005",
+      "Reinforced skirt.001",
+      103
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • eyelet rings.001",
+      102
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge.001",
+      102
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · crossing bias",
+      102
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • saddle stitches",
+      100
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • torn fall.001",
+      100
+    ],
+    [
+      "Mask | neck",
+      "Mask | throat gasket",
+      100
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • loose yarn.034",
+      99
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • eyelet rings",
+      98
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • shaped sole",
+      98
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • shaped sole.001",
+      98
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • saddle stitches.001",
+      98
+    ],
+    [
+      "Collar welt.001",
+      "Stand collar",
+      98
+    ],
+    [
+      "Collar welt.002",
+      "Stand collar",
+      98
+    ],
+    [
+      "Panel edge.003",
+      "Tunic · inner pleat",
+      98
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • lace facing.001",
+      96
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • saddle stitches",
+      96
+    ],
+    [
+      "Panel edge.004",
+      "Reinforced skirt",
+      95
+    ],
+    [
+      "Collar welt",
+      "Cowl | bias-cut outer and lining",
+      92
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • leather tab",
+      90
+    ],
+    [
+      "Folded hem.001",
+      "Tunic · crossing bias",
+      90
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • weathered hem",
+      90
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • weathered hem.001",
+      90
+    ],
+    [
+      "Clasp edge",
+      "Tiger rib clasp",
+      88
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall",
+      88
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • loose yarn.005",
+      88
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tiger rib 2",
+      86
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge",
+      86
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • weathered hem.001",
+      86
+    ],
+    [
+      "Baldric · back",
+      "Diagonal leather baldric",
+      85
+    ],
+    [
+      "Baldric · back",
+      "Inlaid shadow",
+      84
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "Mantle • weathered hem.001",
+      84
+    ],
+    [
+      "Mantle • rear tab",
+      "Mantle • torn fall.001",
+      84
+    ],
+    [
+      "Pauldron • collar binding",
+      "Wrapped throat",
+      84
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • weathered hem",
+      82
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • weathered hem.001",
+      82
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • weathered hem.001",
+      82
+    ],
+    [
+      "Mask | pressed jaw and recessed visor",
+      "Mask | throat gasket",
+      82
+    ],
+    [
+      "Baldric · back",
+      "Wrapped throat",
+      80
+    ],
+    [
+      "Diagonal leather baldric",
+      "Inlaid shadow",
+      80
+    ],
+    [
+      "Baldric · back",
+      "Bronze glint",
+      78
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · inner pleat",
+      78
+    ],
+    [
+      "Mantle • clasp backing",
+      "Stand collar",
+      78
+    ],
+    [
+      "Pauldron • inset rivet",
+      "Pauldron • tiger stripe 1",
+      78
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • loose yarn.032",
+      77
+    ],
+    [
+      "Mantle • clasp backing",
+      "Tunic · fitted wool",
+      76
+    ],
+    [
+      "Pauldron • inset rivet.001",
+      "Pauldron • tiger stripe 1",
+      74
+    ],
+    [
+      "Bound edge",
+      "Tiger rib 2",
+      72
+    ],
+    [
+      "Pauldron • inset rivet.004",
+      "Pauldron • tiger stripe 3",
+      72
+    ],
+    [
+      "Pauldron • inset rivet.003",
+      "Pauldron • tiger stripe 2",
+      71
+    ],
+    [
+      "Tiger rib 1",
+      "Tunic · fitted wool",
+      70
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.003",
+      69
+    ],
+    [
+      "Mantle • loose yarn",
+      "Mantle • weathered hem",
+      69
+    ],
+    [
+      "Mask | neck",
+      "Mask | pressed jaw and recessed visor",
+      69
+    ],
+    [
+      "Pauldron • inset rivet.005",
+      "Pauldron • tiger stripe 3",
+      69
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping",
+      68
+    ],
+    [
+      "Harness welt",
+      "Tiger rib 2",
+      68
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • weathered hem.001",
+      68
+    ],
+    [
+      "Pauldron • inset rivet.002",
+      "Pauldron • tiger stripe 2",
+      68
+    ],
+    [
+      "Reinforced skirt",
+      "Reinforced skirt.001",
+      68
+    ],
+    [
+      "Bronze piping",
+      "Tiger rib 2",
+      66
+    ],
+    [
+      "Flat fell seam.001",
+      "Tiger rib 1",
+      66
+    ],
+    [
+      "Lower left wrap",
+      "Turned hem",
+      66
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • saddle stitches",
+      65
+    ],
+    [
+      "Harness welt.001",
+      "Wrapped throat",
+      65
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • torn fall",
+      65
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • leather tab.001",
+      64
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • saddle stitches",
+      62
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • weathered hem",
+      62
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • rear stay",
+      61
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • rear stay.001",
+      61
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • saddle stitches.001",
+      60
+    ],
+    [
+      "Bronze glint.001",
+      "Diagonal leather baldric",
+      60
+    ],
+    [
+      "Pressed edge.005",
+      "Tiger rib 3",
+      60
+    ],
+    [
+      "Bound edge",
+      "Tiger rib 1",
+      58
+    ],
+    [
+      "Bronze glint",
+      "Diagonal leather baldric",
+      58
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • torn fall",
+      58
+    ],
+    [
+      "Tunic · fitted wool",
+      "Tunic · inner pleat",
+      58
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "Mantle • torn fall.001",
+      57
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping",
+      56
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "Mantle • weathered hem.001",
+      56
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • weathered hem.001",
+      56
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • rear rivet",
+      54
+    ],
+    [
+      "Boot • lug.007",
+      "Boot • shaped sole",
+      54
+    ],
+    [
+      "Boot • lug.015",
+      "Boot • shaped sole.001",
+      54
+    ],
+    [
+      "Boot • lug.016",
+      "Boot • shaped sole.001",
+      54
+    ],
+    [
+      "Inlaid shadow.002",
+      "Reinforced skirt.001",
+      54
+    ],
+    [
+      "Lower right wrap",
+      "Turned hem",
+      54
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • torn fall",
+      54
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • weathered hem",
+      54
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • torn fall.001",
+      53
+    ],
+    [
+      "Tiger rib 1",
+      "Tiger rib clasp",
+      53
+    ],
+    [
+      "Tiger rib 2",
+      "Tiger rib clasp",
+      53
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Fold • piping",
+      52
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Wrapped throat",
+      52
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Wrapped throat",
+      51
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • rear tab",
+      50
+    ],
+    [
+      "Boot • lug.005",
+      "Boot • shaped sole",
+      50
+    ],
+    [
+      "Boot • lug.006",
+      "Boot • shaped sole",
+      50
+    ],
+    [
+      "Boot • lug.012",
+      "Boot • shaped sole.001",
+      50
+    ],
+    [
+      "Diagonal leather baldric",
+      "Sleeve • gathered.L",
+      50
+    ],
+    [
+      "Folded hem.001",
+      "Lower left wrap",
+      50
+    ],
+    [
+      "Inlaid shadow.002",
+      "Peened rivet.005",
+      50
+    ],
+    [
+      "Boot • lug.013",
+      "Boot • shaped sole.001",
+      49
+    ],
+    [
+      "Flat fell seam.001",
+      "Tiger rib 3",
+      48
+    ],
+    [
+      "Panel edge.005",
+      "Tiger rib clasp",
+      48
+    ],
+    [
+      "Boot • lug.004",
+      "Boot • shaped sole",
+      47
+    ],
+    [
+      "Boot • lug.011",
+      "Boot • shaped sole.001",
+      47
+    ],
+    [
+      "Harness welt.001",
+      "Tiger rib 1",
+      47
+    ],
+    [
+      "Flat fell seam.001",
+      "Tiger rib 2",
+      46
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • weathered hem",
+      46
+    ],
+    [
+      "Boot • lug.003",
+      "Boot • shaped sole",
+      45
+    ],
+    [
+      "Boot • lug.014",
+      "Boot • shaped sole.001",
+      45
+    ],
+    [
+      "Bound edge.001",
+      "Tiger rib 1",
+      45
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • saddle stitches.001",
+      44
+    ],
+    [
+      "Boot • lug.002",
+      "Boot • shaped sole",
+      44
+    ],
+    [
+      "Bronze glint.001",
+      "Panel edge.004",
+      44
+    ],
+    [
+      "Cowl | crown seam",
+      "Cowl | rim",
+      44
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • torn fall.001",
+      44
+    ],
+    [
+      "Mask | cranium",
+      "Mask | pressed jaw and recessed visor",
+      44
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tiger rib clasp",
+      44
+    ],
+    [
+      "Tiger rib 2",
+      "Tunic · fitted wool",
+      44
+    ],
+    [
+      "Tiger rib 3",
+      "Tiger rib clasp",
+      44
+    ],
+    [
+      "Tiger rib 3",
+      "Tunic · fitted wool",
+      44
+    ],
+    [
+      "Boot • lug.010",
+      "Boot • shaped sole.001",
+      43
+    ],
+    [
+      "Mantle • selvedge.002",
+      "Mantle • weathered hem.001",
+      43
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • weathered hem.001",
+      43
+    ],
+    [
+      "Peened rivet.005",
+      "Reinforced skirt.001",
+      43
+    ],
+    [
+      "Boot • lug.008",
+      "Boot • shaped sole",
+      42
+    ],
+    [
+      "Boot • lug.017",
+      "Boot • shaped sole.001",
+      42
+    ],
+    [
+      "Harness welt",
+      "Tiger rib 1",
+      42
+    ],
+    [
+      "Bronze piping.001",
+      "Tiger rib 1",
+      41
+    ],
+    [
+      "Peened rivet.005",
+      "Tiger rib 3",
+      41
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | rim",
+      40
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · inner pleat",
+      40
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • leather quarters",
+      38
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • leather quarters.002",
+      38
+    ],
+    [
+      "Boot • lug.001",
+      "Boot • shaped sole",
+      38
+    ],
+    [
+      "Bound edge",
+      "Inlaid shadow",
+      38
+    ],
+    [
+      "Bronze glint.001",
+      "Harness welt",
+      38
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | rim",
+      38
+    ],
+    [
+      "Cowl | dart.003",
+      "Cowl | rim",
+      38
+    ],
+    [
+      "Peened rivet.004",
+      "Reinforced skirt.001",
+      38
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • leather quarters.001",
+      37
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • leather quarters.003",
+      37
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • leather tab",
+      36
+    ],
+    [
+      "Bronze piping",
+      "Tiger rib 1",
+      36
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | rim",
+      36
+    ],
+    [
+      "Harness welt",
+      "Inlaid shadow.001",
+      36
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "Mantle • weathered hem.001",
+      36
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • weathered hem.001",
+      36
+    ],
+    [
+      "Bronze glint.002",
+      "Tiger rib clasp",
+      35
+    ],
+    [
+      "Peened rivet.003",
+      "Reinforced skirt",
+      35
+    ],
+    [
+      "Bound edge",
+      "Bronze glint",
+      34
+    ],
+    [
+      "Bronze glint",
+      "Bronze piping",
+      34
+    ],
+    [
+      "Flat fell seam",
+      "Stand collar",
+      34
+    ],
+    [
+      "Flat fell seam.001",
+      "Inlaid shadow",
+      34
+    ],
+    [
+      "Flat fell seam.003",
+      "Pauldron • inner binding",
+      34
+    ],
+    [
+      "Folded hem.003",
+      "Tunic · crossing bias",
+      34
+    ],
+    [
+      "Inlaid shadow.002",
+      "Pressed edge.005",
+      34
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • torn fall.001",
+      34
+    ],
+    [
+      "Panel edge.004",
+      "Tiger rib 2",
+      34
+    ],
+    [
+      "Peened rivet.002",
+      "Reinforced skirt",
+      34
+    ],
+    [
+      "Reinforced skirt",
+      "Tunic · inner pleat",
+      34
+    ],
+    [
+      "Folded hem.004",
+      "Tunic · fitted wool",
+      33
+    ],
+    [
+      "Mantle • bronze rivet",
+      "Mantle • leather tab",
+      33
+    ],
+    [
+      "Mantle • bronze rivet.001",
+      "Mantle • leather tab.001",
+      33
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • torn fall",
+      33
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • torn fall.001",
+      33
+    ],
+    [
+      "Baldric · back",
+      "Bronze glint.001",
+      32
+    ],
+    [
+      "Bronze glint.002",
+      "Pressed edge.005",
+      32
+    ],
+    [
+      "Bronze piping",
+      "Inlaid shadow",
+      32
+    ],
+    [
+      "Cowl | nape seam",
+      "Stand collar",
+      32
+    ],
+    [
+      "Flat fell seam.002",
+      "Stand collar",
+      32
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • torn fall",
+      32
+    ],
+    [
+      "Folded hem.004",
+      "Reinforced skirt.001",
+      32
+    ],
+    [
+      "Inlaid shadow.001",
+      "Panel edge.005",
+      32
+    ],
+    [
+      "Inlaid shadow.001",
+      "Reinforced skirt.001",
+      32
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • weathered hem",
+      31
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "Mantle • weathered hem.001",
+      31
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • torn fall.001",
+      31
+    ],
+    [
+      "Peened rivet.006",
+      "Tiger rib 1",
+      31
+    ],
+    [
+      "Baldric · back",
+      "Sleeve • gathered.L",
+      30
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • saddle stitches.001",
+      30
+    ],
+    [
+      "Boot • lug",
+      "Boot • shaped sole",
+      30
+    ],
+    [
+      "Boot • lug.009",
+      "Boot • shaped sole.001",
+      30
+    ],
+    [
+      "Bound edge",
+      "Bronze glint.001",
+      30
+    ],
+    [
+      "Bronze glint",
+      "Harness welt.001",
+      30
+    ],
+    [
+      "Flat fell seam.003",
+      "Stand collar",
+      30
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • rolled bevel",
+      30
+    ],
+    [
+      "Pressed edge.004",
+      "Tunic · inner pleat",
+      30
+    ],
+    [
+      "Cowl | piping",
+      "Stand collar",
+      29
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • torn fall.001",
+      29
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "Mantle • torn fall.001",
+      29
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • saddle stitches",
+      28
+    ],
+    [
+      "Flat fell seam",
+      "Reinforced skirt",
+      28
+    ],
+    [
+      "Flat fell seam.001",
+      "Stand collar",
+      28
+    ],
+    [
+      "Fold • piping",
+      "Sleeve • gathered.L",
+      28
+    ],
+    [
+      "Harness welt",
+      "Inlaid shadow",
+      28
+    ],
+    [
+      "Lower left wrap",
+      "Tunic · crossing bias",
+      28
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • rear tab",
+      28
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "Mantle • weathered hem",
+      28
+    ],
+    [
+      "Panel edge.005",
+      "Reinforced skirt",
+      28
+    ],
+    [
+      "Panel edge.005",
+      "Tiger rib 2",
+      28
+    ],
+    [
+      "Reinforced skirt",
+      "Tiger rib 2",
+      28
+    ],
+    [
+      "Tiger rib 3",
+      "Topstitch.005",
+      28
+    ],
+    [
+      "Folded hem.004",
+      "Tunic · inner pleat",
+      27
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • torn fall",
+      27
+    ],
+    [
+      "Baldric stitching",
+      "Tiger rib 2",
+      26
+    ],
+    [
+      "Baldric · back",
+      "Inlaid shadow.001",
+      26
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • selvedge.001",
+      26
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • waxed cross laces",
+      26
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • side piping",
+      26
+    ],
+    [
+      "Diagonal leather baldric",
+      "Inlaid shadow.001",
+      26
+    ],
+    [
+      "Flat fell seam",
+      "Sleeve • gathered.L",
+      26
+    ],
+    [
+      "Flat fell seam.002",
+      "Pauldron • inner binding",
+      26
+    ],
+    [
+      "Flat fell seam.002",
+      "Sleeve • gathered.R",
+      26
+    ],
+    [
+      "Harness welt.001",
+      "Sleeve • gathered.L",
+      26
+    ],
+    [
+      "Inlaid shadow",
+      "Tunic · fitted wool",
+      26
+    ],
+    [
+      "Mantle • rear rivet",
+      "Mantle • rear tab",
+      26
+    ],
+    [
+      "Pauldron • collar binding",
+      "Tunic · fitted wool",
+      26
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.011",
+      25
+    ],
+    [
+      "Folded hem.005",
+      "Pressed edge.005",
+      25
+    ],
+    [
+      "Mantle • selvedge",
+      "Mantle • weathered hem",
+      25
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • selvedge.003",
+      24
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • waxed cross laces.001",
+      24
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • waxed cross laces",
+      24
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.008",
+      24
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.009",
+      24
+    ],
+    [
+      "Flat fell seam.001",
+      "Turned hem",
+      24
+    ],
+    [
+      "Flat fell seam.002",
+      "Reinforced skirt.001",
+      24
+    ],
+    [
+      "Flat fell seam.003",
+      "Turned hem",
+      24
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall.001",
+      24
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • weathered hem.001",
+      24
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • torn fall.001",
+      24
+    ],
+    [
+      "Peened rivet.012",
+      "Tiger rib 1",
+      24
+    ],
+    [
+      "Peened rivet.013",
+      "Tiger rib 1",
+      24
+    ],
+    [
+      "Peened rivet.015",
+      "Tiger rib 2",
+      24
+    ],
+    [
+      "Peened rivet.018",
+      "Tiger rib 3",
+      24
+    ],
+    [
+      "Baldric stitching.001",
+      "Tiger rib 1",
+      23
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • rear stay",
+      23
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • rear stay.001",
+      23
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.010",
+      23
+    ],
+    [
+      "Folded hem.003",
+      "Pressed edge.003",
+      23
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "Mantle • weathered hem",
+      23
+    ],
+    [
+      "Peened rivet.016",
+      "Tiger rib 2",
+      23
+    ],
+    [
+      "Peened rivet.019",
+      "Tiger rib 3",
+      23
+    ],
+    [
+      "Peened rivet.021",
+      "Tiger rib clasp",
+      23
+    ],
+    [
+      "Peened rivet.022",
+      "Tiger rib clasp",
+      23
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • waxed cross laces.001",
+      22
+    ],
+    [
+      "Bronze glint.001",
+      "Bronze piping",
+      22
+    ],
+    [
+      "Bronze glint.002",
+      "Topstitch.005",
+      22
+    ],
+    [
+      "Cowl | crown seam",
+      "Cowl | piping",
+      22
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.006",
+      22
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.007",
+      22
+    ],
+    [
+      "Lower left wrap",
+      "Pressed edge.002",
+      22
+    ],
+    [
+      "Lower right wrap",
+      "Pressed edge.003",
+      22
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • weathered hem",
+      22
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "Mantle • weathered hem.001",
+      22
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "Mantle • weathered hem.001",
+      22
+    ],
+    [
+      "Panel edge",
+      "Tunic · crossing bias",
+      22
+    ],
+    [
+      "Peened rivet.017",
+      "Tiger rib 2",
+      22
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tiger rib 2",
+      22
+    ],
+    [
+      "Bound edge",
+      "Tiger rib 3",
+      21
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | nape seam",
+      21
+    ],
+    [
+      "Flat fell seam",
+      "Turned hem",
+      21
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "Mantle • torn fall.001",
+      21
+    ],
+    [
+      "Panel edge.002",
+      "Pressed edge.002",
+      21
+    ],
+    [
+      "Peened rivet.014",
+      "Tiger rib 1",
+      21
+    ],
+    [
+      "Tunic · fitted wool",
+      "Wrapped throat",
+      21
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • waxed cross laces",
+      20
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • side piping.001",
+      20
+    ],
+    [
+      "Bound edge",
+      "Inlaid shadow.001",
+      20
+    ],
+    [
+      "Bronze piping",
+      "Inlaid shadow.001",
+      20
+    ],
+    [
+      "Inlaid shadow.002",
+      "Tiger rib clasp",
+      20
+    ],
+    [
+      "Inlaid shadow.002",
+      "Tunic · fitted wool",
+      20
+    ],
+    [
+      "Mantle • clasp backing",
+      "Sleeve • gathered.L",
+      20
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • weathered hem.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "Mantle • weathered hem.001",
+      20
+    ],
+    [
+      "Peened rivet.001",
+      "Stand collar",
+      20
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • leather quarters.001",
+      19
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • waxed cross laces.001",
+      19
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • saddle stitches",
+      19
+    ],
+    [
+      "Collar welt",
+      "Collar welt.001",
+      19
+    ],
+    [
+      "Folded hem",
+      "Pressed edge",
+      19
+    ],
+    [
+      "Folded hem.004",
+      "Pressed edge.004",
+      19
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "Mantle • torn fall.001",
+      19
+    ],
+    [
+      "Panel edge.004",
+      "Pressed edge.004",
+      19
+    ],
+    [
+      "Peened rivet.020",
+      "Tiger rib 3",
+      19
+    ],
+    [
+      "Pressed edge.005",
+      "Tiger rib clasp",
+      19
+    ],
+    [
+      "Bronze glint",
+      "Tunic · fitted wool",
+      18
+    ],
+    [
+      "Bronze glint.002",
+      "Tunic · fitted wool",
+      18
+    ],
+    [
+      "Collar welt",
+      "Collar welt.002",
+      18
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | nape seam",
+      18
+    ],
+    [
+      "Cowl | rim",
+      "Stand collar",
+      18
+    ],
+    [
+      "Flat fell seam.001",
+      "Wrapped throat",
+      18
+    ],
+    [
+      "Folded hem",
+      "Tunic · crossing bias",
+      18
+    ],
+    [
+      "Inlaid shadow.001",
+      "Tiger rib clasp",
+      18
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "Mantle • torn fall.001",
+      18
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • weathered hem.001",
+      18
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • torn fall.001",
+      18
+    ],
+    [
+      "Panel edge.001",
+      "Pressed edge.001",
+      18
+    ],
+    [
+      "Panel edge.005",
+      "Pressed edge.005",
+      18
+    ],
+    [
+      "Peened rivet",
+      "Stand collar",
+      18
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Sleeve • outer seam.L",
+      17
+    ],
+    [
+      "Bound edge.001",
+      "Harness welt.001",
+      17
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | piping",
+      17
+    ],
+    [
+      "Folded hem.001",
+      "Pressed edge.001",
+      17
+    ],
+    [
+      "Folded hem.002",
+      "Pressed edge.002",
+      17
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • torn fall",
+      17
+    ],
+    [
+      "Baldric stitching",
+      "Inlaid shadow",
+      16
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • leather quarters.003",
+      16
+    ],
+    [
+      "Bound edge",
+      "Harness welt",
+      16
+    ],
+    [
+      "Bronze glint",
+      "Flat fell seam.001",
+      16
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | dart.002",
+      16
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | piping",
+      16
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | piping",
+      16
+    ],
+    [
+      "Cowl | dart.003",
+      "Cowl | nape seam",
+      16
+    ],
+    [
+      "Cowl | dart.003",
+      "Cowl | piping",
+      16
+    ],
+    [
+      "Flat fell seam.001",
+      "Inlaid shadow.002",
+      16
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • weathered hem",
+      16
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Panel edge.003",
+      "Pressed edge.003",
+      16
+    ],
+    [
+      "Panel edge.003",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Baldric · back",
+      "Bound edge.001",
+      15
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | nape seam",
+      15
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.013",
+      15
+    ],
+    [
+      "Flat fell seam.002",
+      "Turned hem",
+      15
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "Mantle • torn fall",
+      15
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • torn fall",
+      15
+    ],
+    [
+      "Baldric stitching",
+      "Inlaid shadow.001",
+      14
+    ],
+    [
+      "Baldric · back",
+      "Bound edge",
+      14
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • saddle stitches.001",
+      14
+    ],
+    [
+      "Boot • rear stay",
+      "Boot • saddle stitches",
+      14
+    ],
+    [
+      "Bound edge.001",
+      "Collar welt.001",
+      14
+    ],
+    [
+      "Bronze glint",
+      "Harness welt",
+      14
+    ],
+    [
+      "Collar welt.001",
+      "Wrapped throat",
+      14
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | dart.003",
+      14
+    ],
+    [
+      "Cowl | nape seam",
+      "Wrapped throat",
+      14
+    ],
+    [
+      "Cowl | piping",
+      "Wrapped throat",
+      14
+    ],
+    [
+      "Folded hem.005",
+      "Tunic · fitted wool",
+      14
+    ],
+    [
+      "Harness welt",
+      "Sleeve • gathered.L",
+      14
+    ],
+    [
+      "Harness welt",
+      "Tiger rib 3",
+      14
+    ],
+    [
+      "Inlaid shadow",
+      "Tiger rib clasp",
+      14
+    ],
+    [
+      "Lower right wrap",
+      "Topstitch.003",
+      14
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • weathered hem",
+      14
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "Mantle • weathered hem",
+      14
+    ],
+    [
+      "Panel edge",
+      "Pressed edge",
+      14
+    ],
+    [
+      "Panel edge.001",
+      "Tunic · fitted wool",
+      14
+    ],
+    [
+      "Baldric · back",
+      "Bronze piping.001",
+      13
+    ],
+    [
+      "Bronze glint.001",
+      "Reinforced skirt",
+      13
+    ],
+    [
+      "Collar welt.001",
+      "Diagonal leather baldric",
+      13
+    ],
+    [
+      "Mantle • loose yarn",
+      "Mantle • torn fall",
+      13
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "Mantle • torn fall.001",
+      13
+    ],
+    [
+      "Baldric stitching",
+      "Bronze glint.001",
+      12
+    ],
+    [
+      "Baldric stitching.001",
+      "Bronze glint",
+      12
+    ],
+    [
+      "Bound edge",
+      "Sleeve • gathered.L",
+      12
+    ],
+    [
+      "Bronze glint",
+      "Tiger rib clasp",
+      12
+    ],
+    [
+      "Bronze glint.001",
+      "Tiger rib clasp",
+      12
+    ],
+    [
+      "Bronze glint.002",
+      "Reinforced skirt.001",
+      12
+    ],
+    [
+      "Bronze piping",
+      "Sleeve • gathered.L",
+      12
+    ],
+    [
+      "Collar welt.002",
+      "Wrapped throat",
+      12
+    ],
+    [
+      "Cowl | rim",
+      "Wrapped throat",
+      12
+    ],
+    [
+      "Folded hem",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Mantle • loose yarn.014",
+      "Mantle • weathered hem",
+      12
+    ],
+    [
+      "Panel edge",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Panel edge.004",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Baldric stitching",
+      "Bronze glint",
+      11
+    ],
+    [
+      "Baldric · back",
+      "Bronze piping",
+      11
+    ],
+    [
+      "Diagonal leather baldric",
+      "Harness welt",
+      11
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tiger rib 3",
+      11
+    ],
+    [
+      "Panel edge.005",
+      "Tunic · fitted wool",
+      11
+    ],
+    [
+      "Baldric stitching",
+      "Tiger rib 1",
+      10
+    ],
+    [
+      "Baldric · back",
+      "Tiger rib 3",
+      10
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • torn fall.001",
+      10
+    ],
+    [
+      "Panel edge",
+      "Topstitch",
+      10
+    ],
+    [
+      "Panel edge.002",
+      "Topstitch.002",
+      10
+    ],
+    [
+      "Pauldron • tiger stripe 1",
+      "Sleeve • gathered.R",
+      10
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • lace facing.001",
+      9
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • lace facing.003",
+      9
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Sleeve • gathered.L",
+      8
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • leather quarters",
+      8
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • leather quarters.002",
+      8
+    ],
+    [
+      "Bound edge.001",
+      "Wrapped throat",
+      8
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | running stitches",
+      8
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • torn fall",
+      8
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • torn fall.001",
+      8
+    ],
+    [
+      "Panel edge.003",
+      "Topstitch.003",
+      8
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Sleeve • outer seam.L",
+      8
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • lace facing",
+      7
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • lace facing.002",
+      7
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • torn fall",
+      7
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Sleeve • outer seam.L",
+      6
+    ],
+    [
+      "Diagonal leather baldric",
+      "Harness welt.001",
+      6
+    ],
+    [
+      "Diagonal leather baldric",
+      "Stand collar",
+      6
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • torn fall",
+      6
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • torn fall",
+      6
+    ],
+    [
+      "Panel edge.001",
+      "Topstitch.001",
+      6
+    ],
+    [
+      "Tiger rib clasp",
+      "Topstitch.005",
+      6
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | running stitches",
+      5
+    ],
+    [
+      "Glove • wrapped wrist.L",
+      "Sleeve • outer seam.L",
+      5
+    ],
+    [
+      "Glove • wrapped wrist.R",
+      "Sleeve • outer seam.R",
+      5
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge.002",
+      5
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • torn fall.001",
+      5
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • rear tab",
+      4
+    ],
+    [
+      "Bound edge.001",
+      "Bronze glint",
+      4
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | running stitches",
+      4
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.L",
+      "Glove • wrapped wrist.L.001",
+      4
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.R",
+      "Glove • wrapped wrist.R.001",
+      4
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • torn fall",
+      4
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Sleeve • outer seam.R",
+      4
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Sleeve • outer seam.R",
+      4
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • leather quarters",
+      3
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • leather quarters.002",
+      3
+    ],
+    [
+      "Peened rivet.005",
+      "Topstitch.005",
+      3
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • leather quarters.001",
+      2
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • leather quarters.003",
+      2
+    ],
+    [
+      "Glove • high cuff.L",
+      "Sleeve • outer seam.L",
+      2
+    ],
+    [
+      "Glove • high cuff.R",
+      "Sleeve • outer seam.R",
+      2
+    ]
+  ]
+}
