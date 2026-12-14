@@ -211,7 +211,7 @@ class Features:
             elif key == "Determined":
                 dz = 0.1*weight
             elif key == "Calm":
-                dz = -0.16*weight
+                dz = 0.035*weight
         if group == "lowerlip":
             # Preserve the volume of the moving vermilion. Both endpoints
             # are offset from the same lip support, including at mid-weight.
