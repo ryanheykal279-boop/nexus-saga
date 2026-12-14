@@ -1,6 +1,23 @@
-# NEXUS SAGA · Hana — Sincerity · Checkpoint pemulihan Fasa 003
+# NEXUS SAGA · Hana — Sincerity · Fasa 003.2
 
 **14 Disember 2026 · NEOFRAME STUDIO · HANA_001 · ALTERRA SAGA**
+
+## Founder Approval Checkpoint · Menunggu keputusan visual
+
+**[Galeri, perbandingan A1 dan laporan audit](review/refined/README.md)** · [Ekspresi statik](review/refined/expressions.jpg) · [Manifest SHA-256](SHA256SUMS)
+
+| Varian | Fail Blender boleh disunting | Showcase | Perbandingan potret | Audit |
+|---|---|---|---|---|
+| Mekanik | [mechanic.blend](models/refined/mechanic.blend) | [Buka](review/refined/mechanic-showcase.png) | [A1 dan 003.2](review/refined/mechanic-compare-portrait.jpg) | [JSON](review/refined/mechanic.json) |
+| Bertopeng | [masked.blend](models/refined/masked.blend) | [Buka](review/refined/masked-showcase.png) | [A1 dan 003.2](review/refined/masked-compare-portrait.jpg) | [JSON](review/refined/masked.json) |
+
+- `9df7991` ialah baseline Fasa 003.1. Kedua-dua fail asal dalam `models/` serta semua render A1 kekal sepadan dengan Git. Cabang pembangunan kekal `phase-003-hana`.
+- `1e99772` mengasingkan laluan simpan dan memperhalusi bahan. `e5fcf96` menyimpan perubahan wajah, rambut, anggota, pakaian dan hud. `3c6537b` menyimpan master refined pertama serta audit awal.
+- `ba922d4` menyimpan pembetulan terakhir pada lipatan, kelim dan sanggul. Tiada bucu terasing, tepi dikongsi lebih dua muka, segi tiga di bawah ambang atau persilangan segi tiga tanpa bucu bersama dalam komponen bersambung dikesan. Audit muka mekanik lulus untuk 51 keadaan berasingan. Kedua-dua fail dibuka semula daripada klon GitHub.
+- `d28538e` menyimpan 28 PNG Cycles, tujuh helaian perbandingan dan ekspresi, skrip serta petikan log. Semua PNG sudah tersedia semasa sesi disambung. Tiada pemodelan atau render diulang untuk menutup checkpoint.
+- **Had semasa** termasuk sentuhan antara lapisan dan geometri master yang tinggi, dengan 179,224 segi tiga untuk mekanik dan 137,344 untuk bertopeng. Ketepatan wajah dan kostum masih memerlukan pengesahan founder. Tiada kerja selepas semakan visual dimulakan.
+
+## Arkib · Pemulihan Fasa 003
 
 Status pada checkpoint 728a892 ialah semakan visual oleh founder. Sumber pemodelan prosedur dan bukti render ditemui dalam workspace asal. Checkpoint ini mengarkibkan fail sedia ada. Tiada skrip Blender dijalankan semasa pemulihan.
 
