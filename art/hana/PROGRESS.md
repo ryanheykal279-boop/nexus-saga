@@ -1,3 +1,18 @@
+# NEXUS SAGA · Hana · 003.5.1 · Pembetulan geometri 001
+
+Baseline `0ade9aedaf128a026110f5ab8c72b2c62250ba43`. Salinan Blender 4.3.2 di [0035.1](experiments/0035.1/). Low `92807fc`, Showcase awal `5d52edc`, pembetulan akhir `2060926`.
+
+| Mechanic | Ujian neutral | Asal → akhir | Bucu bergerak | Maksimum (mm) | Segi tiga kekal |
+|---|---|---:|---:|---:|---:|
+| [Showcase](experiments/0035.1/mechanic/showcase.blend) | BVH dalam pulau sama, tanpa bucu bersama, 30 objek terlibat | 133 → 0 | 400 | 1.165364 | 78,113 |
+| [Low](experiments/0035.1/mechanic/low.blend) | Kontur dengan muka | 4 → 0 | 4 | 0.100002 | 9,714 |
+
+[fix.py](experiments/0035.1/fix.py) mengubah kedudukan bucu sahaja. JSON bersebelahan model merekodkan perubahan. Pelarasan susulan mengehadkan gerakan rambut depan kepada satu bucu dan membetulkan lima perubahan normal melebihi 90°. [verify.py](experiments/0035.1/verify.py) membuka semula salinan dan sumber. Indeks segi tiga, nama slot material dan senarai shape key sepadan. Tiada normal berubah melebihi 90° atau segi tiga bawah 10⁻⁸ cm² pada objek dibaiki. Kontur Low bebas sentuhan dengan mesh lain.
+
+Topeng siluet ortografik 512 × 512 daripada segi tiga sebenar menunjukkan perbezaan depan/sisi sebanyak 1/0 piksel bagi Showcase dan 0/0 bagi Low. Ini tidak menguji warna, pencahayaan atau semua sudut. Tiada render penuh. Audit terhad pada sasaran statik. Sentuhan antara lapisan dan 15 pasangan dalaman Low pada rambut serta telinga dalam [audit terdahulu](experiments/0035/AUDIT.md) di luar skop. GLB 003.5 kekal versi lama. Tiada ujian deformasi atau peranti.
+
+---
+
 # NEXUS SAGA · Hana · 003.5-F
 
 **Master V1.0 diluluskan bersyarat. Prototaip mudah alih menunggu semakan founder.**
