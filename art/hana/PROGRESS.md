@@ -1,3 +1,15 @@
+# NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 002
+
+[Sumber dan GLB baharu](experiments/0035.1/002/) · [Keputusan Godot](experiments/0035.1/002/results.txt) · Checkpoint eksport `ca9b3fe` daripada `95b7229`.
+
+Blender 4.3.2 menggunakan pengeksport 003.5 pada salinan sementara dua fail pembetulan 001 yang disahkan SHA-256. Showcase kekal 78,113 segi tiga dengan lima morph. Low kekal 9,714 segi tiga tanpa morph. Semakan per penjuru segi tiga mengesahkan material, palet terbenam, UV0 dan delta morph sama. UV1 mengikut unjuran posisi, perubahan terhad pada penjuru yang bergerak. Normal sudut daripada mesh dibaca semula dan disemak panjang unit. Peta muka yang dijana sepadan bait demi bait. Tekstur kain, muka dan shader luaran masih diperlukan daripada 0035/mobile.
+
+Dari direktori 002, jalankan `bash test.sh` untuk memuatkan kedua-dua GLB melalui lab.gd dalam projek sementara Godot 4.7.2. Ujian headless mengesahkan pemuatan, atribut dan kawalan, tanpa ujian imej, peranti atau prestasi. Untuk pratonton, gunakan salinan 0035/mobile dengan dua GLB daripada 002/models di dalam models dan expression_controller.gd di akar salinan. Tiada penggantian automatik dalam projek asal.
+
+Panggil `preload("res://expression_controller.gd").apply(actor, {"Focused": 0.6, "Blink": 0.4, "Mouth": 1.0})` pada MeshInstance3D Showcase. Setiap panggilan menggantikan pose, saluran yang tidak diberi kembali sifar. Nilai negatif menjadi sifar. Focused, Determined, Calm dan Blink dinormalkan mengikut nisbah jika jumlah melebihi satu, dengan pembetulan pembundaran float32. Mouth dihadkan secara bebas kepada [0,1]. Nama asing, jenis salah, NaN, infiniti atau mesh tanpa kawalan lengkap mengembalikan false tanpa menulis pose. Had hanya dikuatkuasakan melalui pengawal ini. Enam kes pose, lapan input tidak sah dan penolakan Low lulus.
+
+---
+
 # NEXUS SAGA · Hana · 003.5.1 · Pembetulan geometri 001
 
 Baseline `0ade9aedaf128a026110f5ab8c72b2c62250ba43`. Salinan Blender 4.3.2 di [0035.1](experiments/0035.1/). Low `92807fc`, Showcase awal `5d52edc`, pembetulan akhir `2060926`.
