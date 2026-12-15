@@ -1,0 +1,1921 @@
+{
+  "blender": "4.3.2",
+  "file": "masked_0034.blend",
+  "sha256": "e0585a68d45823de9741dc6017e6c32798752362926ffc4d7cd4434d6da015df",
+  "topology_and_contacts_match": true,
+  "geometry": {
+    "model": {
+      "vertices": 78179,
+      "triangles": 142574,
+      "faces": 71872,
+      "quads": 69865,
+      "ngons": 136,
+      "boundary_edges": 12428,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 1614,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 1614,
+      "base_vertices": 45063,
+      "base_triangles": 76682,
+      "MESH": 163,
+      "CURVE": 109
+    },
+    "ink": {
+      "vertices": 6502,
+      "triangles": 12980,
+      "faces": 6490,
+      "quads": 6490,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "overfull_edges": 0,
+      "inconsistent_edges": 0,
+      "wire_edges": 0,
+      "loose_vertices": 0,
+      "tiny_triangles": 0,
+      "invalid_materials": 0,
+      "self_overlap_pairs": 0,
+      "same_island_pairs": 0,
+      "separate_island_pairs": 0,
+      "base_vertices": 6502,
+      "base_triangles": 12980,
+      "objects": 6
+    }
+  },
+  "material_slots_distinct": 55,
+  "materials_on_faces": 55,
+  "image_materials": {
+    "Hana | Indigo folds, abrasion, ink": [
+      "Brigandine · graphite suede",
+      "Field trousers • combat",
+      "Glove • reinforcement",
+      "Glove • storm kid leather",
+      "Knitted gaiter",
+      "Leather edges",
+      "Leather • combat",
+      "Leather • combat yoke",
+      "Sleeve • charcoal",
+      "Wool · ash",
+      "Wool · coal",
+      "Wool · inset"
+    ]
+  },
+  "UV": {
+    "Tailor": {
+      "assignments": 37
+    },
+    "CowlBias": {
+      "assignments": 1
+    },
+    "Weave": {
+      "assignments": 4
+    }
+  },
+  "missing_uv": [
+    [
+      "Bound edge",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Bound edge.001",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Flat fell seam",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Flat fell seam.001",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Flat fell seam.002",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Flat fell seam.003",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Folded hem",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Folded hem.001",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Folded hem.002",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Folded hem.003",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Folded hem.004",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Folded hem.005",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Inlaid shadow",
+      "CURVE",
+      "Leather edges",
+      "Tailor"
+    ],
+    [
+      "Inlaid shadow.001",
+      "CURVE",
+      "Leather edges",
+      "Tailor"
+    ],
+    [
+      "Inlaid shadow.002",
+      "CURVE",
+      "Leather edges",
+      "Tailor"
+    ],
+    [
+      "Panel edge",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Panel edge.001",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Panel edge.002",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Panel edge.003",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Panel edge.004",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Panel edge.005",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Pressed edge",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Pressed edge.001",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Pressed edge.002",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Pressed edge.003",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Pressed edge.004",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ],
+    [
+      "Pressed edge.005",
+      "CURVE",
+      "Wool · inset",
+      "Tailor"
+    ]
+  ],
+  "constant_image_uv": [],
+  "image_uv_outside_unit_square": [
+    {
+      "object": "Stand collar",
+      "uv": "Tailor",
+      "corners": 204,
+      "total": 1616,
+      "low": [
+        0.33628273010253906,
+        0.9254168272018433
+      ],
+      "high": [
+        0.6637172698974609,
+        1.0108007192611694
+      ],
+      "modes": [
+        "REPEAT"
+      ]
+    },
+    {
+      "object": "Wrapped throat",
+      "uv": "Tailor",
+      "corners": 132,
+      "total": 1536,
+      "low": [
+        0.20240995287895203,
+        0.9236111044883728
+      ],
+      "high": [
+        0.7975900173187256,
+        1.0166666507720947
+      ],
+      "modes": [
+        "REPEAT"
+      ]
+    }
+  ],
+  "nonzero_boundaries": [
+    [
+      "Boot • saddle stitches",
+      "model",
+      "MESH",
+      1782
+    ],
+    [
+      "Boot • saddle stitches.001",
+      "model",
+      "MESH",
+      1782
+    ],
+    [
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      "model",
+      "MESH",
+      608
+    ],
+    [
+      "Fold • brush / Battle mantle • gathered pleat.002",
+      "model",
+      "MESH",
+      350
+    ],
+    [
+      "Baldric stitching",
+      "model",
+      "MESH",
+      312
+    ],
+    [
+      "Baldric stitching.001",
+      "model",
+      "MESH",
+      312
+    ],
+    [
+      "Fold • brush / Battle mantle • gathered pleat.001",
+      "model",
+      "MESH",
+      300
+    ],
+    [
+      "Boot • waxed cross laces",
+      "model",
+      "MESH",
+      216
+    ],
+    [
+      "Boot • waxed cross laces.001",
+      "model",
+      "MESH",
+      216
+    ],
+    [
+      "Cowl | running stitches",
+      "model",
+      "MESH",
+      208
+    ],
+    [
+      "Fold • brush / Battle mantle • gathered pleat",
+      "model",
+      "MESH",
+      180
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.L",
+      "model",
+      "MESH",
+      160
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.L.001",
+      "model",
+      "MESH",
+      160
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.L.002",
+      "model",
+      "MESH",
+      160
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.R",
+      "model",
+      "MESH",
+      160
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.R.001",
+      "model",
+      "MESH",
+      160
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.R.002",
+      "model",
+      "MESH",
+      160
+    ],
+    [
+      "Topstitch",
+      "model",
+      "MESH",
+      156
+    ],
+    [
+      "Topstitch.001",
+      "model",
+      "MESH",
+      156
+    ],
+    [
+      "Topstitch.002",
+      "model",
+      "MESH",
+      156
+    ],
+    [
+      "Topstitch.003",
+      "model",
+      "MESH",
+      156
+    ],
+    [
+      "Topstitch.004",
+      "model",
+      "MESH",
+      156
+    ],
+    [
+      "Topstitch.005",
+      "model",
+      "MESH",
+      156
+    ],
+    [
+      "Gathered rib knit",
+      "model",
+      "MESH",
+      144
+    ],
+    [
+      "Gathered rib knit.001",
+      "model",
+      "MESH",
+      144
+    ],
+    [
+      "Harem trouser • bias folds",
+      "model",
+      "MESH",
+      120
+    ],
+    [
+      "Tunic · fitted wool",
+      "model",
+      "MESH",
+      112
+    ],
+    [
+      "Boot • leather quarters",
+      "model",
+      "MESH",
+      80
+    ],
+    [
+      "Boot • leather quarters.001",
+      "model",
+      "MESH",
+      80
+    ],
+    [
+      "Boot • leather quarters.002",
+      "model",
+      "MESH",
+      80
+    ],
+    [
+      "Boot • leather quarters.003",
+      "model",
+      "MESH",
+      80
+    ],
+    [
+      "Boot • side piping",
+      "model",
+      "MESH",
+      80
+    ],
+    [
+      "Boot • side piping.001",
+      "model",
+      "MESH",
+      80
+    ],
+    [
+      "Mask | pressed jaw and recessed visor",
+      "model",
+      "MESH",
+      78
+    ],
+    [
+      "Wrapped throat",
+      "model",
+      "MESH",
+      64
+    ],
+    [
+      "Boot • ankle strap",
+      "model",
+      "MESH",
+      56
+    ],
+    [
+      "Boot • ankle strap.001",
+      "model",
+      "MESH",
+      56
+    ],
+    [
+      "Boot • heel counter",
+      "model",
+      "MESH",
+      56
+    ],
+    [
+      "Boot • heel counter.001",
+      "model",
+      "MESH",
+      56
+    ],
+    [
+      "Boot • rear stay",
+      "model",
+      "MESH",
+      56
+    ],
+    [
+      "Boot • rear stay.001",
+      "model",
+      "MESH",
+      56
+    ],
+    [
+      "Sleeve • outer seam.L",
+      "model",
+      "MESH",
+      52
+    ],
+    [
+      "Sleeve • outer seam.R",
+      "model",
+      "MESH",
+      52
+    ],
+    [
+      "Boot • lace facing",
+      "model",
+      "MESH",
+      46
+    ],
+    [
+      "Boot • lace facing.001",
+      "model",
+      "MESH",
+      46
+    ],
+    [
+      "Boot • lace facing.002",
+      "model",
+      "MESH",
+      46
+    ],
+    [
+      "Boot • lace facing.003",
+      "model",
+      "MESH",
+      46
+    ],
+    [
+      "Bound edge",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Bound edge.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Bronze glint",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Bronze glint.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Bronze glint.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Bronze piping",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Bronze piping.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Clasp edge",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Collar welt",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Collar welt.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Collar welt.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Flat fell seam",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Flat fell seam.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Flat fell seam.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Flat fell seam.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Fold • piping",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Fold • piping.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Fold • piping.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Fold • piping.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Folded hem",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Folded hem.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Folded hem.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Folded hem.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Folded hem.004",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Folded hem.005",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Harness welt",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Harness welt.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Inlaid shadow",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Inlaid shadow.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Inlaid shadow.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.014",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • selvedge",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • selvedge.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • selvedge.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • selvedge.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • weathered hem",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Mantle • weathered hem.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Panel edge",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Panel edge.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Panel edge.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Panel edge.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Panel edge.004",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Panel edge.005",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • clasp seam",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • clasp seam.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • collar binding",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • lacquer glint",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • lacquer glint.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • lacquer glint.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • rolled bevel",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • rolled bevel.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • rolled bevel.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • rolled bevel.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • rolled bevel.004",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pauldron • rolled bevel.005",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pressed edge",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pressed edge.001",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pressed edge.002",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pressed edge.003",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pressed edge.004",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Pressed edge.005",
+      "model",
+      "CURVE",
+      24
+    ],
+    [
+      "Cowl | crown seam",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | dart",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | dart.001",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | dart.002",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | dart.003",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | nape seam",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | piping",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Cowl | rim",
+      "model",
+      "CURVE",
+      12
+    ],
+    [
+      "Glove • flex seam.L",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.L.001",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.L.002",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.L.003",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.R",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.R.001",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.R.002",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Glove • flex seam.R.003",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Outer trouser seam",
+      "model",
+      "MESH",
+      10
+    ],
+    [
+      "Outer trouser seam.001",
+      "model",
+      "MESH",
+      10
+    ]
+  ],
+  "islands_intersecting": [
+    [
+      "Boot • waxed cross laces.001",
+      "model",
+      "MESH",
+      495
+    ],
+    [
+      "Boot • waxed cross laces",
+      "model",
+      "MESH",
+      445
+    ],
+    [
+      "Boot • side piping",
+      "model",
+      "MESH",
+      199
+    ],
+    [
+      "Boot • side piping.001",
+      "model",
+      "MESH",
+      189
+    ],
+    [
+      "Boot • saddle stitches",
+      "model",
+      "MESH",
+      20
+    ],
+    [
+      "Boot • saddle stitches.001",
+      "model",
+      "MESH",
+      19
+    ],
+    [
+      "Pressed edge.003",
+      "model",
+      "CURVE",
+      6
+    ],
+    [
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      "model",
+      "MESH",
+      5
+    ],
+    [
+      "Inlaid shadow.001",
+      "model",
+      "CURVE",
+      5
+    ],
+    [
+      "Bronze glint.002",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Bronze piping",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Bronze piping.001",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Collar welt.001",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Flat fell seam",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Flat fell seam.002",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Folded hem.001",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Folded hem.004",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Harness welt",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Panel edge",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Panel edge.001",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Panel edge.003",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Pauldron • rolled bevel.001",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Pressed edge.005",
+      "model",
+      "CURVE",
+      4
+    ],
+    [
+      "Bound edge",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Bronze glint",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Flat fell seam.003",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Folded hem.003",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Inlaid shadow.002",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.014",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Panel edge.004",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Panel edge.005",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Pauldron • lacquer glint",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Pauldron • rolled bevel.002",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Pressed edge",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Pressed edge.001",
+      "model",
+      "CURVE",
+      3
+    ],
+    [
+      "Bound edge.001",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Bronze glint.001",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Collar welt",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Flat fell seam.001",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Fold • piping",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Fold • piping.001",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Folded hem",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Folded hem.005",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Inlaid shadow",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • selvedge",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • selvedge.001",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Mantle • selvedge.002",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Panel edge.002",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Pauldron • clasp seam",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Pauldron • rolled bevel",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Pauldron • rolled bevel.003",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Pauldron • rolled bevel.004",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Pressed edge.002",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Pressed edge.004",
+      "model",
+      "CURVE",
+      2
+    ],
+    [
+      "Clasp edge",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Collar welt.002",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Fold • piping.002",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Fold • piping.003",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Folded hem.002",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Harness welt.001",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • selvedge.003",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • weathered hem",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Mantle • weathered hem.001",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Pauldron • clasp seam.001",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Pauldron • collar binding",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Pauldron • lacquer glint.001",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Pauldron • lacquer glint.002",
+      "model",
+      "CURVE",
+      1
+    ],
+    [
+      "Pauldron • rolled bevel.005",
+      "model",
+      "CURVE",
+      1
+    ]
+  ],
+  "object_pairs": 646,
+  "triangle_pairs_between_objects": 67716,
+  "top_contacts": [
+    [
+      "Battle mantle • gathered pleat",
+      "Battle mantle • gathered pleat.001",
+      1305
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • torn fall",
+      924
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • waxed cross laces",
+      872
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • waxed cross laces.001",
+      872
+    ],
+    [
+      "Mantle • torn fall",
+      "Mantle • weathered hem",
+      705
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • torn fall.001",
+      704
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • torn fall.001",
+      698
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Battle mantle • gathered pleat.002",
+      621
+    ],
+    [
+      "Mantle • torn fall.001",
+      "Mantle • weathered hem.001",
+      621
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • side piping.001",
+      614
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • side piping",
+      612
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | rim",
+      606
+    ]
+  ],
+  "shoulder_sleeve_tests": 96,
+  "shoulder_sleeve_hits": []
+}

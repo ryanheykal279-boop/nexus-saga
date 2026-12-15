@@ -1,3 +1,15 @@
+# NEXUS SAGA · Hana · 003.4-F
+
+**Menunggu semakan visual founder.** [Laporan akhir dan galeri](experiments/0034/README.md) · [Kedua-dua potret](experiments/0034/review/01-hero.jpg) · [Lima sudut](experiments/0034/review/05-rotation.jpg) · [Manifest](SHA256SUMS)
+
+- Baseline pemulihan `b85915f`. Checkpoint E `cfe663c541ba631624295754e89863865f284fc7` disahkan di GitHub sebelum F. Master mekanik D dan 17 render asal kekal tanpa perubahan.
+- Klon baharu GitHub membekalkan kedua-dua master. Blender 4.3.2 membukanya semula dan menghasilkan laporan yang sama bait demi bait. [Pengesahan](experiments/0034/inspection/remote.txt).
+- F menambah 37 PNG dan 10 helaian perbandingan. [Audit permukaan](experiments/0034/inspection/README.md) merekodkan 0 daripada 96 pasangan perisai dan lengan bersilang, batas UV kelim serta kolar, dan sentuhan antara lapisan.
+- [Audit ekspresi](experiments/0034/expressions/README.md) mengesahkan 62/62 pasangan sah lulus dan 11/18 pasangan melebihi had gagal. Kedua-dua grid sah lulus. Jumlah empat kawalan mata maksimum 1. Mouth bebas antara 0 dan 1.
+- Tiada kelulusan artistik akhir, rigging, animasi, LOD, VFX, gameplay, integrasi Godot atau fasa baharu. Rekod terdahulu di bawah dikekalkan mengikut masa.
+
+---
+
 # NEXUS SAGA · Hana · 003.4-E
 
 [Master Harimau Malaya](experiments/0034/masked_0034.blend) · [Audit selepas dibuka semula](experiments/0034/masked_0034.json) · [Semakan bahu](experiments/0034/checks/E/)

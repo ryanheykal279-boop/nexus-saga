@@ -1,0 +1,11 @@
+GitHub · phase-003-hana · clone --depth=1 --single-branch
+Blender 4.3.2 · --factory-startup --disable-autoexec · check.sh
+cfe663c541ba631624295754e89863865f284fc7
+266 SHA256SUMS
+e0585a68d45823de9741dc6017e6c32798752362926ffc4d7cd4434d6da015df  masked_0034.blend
+153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b  mechanic_0034.blend
+03ec67e7146ffad3cc11a9a22efea962e788f579aa4c38dc0a4a503cad63ead3  masked_0034.json
+26c37619419975e294f03da0264ee05bf0b172220f8c3cc62a800f76932764ec  mechanic_0034.json
+mechanic_0034.blend"
+masked_0034.blend"
+Reopened, JSON matched

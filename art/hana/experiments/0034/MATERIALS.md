@@ -14,3 +14,9 @@ Build ini menggabungkan modul 003.3 B dan C dalam Cycles. Skrip memuat master re
 | Garis luar | Salinan permukaan terpilih diterbalikkan. Lebar ikut arah normal dan ruang pada tepi. Hanya salinan kulit dipermudah. Percubaan mengurangkan selubung kain menghasilkan tanda bersegi pada bahu dan dibatalkan. | Semak kos geometri tambahan dan orientasi culling. Lebar dunia tidak menjamin lebar piksel tetap. |
 
 Gunakan Rendered dalam Cycles. Nod Emission memaparkan hasil pengiraan tona. Kumpulan **Hana | Light in head space** perlu disegerakkan dengan lampu melalui fungsi `npr.light`. Tiga arah sahaja diuji. Koordinat prosedur bergantung pada kedudukan rehat. Jika bentuk atau rambut diubah, bina semula selubung dan bayang. GLB tidak mengekalkan rangkaian nod ini secara automatik. Tiada pengesahan Godot atau Android dilakukan.
+
+## Harimau Malaya · E
+
+Tiga kepingan gangsa menggunakan koordinat Weave untuk pantulan nipis pada kedua-dua bibir plat dan tekstur prosedur pada tompok ketukan. Lampu spekular dikecilkan kepada jalur pecah mengikut normal dan arah kamera. UV CowlBias mengukur jarak dalam unit grid dari bukaan hud untuk mengawal lelasan tepi dan sapuan tirus. Kedua-duanya memerlukan pengiraan shader yang setara atau baking jika dipindahkan. Atlas Indigo berukuran 1024 × 2304 setiap master. Saluran merah mengawal lipatan, hijau lelasan dan biru garis gelap. [Semakan UV F](inspection/README.md) merekodkan kelim dan kolar yang belum dijamin bebas pengulangan.
+
+F mengekalkan tiga azimut potret dan menambah cahaya belakang untuk memeriksa lipatan belakang dan sanggul. Kumpulan Studio hanya diaktifkan untuk dua kamera pentas. Tahap 0.31 digunakan untuk hud dan 0.92 untuk mekanik selepas pratonton pertama menghasilkan jalur terlalu terang di dalam hud. Semua pencahayaan ini hanya diuji dalam Cycles.

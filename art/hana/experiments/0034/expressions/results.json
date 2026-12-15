@@ -1,0 +1,840 @@
+{
+  "model": "mechanic_0034.blend",
+  "sha256": "153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b",
+  "blender": "4.3.2",
+  "keys": [
+    "Focused",
+    "Determined",
+    "Calm",
+    "Blink",
+    "Mouth"
+  ],
+  "threshold_cm2": 1e-08,
+  "partition": {
+    "lower_vertices": 869,
+    "upper_vertices": 3526,
+    "lower_ceiling_cm": 150.82196044921875,
+    "upper_floor_cm": 152.04299926757812
+  },
+  "other_meshes_and_curves": 273,
+  "excludes_render_hulls": true,
+  "repeat_pairs": {
+    "Focused@0.1+Determined@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.062883130653063e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.25+Determined@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.1901173467049375e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Determined@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.396841399691766e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.75+Determined@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.6204170252603944e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.9+Determined@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.752328772563487e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Determined@1.0": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.55311316929874e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@1.0+Determined@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.971801783744013e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@1.0+Determined@1.0": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.14475232193945e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.1+Calm@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.8086202393024e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.25+Calm@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.7849769164968166e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Calm@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.467399892542744e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.75+Calm@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.148961463419255e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.9+Calm@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.160868906590622e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 15,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.1138472422753694e-07,
+      "material_pairs": {
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • reflected sky": 11
+      },
+      "passed": false
+    },
+    "Focused@1.0+Calm@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.0360365599335637e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@1.0+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 205,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.168796400947031e-07,
+      "material_pairs": {
+        "Eye • fire rim / Eye • kohl": 62,
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • pupil": 117,
+        "Eye • kohl / Eye • reflected sky": 22
+      },
+      "passed": false
+    },
+    "Focused@0.1+Blink@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.8086202393024e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.25+Blink@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.7849769164968166e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Blink@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.467399892542744e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.75+Blink@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.148961463419255e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.9+Blink@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.160868906590622e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 15,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.1138472422753694e-07,
+      "material_pairs": {
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • reflected sky": 11
+      },
+      "passed": false
+    },
+    "Focused@1.0+Blink@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.0360365599335637e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@1.0+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 205,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.168796400947031e-07,
+      "material_pairs": {
+        "Eye • fire rim / Eye • kohl": 62,
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • pupil": 117,
+        "Eye • kohl / Eye • reflected sky": 22
+      },
+      "passed": false
+    },
+    "Focused@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.625822945556138e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.491011274396442e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.267153250722913e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.053457466099644e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.919904990354553e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.267153250722913e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.832010967627866e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Focused@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.832010967627866e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.1+Calm@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.011274760770903e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.25+Calm@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.5715511381131364e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.5+Calm@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.0339033401105553e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.75+Calm@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 4.514324700721772e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.9+Calm@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.386008979257895e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.5+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 152,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.804427812312497e-07,
+      "material_pairs": {
+        "Eye • fire rim / Eye • kohl": 13,
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • pupil": 109,
+        "Eye • kohl / Eye • reflected sky": 25,
+        "Eye • warm porcelain / Eye • warm porcelain": 1
+      },
+      "passed": false
+    },
+    "Determined@1.0+Calm@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 2.227803406640305e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@1.0+Calm@1.0": {
+      "in_range": false,
+      "self_overlap": 470,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.47365005886968e-06,
+      "material_pairs": {
+        "Eye • antique gold / Eye • kohl": 140,
+        "Eye • burnt umber / Eye • kohl": 120,
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • limbal ink": 82,
+        "Eye • kohl / Eye • pupil": 105,
+        "Eye • kohl / Eye • warm porcelain": 19
+      },
+      "passed": false
+    },
+    "Determined@0.1+Blink@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.011274760770903e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.25+Blink@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.5715511381131364e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.5+Blink@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.0339033401105553e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.75+Blink@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 4.514324700721772e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.9+Blink@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.386008979257895e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.5+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 152,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.804427812312497e-07,
+      "material_pairs": {
+        "Eye • fire rim / Eye • kohl": 13,
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • pupil": 109,
+        "Eye • kohl / Eye • reflected sky": 25,
+        "Eye • warm porcelain / Eye • warm porcelain": 1
+      },
+      "passed": false
+    },
+    "Determined@1.0+Blink@0.5": {
+      "in_range": false,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 2.227803406640305e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@1.0+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 470,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.47365005886968e-06,
+      "material_pairs": {
+        "Eye • antique gold / Eye • kohl": 140,
+        "Eye • burnt umber / Eye • kohl": 120,
+        "Eye • kohl / Eye • lash root": 4,
+        "Eye • kohl / Eye • limbal ink": 82,
+        "Eye • kohl / Eye • pupil": 105,
+        "Eye • kohl / Eye • warm porcelain": 19
+      },
+      "passed": false
+    },
+    "Determined@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.545694188593188e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 7.2705879574641585e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.838516583229648e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.414532435883302e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.150217359390808e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.838516583229648e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.984290510241408e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Determined@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.984290510241408e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.1+Blink@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.25+Blink@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.0283154949775053e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.5+Blink@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.138696106295356e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.75+Blink@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.9+Blink@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.5+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 384,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.6620501759898616e-06,
+      "material_pairs": {
+        "Eye • antique gold / Eye • kohl": 76,
+        "Eye • burnt umber / Eye • kohl": 80,
+        "Eye • kohl / Eye • lash root": 5,
+        "Eye • kohl / Eye • limbal ink": 64,
+        "Eye • kohl / Eye • pupil": 94,
+        "Eye • kohl / Eye • warm porcelain": 65
+      },
+      "passed": false
+    },
+    "Calm@1.0+Blink@0.5": {
+      "in_range": false,
+      "self_overlap": 384,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.6490889669948956e-06,
+      "material_pairs": {
+        "Eye • antique gold / Eye • kohl": 76,
+        "Eye • burnt umber / Eye • kohl": 80,
+        "Eye • kohl / Eye • lash root": 5,
+        "Eye • kohl / Eye • limbal ink": 64,
+        "Eye • kohl / Eye • pupil": 94,
+        "Eye • kohl / Eye • warm porcelain": 65
+      },
+      "passed": false
+    },
+    "Calm@1.0+Blink@1.0": {
+      "in_range": false,
+      "self_overlap": 479,
+      "contacts": {
+        "Hana • facial sculpt": 198
+      },
+      "tiny": 0,
+      "min_area_cm2": 7.420633664878551e-06,
+      "material_pairs": {
+        "Eye • antique gold / Eye • kohl": 44,
+        "Eye • burnt umber / Eye • kohl": 122,
+        "Eye • canopy / Eye • kohl": 130,
+        "Eye • kohl / Eye • lash root": 10,
+        "Eye • kohl / Eye • limbal ink": 96,
+        "Eye • kohl / Eye • pupil": 70,
+        "Eye • kohl / Eye • warm porcelain": 7
+      },
+      "passed": false
+    },
+    "Calm@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.947555903025204e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.810869424749399e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.90866171073867e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.9985775452369126e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 8.700343414602685e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.90866171073867e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Calm@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@0.1+Mouth@0.9": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 6.947555903025204e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@0.25+Mouth@0.75": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 5.810869424749399e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@0.5+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.90866171073867e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@0.75+Mouth@0.25": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.9985775452369126e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@0.9+Mouth@0.1": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 8.700343414602685e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@0.5+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 3.90866171073867e-06,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@1.0+Mouth@0.5": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    },
+    "Blink@1.0+Mouth@1.0": {
+      "in_range": true,
+      "self_overlap": 0,
+      "contacts": {},
+      "tiny": 0,
+      "min_area_cm2": 1.1310240211059863e-07,
+      "material_pairs": {},
+      "passed": true
+    }
+  },
+  "grid_4": {
+    "step": 0.25,
+    "total": 350,
+    "by_active_control_count": {
+      "0": 1,
+      "1": 20,
+      "2": 100,
+      "3": 160,
+      "4": 65,
+      "5": 4
+    },
+    "direct_states": 350,
+    "min_area_cm2": 1.0283154949775053e-07,
+    "failures": []
+  },
+  "grid_10": {
+    "step": 0.1,
+    "total": 11011,
+    "by_active_control_count": {
+      "0": 1,
+      "1": 50,
+      "2": 670,
+      "3": 3180,
+      "4": 5010,
+      "5": 2100
+    },
+    "direct_states": 1683,
+    "min_area_cm2": 1.0564411212499181e-07,
+    "failures": []
+  },
+  "unique_blender_states": 2006
+}
