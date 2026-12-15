@@ -61,9 +61,10 @@ def create(scene,src,style):
     if not masked:
         shawl.refine()
     else:
-        import tiger, hood_fit
+        import tiger, hood_fit, battle_trim
         tiger.refine()
         hood_fit.refine()
+        battle_trim.refine()
     bpy.context.view_layer.update()
     tailor.refine(masked)
     npr.controls()

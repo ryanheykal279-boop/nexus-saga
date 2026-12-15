@@ -1,3 +1,13 @@
+# NEXUS SAGA · Hana · 003.4-E
+
+[Master Harimau Malaya](experiments/0034/masked_0034.blend) · [Audit selepas dibuka semula](experiments/0034/masked_0034.json) · [Semakan bahu](experiments/0034/checks/E/)
+
+Selepas pemulihan `b85915f`, pemeriksaan sinar menunjukkan kain dan jahitan lengan kanan menembusi gangsa. Kedua-duanya kini mengikut susutan yang sama di bawah tiga plat. Pengikat hadapan, kilau logam terputus, kelim hud dan pelapik sarung tangan dikemas kini. Selepas ujian awal mengesan tujuh persilangan pada panel jubah dan lapan di tepi, amplitud lipatan tambahan dikecilkan hanya berhampiran dua koyakan.
+
+Blender 4.3.2 membuka semula master E. Audit mendapati sifar persilangan dalam pulau geometri yang sama pada model dan selubung garisan, serta sifar pasangan sentuhan lengan dengan perisai bahu. Lapisan berasingan masih bertindih. PNG before-turn menggunakan skrip pemulihan 760 px, 4 sampel. Dua PNG masked menggunakan master disimpan 1024 px, 8 sampel. Tiada perubahan kepada master atau 17 PNG A–D. Status di bawah ialah rekod sejarah.
+
+---
+
 # NEXUS SAGA · Hana · Pemulihan Fasa 003.4
 
 **Berhenti untuk semakan founder.** A hingga D tersimpan di `phase-003-hana`. E separuh siap. F belum selesai. Kelulusan visual masih terbuka.

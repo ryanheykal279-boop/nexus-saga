@@ -139,7 +139,22 @@ def apply(g,m,key):
     h.operation='NORMALIZE'
     g.feed(h.inputs[0],hv)
     flash=dot(n,h.outputs[0])
-    paint=g.mix(paint,white,g.step(flash,.984 if large else .949,.009))
+    if name.startswith('Pauldron'):
+        # Fragment the reflected skyline using the hammered surface. Keep
+        # the broad light copper-coloured rather than a white plastic spot.
+        facet=add(flash,mul(g.op('SUBTRACT',cast,.5),.097))
+        paint=g.mix(paint,gleam,mul(g.step(facet,.963,.009),.48))
+        paint=g.mix(paint,white,mul(g.step(facet,.996,.003),.74))
+        # The UV returns on the rolled lips. Two broken blade-thin glints.
+        uv=g.node('UVMap')
+        uv.uv_map='Weave'
+        along,across,_=g.split(uv.outputs[0])
+        lip=fade(gap(across,.073),.018,.012)
+        shear=fade(gap(across,.935),.011,.009)
+        cut=mul(g.step(chip,.51,.075),g.step(field,.31,.18))
+        paint=g.mix(paint,white,mul(add(lip,shear),cut))
+    else:
+        paint=g.mix(paint,white,g.step(flash,.984 if large else .949,.009))
     edge=fade(dot(n,view),.26,.08)
     paint=g.mix(paint,gleam,mul(edge,mul(lit,.59)))
     g.end(paint)

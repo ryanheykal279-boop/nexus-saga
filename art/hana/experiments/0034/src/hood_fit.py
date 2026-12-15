@@ -21,6 +21,12 @@ def _fit(p):
     tuck = g((y-1)/8.6)*(1.04*g(roll/1.25)-.69*g((roll-1.75)/1.16))
     dx += side*(tuck + .91*g((z-147.8)/1.55)*g((y+4)/4.8))
     dy -= .74*g((z-148.3)/2.3)*g((y+4)/3)
+    # Lift the flared lower corner above the stand collar and let a
+    # narrow fold run back diagonally from each side of the visor.
+    dart = z - 157.5 - .54*(y+7) + side*.58
+    pleat = (.47*g(dart/.95)-.29*g((dart+1.19)/.89))*g((y+5)/4.2)*(.22+.78*min(1.,max(0.,-y/3)))
+    dx += side*(pleat + 1.06*g((z-148.4)/2.25)*g((y+3)/5.8))
+    dz += .49*pleat
     return x+dx, y+dy, z+dz
 
 
@@ -44,6 +50,15 @@ def _plate(mesh):
 
 
 def refine():
+    # Fabric coordinates in grid steps from the brim, kept separate
+    # from the lining. The seam at the nape shares its final row.
+    shell = bpy.data.objects['Cowl | bias-cut outer and lining'].data
+    uv = shell.uv_layers.new(name='CowlBias')
+    for f in shell.polygons:
+        if f.material_index == 0:
+            for i in f.loop_indices:
+                row,col = divmod(shell.loops[i].vertex_index,61)
+                uv.data[i].uv = (col,row)
     _plate(bpy.data.objects['Mask | pressed jaw and recessed visor'].data)
     for obj in bpy.context.scene.objects:
         if not obj.name.startswith(('Cowl |', 'Fold • brush / Cowl')):

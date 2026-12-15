@@ -263,6 +263,24 @@ def cloth(g,k,base,key):
     # Tapered dry strokes appear only at intermittent high points.
     mark=g.op('MULTIPLY',g.step(speck,.711,.052),g.step(wash,.59,.065))
     tone=g.mix(tone,'F1BBA0' if leather else 'D299AA',g.op('MULTIPLY',mark,.11 if leather else .057))
+    if k=='Cowl • twilight weave':
+        # Sparse warm abrasions on the exposed rim. A handful of uneven
+        # dragged strokes start on that same edge and fade into the pleats.
+        uv=g.node('UVMap')
+        uv.uv_map='CowlBias'
+        u,v,_=g.split(uv.outputs[0])
+        mul=lambda a,b:g.op('MULTIPLY',a,b)
+        add=lambda a,b:g.op('ADD',a,b)
+        mask=mul(g.step(speck,.555,.11),g.op('SUBTRACT',1,g.step(v,.21,.12)))
+        tone=g.mix(tone,'EDAF80',mul(mask,.71),label='Weathered brim')
+        for start,tilt,width,run in [(18.,.69,.24,3.8),(19.,.59,.09,2.6),
+                                     (24.,-.65,.32,5.2),(31.2,-.31,.11,1.4),
+                                     (37.8,-.51,.46,3.1),(44.,-.81,.31,4.6)]:
+            dist=g.op('ABSOLUTE',add(add(u,-start),mul(v,tilt)))
+            cut=add(mul(dist,1/width),mul(v,1/run))
+            pressure=mul(g.op('SUBTRACT',1,g.step(cut,1.,.16)),wash)
+            tone=g.mix(tone,'C08294',mul(pressure,.34))
+        tone=g.mix(tone,'99617C',mul(g.step(wash,.61,.066),.13))
     if leather:
         stripe=g.op('ABSOLUTE',g.op('SUBTRACT',k1,.81))
         tone=g.mix(tone,'C18C71',g.op('MULTIPLY',g.op('SUBTRACT',1,g.step(stripe,.062,.025)),.13))

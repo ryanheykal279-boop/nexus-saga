@@ -1,0 +1,3300 @@
+{
+  "file": "masked_0034.blend",
+  "bytes": 2150453,
+  "style": "003.4",
+  "blender": "4.3.2",
+  "sha256": "e0585a68d45823de9741dc6017e6c32798752362926ffc4d7cd4434d6da015df",
+  "source_sha256": "8c3801353c662eca291ddd6de46f8be3a617338afba74dbb8fa63b35573d33a0",
+  "packed_maps": {
+    "Hana | Indigo folds, abrasion, ink": {
+      "size": [
+        1024,
+        2304
+      ],
+      "sha256": "4842ab70f207111dc9e8f9cdc52e5f789a3d33d8464e6a25af55eb20b2caa8c0"
+    }
+  },
+  "objects": 280,
+  "materials_used": 55,
+  "evaluated_geometry": {
+    "vertices": 78179,
+    "triangles": 142574,
+    "faces": 71872,
+    "quads": 69865,
+    "ngons": 136,
+    "boundary_edges": 12428,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 1614,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 1614,
+    "base_vertices": 45063,
+    "base_triangles": 76682,
+    "MESH": 163,
+    "CURVE": 109
+  },
+  "geometry_sha256": "9cff1c28a13f33b1c49669d34d2d8266743f96a971c9c1f37303e20420cb79f4",
+  "render_only_hulls": {
+    "vertices": 6502,
+    "triangles": 12980,
+    "faces": 6490,
+    "quads": 6490,
+    "ngons": 0,
+    "boundary_edges": 0,
+    "overfull_edges": 0,
+    "inconsistent_edges": 0,
+    "wire_edges": 0,
+    "loose_vertices": 0,
+    "tiny_triangles": 0,
+    "invalid_materials": 0,
+    "self_overlap_pairs": 0,
+    "same_island_pairs": 0,
+    "separate_island_pairs": 0,
+    "base_vertices": 6502,
+    "base_triangles": 12980,
+    "objects": 6
+  },
+  "face_custom_normals": false,
+  "shape_keys": {},
+  "triangles_with_ink": 155554,
+  "contact_pairs": [
+    [
+      "Baldric stitching",
+      "Bronze glint.001",
+      7
+    ],
+    [
+      "Baldric stitching",
+      "Diagonal leather baldric",
+      281
+    ],
+    [
+      "Baldric stitching",
+      "Inlaid shadow",
+      4
+    ],
+    [
+      "Baldric stitching",
+      "Inlaid shadow.001",
+      13
+    ],
+    [
+      "Baldric stitching",
+      "Tiger rib 1",
+      15
+    ],
+    [
+      "Baldric stitching",
+      "Tiger rib 2",
+      19
+    ],
+    [
+      "Baldric stitching.001",
+      "Bronze glint",
+      18
+    ],
+    [
+      "Baldric stitching.001",
+      "Diagonal leather baldric",
+      261
+    ],
+    [
+      "Baldric stitching.001",
+      "Sleeve • gathered.R",
+      6
+    ],
+    [
+      "Baldric stitching.001",
+      "Tiger rib 1",
+      24
+    ],
+    [
+      "Baldric · back",
+      "Bound edge",
+      14
+    ],
+    [
+      "Baldric · back",
+      "Bound edge.001",
+      17
+    ],
+    [
+      "Baldric · back",
+      "Bronze glint",
+      78
+    ],
+    [
+      "Baldric · back",
+      "Bronze glint.001",
+      34
+    ],
+    [
+      "Baldric · back",
+      "Bronze piping",
+      11
+    ],
+    [
+      "Baldric · back",
+      "Bronze piping.001",
+      13
+    ],
+    [
+      "Baldric · back",
+      "Diagonal leather baldric",
+      84
+    ],
+    [
+      "Baldric · back",
+      "Harness welt",
+      226
+    ],
+    [
+      "Baldric · back",
+      "Harness welt.001",
+      255
+    ],
+    [
+      "Baldric · back",
+      "Inlaid shadow",
+      86
+    ],
+    [
+      "Baldric · back",
+      "Inlaid shadow.001",
+      26
+    ],
+    [
+      "Baldric · back",
+      "Sleeve • gathered.L",
+      30
+    ],
+    [
+      "Baldric · back",
+      "Sleeve • gathered.R",
+      28
+    ],
+    [
+      "Baldric · back",
+      "Tiger rib 1",
+      196
+    ],
+    [
+      "Baldric · back",
+      "Tiger rib 2",
+      130
+    ],
+    [
+      "Baldric · back",
+      "Tiger rib 3",
+      10
+    ],
+    [
+      "Baldric · back",
+      "Wrapped throat",
+      80
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Battle mantle • gathered pleat.001",
+      1305
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Battle mantle • gathered pleat.002",
+      425
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping",
+      56
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.001",
+      353
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.002",
+      152
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Fold • piping.003",
+      69
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • clasp backing",
+      311
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • leather tab",
+      60
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • leather tab.001",
+      42
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • torn fall",
+      924
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Mantle • torn fall.001",
+      698
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Sleeve • gathered.L",
+      222
+    ],
+    [
+      "Battle mantle • gathered pleat",
+      "Sleeve • outer seam.L",
+      7
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Battle mantle • gathered pleat.002",
+      621
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • brush / Battle mantle • gathered pleat",
+      41
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • brush / Battle mantle • gathered pleat.002",
+      5
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping",
+      70
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping.002",
+      366
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Fold • piping.003",
+      199
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • clasp backing",
+      473
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • leather tab",
+      246
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • leather tab.001",
+      60
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • selvedge.001",
+      24
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • selvedge.003",
+      24
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • torn fall",
+      314
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Mantle • torn fall.001",
+      704
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Sleeve • gathered.L",
+      204
+    ],
+    [
+      "Battle mantle • gathered pleat.001",
+      "Sleeve • outer seam.L",
+      17
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Fold • brush / Battle mantle • gathered pleat.001",
+      31
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Fold • piping",
+      52
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Fold • piping.003",
+      386
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • clasp backing",
+      561
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • leather tab",
+      130
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • leather tab.001",
+      94
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • rear rivet",
+      52
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • rear tab",
+      50
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Mantle • torn fall.001",
+      392
+    ],
+    [
+      "Battle mantle • gathered pleat.002",
+      "Sleeve • gathered.L",
+      8
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • eyelet rings",
+      98
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • lace facing",
+      7
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • lace facing.001",
+      9
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • leather quarters",
+      38
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • leather quarters.001",
+      37
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • rear stay",
+      23
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • saddle stitches",
+      62
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • side piping",
+      612
+    ],
+    [
+      "Boot • ankle strap",
+      "Boot • waxed cross laces",
+      26
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • eyelet rings.001",
+      102
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • lace facing.002",
+      7
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • lace facing.003",
+      9
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • leather quarters.002",
+      38
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • leather quarters.003",
+      37
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • rear stay.001",
+      23
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • saddle stitches.001",
+      60
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • side piping.001",
+      614
+    ],
+    [
+      "Boot • ankle strap.001",
+      "Boot • waxed cross laces.001",
+      24
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • lace facing",
+      141
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • lace facing.001",
+      96
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • leather quarters",
+      3
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • leather quarters.001",
+      19
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • saddle stitches",
+      359
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • side piping",
+      276
+    ],
+    [
+      "Boot • eyelet rings",
+      "Boot • waxed cross laces",
+      872
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • lace facing.002",
+      122
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • lace facing.003",
+      143
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • leather quarters.002",
+      3
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • leather quarters.003",
+      16
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • saddle stitches.001",
+      376
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • side piping.001",
+      274
+    ],
+    [
+      "Boot • eyelet rings.001",
+      "Boot • waxed cross laces.001",
+      872
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • laminated welt",
+      186
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • leather quarters",
+      8
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • saddle stitches",
+      28
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • shaped sole",
+      98
+    ],
+    [
+      "Boot • fitted upper",
+      "Boot • side piping",
+      463
+    ],
+    [
+      "Boot • fitted upper",
+      "Gathered rib knit",
+      180
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • laminated welt.001",
+      182
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • leather quarters.002",
+      8
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • saddle stitches.001",
+      44
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • shaped sole.001",
+      98
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Boot • side piping.001",
+      472
+    ],
+    [
+      "Boot • fitted upper.001",
+      "Gathered rib knit.001",
+      176
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • rear stay",
+      61
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • saddle stitches",
+      65
+    ],
+    [
+      "Boot • heel counter",
+      "Boot • side piping",
+      254
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • rear stay.001",
+      61
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • saddle stitches.001",
+      30
+    ],
+    [
+      "Boot • heel counter.001",
+      "Boot • side piping.001",
+      246
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • saddle stitches",
+      96
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • side piping",
+      264
+    ],
+    [
+      "Boot • lace facing",
+      "Boot • waxed cross laces",
+      20
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • leather quarters.001",
+      2
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • saddle stitches",
+      100
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • side piping",
+      272
+    ],
+    [
+      "Boot • lace facing.001",
+      "Boot • waxed cross laces",
+      24
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • saddle stitches.001",
+      106
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • side piping.001",
+      270
+    ],
+    [
+      "Boot • lace facing.002",
+      "Boot • waxed cross laces.001",
+      19
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • leather quarters.003",
+      2
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • saddle stitches.001",
+      98
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • side piping.001",
+      272
+    ],
+    [
+      "Boot • lace facing.003",
+      "Boot • waxed cross laces.001",
+      22
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • saddle stitches",
+      19
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • shaped sole",
+      128
+    ],
+    [
+      "Boot • laminated welt",
+      "Boot • side piping",
+      26
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • saddle stitches.001",
+      14
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • shaped sole.001",
+      131
+    ],
+    [
+      "Boot • laminated welt.001",
+      "Boot • side piping.001",
+      20
+    ],
+    [
+      "Boot • leather quarters",
+      "Boot • saddle stitches",
+      135
+    ],
+    [
+      "Boot • leather quarters",
+      "Boot • side piping",
+      409
+    ],
+    [
+      "Boot • leather quarters.001",
+      "Boot • saddle stitches",
+      131
+    ],
+    [
+      "Boot • leather quarters.001",
+      "Boot • side piping",
+      379
+    ],
+    [
+      "Boot • leather quarters.002",
+      "Boot • saddle stitches.001",
+      139
+    ],
+    [
+      "Boot • leather quarters.002",
+      "Boot • side piping.001",
+      388
+    ],
+    [
+      "Boot • leather quarters.003",
+      "Boot • saddle stitches.001",
+      146
+    ],
+    [
+      "Boot • leather quarters.003",
+      "Boot • side piping.001",
+      424
+    ],
+    [
+      "Boot • lug",
+      "Boot • shaped sole",
+      30
+    ],
+    [
+      "Boot • lug.001",
+      "Boot • shaped sole",
+      38
+    ],
+    [
+      "Boot • lug.002",
+      "Boot • shaped sole",
+      44
+    ],
+    [
+      "Boot • lug.003",
+      "Boot • shaped sole",
+      45
+    ],
+    [
+      "Boot • lug.004",
+      "Boot • shaped sole",
+      47
+    ],
+    [
+      "Boot • lug.005",
+      "Boot • shaped sole",
+      50
+    ],
+    [
+      "Boot • lug.006",
+      "Boot • shaped sole",
+      50
+    ],
+    [
+      "Boot • lug.007",
+      "Boot • shaped sole",
+      54
+    ],
+    [
+      "Boot • lug.008",
+      "Boot • shaped sole",
+      42
+    ],
+    [
+      "Boot • lug.009",
+      "Boot • shaped sole.001",
+      30
+    ],
+    [
+      "Boot • lug.010",
+      "Boot • shaped sole.001",
+      43
+    ],
+    [
+      "Boot • lug.011",
+      "Boot • shaped sole.001",
+      47
+    ],
+    [
+      "Boot • lug.012",
+      "Boot • shaped sole.001",
+      50
+    ],
+    [
+      "Boot • lug.013",
+      "Boot • shaped sole.001",
+      49
+    ],
+    [
+      "Boot • lug.014",
+      "Boot • shaped sole.001",
+      45
+    ],
+    [
+      "Boot • lug.015",
+      "Boot • shaped sole.001",
+      54
+    ],
+    [
+      "Boot • lug.016",
+      "Boot • shaped sole.001",
+      54
+    ],
+    [
+      "Boot • lug.017",
+      "Boot • shaped sole.001",
+      42
+    ],
+    [
+      "Boot • rear stay",
+      "Boot • saddle stitches",
+      14
+    ],
+    [
+      "Boot • rear stay",
+      "Boot • side piping",
+      427
+    ],
+    [
+      "Boot • rear stay.001",
+      "Boot • side piping.001",
+      419
+    ],
+    [
+      "Boot • saddle stitches",
+      "Boot • side piping",
+      196
+    ],
+    [
+      "Boot • saddle stitches.001",
+      "Boot • side piping.001",
+      186
+    ],
+    [
+      "Boot • side piping",
+      "Boot • waxed cross laces",
+      114
+    ],
+    [
+      "Boot • side piping.001",
+      "Boot • waxed cross laces.001",
+      110
+    ],
+    [
+      "Bound edge",
+      "Bronze glint.001",
+      40
+    ],
+    [
+      "Bound edge",
+      "Diagonal leather baldric",
+      251
+    ],
+    [
+      "Bound edge",
+      "Harness welt",
+      16
+    ],
+    [
+      "Bound edge",
+      "Inlaid shadow",
+      28
+    ],
+    [
+      "Bound edge",
+      "Inlaid shadow.001",
+      26
+    ],
+    [
+      "Bound edge",
+      "Sleeve • gathered.L",
+      12
+    ],
+    [
+      "Bound edge",
+      "Tiger rib 1",
+      34
+    ],
+    [
+      "Bound edge",
+      "Tiger rib 2",
+      64
+    ],
+    [
+      "Bound edge",
+      "Tiger rib 3",
+      21
+    ],
+    [
+      "Bound edge.001",
+      "Bronze glint",
+      12
+    ],
+    [
+      "Bound edge.001",
+      "Collar welt.001",
+      12
+    ],
+    [
+      "Bound edge.001",
+      "Diagonal leather baldric",
+      279
+    ],
+    [
+      "Bound edge.001",
+      "Harness welt.001",
+      17
+    ],
+    [
+      "Bound edge.001",
+      "Sleeve • gathered.R",
+      14
+    ],
+    [
+      "Bound edge.001",
+      "Tiger rib 1",
+      47
+    ],
+    [
+      "Bound edge.001",
+      "Wrapped throat",
+      8
+    ],
+    [
+      "Bronze glint",
+      "Bronze piping.001",
+      14
+    ],
+    [
+      "Bronze glint",
+      "Diagonal leather baldric",
+      40
+    ],
+    [
+      "Bronze glint",
+      "Flat fell seam.001",
+      16
+    ],
+    [
+      "Bronze glint",
+      "Harness welt",
+      14
+    ],
+    [
+      "Bronze glint",
+      "Harness welt.001",
+      32
+    ],
+    [
+      "Bronze glint",
+      "Sleeve • gathered.R",
+      26
+    ],
+    [
+      "Bronze glint",
+      "Tiger rib 1",
+      307
+    ],
+    [
+      "Bronze glint",
+      "Tiger rib clasp",
+      12
+    ],
+    [
+      "Bronze glint",
+      "Tunic · fitted wool",
+      18
+    ],
+    [
+      "Bronze glint.001",
+      "Bronze piping",
+      38
+    ],
+    [
+      "Bronze glint.001",
+      "Diagonal leather baldric",
+      70
+    ],
+    [
+      "Bronze glint.001",
+      "Harness welt",
+      38
+    ],
+    [
+      "Bronze glint.001",
+      "Panel edge.004",
+      44
+    ],
+    [
+      "Bronze glint.001",
+      "Reinforced skirt",
+      13
+    ],
+    [
+      "Bronze glint.001",
+      "Sleeve • gathered.R",
+      26
+    ],
+    [
+      "Bronze glint.001",
+      "Tiger rib 2",
+      303
+    ],
+    [
+      "Bronze glint.001",
+      "Tiger rib clasp",
+      12
+    ],
+    [
+      "Bronze glint.002",
+      "Pressed edge.005",
+      34
+    ],
+    [
+      "Bronze glint.002",
+      "Reinforced skirt.001",
+      12
+    ],
+    [
+      "Bronze glint.002",
+      "Tiger rib 3",
+      303
+    ],
+    [
+      "Bronze glint.002",
+      "Tiger rib clasp",
+      33
+    ],
+    [
+      "Bronze glint.002",
+      "Topstitch.005",
+      22
+    ],
+    [
+      "Bronze glint.002",
+      "Tunic · fitted wool",
+      18
+    ],
+    [
+      "Bronze piping",
+      "Diagonal leather baldric",
+      295
+    ],
+    [
+      "Bronze piping",
+      "Inlaid shadow",
+      20
+    ],
+    [
+      "Bronze piping",
+      "Inlaid shadow.001",
+      24
+    ],
+    [
+      "Bronze piping",
+      "Sleeve • gathered.L",
+      12
+    ],
+    [
+      "Bronze piping",
+      "Tiger rib 1",
+      32
+    ],
+    [
+      "Bronze piping",
+      "Tiger rib 2",
+      62
+    ],
+    [
+      "Bronze piping.001",
+      "Diagonal leather baldric",
+      343
+    ],
+    [
+      "Bronze piping.001",
+      "Sleeve • gathered.R",
+      12
+    ],
+    [
+      "Bronze piping.001",
+      "Tiger rib 1",
+      45
+    ],
+    [
+      "Clasp edge",
+      "Tiger rib clasp",
+      96
+    ],
+    [
+      "Collar welt",
+      "Collar welt.001",
+      19
+    ],
+    [
+      "Collar welt",
+      "Collar welt.002",
+      18
+    ],
+    [
+      "Collar welt",
+      "Cowl | bias-cut outer and lining",
+      96
+    ],
+    [
+      "Collar welt",
+      "Cowl | piping",
+      34
+    ],
+    [
+      "Collar welt",
+      "Cowl | rim",
+      16
+    ],
+    [
+      "Collar welt",
+      "Stand collar",
+      267
+    ],
+    [
+      "Collar welt.001",
+      "Cowl | piping",
+      10
+    ],
+    [
+      "Collar welt.001",
+      "Diagonal leather baldric",
+      13
+    ],
+    [
+      "Collar welt.001",
+      "Stand collar",
+      97
+    ],
+    [
+      "Collar welt.001",
+      "Wrapped throat",
+      14
+    ],
+    [
+      "Collar welt.002",
+      "Stand collar",
+      97
+    ],
+    [
+      "Collar welt.002",
+      "Wrapped throat",
+      12
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | crown seam",
+      208
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart",
+      388
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart.001",
+      336
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart.002",
+      318
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | dart.003",
+      177
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | nape seam",
+      253
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | piping",
+      509
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | rim",
+      606
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Cowl | running stitches",
+      28
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      72
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Stand collar",
+      229
+    ],
+    [
+      "Cowl | bias-cut outer and lining",
+      "Wrapped throat",
+      182
+    ],
+    [
+      "Cowl | crown seam",
+      "Cowl | piping",
+      18
+    ],
+    [
+      "Cowl | crown seam",
+      "Cowl | rim",
+      38
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | dart.002",
+      10
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | nape seam",
+      17
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | piping",
+      17
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | rim",
+      38
+    ],
+    [
+      "Cowl | dart",
+      "Cowl | running stitches",
+      6
+    ],
+    [
+      "Cowl | dart",
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      41
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | dart.003",
+      10
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | nape seam",
+      19
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | piping",
+      14
+    ],
+    [
+      "Cowl | dart.001",
+      "Cowl | rim",
+      36
+    ],
+    [
+      "Cowl | dart.001",
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      54
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | nape seam",
+      21
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | piping",
+      16
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | rim",
+      38
+    ],
+    [
+      "Cowl | dart.002",
+      "Cowl | running stitches",
+      4
+    ],
+    [
+      "Cowl | dart.002",
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      33
+    ],
+    [
+      "Cowl | dart.003",
+      "Cowl | nape seam",
+      15
+    ],
+    [
+      "Cowl | dart.003",
+      "Cowl | piping",
+      15
+    ],
+    [
+      "Cowl | dart.003",
+      "Cowl | rim",
+      34
+    ],
+    [
+      "Cowl | dart.003",
+      "Fold • brush / Cowl | bias-cut outer and lining",
+      32
+    ],
+    [
+      "Cowl | nape seam",
+      "Stand collar",
+      32
+    ],
+    [
+      "Cowl | nape seam",
+      "Wrapped throat",
+      14
+    ],
+    [
+      "Cowl | piping",
+      "Cowl | rim",
+      164
+    ],
+    [
+      "Cowl | piping",
+      "Stand collar",
+      56
+    ],
+    [
+      "Cowl | piping",
+      "Wrapped throat",
+      14
+    ],
+    [
+      "Cowl | rim",
+      "Stand collar",
+      52
+    ],
+    [
+      "Cowl | rim",
+      "Wrapped throat",
+      12
+    ],
+    [
+      "Cowl | running stitches",
+      "Stand collar",
+      4
+    ],
+    [
+      "Diagonal leather baldric",
+      "Harness welt",
+      14
+    ],
+    [
+      "Diagonal leather baldric",
+      "Harness welt.001",
+      6
+    ],
+    [
+      "Diagonal leather baldric",
+      "Inlaid shadow",
+      86
+    ],
+    [
+      "Diagonal leather baldric",
+      "Inlaid shadow.001",
+      30
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.006",
+      22
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.007",
+      22
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.008",
+      24
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.009",
+      24
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.010",
+      23
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.011",
+      25
+    ],
+    [
+      "Diagonal leather baldric",
+      "Peened rivet.013",
+      15
+    ],
+    [
+      "Diagonal leather baldric",
+      "Sleeve • gathered.L",
+      50
+    ],
+    [
+      "Diagonal leather baldric",
+      "Sleeve • gathered.R",
+      64
+    ],
+    [
+      "Diagonal leather baldric",
+      "Stand collar",
+      6
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tiger rib 1",
+      122
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tiger rib 2",
+      78
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tiger rib 3",
+      11
+    ],
+    [
+      "Diagonal leather baldric",
+      "Tunic · fitted wool",
+      123
+    ],
+    [
+      "Diagonal leather baldric",
+      "Wrapped throat",
+      104
+    ],
+    [
+      "Flat fell seam",
+      "Reinforced skirt",
+      28
+    ],
+    [
+      "Flat fell seam",
+      "Sleeve • gathered.L",
+      24
+    ],
+    [
+      "Flat fell seam",
+      "Stand collar",
+      34
+    ],
+    [
+      "Flat fell seam",
+      "Tunic · fitted wool",
+      309
+    ],
+    [
+      "Flat fell seam",
+      "Turned hem",
+      21
+    ],
+    [
+      "Flat fell seam.001",
+      "Inlaid shadow",
+      34
+    ],
+    [
+      "Flat fell seam.001",
+      "Inlaid shadow.002",
+      16
+    ],
+    [
+      "Flat fell seam.001",
+      "Stand collar",
+      28
+    ],
+    [
+      "Flat fell seam.001",
+      "Tiger rib 1",
+      66
+    ],
+    [
+      "Flat fell seam.001",
+      "Tiger rib 2",
+      50
+    ],
+    [
+      "Flat fell seam.001",
+      "Tiger rib 3",
+      48
+    ],
+    [
+      "Flat fell seam.001",
+      "Tunic · fitted wool",
+      293
+    ],
+    [
+      "Flat fell seam.001",
+      "Turned hem",
+      24
+    ],
+    [
+      "Flat fell seam.001",
+      "Wrapped throat",
+      18
+    ],
+    [
+      "Flat fell seam.002",
+      "Pauldron • inner binding",
+      32
+    ],
+    [
+      "Flat fell seam.002",
+      "Reinforced skirt.001",
+      26
+    ],
+    [
+      "Flat fell seam.002",
+      "Sleeve • gathered.R",
+      26
+    ],
+    [
+      "Flat fell seam.002",
+      "Stand collar",
+      32
+    ],
+    [
+      "Flat fell seam.002",
+      "Tunic · fitted wool",
+      335
+    ],
+    [
+      "Flat fell seam.002",
+      "Turned hem",
+      15
+    ],
+    [
+      "Flat fell seam.003",
+      "Pauldron • inner binding",
+      28
+    ],
+    [
+      "Flat fell seam.003",
+      "Stand collar",
+      30
+    ],
+    [
+      "Flat fell seam.003",
+      "Tunic · fitted wool",
+      313
+    ],
+    [
+      "Flat fell seam.003",
+      "Turned hem",
+      24
+    ],
+    [
+      "Fold • brush / Battle mantle • gathered pleat",
+      "Fold • piping.002",
+      111
+    ],
+    [
+      "Fold • brush / Battle mantle • gathered pleat.001",
+      "Fold • piping.003",
+      8
+    ],
+    [
+      "Fold • brush / Battle mantle • gathered pleat.002",
+      "Mantle • leather tab.001",
+      4
+    ],
+    [
+      "Fold • piping",
+      "Mantle • clasp backing",
+      347
+    ],
+    [
+      "Fold • piping",
+      "Mantle • leather tab",
+      10
+    ],
+    [
+      "Fold • piping",
+      "Sleeve • gathered.L",
+      28
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall",
+      92
+    ],
+    [
+      "Fold • piping.001",
+      "Mantle • torn fall.001",
+      48
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • torn fall",
+      38
+    ],
+    [
+      "Fold • piping.002",
+      "Mantle • torn fall.001",
+      102
+    ],
+    [
+      "Folded hem",
+      "Lower left wrap",
+      107
+    ],
+    [
+      "Folded hem",
+      "Pressed edge",
+      19
+    ],
+    [
+      "Folded hem",
+      "Tunic · crossing bias",
+      20
+    ],
+    [
+      "Folded hem",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Folded hem.001",
+      "Lower left wrap",
+      50
+    ],
+    [
+      "Folded hem.001",
+      "Lower right wrap",
+      110
+    ],
+    [
+      "Folded hem.001",
+      "Pressed edge.001",
+      17
+    ],
+    [
+      "Folded hem.001",
+      "Tunic · crossing bias",
+      90
+    ],
+    [
+      "Folded hem.002",
+      "Pressed edge.002",
+      17
+    ],
+    [
+      "Folded hem.002",
+      "Tunic · crossing bias",
+      104
+    ],
+    [
+      "Folded hem.003",
+      "Pressed edge.003",
+      23
+    ],
+    [
+      "Folded hem.003",
+      "Tunic · crossing bias",
+      34
+    ],
+    [
+      "Folded hem.003",
+      "Tunic · inner pleat",
+      112
+    ],
+    [
+      "Folded hem.004",
+      "Pressed edge.004",
+      19
+    ],
+    [
+      "Folded hem.004",
+      "Reinforced skirt",
+      106
+    ],
+    [
+      "Folded hem.004",
+      "Reinforced skirt.001",
+      32
+    ],
+    [
+      "Folded hem.004",
+      "Tunic · fitted wool",
+      32
+    ],
+    [
+      "Folded hem.004",
+      "Tunic · inner pleat",
+      27
+    ],
+    [
+      "Folded hem.005",
+      "Pressed edge.005",
+      25
+    ],
+    [
+      "Folded hem.005",
+      "Reinforced skirt.001",
+      105
+    ],
+    [
+      "Folded hem.005",
+      "Tunic · fitted wool",
+      14
+    ],
+    [
+      "Gathered rib knit",
+      "Harem trouser • bias folds",
+      117
+    ],
+    [
+      "Gathered rib knit.001",
+      "Harem trouser • bias folds",
+      142
+    ],
+    [
+      "Glove • chevrons.L",
+      "Glove • pad.L",
+      78
+    ],
+    [
+      "Glove • chevrons.R",
+      "Glove • pad.R",
+      76
+    ],
+    [
+      "Glove • high cuff • seam",
+      "Glove • high cuff.R",
+      164
+    ],
+    [
+      "Glove • high cuff • seam.001",
+      "Glove • high cuff.L",
+      164
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove • wrapped wrist.L",
+      178
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove • wrapped wrist.L.001",
+      162
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove • wrapped wrist.L.002",
+      162
+    ],
+    [
+      "Glove • high cuff.L",
+      "Glove.L",
+      146
+    ],
+    [
+      "Glove • high cuff.L",
+      "Sleeve • gathered.L",
+      135
+    ],
+    [
+      "Glove • high cuff.L",
+      "Sleeve • outer seam.L",
+      2
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove • wrapped wrist.R",
+      180
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove • wrapped wrist.R.001",
+      162
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove • wrapped wrist.R.002",
+      162
+    ],
+    [
+      "Glove • high cuff.R",
+      "Glove.R",
+      146
+    ],
+    [
+      "Glove • high cuff.R",
+      "Sleeve • gathered.R",
+      134
+    ],
+    [
+      "Glove • high cuff.R",
+      "Sleeve • outer seam.R",
+      2
+    ],
+    [
+      "Glove • pad.L",
+      "Glove • piping.001",
+      124
+    ],
+    [
+      "Glove • pad.L",
+      "Glove.L",
+      92
+    ],
+    [
+      "Glove • pad.R",
+      "Glove • piping",
+      124
+    ],
+    [
+      "Glove • pad.R",
+      "Glove.R",
+      92
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.L",
+      "Glove • wrapped wrist.L.001",
+      4
+    ],
+    [
+      "Glove • wrapped wrist • topstitch.R",
+      "Glove • wrapped wrist.R.001",
+      4
+    ],
+    [
+      "Glove • wrapped wrist.L",
+      "Glove • wrapped wrist.L.001",
+      142
+    ],
+    [
+      "Glove • wrapped wrist.L",
+      "Sleeve • gathered.L",
+      108
+    ],
+    [
+      "Glove • wrapped wrist.L",
+      "Sleeve • outer seam.L",
+      5
+    ],
+    [
+      "Glove • wrapped wrist.L.001",
+      "Glove • wrapped wrist.L.002",
+      126
+    ],
+    [
+      "Glove • wrapped wrist.R",
+      "Glove • wrapped wrist.R.001",
+      144
+    ],
+    [
+      "Glove • wrapped wrist.R",
+      "Sleeve • gathered.R",
+      108
+    ],
+    [
+      "Glove • wrapped wrist.R",
+      "Sleeve • outer seam.R",
+      5
+    ],
+    [
+      "Glove • wrapped wrist.R.001",
+      "Glove • wrapped wrist.R.002",
+      128
+    ],
+    [
+      "Harem trouser • bias folds",
+      "Outer trouser seam",
+      446
+    ],
+    [
+      "Harem trouser • bias folds",
+      "Outer trouser seam.001",
+      430
+    ],
+    [
+      "Harness welt",
+      "Inlaid shadow",
+      28
+    ],
+    [
+      "Harness welt",
+      "Inlaid shadow.001",
+      36
+    ],
+    [
+      "Harness welt",
+      "Sleeve • gathered.L",
+      12
+    ],
+    [
+      "Harness welt",
+      "Tiger rib 1",
+      38
+    ],
+    [
+      "Harness welt",
+      "Tiger rib 2",
+      68
+    ],
+    [
+      "Harness welt",
+      "Tiger rib 3",
+      14
+    ],
+    [
+      "Harness welt.001",
+      "Sleeve • gathered.L",
+      26
+    ],
+    [
+      "Harness welt.001",
+      "Sleeve • gathered.R",
+      12
+    ],
+    [
+      "Harness welt.001",
+      "Tiger rib 1",
+      47
+    ],
+    [
+      "Harness welt.001",
+      "Wrapped throat",
+      65
+    ],
+    [
+      "Inlaid shadow",
+      "Sleeve • gathered.R",
+      26
+    ],
+    [
+      "Inlaid shadow",
+      "Tiger rib 1",
+      310
+    ],
+    [
+      "Inlaid shadow",
+      "Tiger rib clasp",
+      18
+    ],
+    [
+      "Inlaid shadow",
+      "Tunic · fitted wool",
+      26
+    ],
+    [
+      "Inlaid shadow.001",
+      "Panel edge.005",
+      32
+    ],
+    [
+      "Inlaid shadow.001",
+      "Reinforced skirt.001",
+      32
+    ],
+    [
+      "Inlaid shadow.001",
+      "Tiger rib 2",
+      316
+    ],
+    [
+      "Inlaid shadow.001",
+      "Tiger rib clasp",
+      20
+    ],
+    [
+      "Inlaid shadow.002",
+      "Peened rivet.005",
+      48
+    ],
+    [
+      "Inlaid shadow.002",
+      "Pressed edge.005",
+      34
+    ],
+    [
+      "Inlaid shadow.002",
+      "Reinforced skirt.001",
+      18
+    ],
+    [
+      "Inlaid shadow.002",
+      "Tiger rib 3",
+      320
+    ],
+    [
+      "Inlaid shadow.002",
+      "Tiger rib clasp",
+      24
+    ],
+    [
+      "Inlaid shadow.002",
+      "Tunic · fitted wool",
+      20
+    ],
+    [
+      "Lower left wrap",
+      "Lower right wrap",
+      198
+    ],
+    [
+      "Lower left wrap",
+      "Panel edge",
+      104
+    ],
+    [
+      "Lower left wrap",
+      "Pressed edge",
+      192
+    ],
+    [
+      "Lower left wrap",
+      "Pressed edge.002",
+      22
+    ],
+    [
+      "Lower left wrap",
+      "Topstitch",
+      142
+    ],
+    [
+      "Lower left wrap",
+      "Tunic · crossing bias",
+      28
+    ],
+    [
+      "Lower left wrap",
+      "Tunic · fitted wool",
+      249
+    ],
+    [
+      "Lower left wrap",
+      "Turned hem",
+      66
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge",
+      88
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge.001",
+      102
+    ],
+    [
+      "Lower right wrap",
+      "Panel edge.002",
+      4
+    ],
+    [
+      "Lower right wrap",
+      "Pressed edge.001",
+      181
+    ],
+    [
+      "Lower right wrap",
+      "Pressed edge.003",
+      22
+    ],
+    [
+      "Lower right wrap",
+      "Topstitch.001",
+      168
+    ],
+    [
+      "Lower right wrap",
+      "Topstitch.003",
+      14
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · crossing bias",
+      109
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · fitted wool",
+      301
+    ],
+    [
+      "Lower right wrap",
+      "Tunic · inner pleat",
+      78
+    ],
+    [
+      "Lower right wrap",
+      "Turned hem",
+      54
+    ],
+    [
+      "Mantle • bronze rivet",
+      "Mantle • leather tab",
+      20
+    ],
+    [
+      "Mantle • bronze rivet.001",
+      "Mantle • leather tab.001",
+      20
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • rear tab",
+      24
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • torn fall",
+      52
+    ],
+    [
+      "Mantle • clasp backing",
+      "Mantle • torn fall.001",
+      30
+    ],
+    [
+      "Mantle • clasp backing",
+      "Sleeve • gathered.L",
+      20
+    ],
+    [
+      "Mantle • clasp backing",
+      "Stand collar",
+      72
+    ],
+    [
+      "Mantle • clasp backing",
+      "Tunic · fitted wool",
+      76
+    ],
+    [
+      "Mantle • clasp backing",
+      "Wrapped throat",
+      108
+    ],
+    [
+      "Mantle • leather tab",
+      "Mantle • leather tab.001",
+      12
+    ],
+    [
+      "Mantle • loose yarn",
+      "Mantle • torn fall",
+      10
+    ],
+    [
+      "Mantle • loose yarn",
+      "Mantle • weathered hem",
+      79
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • torn fall",
+      45
+    ],
+    [
+      "Mantle • loose yarn.001",
+      "Mantle • weathered hem",
+      64
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "Mantle • torn fall",
+      14
+    ],
+    [
+      "Mantle • loose yarn.002",
+      "Mantle • weathered hem",
+      25
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • loose yarn.005",
+      89
+    ],
+    [
+      "Mantle • loose yarn.003",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • torn fall",
+      10
+    ],
+    [
+      "Mantle • loose yarn.004",
+      "Mantle • weathered hem",
+      26
+    ],
+    [
+      "Mantle • loose yarn.005",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • torn fall",
+      4
+    ],
+    [
+      "Mantle • loose yarn.006",
+      "Mantle • weathered hem",
+      24
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • torn fall",
+      5
+    ],
+    [
+      "Mantle • loose yarn.007",
+      "Mantle • weathered hem",
+      16
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • torn fall",
+      4
+    ],
+    [
+      "Mantle • loose yarn.008",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • torn fall",
+      13
+    ],
+    [
+      "Mantle • loose yarn.009",
+      "Mantle • weathered hem",
+      26
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • torn fall",
+      28
+    ],
+    [
+      "Mantle • loose yarn.010",
+      "Mantle • weathered hem",
+      77
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • torn fall",
+      25
+    ],
+    [
+      "Mantle • loose yarn.011",
+      "Mantle • weathered hem",
+      64
+    ],
+    [
+      "Mantle • loose yarn.012",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "Mantle • torn fall",
+      7
+    ],
+    [
+      "Mantle • loose yarn.013",
+      "Mantle • weathered hem",
+      20
+    ],
+    [
+      "Mantle • loose yarn.014",
+      "Mantle • weathered hem",
+      27
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • torn fall",
+      30
+    ],
+    [
+      "Mantle • loose yarn.015",
+      "Mantle • weathered hem",
+      78
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • torn fall",
+      3
+    ],
+    [
+      "Mantle • loose yarn.016",
+      "Mantle • weathered hem",
+      29
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • torn fall",
+      72
+    ],
+    [
+      "Mantle • loose yarn.017",
+      "Mantle • weathered hem",
+      79
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • torn fall.001",
+      8
+    ],
+    [
+      "Mantle • loose yarn.018",
+      "Mantle • weathered hem.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "Mantle • torn fall.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.019",
+      "Mantle • weathered hem.001",
+      33
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • torn fall.001",
+      27
+    ],
+    [
+      "Mantle • loose yarn.020",
+      "Mantle • weathered hem.001",
+      68
+    ],
+    [
+      "Mantle • loose yarn.021",
+      "Mantle • weathered hem.001",
+      28
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • torn fall.001",
+      5
+    ],
+    [
+      "Mantle • loose yarn.022",
+      "Mantle • weathered hem.001",
+      12
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "Mantle • torn fall.001",
+      12
+    ],
+    [
+      "Mantle • loose yarn.023",
+      "Mantle • weathered hem.001",
+      16
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • loose yarn.032",
+      76
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • torn fall.001",
+      30
+    ],
+    [
+      "Mantle • loose yarn.024",
+      "Mantle • weathered hem.001",
+      72
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "Mantle • torn fall.001",
+      29
+    ],
+    [
+      "Mantle • loose yarn.025",
+      "Mantle • weathered hem.001",
+      54
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "Mantle • torn fall.001",
+      14
+    ],
+    [
+      "Mantle • loose yarn.026",
+      "Mantle • weathered hem.001",
+      24
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • torn fall.001",
+      43
+    ],
+    [
+      "Mantle • loose yarn.027",
+      "Mantle • weathered hem.001",
+      84
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "Mantle • torn fall.001",
+      21
+    ],
+    [
+      "Mantle • loose yarn.028",
+      "Mantle • weathered hem.001",
+      38
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • torn fall.001",
+      25
+    ],
+    [
+      "Mantle • loose yarn.029",
+      "Mantle • weathered hem.001",
+      52
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • torn fall.001",
+      8
+    ],
+    [
+      "Mantle • loose yarn.030",
+      "Mantle • weathered hem.001",
+      20
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • torn fall.001",
+      97
+    ],
+    [
+      "Mantle • loose yarn.031",
+      "Mantle • weathered hem.001",
+      118
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • torn fall.001",
+      38
+    ],
+    [
+      "Mantle • loose yarn.032",
+      "Mantle • weathered hem.001",
+      88
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • loose yarn.034",
+      91
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • torn fall.001",
+      37
+    ],
+    [
+      "Mantle • loose yarn.033",
+      "Mantle • weathered hem.001",
+      98
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "Mantle • torn fall.001",
+      39
+    ],
+    [
+      "Mantle • loose yarn.034",
+      "Mantle • weathered hem.001",
+      106
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • torn fall.001",
+      21
+    ],
+    [
+      "Mantle • loose yarn.035",
+      "Mantle • weathered hem.001",
+      36
+    ],
+    [
+      "Mantle • rear rivet",
+      "Mantle • rear tab",
+      26
+    ],
+    [
+      "Mantle • rear tab",
+      "Mantle • torn fall.001",
+      78
+    ],
+    [
+      "Mantle • selvedge",
+      "Mantle • torn fall",
+      328
+    ],
+    [
+      "Mantle • selvedge",
+      "Mantle • weathered hem",
+      18
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • torn fall",
+      376
+    ],
+    [
+      "Mantle • selvedge.001",
+      "Mantle • weathered hem",
+      18
+    ],
+    [
+      "Mantle • selvedge.002",
+      "Mantle • torn fall.001",
+      341
+    ],
+    [
+      "Mantle • selvedge.002",
+      "Mantle • weathered hem.001",
+      45
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • torn fall.001",
+      348
+    ],
+    [
+      "Mantle • selvedge.003",
+      "Mantle • weathered hem.001",
+      45
+    ],
+    [
+      "Mantle • torn fall",
+      "Mantle • weathered hem",
+      705
+    ],
+    [
+      "Mantle • torn fall.001",
+      "Mantle • weathered hem.001",
+      621
+    ],
+    [
+      "Mask | cranium",
+      "Mask | neck",
+      112
+    ],
+    [
+      "Mask | cranium",
+      "Mask | pressed jaw and recessed visor",
+      37
+    ],
+    [
+      "Mask | cranium",
+      "Mask | throat gasket",
+      124
+    ],
+    [
+      "Mask | neck",
+      "Mask | pressed jaw and recessed visor",
+      69
+    ],
+    [
+      "Mask | neck",
+      "Mask | throat gasket",
+      100
+    ],
+    [
+      "Mask | pressed jaw and recessed visor",
+      "Mask | throat gasket",
+      76
+    ],
+    [
+      "Panel edge",
+      "Pressed edge",
+      14
+    ],
+    [
+      "Panel edge",
+      "Topstitch",
+      10
+    ],
+    [
+      "Panel edge",
+      "Tunic · crossing bias",
+      24
+    ],
+    [
+      "Panel edge",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Panel edge.001",
+      "Pressed edge.001",
+      18
+    ],
+    [
+      "Panel edge.001",
+      "Topstitch.001",
+      6
+    ],
+    [
+      "Panel edge.001",
+      "Tunic · fitted wool",
+      14
+    ],
+    [
+      "Panel edge.002",
+      "Pressed edge.002",
+      21
+    ],
+    [
+      "Panel edge.002",
+      "Topstitch.002",
+      10
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · crossing bias",
+      104
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Panel edge.002",
+      "Tunic · inner pleat",
+      42
+    ],
+    [
+      "Panel edge.003",
+      "Pressed edge.003",
+      16
+    ],
+    [
+      "Panel edge.003",
+      "Topstitch.003",
+      8
+    ],
+    [
+      "Panel edge.003",
+      "Tunic · fitted wool",
+      16
+    ],
+    [
+      "Panel edge.003",
+      "Tunic · inner pleat",
+      98
+    ],
+    [
+      "Panel edge.004",
+      "Pressed edge.004",
+      19
+    ],
+    [
+      "Panel edge.004",
+      "Reinforced skirt",
+      98
+    ],
+    [
+      "Panel edge.004",
+      "Tiger rib 2",
+      34
+    ],
+    [
+      "Panel edge.004",
+      "Tunic · fitted wool",
+      12
+    ],
+    [
+      "Panel edge.005",
+      "Pressed edge.005",
+      18
+    ],
+    [
+      "Panel edge.005",
+      "Reinforced skirt",
+      28
+    ],
+    [
+      "Panel edge.005",
+      "Reinforced skirt.001",
+      98
+    ],
+    [
+      "Panel edge.005",
+      "Tiger rib 2",
+      28
+    ],
+    [
+      "Panel edge.005",
+      "Tiger rib clasp",
+      52
+    ],
+    [
+      "Panel edge.005",
+      "Tunic · fitted wool",
+      9
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • inner binding",
+      124
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • inset rivet",
+      16
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • rolled bevel",
+      79
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • rolled bevel.001",
+      62
+    ],
+    [
+      "Pauldron • articulated underlay",
+      "Pauldron • rolled bevel.002",
+      16
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • clasp seam",
+      445
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • clasp seam.001",
+      451
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • peened boss",
+      59
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • peened boss.001",
+      60
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • peened boss.002",
+      57
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • tiger stripe 1",
+      106
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • tiger stripe 2",
+      96
+    ],
+    [
+      "Pauldron • clasp return",
+      "Pauldron • tiger stripe 3",
+      95
+    ],
+    [
+      "Pauldron • clasp seam",
+      "Pauldron • tiger stripe 1",
+      100
+    ],
+    [
+      "Pauldron • clasp seam",
+      "Pauldron • tiger stripe 2",
+      80
+    ],
+    [
+      "Pauldron • clasp seam",
+      "Pauldron • tiger stripe 3",
+      72
+    ],
+    [
+      "Pauldron • clasp seam.001",
+      "Pauldron • tiger stripe 1",
+      78
+    ],
+    [
+      "Pauldron • clasp seam.001",
+      "Pauldron • tiger stripe 2",
+      84
+    ],
+    [
+      "Pauldron • clasp seam.001",
+      "Pauldron • tiger stripe 3",
+      69
+    ],
+    [
+      "Pauldron • collar binding",
+      "Pauldron • inner binding",
+      371
+    ],
+    [
+      "Pauldron • inner binding",
+      "Stand collar",
+      156
+    ],
+    [
+      "Pauldron • inner binding",
+      "Tunic · fitted wool",
+      204
+    ],
+    [
+      "Pauldron • inner binding",
+      "Wrapped throat",
+      172
+    ],
+    [
+      "Pauldron • inset rivet",
+      "Pauldron • tiger stripe 1",
+      60
+    ],
+    [
+      "Pauldron • inset rivet.001",
+      "Pauldron • tiger stripe 2",
+      52
+    ],
+    [
+      "Pauldron • inset rivet.002",
+      "Pauldron • tiger stripe 3",
+      56
+    ],
+    [
+      "Pauldron • lacquer glint",
+      "Pauldron • tiger stripe 1",
+      575
+    ],
+    [
+      "Pauldron • lacquer glint.001",
+      "Pauldron • tiger stripe 2",
+      595
+    ],
+    [
+      "Pauldron • lacquer glint.002",
+      "Pauldron • tiger stripe 3",
+      586
+    ],
+    [
+      "Pauldron • peened boss",
+      "Pauldron • tiger stripe 1",
+      72
+    ],
+    [
+      "Pauldron • peened boss.001",
+      "Pauldron • tiger stripe 2",
+      63
+    ],
+    [
+      "Pauldron • peened boss.002",
+      "Pauldron • tiger stripe 3",
+      65
+    ],
+    [
+      "Pauldron • rolled bevel",
+      "Pauldron • tiger stripe 1",
+      535
+    ],
+    [
+      "Pauldron • rolled bevel.001",
+      "Pauldron • tiger stripe 1",
+      523
+    ],
+    [
+      "Pauldron • rolled bevel.002",
+      "Pauldron • tiger stripe 2",
+      531
+    ],
+    [
+      "Pauldron • rolled bevel.003",
+      "Pauldron • tiger stripe 2",
+      523
+    ],
+    [
+      "Pauldron • rolled bevel.004",
+      "Pauldron • tiger stripe 3",
+      539
+    ],
+    [
+      "Pauldron • rolled bevel.005",
+      "Pauldron • tiger stripe 3",
+      535
+    ],
+    [
+      "Peened rivet",
+      "Stand collar",
+      18
+    ],
+    [
+      "Peened rivet.001",
+      "Stand collar",
+      20
+    ],
+    [
+      "Peened rivet.002",
+      "Reinforced skirt",
+      34
+    ],
+    [
+      "Peened rivet.003",
+      "Reinforced skirt",
+      35
+    ],
+    [
+      "Peened rivet.004",
+      "Reinforced skirt.001",
+      38
+    ],
+    [
+      "Peened rivet.005",
+      "Reinforced skirt.001",
+      44
+    ],
+    [
+      "Peened rivet.005",
+      "Tiger rib 3",
+      38
+    ],
+    [
+      "Peened rivet.005",
+      "Topstitch.005",
+      3
+    ],
+    [
+      "Peened rivet.006",
+      "Tiger rib 1",
+      19
+    ],
+    [
+      "Peened rivet.012",
+      "Tiger rib 1",
+      24
+    ],
+    [
+      "Peened rivet.013",
+      "Tiger rib 1",
+      24
+    ],
+    [
+      "Peened rivet.014",
+      "Tiger rib 1",
+      21
+    ],
+    [
+      "Peened rivet.015",
+      "Tiger rib 2",
+      24
+    ],
+    [
+      "Peened rivet.016",
+      "Tiger rib 2",
+      24
+    ],
+    [
+      "Peened rivet.017",
+      "Tiger rib 2",
+      22
+    ],
+    [
+      "Peened rivet.018",
+      "Tiger rib 3",
+      24
+    ],
+    [
+      "Peened rivet.019",
+      "Tiger rib 3",
+      23
+    ],
+    [
+      "Peened rivet.020",
+      "Tiger rib 3",
+      20
+    ],
+    [
+      "Peened rivet.021",
+      "Tiger rib clasp",
+      23
+    ],
+    [
+      "Peened rivet.022",
+      "Tiger rib clasp",
+      23
+    ],
+    [
+      "Pressed edge.002",
+      "Tunic · crossing bias",
+      185
+    ],
+    [
+      "Pressed edge.003",
+      "Tunic · inner pleat",
+      190
+    ],
+    [
+      "Pressed edge.004",
+      "Reinforced skirt",
+      166
+    ],
+    [
+      "Pressed edge.004",
+      "Tunic · inner pleat",
+      30
+    ],
+    [
+      "Pressed edge.005",
+      "Reinforced skirt.001",
+      172
+    ],
+    [
+      "Pressed edge.005",
+      "Tiger rib 3",
+      60
+    ],
+    [
+      "Pressed edge.005",
+      "Tiger rib clasp",
+      21
+    ],
+    [
+      "Reinforced skirt",
+      "Reinforced skirt.001",
+      68
+    ],
+    [
+      "Reinforced skirt",
+      "Tiger rib 2",
+      28
+    ],
+    [
+      "Reinforced skirt",
+      "Topstitch.004",
+      140
+    ],
+    [
+      "Reinforced skirt",
+      "Tunic · fitted wool",
+      268
+    ],
+    [
+      "Reinforced skirt",
+      "Tunic · inner pleat",
+      34
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tiger rib 2",
+      22
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tiger rib 3",
+      76
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tiger rib clasp",
+      44
+    ],
+    [
+      "Reinforced skirt.001",
+      "Topstitch.005",
+      131
+    ],
+    [
+      "Reinforced skirt.001",
+      "Tunic · fitted wool",
+      219
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Sleeve • outer seam.L",
+      8
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Tunic · fitted wool",
+      140
+    ],
+    [
+      "Sleeve • gathered.L",
+      "Wrapped throat",
+      52
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Sleeve • outer seam.R",
+      4
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Tiger rib 1",
+      56
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Tiger rib 2",
+      42
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Tunic · fitted wool",
+      142
+    ],
+    [
+      "Sleeve • gathered.R",
+      "Wrapped throat",
+      55
+    ],
+    [
+      "Stand collar",
+      "Tunic · fitted wool",
+      272
+    ],
+    [
+      "Stand collar",
+      "Wrapped throat",
+      521
+    ],
+    [
+      "Tiger rib 1",
+      "Tiger rib clasp",
+      51
+    ],
+    [
+      "Tiger rib 1",
+      "Tunic · fitted wool",
+      80
+    ],
+    [
+      "Tiger rib 2",
+      "Tiger rib clasp",
+      53
+    ],
+    [
+      "Tiger rib 2",
+      "Tunic · fitted wool",
+      80
+    ],
+    [
+      "Tiger rib 3",
+      "Tiger rib clasp",
+      44
+    ],
+    [
+      "Tiger rib 3",
+      "Topstitch.005",
+      28
+    ],
+    [
+      "Tiger rib 3",
+      "Tunic · fitted wool",
+      44
+    ],
+    [
+      "Tiger rib clasp",
+      "Topstitch.005",
+      6
+    ],
+    [
+      "Topstitch.002",
+      "Tunic · crossing bias",
+      145
+    ],
+    [
+      "Topstitch.003",
+      "Tunic · inner pleat",
+      148
+    ],
+    [
+      "Tunic · crossing bias",
+      "Tunic · fitted wool",
+      108
+    ],
+    [
+      "Tunic · crossing bias",
+      "Tunic · inner pleat",
+      122
+    ],
+    [
+      "Tunic · fitted wool",
+      "Tunic · inner pleat",
+      58
+    ],
+    [
+      "Tunic · fitted wool",
+      "Turned hem",
+      392
+    ],
+    [
+      "Tunic · fitted wool",
+      "Wrapped throat",
+      21
+    ]
+  ],
+  "paired_states": {},
+  "threshold_cm2": 1e-08,
+  "findings": {},
+  "isolated_states": {}
+}
