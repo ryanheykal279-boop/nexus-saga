@@ -138,6 +138,47 @@ def repair(obj):
     if hits:
         print('LEFT',obj.name,hits)
         print([[tuple(round(x,3) for x in p[i]) for i in tris[t]] for t in hits[0]])
+    # Only this tip needs clearance. Moving its neighbours touches another lock.
+    if obj.name == "Hair Fringe":
+        initial[3451] = p[3451]
+        p = initial
+    # Restore the original facing of thin seam triangles where possible.
+    def facing(points,t):
+        i,j,k = t
+        return (points[j]-points[i]).cross(points[k]-points[i])
+    reference = [facing(initial,t).normalized() for t in tris]
+    def reversed_faces():
+        return [t for t,n in zip(tris,reference) if facing(p,t).normalized().dot(n)<0]
+    for t in reversed_faces():
+        bad = reversed_faces()
+        if t not in bad:
+            continue
+        for trial in range(1200):
+            i = rng.choice(t)
+            q = p[i]
+            p[i] = q + Vector([rng.uniform(-1,1) for _ in range(3)])*(.002+.00008*trial)
+            if (p[i]-initial[i]).length<.117 and facing(p,t).normalized().dot(reference[tris.index(t)])>.05:
+                if len(reversed_faces())<len(bad) and not pairs():
+                    break
+            p[i] = q
+    # Joint correction for the two overlapping belt folds, in cm.
+    if obj.name == 'Belt seam.001':
+        offsets = [
+            (-0.05318356, 0.02393532, 0.00409698),
+            (0.00019646, -0.00443792, -0.03528595),
+            (0.02754784, -0.02661657, -0.0437088),
+            (0.00858498, 0.02358508, -0.02999115),
+            (0.0318737, 0.04301, 0.05620575),
+            (-0.01326561, -0.00598943, -0.05287933),
+            (-0.01502514, 0.01302457, -0.04027557),
+            (0.02163506, 0.02602124, -0.03652191),
+            (-0.02759075, 0.02902031, 0.02288818),
+            (-0.01431274, 0.05398464, 0.05187988),
+        ]
+        for i,delta in enumerate(offsets,9):
+            p[i] = initial[i]+Vector(delta)
+    assert not reversed_faces()
+
     inv = obj.matrix_world.inverted()
     for v,q in zip(mesh.vertices,p):
         if (obj.matrix_world @ v.co - q).length:
