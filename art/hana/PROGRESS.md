@@ -1,3 +1,40 @@
+# NEXUS SAGA · Hana · Pemulihan Fasa 003.4
+
+**Berhenti untuk semakan founder.** A hingga D tersimpan di `phase-003-hana`. E separuh siap. F belum selesai. Kelulusan visual masih terbuka.
+
+[Direktori 003.4](experiments/0034/) · [17 render](experiments/0034/checks/) · [Model mekanik](experiments/0034/mechanic_0034.blend) · [Audit D](experiments/0034/mechanic_0034.json) · [SHA-256](SHA256SUMS)
+
+| Checkpoint | Commit | Bukti yang tersimpan |
+|---|---|---|
+| A · Wajah | `9038c98` | Kontur wajah, mata dan leher, 3 PNG |
+| B · Rambut | `045cab6` | Sanggul, helaian dan pembetulan bibir Calm, 3 PNG |
+| C · Material hibrid | `f2832c1` | SDF, tona, gangsa dan garisan luar, 4 PNG mekanik dan 4 PNG bertopeng |
+| D · Mekanik | `d034d06` | Master Blender, audit JSON, 3 PNG seluruh badan |
+| E · Harimau Malaya | Pemulihan separa | Kod kerja sahaja. Tiada master atau audit akhir E |
+| F · Semakan akhir | Tertangguh | Perbandingan kedua-dua master dan audit akhir masih diperlukan |
+
+## Pengesahan D
+
+Kesemua 258 entri manifest asal lulus. Kesemua 17 PNG berjaya dinyahkod. Blender 4.3.2 membuka salinan master dari GitHub dan menjalankan `check.sh` di direktori sementara. JSON baharu sama bait demi bait dengan audit tersimpan. Tujuh peta tekstur terbenam. SHA-256 master ialah `153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b`.
+
+Ujian ekspresi individu dan 62 gabungan dalam julat lulus. Sebelas daripada 18 gabungan di luar julat gagal apabila jumlah pemberat dua kawalan ekspresi selain Mouth melebihi 1.0. Had ini masih wujud. Audit merekodkan sentuhan antara objek yang memerlukan semakan visual.
+
+## Batas pemulihan E
+
+Ruang kerja baharu bermula pada `work` dan GitHub berakhir pada D. Tiada salinan sementara E ditemui dalam lokasi kerja yang boleh dibaca, stash atau objek Git terbiar. Kod berikut disalin daripada paparan penuh dan arahan terakhir dalam rekod sesi. Tiada hash asal bagi perubahan yang belum di-commit untuk mengesahkan kesamaan bait.
+
+- [tiger.py](experiments/0034/src/tiger.py) memuatkan perisai berjalur, jubah, jalur badan dan sarung tangan.
+- [hood_fit.py](experiments/0034/src/hood_fit.py) memuatkan hud, rahang topeng dan visor.
+- [build.py](experiments/0034/src/build.py) memanggil kedua-duanya untuk varian bertopeng. [ink.py](experiments/0034/src/ink.py) mengandungi pelarasan garisan pada jahitan tengkuk.
+
+Sintaks skrip dan import modul di Blender lulus. Tiada pembinaan model atau render semula. Gabungan perubahan E belum disahkan. Semak tompok gelap di bahu pada sudut tiga suku dan enam persilangan garisan hud yang dilaporkan sebelum pelarasan.
+
+Tiada `masked_0034.blend` atau JSON E ditemui. Tiada bukti master E pernah disimpan. Empat PNG sementara dalam `/tmp/e34p1/` (body, back, bust, turn), pratonton hud, salinan awal D dan percubaan sementara lain tidak dapat dipulihkan sebagai fail. Empat PNG bertopeng dalam C mendahului E. Tiada tekstur luaran tambahan E ditemui. Fail asal rujukan kekal tertakluk kepada [catatan lampiran](experiments/0034/references/README.md).
+
+Tiada GitHub Actions, Git LFS atau perkhidmatan berbayar digunakan. Tiada perubahan pada main atau model terdahulu. Pembangunan dihentikan di sini.
+
+---
+
 # NEXUS SAGA · Hana · Fasa 003.3
 
 **14 Disember 2026 · Pemulihan selesai · Menunggu semakan artistik founder**

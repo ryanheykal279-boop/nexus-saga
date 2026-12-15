@@ -60,6 +60,10 @@ def create(scene,src,style):
     gesture.refine(masked)
     if not masked:
         shawl.refine()
+    else:
+        import tiger, hood_fit
+        tiger.refine()
+        hood_fit.refine()
     bpy.context.view_layer.update()
     tailor.refine(masked)
     npr.controls()

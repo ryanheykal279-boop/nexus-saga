@@ -84,6 +84,9 @@ def apply(scene,style):
             # Taper light-facing edges and break the dry-brush line with the form.
             width*=1-.29*v.normal.z+.12*v.normal.x
             width*=.96+.13*sin(x*2.1+z*1.35)+.055*sin(z*4-y)
+            # At the inside nape seam both bias panels turn back sharply.
+            if name.startswith("Cowl | bias") and y>11 and abs(x)<1 and z>162:
+                width*=.08
             # Hold the line inside the available radius of tight bevels.
             local=min(e.calc_length() for e in v.link_edges)
             offsets.append((v,v.normal*min(width*strength,local*.23)))
