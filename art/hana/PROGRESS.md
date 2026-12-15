@@ -1,3 +1,16 @@
+# NEXUS SAGA · Hana · 003.5-F
+
+**Master V1.0 diluluskan bersyarat. Prototaip mudah alih menunggu semakan founder.**
+
+[Galeri dan lapan pasang fail Blender / GLB](experiments/0035/README.md) · [Audit](experiments/0035/AUDIT.md) · [Ujian Cloud](experiments/0035/frames.csv) · [Manifest](SHA256SUMS)
+
+- Baseline `c7808ba`. A `1c77ee1`, B `6afd826`, C `4168422`, D `b8c701d`, E `b57bff7`. F menambah bukti dan membuang tepi tanpa muka pada LOD. Semua fail 003.4 dikekalkan.
+- Mekanik 78,113 / 34,175 / 19,463 / 9,714 segi tiga. Harimau Malaya 76,734 / 34,133 / 19,372 / 9,734. Satu permukaan bagi setiap GLB. Hanya Showcase mekanik mempunyai lima kawalan wajah.
+- 35 PNG Cycles, 18 tangkapan Godot, 7 helaian, 24 ukuran. Sepuluh Low pada llvmpipe mencapai 35.3 dan 34.2 FPS. Belum diuji pada Android. Persilangan dalaman, batas campuran ekspresi dan kehilangan butiran perlu dinilai sebelum rigging.
+- Makmal berasingan daripada permainan. Tiada rigging, animasi penuh, VFX, integrasi gameplay atau fasa seterusnya.
+
+---
+
 # NEXUS SAGA · Hana · 003.4-F
 
 **Menunggu semakan visual founder.** [Laporan akhir dan galeri](experiments/0034/README.md) · [Kedua-dua potret](experiments/0034/review/01-hero.jpg) · [Lima sudut](experiments/0034/review/05-rotation.jpg) · [Manifest](SHA256SUMS)

@@ -1,0 +1,747 @@
+{
+  "masked_high": {
+    "self_crossings": {
+      "Harness welt": 2
+    },
+    "sleeve_pauldron_hits": 0,
+    "totals": {
+      "base_triangles": 34133,
+      "base_vertices": 19627,
+      "boundary_edges": 4743,
+      "faces": 33753,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 380,
+      "same_island_pairs": 2,
+      "self_overlap_pairs": 698,
+      "separate_island_pairs": 696,
+      "tiny_triangles": 0,
+      "triangles": 34133,
+      "vertices": 19627,
+      "wire_edges": 0
+    }
+  },
+  "masked_low": {
+    "self_crossings": {},
+    "sleeve_pauldron_hits": 0,
+    "totals": {
+      "base_triangles": 9734,
+      "base_vertices": 5751,
+      "boundary_edges": 1722,
+      "faces": 9354,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 380,
+      "same_island_pairs": 0,
+      "self_overlap_pairs": 0,
+      "separate_island_pairs": 0,
+      "tiny_triangles": 0,
+      "triangles": 9734,
+      "vertices": 5751,
+      "wire_edges": 0
+    }
+  },
+  "masked_medium": {
+    "self_crossings": {
+      "Boot • waxed cross laces": 2,
+      "Boot • waxed cross laces.001": 2,
+      "Harem trouser • bias folds": 1
+    },
+    "sleeve_pauldron_hits": 0,
+    "totals": {
+      "base_triangles": 19372,
+      "base_vertices": 11136,
+      "boundary_edges": 2818,
+      "faces": 18992,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 380,
+      "same_island_pairs": 5,
+      "self_overlap_pairs": 647,
+      "separate_island_pairs": 642,
+      "tiny_triangles": 0,
+      "triangles": 19372,
+      "vertices": 11136,
+      "wire_edges": 0
+    }
+  },
+  "masked_showcase": {
+    "self_crossings": {
+      "Bronze piping.001": 3,
+      "Flat fell seam": 4,
+      "Flat fell seam.001": 1,
+      "Flat fell seam.002": 2,
+      "Flat fell seam.003": 1,
+      "Fold • piping.001": 1,
+      "Fold • piping.002": 6,
+      "Fold • piping.003": 3,
+      "Glove • high cuff • seam": 3,
+      "Glove • high cuff • seam.001": 1,
+      "Glove • piping": 2,
+      "Glove • piping.001": 2,
+      "Mantle • weathered hem": 9,
+      "Mantle • weathered hem.001": 3,
+      "Outer trouser seam.001": 4
+    },
+    "sleeve_pauldron_hits": 0,
+    "totals": {
+      "base_triangles": 76734,
+      "base_vertices": 42852,
+      "boundary_edges": 7792,
+      "faces": 69998,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 6736,
+      "same_island_pairs": 45,
+      "self_overlap_pairs": 1135,
+      "separate_island_pairs": 1090,
+      "tiny_triangles": 0,
+      "triangles": 76734,
+      "vertices": 42852,
+      "wire_edges": 0
+    }
+  },
+  "mechanic_high": {
+    "neutral_contacts": {},
+    "self_crossings": {
+      "Boot • waxed cross laces": 6,
+      "Boot • waxed cross laces.001": 6,
+      "Collar welt": 2,
+      "Hair Flyaways": 1,
+      "Hair Fringe": 4,
+      "Hair Swept crown": 1,
+      "Harem trouser • bias folds": 1,
+      "Lid edge": 2,
+      "Panel edge": 3,
+      "Panel edge.001": 1,
+      "Turned hem": 2
+    },
+    "totals": {
+      "base_triangles": 34175,
+      "base_vertices": 20619,
+      "boundary_edges": 6169,
+      "faces": 33671,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 504,
+      "same_island_pairs": 29,
+      "self_overlap_pairs": 8357,
+      "separate_island_pairs": 8328,
+      "tiny_triangles": 0,
+      "triangles": 34175,
+      "vertices": 20619,
+      "wire_edges": 0
+    }
+  },
+  "mechanic_low": {
+    "neutral_contacts": {
+      "Hana • facial sculpt": 4
+    },
+    "self_crossings": {
+      "Hair Coiled bun": 4,
+      "Hair Fringe": 7,
+      "Hana • auricle": 2,
+      "Hana • auricle.001": 2
+    },
+    "totals": {
+      "base_triangles": 9714,
+      "base_vertices": 6493,
+      "boundary_edges": 2634,
+      "faces": 9714,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 0,
+      "same_island_pairs": 15,
+      "self_overlap_pairs": 4355,
+      "separate_island_pairs": 4340,
+      "tiny_triangles": 0,
+      "triangles": 9714,
+      "vertices": 6493,
+      "wire_edges": 0
+    }
+  },
+  "mechanic_medium": {
+    "neutral_contacts": {},
+    "self_crossings": {
+      "Boot • waxed cross laces": 6,
+      "Boot • waxed cross laces.001": 3,
+      "Hair Fringe": 8,
+      "Hair Swept crown": 2
+    },
+    "totals": {
+      "base_triangles": 19463,
+      "base_vertices": 12473,
+      "boundary_edges": 4747,
+      "faces": 19463,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 0,
+      "overfull_edges": 0,
+      "quads": 0,
+      "same_island_pairs": 19,
+      "self_overlap_pairs": 6516,
+      "separate_island_pairs": 6497,
+      "tiny_triangles": 0,
+      "triangles": 19463,
+      "vertices": 12473,
+      "wire_edges": 0
+    }
+  },
+  "mechanic_showcase": {
+    "expression_pairs": {
+      "Blink@0.1+Mouth@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@0.25+Mouth@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@0.5+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@0.5+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@0.75+Mouth@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@0.9+Mouth@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@1.0+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Blink@1.0+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.1+Blink@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.1+Mouth@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.25+Blink@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.25+Mouth@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.5+Blink@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.5+Blink@1.0": {
+        "contacts": {},
+        "crossings": 384,
+        "supported": false,
+        "tiny": 0
+      },
+      "Calm@0.5+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.5+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.75+Blink@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.75+Mouth@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.9+Blink@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@0.9+Mouth@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@1.0+Blink@0.5": {
+        "contacts": {},
+        "crossings": 384,
+        "supported": false,
+        "tiny": 0
+      },
+      "Calm@1.0+Blink@1.0": {
+        "contacts": {
+          "Hana • facial sculpt": 198
+        },
+        "crossings": 479,
+        "supported": false,
+        "tiny": 0
+      },
+      "Calm@1.0+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Calm@1.0+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.1+Blink@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.1+Calm@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.1+Mouth@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.25+Blink@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.25+Calm@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.25+Mouth@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.5+Blink@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.5+Blink@1.0": {
+        "contacts": {},
+        "crossings": 152,
+        "supported": false,
+        "tiny": 0
+      },
+      "Determined@0.5+Calm@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.5+Calm@1.0": {
+        "contacts": {},
+        "crossings": 152,
+        "supported": false,
+        "tiny": 0
+      },
+      "Determined@0.5+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.5+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.75+Blink@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.75+Calm@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.75+Mouth@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.9+Blink@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.9+Calm@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@0.9+Mouth@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@1.0+Blink@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Determined@1.0+Blink@1.0": {
+        "contacts": {},
+        "crossings": 470,
+        "supported": false,
+        "tiny": 0
+      },
+      "Determined@1.0+Calm@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Determined@1.0+Calm@1.0": {
+        "contacts": {},
+        "crossings": 470,
+        "supported": false,
+        "tiny": 0
+      },
+      "Determined@1.0+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Determined@1.0+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.1+Blink@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.1+Calm@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.1+Determined@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.1+Mouth@0.9": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.25+Blink@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.25+Calm@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.25+Determined@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.25+Mouth@0.75": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.5+Blink@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.5+Blink@1.0": {
+        "contacts": {},
+        "crossings": 15,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@0.5+Calm@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.5+Calm@1.0": {
+        "contacts": {},
+        "crossings": 15,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@0.5+Determined@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.5+Determined@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@0.5+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.5+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.75+Blink@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.75+Calm@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.75+Determined@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.75+Mouth@0.25": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.9+Blink@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.9+Calm@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.9+Determined@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@0.9+Mouth@0.1": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@1.0+Blink@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@1.0+Blink@1.0": {
+        "contacts": {},
+        "crossings": 205,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@1.0+Calm@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@1.0+Calm@1.0": {
+        "contacts": {},
+        "crossings": 205,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@1.0+Determined@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@1.0+Determined@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": false,
+        "tiny": 0
+      },
+      "Focused@1.0+Mouth@0.5": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      },
+      "Focused@1.0+Mouth@1.0": {
+        "contacts": {},
+        "crossings": 0,
+        "supported": true,
+        "tiny": 0
+      }
+    },
+    "neutral_contacts": {},
+    "self_crossings": {
+      "Belt seam": 7,
+      "Belt seam.001": 3,
+      "Boot • eyelet rings": 12,
+      "Boot • eyelet rings.001": 5,
+      "Boot • side piping": 3,
+      "Flat fell seam": 5,
+      "Flat fell seam.001": 5,
+      "Flat fell seam.002": 4,
+      "Flat fell seam.003": 2,
+      "Fold • piping": 2,
+      "Fold • piping.001": 2,
+      "Fold • piping.002": 6,
+      "Fold • piping.003": 2,
+      "Fold • piping.004": 4,
+      "Fold • piping.005": 6,
+      "Fold • piping.006": 2,
+      "Fold • piping.007": 2,
+      "Fold • piping.008": 2,
+      "Fold • piping.009": 4,
+      "Fold • piping.010": 2,
+      "Hair Flyaways": 10,
+      "Hair Fringe": 1,
+      "Hair Swept crown": 1,
+      "Lapel seam": 2,
+      "Lapel seam.001": 3,
+      "Mantle • weathered hem": 9,
+      "Mantle • weathered hem.001": 17,
+      "Outer trouser seam": 6,
+      "Outer trouser seam.001": 1,
+      "Sleeve • lower roll • seam.001": 3
+    },
+    "totals": {
+      "base_triangles": 78113,
+      "base_vertices": 50545,
+      "boundary_edges": 19147,
+      "faces": 68492,
+      "inconsistent_edges": 0,
+      "invalid_materials": 0,
+      "loose_vertices": 0,
+      "ngons": 2,
+      "overfull_edges": 0,
+      "quads": 9447,
+      "same_island_pairs": 133,
+      "self_overlap_pairs": 21971,
+      "separate_island_pairs": 21838,
+      "tiny_triangles": 0,
+      "triangles": 78113,
+      "vertices": 50545,
+      "wire_edges": 0
+    }
+  }
+}

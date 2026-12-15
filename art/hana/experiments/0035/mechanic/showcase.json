@@ -1,6 +1,6 @@
 {
   "meshes": 236,
-  "vertices": 53729,
+  "vertices": 50545,
   "triangles": 78113,
   "tiny": 0,
   "materials": 70,
@@ -22,6 +22,6 @@
       "Mouth"
     ]
   },
-  "sha256": "360c06e62591efe84a0bd46b5695dfe105e485dd63966effc88afd4ebc090617",
+  "sha256": "a541546d19fec53e83d1e6e6419e6625ee97f7bb98f877b9974bbf78ae3ac523",
   "source": "153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b"
 }

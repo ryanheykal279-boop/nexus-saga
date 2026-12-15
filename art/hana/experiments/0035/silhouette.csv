@@ -1,0 +1,9 @@
+model,front_iou,portrait_iou,isometric_iou
+masked_high,0.99282,0.99181,0.99222
+masked_low,0.98138,0.97324,0.98343
+masked_medium,0.98866,0.99055,0.99055
+masked_showcase,0.99669,0.99472,0.99661
+mechanic_high,0.98813,0.97252,0.99041
+mechanic_low,0.97523,0.9489,0.97
+mechanic_medium,0.98338,0.96695,0.98816
+mechanic_showcase,0.99195,0.98081,0.99369

@@ -1,6 +1,6 @@
 {
   "meshes": 91,
-  "vertices": 12544,
+  "vertices": 12473,
   "triangles": 19463,
   "tiny": 0,
   "materials": 51,
@@ -13,6 +13,6 @@
     "Hair": 4160
   },
   "keys": {},
-  "sha256": "12f0416f577a600f15cad83c21b9338db623525647e5ae7883b89baad7ba5298",
+  "sha256": "055829855c93657ccf7fe40af12fc908693bbba02ae4afe1fa10e7e22fab412a",
   "source": "153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b"
 }

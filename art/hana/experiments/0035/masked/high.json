@@ -1,6 +1,6 @@
 {
   "meshes": 139,
-  "vertices": 19629,
+  "vertices": 19627,
   "triangles": 34133,
   "tiny": 0,
   "materials": 44,
@@ -12,6 +12,6 @@
     "Hood": 7558
   },
   "keys": {},
-  "sha256": "faa3b25c7bbd4206563ed5bc20b36067312ce50de11cd2ecde17f45759f1f6f9",
+  "sha256": "571bf8686e756146ca1237db09718330824fca9603f158f76cb81daf323d0bae",
   "source": "e0585a68d45823de9741dc6017e6c32798752362926ffc4d7cd4434d6da015df"
 }
