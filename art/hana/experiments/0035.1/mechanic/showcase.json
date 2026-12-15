@@ -1,0 +1,212 @@
+{
+  "Belt seam": {
+    "moved": 16,
+    "max_mm": 0.635562,
+    "before": 7,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Belt seam.001": {
+    "moved": 10,
+    "max_mm": 0.261863,
+    "before": 3,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Boot • eyelet rings": {
+    "moved": 29,
+    "max_mm": 0.989999,
+    "before": 12,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Boot • eyelet rings.001": {
+    "moved": 20,
+    "max_mm": 0.136596,
+    "before": 5,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Boot • side piping": {
+    "moved": 4,
+    "max_mm": 0.012493,
+    "before": 3,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Flat fell seam": {
+    "moved": 14,
+    "max_mm": 0.809131,
+    "before": 5,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Flat fell seam.001": {
+    "moved": 12,
+    "max_mm": 0.580469,
+    "before": 5,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Flat fell seam.002": {
+    "moved": 13,
+    "max_mm": 0.134989,
+    "before": 4,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Flat fell seam.003": {
+    "moved": 11,
+    "max_mm": 1.165364,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping": {
+    "moved": 9,
+    "max_mm": 0.403544,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.001": {
+    "moved": 6,
+    "max_mm": 0.170559,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.002": {
+    "moved": 12,
+    "max_mm": 0.698469,
+    "before": 6,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.003": {
+    "moved": 12,
+    "max_mm": 0.652675,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.004": {
+    "moved": 13,
+    "max_mm": 0.031773,
+    "before": 4,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.005": {
+    "moved": 19,
+    "max_mm": 0.117283,
+    "before": 6,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.006": {
+    "moved": 4,
+    "max_mm": 0.032896,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.007": {
+    "moved": 12,
+    "max_mm": 0.380306,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.008": {
+    "moved": 6,
+    "max_mm": 0.190433,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.009": {
+    "moved": 16,
+    "max_mm": 0.450074,
+    "before": 4,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Fold • piping.010": {
+    "moved": 9,
+    "max_mm": 0.61659,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Hair Flyaways": {
+    "moved": 10,
+    "max_mm": 0.143775,
+    "before": 10,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Hair Fringe": {
+    "moved": 4,
+    "max_mm": 0.005032,
+    "before": 1,
+    "after": 0,
+    "separate_change": 1
+  },
+  "Hair Swept crown": {
+    "moved": 4,
+    "max_mm": 0.068266,
+    "before": 1,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Lapel seam": {
+    "moved": 8,
+    "max_mm": 0.052679,
+    "before": 2,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Lapel seam.001": {
+    "moved": 5,
+    "max_mm": 0.068702,
+    "before": 3,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Mantle • weathered hem": {
+    "moved": 33,
+    "max_mm": 0.458868,
+    "before": 9,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Mantle • weathered hem.001": {
+    "moved": 60,
+    "max_mm": 0.945268,
+    "before": 17,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Outer trouser seam": {
+    "moved": 19,
+    "max_mm": 0.248112,
+    "before": 6,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Outer trouser seam.001": {
+    "moved": 4,
+    "max_mm": 0.008826,
+    "before": 1,
+    "after": 0,
+    "separate_change": 0
+  },
+  "Sleeve • lower roll • seam.001": {
+    "moved": 6,
+    "max_mm": 0.188517,
+    "before": 3,
+    "after": 0,
+    "separate_change": 0
+  }
+}
