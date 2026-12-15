@@ -1,0 +1,27 @@
+{
+  "meshes": 236,
+  "vertices": 53729,
+  "triangles": 78113,
+  "tiny": 0,
+  "materials": 70,
+  "sections": {
+    "Lower": 10948,
+    "Torso": 10021,
+    "Arms": 3548,
+    "Mantle": 14488,
+    "Face": 18728,
+    "Hair": 20380
+  },
+  "keys": {
+    "Hana \u2022 expression contours": [
+      "Basis",
+      "Focused",
+      "Determined",
+      "Calm",
+      "Blink",
+      "Mouth"
+    ]
+  },
+  "sha256": "360c06e62591efe84a0bd46b5695dfe105e485dd63966effc88afd4ebc090617",
+  "source": "153dc7bf6b30fa7361a979f934c8455abe4cbffee0b70218fb2524804f652e4b"
+}
