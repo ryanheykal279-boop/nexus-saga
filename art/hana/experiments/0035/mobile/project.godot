@@ -1,0 +1,12 @@
+config_version=5
+[application]
+config/name="Hana 003.5 | Mobile NPR Lab"
+run/main_scene="res://lab.tscn"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/vsync/vsync_mode=0
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.9333,0.9137,0.902,1)
