@@ -1,0 +1,3424 @@
+[
+ [
+  "Baldric stitching",
+  312,
+  312,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  312
+ ],
+ [
+  "Baldric stitching.001",
+  312,
+  312,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  312
+ ],
+ [
+  "Baldric · back",
+  396,
+  200,
+  "MESH",
+  "Torso",
+  [
+   "Brigandine · graphite suede"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  100
+ ],
+ [
+  "Battle mantle • gathered pleat",
+  1888,
+  946,
+  "MESH",
+  "Mantle",
+  [
+   "Mantle • deep plum"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  473
+ ],
+ [
+  "Battle mantle • gathered pleat.001",
+  1888,
+  946,
+  "MESH",
+  "Mantle",
+  [
+   "Mantle • aged violet"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  473
+ ],
+ [
+  "Battle mantle • gathered pleat.002",
+  1888,
+  946,
+  "MESH",
+  "Mantle",
+  [
+   "Mantle • damson"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  473
+ ],
+ [
+  "Boot • ankle strap",
+  224,
+  140,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  140
+ ],
+ [
+  "Boot • ankle strap.001",
+  224,
+  140,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  140
+ ],
+ [
+  "Boot • eyelet rings",
+  1152,
+  576,
+  "MESH",
+  "Lower",
+  [
+   "Boot • eyelets"
+  ],
+  [],
+  576
+ ],
+ [
+  "Boot • eyelet rings.001",
+  1152,
+  576,
+  "MESH",
+  "Lower",
+  [
+   "Boot • eyelets"
+  ],
+  [],
+  576
+ ],
+ [
+  "Boot • fitted upper",
+  1148,
+  576,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  576
+ ],
+ [
+  "Boot • fitted upper.001",
+  1148,
+  576,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  576
+ ],
+ [
+  "Boot • heel counter",
+  360,
+  209,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  209
+ ],
+ [
+  "Boot • heel counter.001",
+  360,
+  209,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  209
+ ],
+ [
+  "Boot • lace facing",
+  120,
+  84,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  84
+ ],
+ [
+  "Boot • lace facing.001",
+  120,
+  84,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  84
+ ],
+ [
+  "Boot • lace facing.002",
+  120,
+  84,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  84
+ ],
+ [
+  "Boot • lace facing.003",
+  120,
+  84,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat"
+  ],
+  [],
+  84
+ ],
+ [
+  "Boot • laminated welt",
+  252,
+  128,
+  "MESH",
+  "Lower",
+  [
+   "Boot • welt"
+  ],
+  [],
+  128
+ ],
+ [
+  "Boot • laminated welt.001",
+  252,
+  128,
+  "MESH",
+  "Lower",
+  [
+   "Boot • welt"
+  ],
+  [],
+  128
+ ],
+ [
+  "Boot • leather quarters",
+  672,
+  377,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat yoke"
+  ],
+  [],
+  377
+ ],
+ [
+  "Boot • leather quarters.001",
+  672,
+  377,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat yoke"
+  ],
+  [],
+  377
+ ],
+ [
+  "Boot • leather quarters.002",
+  672,
+  377,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat yoke"
+  ],
+  [],
+  377
+ ],
+ [
+  "Boot • leather quarters.003",
+  672,
+  377,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat yoke"
+  ],
+  [],
+  377
+ ],
+ [
+  "Boot • lug",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.001",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.002",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.003",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.004",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.005",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.006",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.007",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.008",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.009",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.010",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.011",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.012",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.013",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.014",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.015",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.016",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • lug.017",
+  36,
+  20,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  20
+ ],
+ [
+  "Boot • rear stay",
+  192,
+  125,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat yoke"
+  ],
+  [],
+  125
+ ],
+ [
+  "Boot • rear stay.001",
+  192,
+  125,
+  "MESH",
+  "Lower",
+  [
+   "Leather • combat yoke"
+  ],
+  [],
+  125
+ ],
+ [
+  "Boot • saddle stitches",
+  1782,
+  1782,
+  "MESH",
+  "Lower",
+  [
+   "Boot • welt"
+  ],
+  [],
+  1782
+ ],
+ [
+  "Boot • saddle stitches.001",
+  1782,
+  1782,
+  "MESH",
+  "Lower",
+  [
+   "Boot • welt"
+  ],
+  [],
+  1782
+ ],
+ [
+  "Boot • shaped sole",
+  252,
+  128,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  128
+ ],
+ [
+  "Boot • shaped sole.001",
+  252,
+  128,
+  "MESH",
+  "Lower",
+  [
+   "Boot • vulcanised"
+  ],
+  [],
+  128
+ ],
+ [
+  "Boot • side piping",
+  3056,
+  1568,
+  "MESH",
+  "Lower",
+  [
+   "Boot • edge"
+  ],
+  [],
+  1568
+ ],
+ [
+  "Boot • side piping.001",
+  3056,
+  1568,
+  "MESH",
+  "Lower",
+  [
+   "Boot • edge"
+  ],
+  [],
+  1568
+ ],
+ [
+  "Boot • waxed cross laces",
+  1344,
+  780,
+  "MESH",
+  "Lower",
+  [
+   "Boot • tactical lace"
+  ],
+  [],
+  780
+ ],
+ [
+  "Boot • waxed cross laces.001",
+  1344,
+  780,
+  "MESH",
+  "Lower",
+  [
+   "Boot • tactical lace"
+  ],
+  [],
+  780
+ ],
+ [
+  "Bound edge",
+  320,
+  174,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Bound edge.001",
+  320,
+  174,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Bronze glint",
+  440,
+  234,
+  "CURVE",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Bronze glint.001",
+  440,
+  234,
+  "CURVE",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Bronze glint.002",
+  440,
+  234,
+  "CURVE",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Bronze piping",
+  344,
+  186,
+  "CURVE",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Bronze piping.001",
+  344,
+  186,
+  "CURVE",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Clasp edge",
+  128,
+  78,
+  "CURVE",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Collar welt",
+  320,
+  174,
+  "CURVE",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Collar welt.001",
+  128,
+  78,
+  "CURVE",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Collar welt.002",
+  128,
+  78,
+  "CURVE",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Contour | Battle mantle • gathered pleat",
+  1888,
+  946,
+  "MESH",
+  "Ink | inverted hulls",
+  [
+   "Ink | textile"
+  ],
+  [],
+  946
+ ],
+ [
+  "Contour | Cowl | bias-cut outer and lining",
+  5976,
+  2990,
+  "MESH",
+  "Ink | inverted hulls",
+  [
+   "Ink | textile"
+  ],
+  [],
+  2990
+ ],
+ [
+  "Contour | Pauldron • tiger stripe 1",
+  1436,
+  720,
+  "MESH",
+  "Ink | inverted hulls",
+  [
+   "Ink | textile"
+  ],
+  [],
+  720
+ ],
+ [
+  "Contour | Pauldron • tiger stripe 2",
+  1436,
+  720,
+  "MESH",
+  "Ink | inverted hulls",
+  [
+   "Ink | textile"
+  ],
+  [],
+  720
+ ],
+ [
+  "Contour | Pauldron • tiger stripe 3",
+  1436,
+  720,
+  "MESH",
+  "Ink | inverted hulls",
+  [
+   "Ink | textile"
+  ],
+  [],
+  720
+ ],
+ [
+  "Contour | Stand collar",
+  808,
+  406,
+  "MESH",
+  "Ink | inverted hulls",
+  [
+   "Ink | textile"
+  ],
+  [],
+  406
+ ],
+ [
+  "Cowl | bias-cut outer and lining",
+  5976,
+  2990,
+  "MESH",
+  "Hood",
+  [
+   "Cowl • twilight weave",
+   "Cowl • lining",
+   "Cowl • worn edges"
+  ],
+  [],
+  2990
+ ],
+ [
+  "Cowl | crown seam",
+  288,
+  150,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | dart",
+  576,
+  294,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | dart.001",
+  576,
+  294,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • worn edges"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | dart.002",
+  576,
+  294,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | dart.003",
+  576,
+  294,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • worn edges"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | nape seam",
+  360,
+  186,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | piping",
+  720,
+  366,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | rim",
+  720,
+  366,
+  "CURVE",
+  "Hood",
+  [
+   "Cowl • worn edges"
+  ],
+  [],
+  1
+ ],
+ [
+  "Cowl | running stitches",
+  104,
+  208,
+  "MESH",
+  "Hood",
+  [
+   "Cowl • topstitch"
+  ],
+  [],
+  208
+ ],
+ [
+  "Diagonal leather baldric",
+  920,
+  462,
+  "MESH",
+  "Torso",
+  [
+   "Brigandine · graphite suede"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  231
+ ],
+ [
+  "Flat fell seam",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Flat fell seam.001",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Flat fell seam.002",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Flat fell seam.003",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Fold • brush / Battle mantle • gathered pleat",
+  194,
+  190,
+  "MESH",
+  "Mantle",
+  [
+   "Fold • shadow",
+   "Fold • ink",
+   "Fold • light"
+  ],
+  [],
+  190
+ ],
+ [
+  "Fold • brush / Battle mantle • gathered pleat.001",
+  338,
+  324,
+  "MESH",
+  "Mantle",
+  [
+   "Fold • shadow",
+   "Fold • ink",
+   "Fold • light"
+  ],
+  [],
+  324
+ ],
+ [
+  "Fold • brush / Battle mantle • gathered pleat.002",
+  414,
+  387,
+  "MESH",
+  "Mantle",
+  [
+   "Fold • shadow",
+   "Fold • ink",
+   "Fold • light"
+  ],
+  [],
+  387
+ ],
+ [
+  "Fold • brush / Cowl | bias-cut outer and lining",
+  680,
+  657,
+  "MESH",
+  "Hood",
+  [
+   "Fold • shadow",
+   "Fold • ink",
+   "Fold • light"
+  ],
+  [],
+  657
+ ],
+ [
+  "Fold • piping",
+  512,
+  270,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Fold • piping.001",
+  512,
+  270,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Fold • piping.002",
+  512,
+  270,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Fold • piping.003",
+  512,
+  270,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Folded hem",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Folded hem.001",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Folded hem.002",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Folded hem.003",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Folded hem.004",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Folded hem.005",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Gathered rib knit",
+  576,
+  360,
+  "MESH",
+  "Lower",
+  [
+   "Knitted gaiter"
+  ],
+  [],
+  360
+ ],
+ [
+  "Gathered rib knit.001",
+  576,
+  360,
+  "MESH",
+  "Lower",
+  [
+   "Knitted gaiter"
+  ],
+  [],
+  360
+ ],
+ [
+  "Glove • chevrons.L",
+  80,
+  46,
+  "MESH",
+  "Arms",
+  [
+   "Glove • stamped bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  23
+ ],
+ [
+  "Glove • chevrons.R",
+  80,
+  46,
+  "MESH",
+  "Arms",
+  [
+   "Glove • stamped bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  23
+ ],
+ [
+  "Glove • flex seam.L",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.L.001",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.L.002",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.L.003",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.R",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.R.001",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.R.002",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • flex seam.R.003",
+  8,
+  10,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  10
+ ],
+ [
+  "Glove • high cuff • seam",
+  240,
+  120,
+  "CURVE",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  1
+ ],
+ [
+  "Glove • high cuff • seam.001",
+  240,
+  120,
+  "CURVE",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  1
+ ],
+ [
+  "Glove • high cuff.L",
+  320,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "Glove • high cuff"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • high cuff.R",
+  320,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "Glove • high cuff"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • pad.L",
+  96,
+  50,
+  "MESH",
+  "Arms",
+  [
+   "Glove • reinforcement"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  25
+ ],
+ [
+  "Glove • pad.R",
+  96,
+  50,
+  "MESH",
+  "Arms",
+  [
+   "Glove • reinforcement"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  25
+ ],
+ [
+  "Glove • piping",
+  192,
+  96,
+  "CURVE",
+  "Arms",
+  [
+   "Glove • piping"
+  ],
+  [],
+  1
+ ],
+ [
+  "Glove • piping.001",
+  192,
+  96,
+  "CURVE",
+  "Arms",
+  [
+   "Glove • piping"
+  ],
+  [],
+  1
+ ],
+ [
+  "Glove • wrapped wrist • topstitch.L",
+  80,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "CA9D78"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • wrapped wrist • topstitch.L.001",
+  80,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "CA9D78"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • wrapped wrist • topstitch.L.002",
+  80,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "CA9D78"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • wrapped wrist • topstitch.R",
+  80,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "CA9D78"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • wrapped wrist • topstitch.R.001",
+  80,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "CA9D78"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • wrapped wrist • topstitch.R.002",
+  80,
+  160,
+  "MESH",
+  "Arms",
+  [
+   "CA9D78"
+  ],
+  [],
+  160
+ ],
+ [
+  "Glove • wrapped wrist.L",
+  240,
+  120,
+  "MESH",
+  "Arms",
+  [
+   "Glove • outer wrap"
+  ],
+  [],
+  120
+ ],
+ [
+  "Glove • wrapped wrist.L.001",
+  240,
+  120,
+  "MESH",
+  "Arms",
+  [
+   "Glove • ochre winding"
+  ],
+  [],
+  120
+ ],
+ [
+  "Glove • wrapped wrist.L.002",
+  240,
+  120,
+  "MESH",
+  "Arms",
+  [
+   "Glove • outer wrap"
+  ],
+  [],
+  120
+ ],
+ [
+  "Glove • wrapped wrist.R",
+  240,
+  120,
+  "MESH",
+  "Arms",
+  [
+   "Glove • outer wrap"
+  ],
+  [],
+  120
+ ],
+ [
+  "Glove • wrapped wrist.R.001",
+  240,
+  120,
+  "MESH",
+  "Arms",
+  [
+   "Glove • ochre winding"
+  ],
+  [],
+  120
+ ],
+ [
+  "Glove • wrapped wrist.R.002",
+  240,
+  120,
+  "MESH",
+  "Arms",
+  [
+   "Glove • outer wrap"
+  ],
+  [],
+  120
+ ],
+ [
+  "Glove.L",
+  3864,
+  1934,
+  "MESH",
+  "Arms",
+  [
+   "Glove • storm kid leather"
+  ],
+  [
+   "SUBSURF"
+  ],
+  494
+ ],
+ [
+  "Glove.R",
+  3864,
+  1934,
+  "MESH",
+  "Arms",
+  [
+   "Glove • storm kid leather"
+  ],
+  [
+   "SUBSURF"
+  ],
+  494
+ ],
+ [
+  "Harem trouser • bias folds",
+  6360,
+  3239,
+  "MESH",
+  "Lower",
+  [
+   "Field trousers • combat"
+  ],
+  [],
+  3239
+ ],
+ [
+  "Harness welt",
+  224,
+  126,
+  "CURVE",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Harness welt.001",
+  224,
+  126,
+  "CURVE",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Inlaid shadow",
+  440,
+  234,
+  "CURVE",
+  "Torso",
+  [
+   "Leather edges"
+  ],
+  [],
+  1
+ ],
+ [
+  "Inlaid shadow.001",
+  440,
+  234,
+  "CURVE",
+  "Torso",
+  [
+   "Leather edges"
+  ],
+  [],
+  1
+ ],
+ [
+  "Inlaid shadow.002",
+  440,
+  234,
+  "CURVE",
+  "Torso",
+  [
+   "Leather edges"
+  ],
+  [],
+  1
+ ],
+ [
+  "Lower left wrap",
+  1088,
+  546,
+  "MESH",
+  "Torso",
+  [
+   "Wool · coal"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  273
+ ],
+ [
+  "Lower right wrap",
+  1088,
+  546,
+  "MESH",
+  "Torso",
+  [
+   "Wool · ash"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  273
+ ],
+ [
+  "Mantle • bronze rivet",
+  168,
+  86,
+  "MESH",
+  "Mantle",
+  [
+   "Trim • warm gilt"
+  ],
+  [],
+  86
+ ],
+ [
+  "Mantle • bronze rivet.001",
+  168,
+  86,
+  "MESH",
+  "Mantle",
+  [
+   "Trim • warm gilt"
+  ],
+  [],
+  86
+ ],
+ [
+  "Mantle • clasp backing",
+  1888,
+  946,
+  "MESH",
+  "Mantle",
+  [
+   "Mantle • aged violet"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  473
+ ],
+ [
+  "Mantle • leather tab",
+  76,
+  40,
+  "MESH",
+  "Mantle",
+  [
+   "Anchor • leather"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  20
+ ],
+ [
+  "Mantle • leather tab.001",
+  76,
+  40,
+  "MESH",
+  "Mantle",
+  [
+   "Anchor • leather"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  20
+ ],
+ [
+  "Mantle • loose yarn",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.001",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.002",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.003",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.004",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.005",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.006",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.007",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.008",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.009",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.010",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.011",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.012",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.013",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.014",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.015",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.016",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.017",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.018",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.019",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.020",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.021",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.022",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.023",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.024",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.025",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.026",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.027",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.028",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.029",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.030",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.031",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.032",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.033",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.034",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • loose yarn.035",
+  80,
+  54,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • rear rivet",
+  100,
+  52,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  52
+ ],
+ [
+  "Mantle • rear tab",
+  76,
+  40,
+  "MESH",
+  "Mantle",
+  [
+   "Anchor • leather"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  20
+ ],
+ [
+  "Mantle • selvedge",
+  656,
+  342,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • selvedge.001",
+  656,
+  342,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • selvedge.002",
+  656,
+  342,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • selvedge.003",
+  656,
+  342,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • torn fall",
+  7640,
+  3796,
+  "MESH",
+  "Mantle",
+  [
+   "Mantle • aged violet"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  1898
+ ],
+ [
+  "Mantle • torn fall.001",
+  7644,
+  3796,
+  "MESH",
+  "Mantle",
+  [
+   "Mantle • deep plum"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  1898
+ ],
+ [
+  "Mantle • weathered hem",
+  872,
+  450,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mantle • weathered hem.001",
+  872,
+  450,
+  "CURVE",
+  "Mantle",
+  [
+   "Hem • worn binding"
+  ],
+  [],
+  1
+ ],
+ [
+  "Mask | cranium",
+  1088,
+  546,
+  "MESH",
+  "Hood",
+  [
+   "Mask • soft seals"
+  ],
+  [],
+  546
+ ],
+ [
+  "Mask | neck",
+  624,
+  314,
+  "MESH",
+  "Hood",
+  [
+   "Mask • soft seals"
+  ],
+  [],
+  314
+ ],
+ [
+  "Mask | pressed jaw and recessed visor",
+  760,
+  420,
+  "MESH",
+  "Hood",
+  [
+   "Mask • soft seals",
+   "Mask • tempered charcoal",
+   "Mask • jaw return",
+   "Mask • honed edge",
+   "Mask • visor housing",
+   "Visor • reflected amber",
+   "Mask • copper rim",
+   "Visor • amber",
+   "Visor • luminous core"
+  ],
+  [],
+  420
+ ],
+ [
+  "Mask | throat gasket",
+  528,
+  266,
+  "MESH",
+  "Hood",
+  [
+   "Mask • soft seals"
+  ],
+  [],
+  266
+ ],
+ [
+  "Outer trouser seam",
+  530,
+  270,
+  "MESH",
+  "Lower",
+  [
+   "Inseam"
+  ],
+  [],
+  270
+ ],
+ [
+  "Outer trouser seam.001",
+  530,
+  270,
+  "MESH",
+  "Lower",
+  [
+   "Inseam"
+  ],
+  [],
+  270
+ ],
+ [
+  "Panel edge",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Panel edge.001",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Panel edge.002",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Panel edge.003",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Panel edge.004",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Panel edge.005",
+  152,
+  90,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • articulated underlay",
+  2784,
+  1394,
+  "MESH",
+  "Mantle",
+  [
+   "Armor • blued iron"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  697
+ ],
+ [
+  "Pauldron • clasp return",
+  932,
+  468,
+  "MESH",
+  "Mantle",
+  [
+   "Pauldron • burnished bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  234
+ ],
+ [
+  "Pauldron • clasp seam",
+  872,
+  450,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • clasp seam.001",
+  872,
+  450,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • collar binding",
+  656,
+  342,
+  "CURVE",
+  "Mantle",
+  [
+   "Anchor • leather"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • inner binding",
+  692,
+  348,
+  "MESH",
+  "Mantle",
+  [
+   "Armor • blued iron"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  174
+ ],
+ [
+  "Pauldron • inset rivet",
+  120,
+  62,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  62
+ ],
+ [
+  "Pauldron • inset rivet.001",
+  120,
+  62,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  62
+ ],
+ [
+  "Pauldron • inset rivet.002",
+  120,
+  62,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  62
+ ],
+ [
+  "Pauldron • lacquer glint",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Trim • warm gilt"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • lacquer glint.001",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Trim • warm gilt"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • lacquer glint.002",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Trim • warm gilt"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • peened boss",
+  120,
+  62,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  62
+ ],
+ [
+  "Pauldron • peened boss.001",
+  120,
+  62,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  62
+ ],
+ [
+  "Pauldron • peened boss.002",
+  120,
+  62,
+  "MESH",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  62
+ ],
+ [
+  "Pauldron • rolled bevel",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • rolled bevel.001",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • rolled bevel.002",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • rolled bevel.003",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • rolled bevel.004",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • rolled bevel.005",
+  1016,
+  522,
+  "CURVE",
+  "Mantle",
+  [
+   "Brooch • antique brass"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pauldron • tiger stripe 1",
+  1436,
+  720,
+  "MESH",
+  "Mantle",
+  [
+   "Pauldron • burnished bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  360
+ ],
+ [
+  "Pauldron • tiger stripe 2",
+  1436,
+  720,
+  "MESH",
+  "Mantle",
+  [
+   "Pauldron • burnished bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  360
+ ],
+ [
+  "Pauldron • tiger stripe 3",
+  1436,
+  720,
+  "MESH",
+  "Mantle",
+  [
+   "Pauldron • burnished bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  360
+ ],
+ [
+  "Peened rivet",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.001",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.002",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.003",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.004",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.005",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.006",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.007",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.008",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.009",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.010",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.011",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.012",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.013",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.014",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.015",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.016",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.017",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.018",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.019",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.020",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.021",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Peened rivet.022",
+  48,
+  26,
+  "MESH",
+  "Torso",
+  [
+   "Gilded brass"
+  ],
+  [],
+  26
+ ],
+ [
+  "Pressed edge",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pressed edge.001",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pressed edge.002",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pressed edge.003",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pressed edge.004",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Pressed edge.005",
+  248,
+  138,
+  "CURVE",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  1
+ ],
+ [
+  "Reinforced skirt",
+  1088,
+  546,
+  "MESH",
+  "Torso",
+  [
+   "Wool · coal"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  273
+ ],
+ [
+  "Reinforced skirt.001",
+  1088,
+  546,
+  "MESH",
+  "Torso",
+  [
+   "Wool · ash"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  273
+ ],
+ [
+  "Sleeve • gathered.L",
+  1156,
+  580,
+  "MESH",
+  "Arms",
+  [
+   "Sleeve • charcoal"
+  ],
+  [],
+  580
+ ],
+ [
+  "Sleeve • gathered.R",
+  1156,
+  580,
+  "MESH",
+  "Arms",
+  [
+   "Sleeve • charcoal"
+  ],
+  [],
+  580
+ ],
+ [
+  "Sleeve • outer seam.L",
+  50,
+  52,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  52
+ ],
+ [
+  "Sleeve • outer seam.R",
+  50,
+  52,
+  "MESH",
+  "Arms",
+  [
+   "1C1826"
+  ],
+  [],
+  52
+ ],
+ [
+  "Stand collar",
+  808,
+  406,
+  "MESH",
+  "Torso",
+  [
+   "Wool · coal"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  203
+ ],
+ [
+  "Tiger rib 1",
+  736,
+  370,
+  "MESH",
+  "Torso",
+  [
+   "Burnished tiger bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  185
+ ],
+ [
+  "Tiger rib 2",
+  736,
+  370,
+  "MESH",
+  "Torso",
+  [
+   "Burnished tiger bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  185
+ ],
+ [
+  "Tiger rib 3",
+  736,
+  370,
+  "MESH",
+  "Torso",
+  [
+   "Burnished tiger bronze"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  185
+ ],
+ [
+  "Tiger rib clasp",
+  156,
+  80,
+  "MESH",
+  "Torso",
+  [
+   "Brigandine · graphite suede"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  40
+ ],
+ [
+  "Topstitch",
+  156,
+  156,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  156
+ ],
+ [
+  "Topstitch.001",
+  156,
+  156,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  156
+ ],
+ [
+  "Topstitch.002",
+  156,
+  156,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  156
+ ],
+ [
+  "Topstitch.003",
+  156,
+  156,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  156
+ ],
+ [
+  "Topstitch.004",
+  156,
+  156,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  156
+ ],
+ [
+  "Topstitch.005",
+  156,
+  156,
+  "MESH",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  156
+ ],
+ [
+  "Tunic · crossing bias",
+  1088,
+  546,
+  "MESH",
+  "Torso",
+  [
+   "Wool · ash"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  273
+ ],
+ [
+  "Tunic · fitted wool",
+  3360,
+  1736,
+  "MESH",
+  "Torso",
+  [
+   "Wool · coal"
+  ],
+  [],
+  1736
+ ],
+ [
+  "Tunic · inner pleat",
+  1088,
+  546,
+  "MESH",
+  "Torso",
+  [
+   "Wool · coal"
+  ],
+  [
+   "SOLIDIFY"
+  ],
+  273
+ ],
+ [
+  "Turned hem",
+  576,
+  288,
+  "CURVE",
+  "Torso",
+  [
+   "Saddle seam"
+  ],
+  [],
+  1
+ ],
+ [
+  "Wrapped throat",
+  768,
+  416,
+  "MESH",
+  "Torso",
+  [
+   "Wool · inset"
+  ],
+  [],
+  416
+ ]
+]
