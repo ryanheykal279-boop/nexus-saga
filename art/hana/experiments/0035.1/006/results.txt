@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Admission denied: mechanic Low fallback missing or invalid
+WARNING: Admission denied: mechanic medium missing or invalid
+PASS mechanic missing Low and Medium blocked, restored admission
+PASS mechanic shared mesh, isolated actor and cache uniforms
+WARNING: mechanic high unavailable: using pinned Low
+PASS mechanic High failure, offline Low, retry suppression and High recovery
+WARNING: Admission denied: masked Low fallback missing or invalid
+WARNING: Admission denied: masked medium missing or invalid
+PASS masked missing Low and Medium blocked, restored admission
+PASS masked shared mesh, isolated actor and cache uniforms
+WARNING: masked high unavailable: using pinned Low
+PASS masked High failure, offline Low, retry suppression and High recovery
+PASS 006 both variants, gameplay only

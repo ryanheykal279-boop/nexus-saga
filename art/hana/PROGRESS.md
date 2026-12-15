@@ -1,3 +1,11 @@
+# NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 006
+
+[Perlindungan pemuatan V0.2](experiments/0035.1/006/README.md) · [Bukti Godot headless](experiments/0035.1/006/results.txt)
+
+Baseline `0e82cad`, checkpoint awal `d37d4ef`. Mechanic dan Harimau Malaya hanya memasuki scene ujian selepas Low, Medium dan High bagi varian masing-masing tersedia. Ujian kehilangan fail sementara, fallback Low, pemulihan High dan pengasingan parameter material lulus pada Godot 4.7.2. Mesh, tekstur dan shader kekal dikongsi. Prototaip berasingan daripada gameplay.
+
+---
+
 # NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 005
 
 [V0.2 dan render](experiments/0035.1/005/README.md) · [Ujian Godot](experiments/0035.1/005/results.txt)
