@@ -1,0 +1,17 @@
+{
+  "meshes": 53,
+  "vertices": 5752,
+  "triangles": 9734,
+  "tiny": 0,
+  "materials": 32,
+  "sections": {
+    "Lower": 2040,
+    "Torso": 1624,
+    "Arms": 1160,
+    "Mantle": 2036,
+    "Hood": 2874
+  },
+  "keys": {},
+  "sha256": "5899a28737d7aa76d86a46c45ff53254056c26f1b17be7d29468fe3e1653ccf4",
+  "source": "e0585a68d45823de9741dc6017e6c32798752362926ffc4d7cd4434d6da015df"
+}
