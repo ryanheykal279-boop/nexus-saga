@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Warm mechanic cumulative static bytes delta=1797888
+Warm masked cumulative static bytes delta=3253506
+PASS 4 actors, 2 variants, 6 gameplay loads, shared resources, no Showcase
+PASS 90/89 degree camera, cancelled dip, 119/120ms boundary, immediate promotion
+PASS missing GLB, retained pair, repeat request suppressed
+PASS 005 explicit previews only, pose guard, gameplay return

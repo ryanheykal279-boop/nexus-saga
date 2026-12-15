@@ -1,3 +1,11 @@
+# NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 005
+
+[V0.2 dan render](experiments/0035.1/005/README.md) · [Ujian Godot](experiments/0035.1/005/results.txt)
+
+Baseline `50e3b92`, checkpoint awal `3d3142f`. V0.2 mewarisi V0.1, menambah pramuat dan cache bersama, anggaran saiz dari atas dan penangguhan penurunan 120 ms. Empat karakter berkongsi enam pasangan gameplay. Ujian 89° dan 90°, kegagalan pemuatan, pertukaran dan pengasingan Showcase lulus. Tambahan memori statik Godot headless kira-kira 3.10 MiB. Perbezaan jubah Low ke Medium masih ketara. Tiada pengesahan Android atau animasi.
+
+---
+
 # NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 004
 
 [NEXUS Automatic LOD Controller V0.1](experiments/0035.1/004/README.md) · [Scene](experiments/0035.1/004/demo.tscn) · [Keputusan](experiments/0035.1/004/results.txt)
