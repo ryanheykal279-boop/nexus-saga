@@ -1,0 +1,30 @@
+{
+  "Hair Coiled bun": {
+    "before": 4,
+    "after": 0,
+    "moved": 8,
+    "max_mm": 0.587845,
+    "separate_island_pairs": 1555
+  },
+  "Hair Fringe": {
+    "before": 7,
+    "after": 0,
+    "moved": 21,
+    "max_mm": 0.189569,
+    "separate_island_pairs": 1299
+  },
+  "Hana • auricle": {
+    "before": 2,
+    "after": 0,
+    "moved": 4,
+    "max_mm": 0.043436,
+    "separate_island_pairs": 0
+  },
+  "Hana • auricle.001": {
+    "before": 2,
+    "after": 0,
+    "moved": 4,
+    "max_mm": 0.043436,
+    "separate_island_pairs": 0
+  }
+}
