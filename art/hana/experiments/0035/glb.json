@@ -1,0 +1,74 @@
+{
+  "masked_high": {
+    "vertices": 29168,
+    "triangles": 34133,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 1373252,
+    "sha256": "c5a2b6a8e355ab44d53f8632e03af5b3325603bc35315a01ad731de767723151"
+  },
+  "masked_low": {
+    "vertices": 7716,
+    "triangles": 9734,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 368708,
+    "sha256": "2ed5ba3a1d6e579f94f545d2dea9c5a88c02ee6e1c84b4130c50ba16a9690979"
+  },
+  "masked_medium": {
+    "vertices": 15406,
+    "triangles": 19372,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 734172,
+    "sha256": "38f22f2c6484f7188a6630c94ba8402ff855ad5d42fc48ff227af34e68436f14"
+  },
+  "masked_showcase": {
+    "vertices": 62943,
+    "triangles": 76734,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 2979904,
+    "sha256": "5a3ed23be244ab1033595ff119f4d197604b8151e35b4e6c13a923bf58edeac3"
+  },
+  "mechanic_high": {
+    "vertices": 26360,
+    "triangles": 34175,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 1261252,
+    "sha256": "5130b69d53a8086cc6b3bdd1a02d34848f57c05c89360709fc08c2bb4ba26741"
+  },
+  "mechanic_low": {
+    "vertices": 7386,
+    "triangles": 9714,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 355468,
+    "sha256": "005b216939bf98e8a2ee07502868c69e2c3571f1840876337c45cf1b22fe7140"
+  },
+  "mechanic_medium": {
+    "vertices": 15321,
+    "triangles": 19463,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 0,
+    "bytes": 731400,
+    "sha256": "b0a40e1a89866957af0b1d0f37ccd5c9e3f4e22703e2044148579be6517aac44"
+  },
+  "mechanic_showcase": {
+    "vertices": 63996,
+    "triangles": 78113,
+    "surfaces": 1,
+    "materials": 1,
+    "keys": 5,
+    "bytes": 6871488,
+    "sha256": "4e77ad61acb979ed48c06b73b42ff3feeb49a961b52df0bbe025a2215c59ed9b"
+  }
+}
