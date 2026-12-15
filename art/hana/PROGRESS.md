@@ -1,3 +1,13 @@
+# NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 004
+
+[NEXUS Automatic LOD Controller V0.1](experiments/0035.1/004/README.md) · [Scene](experiments/0035.1/004/demo.tscn) · [Keputusan](experiments/0035.1/004/results.txt)
+
+Baseline `d84b025`, checkpoint pengawal `de8b94c`. Pilihan automatik Low 003, Medium dan High 003.5 berdasarkan ketinggian terunjur dengan hysteresis. Showcase 002 diasingkan untuk pratonton. Pengawal ekspresi hanya dipanggil pada Showcase dengan shape keys.
+
+Ujian kamera awal menggunakan viewport lalai headless 64 × 64 dan gagal mencapai ambang. Selepas menetapkan viewport ujian 960 × 640, Godot 4.7.2 lulus dengan 17 pertukaran, empat permintaan aset dan satu panggilan ekspresi. Transform dan padanan material disemak pada mesh statik. Belum diuji dengan rig, animasi atau Android. Projek permainan asal kekal berasingan.
+
+---
+
 # NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 003
 
 Baseline `ea9e1f160093bbfff1c8f43f609643a26d6c0e50`. Checkpoint geometri `8eb0a67`. [Low Blender](experiments/0035.1/003/mechanic/low.blend) · [Low GLB](experiments/0035.1/003/mechanic_low.glb) · [Audit objek](experiments/0035.1/003/audit.json).

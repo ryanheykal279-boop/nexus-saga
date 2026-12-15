@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Viewport (960.0, 640.0)
+MODEL mechanic_medium tris=19463 keys=0
+MODEL mechanic_low tris=9714 keys=0
+MODEL mechanic_high tris=34175 keys=0
+PASS thresholds, jitter, jumps and gameplay isolation
+MODEL mechanic_showcase tris=78113 keys=5
+PASS manual modes, transform, material pairs and facial guard
+PASS orthographic zoom, perspective distance, invalid inputs and cache
+PASS 004 provider calls=4 switches=17 pose calls=1
