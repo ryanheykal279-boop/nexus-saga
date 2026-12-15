@@ -1,3 +1,26 @@
+# NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 003
+
+Baseline `ea9e1f160093bbfff1c8f43f609643a26d6c0e50`. Checkpoint geometri `8eb0a67`. [Low Blender](experiments/0035.1/003/mechanic/low.blend) · [Low GLB](experiments/0035.1/003/mechanic_low.glb) · [Audit objek](experiments/0035.1/003/audit.json).
+
+Pada salinan Low 001, 37 bucu dialih sehingga 0.588 mm tanpa menukar indeks muka. Pasangan segi tiga tanpa bucu bersama yang bersilang dalam pulau sama dianggap lipatan tidak disengajakan. Sanggul 4 → 0, rambut depan 7 → 0 dan kedua-dua telinga 2 → 0 setiap satu. Blender 4.3.2 membuka semula fail dan mengesahkan sifar pasangan dalaman serta sifar sentuhan kontur muka. Tiada normal muka terbalik atau segi tiga kecil di bawah ambang audit pada empat mesh. Pertindihan antara pulau rambut berasingan masih ada (1,555 sanggul dan 1,299 rambut depan). Bilangannya kekal. Tiada ujian deformasi.
+
+Godot 4.7.2 OpenGL Compatibility, Mesa llvmpipe Xvfb, 320 × 320 setiap panel. Kamera ortografik dan arah cahaya tetap dalam setiap baris. Lima lajur dari kiri ialah Showcase 003.5 dan 002, kemudian Low 003.5, 002 dan 003. Godot membaca 78,113 segi tiga dan lima kawalan bagi kedua-dua Showcase, 9,714 dan sifar kawalan bagi ketiga-tiga Low.
+
+Bilangan piksel RGB berubah / piksel siluet berubah berdasarkan perbezaan daripada warna latar sudut kiri atas.
+
+| Sudut | Showcase asal → 002 | Low asal → 002 | Low 002 → 003 |
+|---|---:|---:|---:|
+| [Badan](experiments/0035.1/003/body.png) | 36 / 0 | 0 / 0 | 23 / 0 |
+| [Wajah](experiments/0035.1/003/face.png) | 40 / 1 | 0 / 0 | 472 / 0 |
+| [Profil](experiments/0035.1/003/ear.png) | 53 / 0 | 0 / 0 | 56 / 2 |
+| [Sanggul](experiments/0035.1/003/bun.png) | 24 / 1 | 0 / 0 | 175 / 7 |
+
+Pemeriksaan visual tidak menunjukkan kecacatan baharu yang jelas pada mata, muka, rambut atau pakaian. Low masih mempunyai sanggul bersegi, kurang helaian halus dan lipatan jubah lebih rata daripada Showcase. Garisan halus kelihatan bergerigi pada resolusi ini. Ujian 002 → 003 mengesahkan material, palet dan UV0 sama, UV1 mengikut perubahan unjuran posisi dan normal unit. Ini semakan statik empat sudut sahaja, tanpa pengesahan Android atau semua keadaan cahaya.
+
+Dalam direktori 003, jalankan `python3 uv.py` untuk data GLB dan `bash review.sh` dengan paparan OpenGL untuk helaian (Godot, NumPy, Pillow). Skrip menggunakan salinan sementara makmal 003.5. Tiada penggantian dalam prototaip asal.
+
+---
+
 # NEXUS SAGA · Hana · 003.5.1 · Penambahbaikan teknikal 002
 
 [Sumber dan GLB baharu](experiments/0035.1/002/) · [Keputusan Godot](experiments/0035.1/002/results.txt) · Checkpoint eksport `ca9b3fe` daripada `95b7229`.
