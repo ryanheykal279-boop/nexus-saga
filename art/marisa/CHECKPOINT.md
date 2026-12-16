@@ -1,5 +1,4 @@
-# A01 · Fasa 002 · blok awal sebelum render penuh
+# A01F · Fasa 002 · semakan kepala
 
-Cabang tempatan phase-004-marisa. A00 cee61f0. Asas dan Hana sama seperti review/002/A00.md. Perubahan terhad kepada rekod akar, models/002, src/002, tests/inspect_002.py, review/002 dan manifes.
-Blender 4.3.2, Python Blender 3.13.5, Python 3.12.14, NumPy 2.3.5 dan SciPy 1.17.0. Versi pertama dipilih selepas pembetulan p1–p5. Buka semula lulus. 38 objek mesh, 265476 segi tiga asas dan 338684 selepas pengubah. 6.50017H. Tiada pautan luaran. Risiko penanda terbuka dan had peragawati di KNOWN_ISSUES.md.
-Belum ada set render penuh. Seterusnya hanya render, audit dan penyerahan untuk semakan. Sandaran tempatan snapshots/Marisa_002_A01.zip, uji sha256sum --check Marisa_002_A01.zip.sha256 dan ikut RECOVERY_INSTRUCTIONS.md. Tiada push.
+Berasaskan model A01 f3ad188 pada phase-004-marisa. Versi enjin dan asas Git seperti A01. Empat pandangan kepala 1120 × 1120 dibina menggunakan Blender 4.3.2 dan 112 sampel maksimum. Fail di review/002/renders. Ujian tests/review_002.py --heads dan tests/sections_002.py lulus. Lihat KNOWN_ISSUES.md bagi enam sentuhan bertujuan. Skrip plates.py untuk susunan akhir belum lengkap tanpa set seluruh badan. Rekod akar dikemas kini.
+Sandaran tempatan snapshots/Marisa_002_A01F.zip tanpa push. Sahkan sha256sum --check Marisa_002_A01F.zip.sha256 dan ikut RECOVERY_INSTRUCTIONS.md. Seterusnya semak seluruh badan dan sediakan pakej akhir. Henti sebelum sebarang langkah produksi lain.

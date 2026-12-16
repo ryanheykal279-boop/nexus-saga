@@ -24,3 +24,5 @@ Struktur penuh setempat /workspace/Marisa-001/art/marisa. Sandaran bersebelahan 
 A00 — Cabang tempatan disemak, arkib C03 dipulihkan. Keputusan dan syarat semasa di review/002/MANDAT.md. Dokumen Fasa 001 ialah rekod sejarah. Tiada geometri setakat A00.
 
 A01 — Model boleh sunting models/002/MARISA_001_blockout_v001.blend disimpan sebelum render penuh. Empat isipadu tertutup dan penanda wajah berasingan. Laporan review/002/geometry.json dijana daripada pembukaan dalam proses kedua. Ralat ujian dan pembetulan di KNOWN_ISSUES.md.
+
+A01F — Empat render kepala Cycles CPU 1120 × 1120 selesai. Ujian tests/review_002.py --heads mengesahkan PNG berbeza dan kedua-dua tanda kelihatan pada sisi depan yang dipersetujui. Laporan sections.json memeriksa ukuran tujuh keratan dan sentuhan silang objek. Model A01 dibuka daripada arkib yang dipulihkan dan laporan geometri sepadan bait demi bait.

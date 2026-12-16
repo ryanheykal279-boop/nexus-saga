@@ -1,0 +1,72 @@
+{
+  "widths_H": [
+    [
+      "head",
+      6.035,
+      0.79714
+    ],
+    [
+      "neck",
+      5.43,
+      0.3547
+    ],
+    [
+      "shoulders inc deltoids",
+      5.08,
+      1.57502
+    ],
+    [
+      "waist excluding arms",
+      4.18,
+      0.81553
+    ],
+    [
+      "hips excluding arms",
+      3.42,
+      1.24679
+    ],
+    [
+      "knees total span",
+      1.75,
+      0.95478
+    ],
+    [
+      "ankles total span",
+      0.42,
+      0.8497
+    ]
+  ],
+  "contacts": [
+    [
+      "BODY",
+      "HEAD",
+      543
+    ],
+    [
+      "HEAD",
+      "Ear \u2022 helix R",
+      366
+    ],
+    [
+      "HEAD",
+      "Ear \u2022 helix L",
+      366
+    ],
+    [
+      "Wing.R",
+      "Lash.R.001",
+      29
+    ],
+    [
+      "Wing.L",
+      "Lash.L.001",
+      36
+    ],
+    [
+      "Double curl.R",
+      "Double curl.R.001",
+      38
+    ]
+  ],
+  "marker_self_pairs": {}
+}
