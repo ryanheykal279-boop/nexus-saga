@@ -22,3 +22,5 @@ Struktur penuh setempat /workspace/Marisa-001/art/marisa. Sandaran bersebelahan 
 ## Fasa 002 · Track A
 
 A00 — Cabang tempatan disemak, arkib C03 dipulihkan. Keputusan dan syarat semasa di review/002/MANDAT.md. Dokumen Fasa 001 ialah rekod sejarah. Tiada geometri setakat A00.
+
+A01 — Model boleh sunting models/002/MARISA_001_blockout_v001.blend disimpan sebelum render penuh. Empat isipadu tertutup dan penanda wajah berasingan. Laporan review/002/geometry.json dijana daripada pembukaan dalam proses kedua. Ralat ujian dan pembetulan di KNOWN_ISSUES.md.

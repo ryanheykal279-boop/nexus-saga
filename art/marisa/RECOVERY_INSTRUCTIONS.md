@@ -16,3 +16,27 @@ cat review/002/MANDAT.md PROGRESS.md DECISION_LOG.md KNOWN_ISSUES.md
 ```
 
 Bandingkan git status --short --branch, git rev-parse HEAD dan git ls-remote origin dengan checkpoint. Jangan pulihkan terus ke atas checkout. Tiada cabang jauh Marisa sewaktu A00. Pastikan cawangan tempatan phase-004-marisa berasal daripada main 92ba39b. Hanya art/marisa dibenarkan. Fail dalam snapshots dan experiments/002/work ialah salinan pemulihan dan data sementara yang tidak dimasukkan semula ke dalam arkib. Sahkan Blender 4.3.2. Jangan teruskan melepasi skop NEXT_TASK. Guna arkib C03 asal jika perlukan dokumen Fasa 001 dengan status lama.
+
+## A01 dan seterusnya
+
+Dari art/marisa selepas ekstraksi, buka semula tanpa menjalankan skrip terbenam. Arahan menggunakan direktori kerja baharu, tidak mengubah model.
+
+```bash
+set -euo pipefail
+mkdir -p experiments/002/work
+W=$(mktemp -d "$PWD/experiments/002/work/verify.XXXXXXXX")
+export XDG_CONFIG_HOME="$W/config"
+B=models/002/MARISA_001_blockout_v001.blend
+blender -b --factory-startup --disable-autoexec -t 4 "$B" --python-exit-code 1 -P tests/inspect_002.py -- "$W/checked.json"
+cmp review/002/geometry.json "$W/checked.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$B" --python-exit-code 1 -P src/002/render.py -- "$W/probe" 448 4 Front
+```
+
+Blender 4.3.2 pada CPU dengan fail .blend lengkap, tiada imej berpaut. Perbezaan hasil berangka pada mesin lain perlu disiasat dahulu. Buka fail sebenar dalam Blender untuk menyunting. Simpan suntingan sebagai nombor versi baharu selepas mandat. Jangan timpa v001. Untuk menghasilkan semula salinan kerja secara pilihan selepas mandat, gunakan Python 3.12.14 dengan NumPy 2.3.5 dan SciPy 1.17.0. Dari direktori dan pemboleh ubah yang sama jalankan arahan berikut hanya ke laluan yang belum digunakan.
+
+```bash
+python3 src/002/anatomy.py "$W/body.npz"
+blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 1 -P src/002/build.py -- "$W/body.npz" "$W/rebuilt.blend"
+```
+
+SHA fail binaan semula boleh berbeza akibat metadata. Bandingkan ukuran dan bukti visual. Skrip preview.sh ialah pembantu iterasi di cabang tempatan, memerlukan body4.npz dalam work dan bukan keperluan pemulihan.

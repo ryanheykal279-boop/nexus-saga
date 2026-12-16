@@ -1,2 +1,2 @@
-# A00 · Fasa 002
-Pemeriksaan awal lulus. Tiada geometri. Hanya blok anatomi dan wajah pertama dibenarkan.
+# A01
+Blok v001 disimpan. Semakan geometri lulus. Render penuh masih diperlukan.

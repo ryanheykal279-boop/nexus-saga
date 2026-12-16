@@ -12,3 +12,10 @@
 ## Fasa 002
 
 Keputusan baharu menggantikan I04–I05 seperti mandat pengasas. U08 ditafsir berasaskan R04 dan belum dikunci dalam model. Imej asal kekal peribadi. Ujian verify_phase001.py hanya untuk ekstraksi arkib C03. Ia sengaja menolak binari baharu. Gunakan pemeriksaan Fasa 002 untuk pakej baharu.
+
+## Iterasi ujian A01
+
+- p1 didapati berlubang pada leher. Dalam medan tersirat, jarak dalaman terpotong hampir sifar. Gunakan jarak bertanda sebenar ke penutup keratan. Ujian pembetulan awal berhenti kerana pencarian teks tidak sepadan, lalu perubahan skrip binaan dibuat semula secara khusus. Tiada induk ditimpa.
+- Cache sambungan Blender pada direktori rumah tidak boleh ditulis. XDG_CONFIG_HOME setempat mengelakkan amaran pada proses selepas itu. p2 tidak boleh merender dengan OpenImageDenoise dalam binaan ini. Guna Cycles CPU tanpa denoise dan lebih sampel.
+- p3 mempunyai 20 tepi bukan manifold di sekitar jari dan lengan. Pisahkan digit dan selesaikan kes sambungan samar semasa pensampelan. p4 lulus bentuk badan tetapi audit mengesan orientasi telinga terbalik dan segi tiga luas sifar pada kilau kecil. Balik arah muka telinga dan hadkan pensampelan elips. Fail ujian dalam experiments/002/work kekal berasingan. p5 ialah calon yang lulus dan disalin tepat sebagai v001.
+- Had blok. Tubuh peragawati legap, tangan dan tapak kaki dipermudah. Kepala, leher dan telinga bertemu sebagai bahagian berasingan. 34 permukaan penanda muka terbuka, bertindih secara sengaja pada jarak kecil untuk menunjuk penempatan. Mata belum mempunyai soket untuk gerakan dan bibir tiada rongga. Pemeriksaan kendiri kulit tertutup tidak menjamin tiada semua sentuhan antara objek. Tiada topologi deformasi, UV akhir atau bajet runtime diuji.
