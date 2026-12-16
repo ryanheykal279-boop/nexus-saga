@@ -1,0 +1,28 @@
+## work
+92ba39b66e623dba11f2a40e06312b164f4f7694
+92ba39b66e623dba11f2a40e06312b164f4f7694	refs/heads/main
+42b11caf10848201e0eaac033b44ad8738e96755	refs/heads/phase-003-hana
+77 /workspace/Marisa-Phase-000-Audit.md
+3b977dc8b2fde8958a1e8394a30d3e56248e6ed846d9f663581d3bd5ed57c2b2  /workspace/Marisa-Phase-000-Audit.md
+Hana SHA256SUMS 499/499 exact, git archive 42b11caf
+4.7.2.stable.official.ed1daf0bf
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Combat: 46/46 passed
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Arena: 21/21 passed
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Godot headless 120 frames exit 0
+## work
+Blender 4.3.2
+Saved: '/workspace/Marisa-001/evidence/factory.png'
+Time: 00:00.13 (Saving: 00:00.12)
+
+bpy 4.3.2 Python 3.13.5 Pillow 11.1.0 NumPy 2.2.4
+PASS Cycles CPU factory cube 96x96 0.08272545915975292 gltf operator present
+
+Blender quit
+3.12.14 2.3.5 13.0.0
+pandoc 3.1.11.1

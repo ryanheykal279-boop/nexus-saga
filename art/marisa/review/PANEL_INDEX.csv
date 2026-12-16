@@ -1,0 +1,38 @@
+ref,panel,x0,y0,x1,y1,periksa
+01,01a,0,50,194,323,Potret dan bahu
+01,01b,195,49,1004,504,Lima sudut dan ruang negatif
+01,01c,262,190,342,287,Lidah depan dan lapik petak
+01,01c,585,190,666,286,Panel belakang dan sempadan
+01,01d,0,420,193,701,Skala kepala berbanding garis
+01,01e,196,517,896,701,Pelan atas dan tapak
+01,01f,1006,49,1275,507,Butiran aksesori
+01,01g,897,515,1276,701,Warna dan simbol
+02,02a,4,50,975,249,Profil bertopi dan sisi pipi
+02,02b,4,249,975,404,Rahang dan tengkuk tanpa topi
+02,02c,980,49,1275,457,Mercu muka dan sampul
+02,02d,5,404,978,556,Sepuluh emosi
+02,02e,5,557,286,714,Iris kelopak dan kilau
+02,02f,287,557,500,714,Lengkung dan wajik
+02,02g,501,557,978,714,Mulut dan kelopak
+02,02h,980,457,1275,714,Palet
+03,03a,3,49,270,399,Bingkai muka
+03,03b,271,49,808,224,Enam sudut
+03,03c,809,49,1277,224,Lima lapisan
+03,03d,271,225,808,397,Pusaran dan arah
+03,03e,809,225,1277,397,Hujung dan tindihan
+03,03f,4,401,752,556,Enam sudut topi
+03,03g,754,401,1277,556,Tanduk lapik dan cangkuk
+03,03h,4,557,1277,714,Fit dan siluet
+04,04a,5,50,327,354,Anatomi dan skala relatif
+04,04b,5,356,284,708,Tangan dan kasut
+04,04c,330,50,930,413,Belahan dan urutan sisi
+04,04d,932,50,1276,413,13 lapisan
+04,04e,285,416,930,708,Pecahan dan panel
+04,04f,931,416,1277,708,12 perincian
+05,05a,2,49,368,435,Pose dan titik
+05,05b,369,49,933,330,Sisi dan perspektif
+05,05c,935,49,1276,330,Empat situasi atas
+05,05d,3,436,481,575,Butiran dekat
+05,05e,483,331,881,575,Bahan dan warna
+05,05f,883,331,1276,575,Grid sasaran
+05,05g,4,576,1276,715,Emosi dan kejelasan

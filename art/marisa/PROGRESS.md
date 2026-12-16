@@ -1,0 +1,20 @@
+# NEXUS SAGA · Marisa, The Trickster Jester
+
+NEOFRAME STUDIO · Track A · Fasa 001 · ID dicadangkan MARISA_001
+
+| Rekod | Hasil | Kedudukan |
+|---|---|---|
+| C00 | Asal mesin dan fail +77, hash kedua-dua cabang, 499 fail Hana, Blender dan 67 ujian Godot disahkan. | Pemeriksaan awal selesai |
+| C01 | Pusingan 1, kelima-lima helaian, palet dan 37 kawasan panel disemak mengikut bidang kuasa. | Perlu padanan silang |
+| C02A | Pusingan 2A, peta sisi dan U01–U10, kunci ekspresi, anatomi, rambut, topi dan pembinaan pakaian. | Dokumen seni disimpan, keputusan pengasas terbuka |
+| C02B | Pusingan 2B, shader, bajet, kajian Hana, 15 protokol QC serta pelan pembangunan. | Pusingan 3 diperlukan |
+| C03 | Pusingan 3, pembetulan, ujian dokumen, panduan PDF, buku HTML, borang keputusan dan pakej pemulihan. | CONDITIONAL PASS · tunggu pengasas, henti sebelum 002 |
+
+## Membaca keluaran
+
+- [Panduan pengasas lapan halaman](review/MARISA_PANDUAN_PENGASAS.pdf) memetakan 37 kawasan kepada lima helaian yang dimiliki pengasas, tanpa memuat semula gambar asal.
+- [Buku penuh luar talian](review/MARISA_BUKU_FASA_001.html) mengandungi sepuluh dokumen dan borang maklum balas. [Spesifikasi induk](documentation/MARISA_MASTER_SPEC_V1.0.md) memberi pautan ke semua sumber Markdown.
+- [Borang keputusan](review/FOUNDER_DECISIONS.md) membiarkan U01–U10 terbuka. [Semakan akhir](review/SEMAKAN_03.md) mencatat sebab dan batas perubahan.
+- [Arahan pemulihan](RECOVERY_INSTRUCTIONS.md) menjelaskan cara menguji salinan. [Status](CURRENT_TASK_STATUS.md) dan [langkah seterusnya](NEXT_TASK.md) menandakan sempadan mandat.
+
+Struktur penuh setempat /workspace/Marisa-001/art/marisa. Sandaran bersebelahan dalam /workspace/Marisa-001/backups. Fail asal rujukan, model, rig, animasi, GLB dan semua imej produksi tidak termasuk. Tiada GitHub push atau perubahan projek. Kos tambahan RM0.

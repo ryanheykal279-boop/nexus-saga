@@ -1,0 +1,18 @@
+# Log keputusan · Fasa 001
+
+| ID | Asal dan taraf | Keputusan dan sebab |
+|---|---|---|
+| F01 | Pengasas | Fasa 000 disemak. Fasa 001 sahaja dibenarkan. Track A, RM0, tanpa penerbitan, tanpa model. |
+| F02 | Pengasas | Bidang kuasa 01 tubuh, 02 muka, 03 rambut dan topi, 04 pakaian, 05 mutu persembahan dan sasaran teknikal. |
+| T00 | Dilaksanakan | Kerja di luar checkout dan ZIP berperingkat. Cabang phase-004-marisa daripada main hanya cadangan. Tiada salinan rupa atau fail Hana. |
+| T01 | Dilaksanakan | Kekalkan konfigurasi terbitan. Versi mesin dan terbitan terkini sama. Rekod versi draf 3 berasaskan versi itu dan mengandungi ujian Blender. Tiada pemasangan atau perubahan tetapan. |
+| T02 | Kaedah audit | KW dan KiW sentiasa relatif kepada pemakai. Indeks panel berpandukan paparan. Simpan teks dan koordinat sahaja untuk mengelak pengedaran helaian. |
+| T03 | Cadangan | Orientasi pemakai KW untuk lengkung, tanduk dan seluar polos. KiW untuk wajik, tanduk dan seluar petak. Jangan putuskan U01–U02 secara automatik. |
+| T04 | Cadangan | U03 memihak R02 untuk muka dan R05 untuk fabrik. U04 menggunakan mercu anatomi terpisah daripada rambut. Tiada angka meter diluluskan. |
+| T05 | Ditolak sebagai asas | Cermin UV seluruh watak, penskalaan tubuh dengan angka tanpa unit, warna kod lapisan R03 sebagai pewarna sebenar dan pemakaian label R05 sebagai ukuran rig. |
+| T06 | Cadangan | Cel tiga tona, ruang kepala untuk bayang muka dan UV rehat bagi rambut. Uji swatch, cahaya terkawal dan GL Compatibility. |
+| T07 | Cadangan | 50k/25k/12k segi tiga sebagai pusat kerja. Showcase ditangguhkan. Sasaran peranti dan FPS belum ditetapkan. |
+| T08 | Ditolak | Pemindahan terus shader dengan pemalar kedudukan Hana, pengurangan automatik semua komponen dan menganggap log headless sebagai bukti kualiti visual. |
+| T09 | Pusingan 3 | Jangan normalisasi ralat profil dengan jarak pupil. Uji sempadan setiap komponen selain IoU seluruh badan. Kunci kaedah persentil dan pendaftaran sebelum sasaran dibekukan. |
+| T10 | Pusingan 3 | Berikan peta lokasi tanpa pengedaran semula rujukan. Hanya dokumentasi dan skrip penerbitan dokumen serta ujian pakej disertakan. |
+| T11 | Keputusan kerja | CONDITIONAL PASS untuk semakan seni. Tiada mandat Fasa 002. Tiada pengesahan visual model atau kelulusan pengasas tersirat. |
