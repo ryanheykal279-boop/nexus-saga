@@ -40,3 +40,15 @@ blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 1 -P src
 ```
 
 SHA fail binaan semula boleh berbeza akibat metadata. Bandingkan ukuran dan bukti visual. Skrip preview.sh ialah pembantu iterasi di cabang tempatan, memerlukan body4.npz dalam work dan bukan keperluan pemulihan.
+
+## A02 · semakan pakej lengkap
+
+Jalankan arahan di atas dengan ZIP=Marisa_002_A02.zip. Dari art/marisa selepas pemulihan, uji `python3 tests/review_002.py` dengan NumPy 2.3.5, SciPy 1.17.0 dan Pillow 13.0.0. Uji model dengan Blender seperti A01. Bandingkan hash, kiraan dan enam pasangan sentuhan yang disenaraikan. Buka review/002/MARISA_002_v001.pdf. Uji bacaan imej render asal, bukan sekadar lakaran kecil PDF. Ujian pilihan berikut menghasilkan salinan di lokasi baharu dengan pemboleh ubah W dan B daripada langkah di atas.
+
+```bash
+blender -b --factory-startup --disable-autoexec -t 4 "$B" --python-exit-code 1 -P tests/sections_002.py -- "$W/sections.json"
+cmp review/002/sections.json "$W/sections.json"
+python3 review/002/tools/plates.py "$W/duplicate.pdf"
+```
+
+PDF menggunakan ReportLab 4.4.9 dan fon DejaVu. Untuk menjana semula pandangan selepas kebenaran, gunakan src/002/render.py dengan direktori keluaran bersih dan argumen 1120 112 Face Face34 Profile Clay, 1512 88 Front ThreeQuarter Right Left Back, 1512 8 Silhouette serta 2100 8 Wire, dalam empat panggilan berasingan. Tiada muat turun diperlukan untuk model. Ujian sejarah C03 tidak digunakan pada fail binari Fasa 002.

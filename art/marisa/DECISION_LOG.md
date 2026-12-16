@@ -20,3 +20,5 @@
 ## Fasa 002
 
 Pengasas membenarkan cabang daripada main dan satu blok awal. Lihat review/002/MANDAT.md bagi U01–U10 yang menggantikan rekod keputusan tertunda. Simpan 9d317fe sebagai salinan C03. Tiada push. A00 mendahului sebarang geometri. Skala kerja 1H = 0.25 unit meter hanyalah tetapan paparan, bukan tinggi rasmi.
+
+A02 — Gunakan peragawati legap dan penanda berasingan untuk menguji identiti sebelum menyelesaikan anatomi wajah. Skala kamera badan 7.22H, potret 1.36H. Semakan QA teknikal memberi bukti ukuran, bukan kelulusan seni. Tiada perubahan reka bentuk selepas render pertama yang dihantar.

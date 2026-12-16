@@ -1,4 +1,10 @@
-# A01F · Fasa 002 · semakan kepala
+# A02 · Blok pertama Fasa 002 · Untuk pengasas
 
-Berasaskan model A01 f3ad188 pada phase-004-marisa. Versi enjin dan asas Git seperti A01. Empat pandangan kepala 1120 × 1120 dibina menggunakan Blender 4.3.2 dan 112 sampel maksimum. Fail di review/002/renders. Ujian tests/review_002.py --heads dan tests/sections_002.py lulus. Lihat KNOWN_ISSUES.md bagi enam sentuhan bertujuan. Skrip plates.py untuk susunan akhir belum lengkap tanpa set seluruh badan. Rekod akar dikemas kini.
-Sandaran tempatan snapshots/Marisa_002_A01F.zip tanpa push. Sahkan sha256sum --check Marisa_002_A01F.zip.sha256 dan ikut RECOVERY_INSTRUCTIONS.md. Seterusnya semak seluruh badan dan sediakan pakej akhir. Henti sebelum sebarang langkah produksi lain.
+- Selesai — v001 boleh sunting, 11 render Blender dan PDF, audit geometri dan arahan pulih di art/marisa. C03 dikekalkan dalam 9d317fe, sebelum geometri cee61f0, model f3ad188 dan rekod kepala be96cc6. Cari commit A02 melalui git log pada cabang phase-004-marisa.
+- Lokasi — models/002/MARISA_001_blockout_v001.blend, review/002/renders, review/002/MARISA_002_v001.pdf, review/002/geometry.json, sections.json, render_checks.txt, src/002, tests, rekod akar dan SHA256SUMS. Berbanding A01F, ditambah baki paparan, README semakan, PDF, log dan rekod semasa.
+- Asas — main 92ba39b66e623dba11f2a40e06312b164f4f7694 sahaja. Hana 42b11caf10848201e0eaac033b44ad8738e96755. Semua perubahan terhad pada art/marisa. Cabang tempatan sahaja. RM0.
+- Peralatan — Blender 4.3.2, Python terbina 3.13.5, NumPy terbina 2.2.4, Python berasingan 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, ReportLab 4.4.9. Cycles CPU 4 bebenang. Godot 4.7.2 tidak disentuh.
+- Ujian — buka semula model, 6.50017H, 265476 segi tiga asas, 338684 dinilai, 4 isipadu tertutup, 34 penanda muka terbuka. Tanpa kebergantungan luar. Lulus 11 PNG berbeza, dimensi dan bingkai, sisi tanda serta siluet bersambung. PDF 4 halaman disemak. A01 dibuka semula selepas pemulihan dan laporan sama bait demi bait.
+- Keputusan — semak sebagai blok arca neutral dan muka sahaja. Lihat review/002/MANDAT.md untuk U01–U10. Enam pasangan sentuhan sengaja dalam KNOWN_ISSUES.md. Tiada model berambut atau berkostum. Ketinggian meter ialah skala kerja. Belum ada penerimaan seni atau kesesuaian runtime.
+- Pulih — snapshots/Marisa_002_A02.zip dan .zip.sha256. Jalankan sha256sum --check Marisa_002_A02.zip.sha256, ikuti RECOVERY_INSTRUCTIONS.md dan semak log di sisi ZIP. Fail .blend SHA-256 10c4a27ccc7b3a5f492951e73258e1a9bdeac4603517cf65959803a584526084. Arkib mesti disalin keluar daripada mesin oleh pemilik untuk simpanan jangka panjang.
+- Tindakan — henti dan tunggu semakan visual pengasas. Tiada kebenaran fasa lain atau penerbitan.
