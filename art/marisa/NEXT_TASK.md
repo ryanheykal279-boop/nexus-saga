@@ -1,5 +1,2 @@
-# Tindakan selepas C03
-
-Pengasas menyemak review/FOUNDER_DECISIONS.md. Tiada kuasa untuk memulakan Fasa 002.
-
-Hanya Fasa 001. Penciptaan cabang, penerbitan dan Fasa 002 memerlukan mandat khusus. Baca AGENTS.md dan rekod pemulihan dahulu.
+# Selepas A00
+Bina blok anatomi 6.5H dan asas wajah sahaja. Buka semula dalam proses baharu, render pelbagai sudut dan uji pemulihan. Henti menunggu pengasas.

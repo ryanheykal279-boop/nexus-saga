@@ -18,3 +18,7 @@ NEOFRAME STUDIO · Track A · Fasa 001 · ID dicadangkan MARISA_001
 - [Arahan pemulihan](RECOVERY_INSTRUCTIONS.md) menjelaskan cara menguji salinan. [Status](CURRENT_TASK_STATUS.md) dan [langkah seterusnya](NEXT_TASK.md) menandakan sempadan mandat.
 
 Struktur penuh setempat /workspace/Marisa-001/art/marisa. Sandaran bersebelahan dalam /workspace/Marisa-001/backups. Fail asal rujukan, model, rig, animasi, GLB dan semua imej produksi tidak termasuk. Tiada GitHub push atau perubahan projek. Kos tambahan RM0.
+
+## Fasa 002 · Track A
+
+A00 — Cabang tempatan disemak, arkib C03 dipulihkan. Keputusan dan syarat semasa di review/002/MANDAT.md. Dokumen Fasa 001 ialah rekod sejarah. Tiada geometri setakat A00.

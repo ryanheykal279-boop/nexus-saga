@@ -16,3 +16,7 @@
 | T09 | Pusingan 3 | Jangan normalisasi ralat profil dengan jarak pupil. Uji sempadan setiap komponen selain IoU seluruh badan. Kunci kaedah persentil dan pendaftaran sebelum sasaran dibekukan. |
 | T10 | Pusingan 3 | Berikan peta lokasi tanpa pengedaran semula rujukan. Hanya dokumentasi dan skrip penerbitan dokumen serta ujian pakej disertakan. |
 | T11 | Keputusan kerja | CONDITIONAL PASS untuk semakan seni. Tiada mandat Fasa 002. Tiada pengesahan visual model atau kelulusan pengasas tersirat. |
+
+## Fasa 002
+
+Pengasas membenarkan cabang daripada main dan satu blok awal. Lihat review/002/MANDAT.md bagi U01–U10 yang menggantikan rekod keputusan tertunda. Simpan 9d317fe sebagai salinan C03. Tiada push. A00 mendahului sebarang geometri. Skala kerja 1H = 0.25 unit meter hanyalah tetapan paparan, bukan tinggi rasmi.
