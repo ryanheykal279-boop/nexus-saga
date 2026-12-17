@@ -1,3 +1,9 @@
+# Selepas D04 · Tunggu keputusan pengasas
+
+Semak muka dan rambut pada saiz sebenar, jalur emas loceng dan watak 229 px. Minta keputusan tentang keamatan sorotan dan tahap kontras. Jika pengasas meluluskan E05, mulakan pada salinan versi berasingan dengan pemeriksaan kestabilan topeng wajah, koordinat iris dan sambungan bahu dalam pose ujian. Jangan bina rig, shape key, animasi atau integrasi enjin tanpa kebenaran khusus.
+
+---
+
 # 003R · Menunggu arahan pengasas
 
 Semak sudut tiga suku, siluet, rambut, corak tanduk dan sambungan bahu. Jika diluluskan kelak, mulakan D04 pada salinan versi baharu dengan ujian kecil kulit tiga tona dan rambut lavender menggunakan kamera yang sama. Kekalkan D03R dan 003R. Jangan bina rig atau animasi tanpa izin.

@@ -1,0 +1,2690 @@
+{
+  "blender": "4.3.2",
+  "channels_srgb": {
+    "Berry cloth": "853665",
+    "Curl / wearer right": "7A3DA6",
+    "Diamond / wearer left": "C13A7A",
+    "Gold trim and bells": "D7A45C",
+    "Hair / Silk": "D9C8DF",
+    "Hair / Silk.Light": "F4E8F8",
+    "Hair / Silk.Shadow": "B997F2",
+    "Ivory cloth": "F5DFC2",
+    "Magenta piping": "C13A7A",
+    "Peach skin": "FFE7D9",
+    "Violet cloth": "4B2766",
+    "Violet iris": "A764D9",
+    "Violet iris.Deep": "6E3AA6"
+  },
+  "external": [],
+  "geometry_audit_identical": true,
+  "groups": 9,
+  "materials": {
+    "Aubergine lashes": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#321125",
+        "Edge": 0.38,
+        "Tint": "#641936"
+      },
+      "objects": 8
+    },
+    "Bell aperture": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#341624",
+        "Edge": 0.5,
+        "Tint": "#140E21"
+      },
+      "objects": 16
+    },
+    "Berry cloth": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#853665",
+        "Bounce": "#FC86C4",
+        "Light": "#B84A78",
+        "Occlusion": 0.56,
+        "Shadow": "#47193E",
+        "Sheen": 0.05
+      },
+      "objects": 2
+    },
+    "Catchlight": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#FFFFFF",
+        "Edge": 0.0,
+        "Tint": "#FFF8FF"
+      },
+      "objects": 4
+    },
+    "Curl / wearer right": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#7A3DA6",
+        "Edge": 0.18,
+        "Tint": "#5E2577"
+      },
+      "objects": 2
+    },
+    "Dark sole": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#371E48",
+        "Bounce": "#B472B1",
+        "Light": "#533061",
+        "Occlusion": 0.56,
+        "Shadow": "#220F2A",
+        "Sheen": 0.034
+      },
+      "objects": 2
+    },
+    "Diamond / wearer left": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#C13A7A",
+        "Edge": 0.15,
+        "Tint": "#921454"
+      },
+      "objects": 1
+    },
+    "Felt": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#301840",
+        "Bounce": "#99609C",
+        "Light": "#51296C",
+        "Occlusion": 0.56,
+        "Shadow": "#1F102E",
+        "Sheen": 0.018
+      },
+      "objects": 1
+    },
+    "Gold trim and bells": {
+      "group": "D04 • 06  Reflected gold",
+      "inputs": {
+        "Base": "#D7A45C",
+        "Glint": "#FFF8DA",
+        "Horizon": 0.48,
+        "Light": "#FFE194",
+        "Shadow": "#703245"
+      },
+      "objects": 80
+    },
+    "Hair / Light": {
+      "group": "D04 • 04  Lavender locks",
+      "inputs": {
+        "Base": "#D9C8DF",
+        "Depth": "#8963B2",
+        "Gloss": 1.0,
+        "Light": "#F4E8F8",
+        "Occlusion": 0.49,
+        "Shadow": "#B997F2"
+      },
+      "objects": 10
+    },
+    "Hair / Lilac": {
+      "group": "D04 • 04  Lavender locks",
+      "inputs": {
+        "Base": "#D9C8DF",
+        "Depth": "#71519B",
+        "Gloss": 0.74,
+        "Light": "#F4E8F8",
+        "Occlusion": 0.62,
+        "Shadow": "#B997F2"
+      },
+      "objects": 20
+    },
+    "Hair / Shade": {
+      "group": "D04 • 04  Lavender locks",
+      "inputs": {
+        "Base": "#D9C8DF",
+        "Depth": "#5E3A83",
+        "Gloss": 0.56,
+        "Light": "#F4E8F8",
+        "Occlusion": 0.7,
+        "Shadow": "#B997F2"
+      },
+      "objects": 9
+    },
+    "Hair / Silk": {
+      "group": "D04 • 04  Lavender locks",
+      "inputs": {
+        "Base": "#D9C8DF",
+        "Depth": "#79569E",
+        "Gloss": 0.91,
+        "Light": "#F4E8F8",
+        "Occlusion": 0.58,
+        "Shadow": "#B997F2"
+      },
+      "objects": 26
+    },
+    "Iris rim": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#482166",
+        "Edge": 0.1,
+        "Tint": "#462044"
+      },
+      "objects": 2
+    },
+    "Ivory cloth": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#F5DFC2",
+        "Bounce": "#FFE2DA",
+        "Light": "#FFF1DA",
+        "Occlusion": 0.56,
+        "Shadow": "#CE9C92",
+        "Sheen": 0.025
+      },
+      "objects": 15
+    },
+    "Lid fold": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#B9787F",
+        "Edge": 0.24,
+        "Tint": "#A74B62"
+      },
+      "objects": 2
+    },
+    "Lining": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#B67DAF",
+        "Bounce": "#E98EF2",
+        "Light": "#EDACDA",
+        "Occlusion": 0.56,
+        "Shadow": "#744A84",
+        "Sheen": 0.024
+      },
+      "objects": 1
+    },
+    "Lower iris": {
+      "group": "D04 • 07  Amethyst",
+      "inputs": {
+        "Base": "#A764D9",
+        "Deep": "#6E3AA6",
+        "Halo": "#FFD4FF",
+        "Limb": "#39134E"
+      },
+      "objects": 2
+    },
+    "Magenta piping": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#C13A7A",
+        "Bounce": "#FFA2C0",
+        "Light": "#D94780",
+        "Occlusion": 0.56,
+        "Shadow": "#721549",
+        "Sheen": 0.045
+      },
+      "objects": 2
+    },
+    "Oval pupil": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#341248",
+        "Edge": 0.22,
+        "Tint": "#541C69"
+      },
+      "objects": 2
+    },
+    "Peach skin": {
+      "group": "D04 • 03  Porcelain",
+      "inputs": {
+        "Base": "#FFE7D9",
+        "Blush": "#F58C98",
+        "Contact": 0.44,
+        "Light": "#FFF0E4",
+        "Shadow": "#E5A3AB"
+      },
+      "objects": 3
+    },
+    "Polished aubergine leather": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#59236A",
+        "Bounce": "#F19DDA",
+        "Light": "#82368F",
+        "Occlusion": 0.56,
+        "Shadow": "#270F34",
+        "Sheen": 0.23
+      },
+      "objects": 4
+    },
+    "Sclera": {
+      "group": "D04 • 08  Eye whites",
+      "inputs": {
+        "Base": "#FFF9FB",
+        "Shadow": "#BB90BC"
+      },
+      "objects": 2
+    },
+    "Trickster smile": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#842F48",
+        "Edge": 0.2,
+        "Tint": "#722537"
+      },
+      "objects": 1
+    },
+    "Violet brows": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#66416B",
+        "Edge": 0.1,
+        "Tint": "#462044"
+      },
+      "objects": 2
+    },
+    "Violet cloth": {
+      "group": "D04 • 05  Woven matte",
+      "inputs": {
+        "Base": "#4B2766",
+        "Bounce": "#CB89DD",
+        "Light": "#6F398F",
+        "Occlusion": 0.56,
+        "Shadow": "#281131",
+        "Sheen": 0.053
+      },
+      "objects": 22
+    },
+    "Violet iris": {
+      "group": "D04 • 07  Amethyst",
+      "inputs": {
+        "Base": "#A764D9",
+        "Deep": "#6E3AA6",
+        "Halo": "#FAC0FF",
+        "Limb": "#39134E"
+      },
+      "objects": 2
+    },
+    "Waterline": {
+      "group": "D04 • 09  Ink detail",
+      "inputs": {
+        "Base": "#72283C",
+        "Edge": 0.12,
+        "Tint": "#541C42"
+      },
+      "objects": 2
+    }
+  },
+  "meshes": {
+    "Ankle welt": {
+      "evaluated": "a3953f6b03957655f9211422a2731aa9de0e833908738019f70e68a3e4a85835",
+      "family": "20",
+      "hidden": false,
+      "source": "fbcc563cbce52d1b1cf612e3027f537c0c6260d5f99b83a6973b57901533a524",
+      "uv": "Pattern"
+    },
+    "Ankle welt.001": {
+      "evaluated": "96061661be6653d0a7f609f585c54e632ef350d94a8e75833b51866f675d7e4b",
+      "family": "20",
+      "hidden": false,
+      "source": "969843286b0bb79e870298dd23cba60951f16a2629f1f688ef6452682bcbc329",
+      "uv": "Pattern"
+    },
+    "Bell cap": {
+      "evaluated": "c24c2852cc38e70fc0a25cd9c2dc1a197593497e99fa7ec704ca1126f84a38f7",
+      "family": "11",
+      "hidden": false,
+      "source": "c24c2852cc38e70fc0a25cd9c2dc1a197593497e99fa7ec704ca1126f84a38f7",
+      "uv": "Pattern"
+    },
+    "Bell cap.001": {
+      "evaluated": "cf909f127034ec0dec2c78fdf6f4a5f0789334906af691daa1f25324f3b4e348",
+      "family": "11",
+      "hidden": false,
+      "source": "cf909f127034ec0dec2c78fdf6f4a5f0789334906af691daa1f25324f3b4e348",
+      "uv": "Pattern"
+    },
+    "Belt clasp": {
+      "evaluated": "a7aecb236d0db8b1da898544c08bf4a63d370984a7f4c625b81ebe2e6e4706f7",
+      "family": "20",
+      "hidden": false,
+      "source": "a7aecb236d0db8b1da898544c08bf4a63d370984a7f4c625b81ebe2e6e4706f7",
+      "uv": "Pattern"
+    },
+    "Belt gold": {
+      "evaluated": "9898faf8353b24598fd883a37254e58c01798efcffedcf09c5e5a0e3b3d7a2ce",
+      "family": "20",
+      "hidden": false,
+      "source": "0aecf33166c46292b142ad5aa3a760072fabb4e4eaf84c1b9f1e67cc8ec83c46",
+      "uv": "Pattern"
+    },
+    "Belt gold.001": {
+      "evaluated": "6e6df0e48c6a3af7d32759393f74b589c3c0179473378ce48ae10d98aba7f39c",
+      "family": "20",
+      "hidden": false,
+      "source": "697719738319bd768110a358e92675b2ff9863308e4b65dfb24063df9f5b9a71",
+      "uv": "Pattern"
+    },
+    "Bias braid": {
+      "evaluated": "c52cb06f3daa5f7c6076aa8fd966037cd900337d47b4a3ecea4eb4c8750df965",
+      "family": "20",
+      "hidden": false,
+      "source": "c52cb06f3daa5f7c6076aa8fd966037cd900337d47b4a3ecea4eb4c8750df965",
+      "uv": "Pattern"
+    },
+    "Bias braid.001": {
+      "evaluated": "96c2f9ee86c6c3ecfe889e6a29e4a8e8a991c93a9089b28761b88dcc649eeed8",
+      "family": "20",
+      "hidden": false,
+      "source": "96c2f9ee86c6c3ecfe889e6a29e4a8e8a991c93a9089b28761b88dcc649eeed8",
+      "uv": "Pattern"
+    },
+    "Bishop sleeve.L": {
+      "evaluated": "b68636d06c90b067aeb84cbb3043c0736ec51b9bf64ac7505bf1b2814200f92e",
+      "family": "20",
+      "hidden": false,
+      "source": "b68636d06c90b067aeb84cbb3043c0736ec51b9bf64ac7505bf1b2814200f92e",
+      "uv": "Pattern"
+    },
+    "Bishop sleeve.R": {
+      "evaluated": "6cced302bbc197f19d113ac78987580d337f354b0d0a207eca62482d1d031a48",
+      "family": "20",
+      "hidden": false,
+      "source": "6cced302bbc197f19d113ac78987580d337f354b0d0a207eca62482d1d031a48",
+      "uv": "Pattern"
+    },
+    "Bodice princess seam": {
+      "evaluated": "bc49a65b091ecc2cfa82e9853396b1612e90db1caa8ce8d87c35214c0179a32e",
+      "family": "20",
+      "hidden": false,
+      "source": "bc49a65b091ecc2cfa82e9853396b1612e90db1caa8ce8d87c35214c0179a32e",
+      "uv": "Pattern"
+    },
+    "Bodice princess seam.001": {
+      "evaluated": "72c678118d5bd4d9211f1d5e3d63ce296b6151c6e7d7e497ad8e7a35e7bd8cd2",
+      "family": "20",
+      "hidden": false,
+      "source": "72c678118d5bd4d9211f1d5e3d63ce296b6151c6e7d7e497ad8e7a35e7bd8cd2",
+      "uv": "Pattern"
+    },
+    "Bodice princess seam.002": {
+      "evaluated": "84ff4b557dde3352a14cffba717c2e88d614fcf658161894141519afea66bbfa",
+      "family": "20",
+      "hidden": false,
+      "source": "84ff4b557dde3352a14cffba717c2e88d614fcf658161894141519afea66bbfa",
+      "uv": "Pattern"
+    },
+    "Bodice princess seam.003": {
+      "evaluated": "14e82e48db6782e974f78dcf0f3fc8581863a2a97dcae0cd869329eaac0ef036",
+      "family": "20",
+      "hidden": false,
+      "source": "14e82e48db6782e974f78dcf0f3fc8581863a2a97dcae0cd869329eaac0ef036",
+      "uv": "Pattern"
+    },
+    "Boot piping": {
+      "evaluated": "64177eb12b153f1302775d9107ac717717e366f2422e76a21b889fea7a733481",
+      "family": "20",
+      "hidden": false,
+      "source": "ed8da1fd1304a442d8268ddf973dff771f26da0da79bee2f3d9ff7e7dd06650d",
+      "uv": "Pattern"
+    },
+    "Boot piping.001": {
+      "evaluated": "7a5e72769673a710013334c913871e1057b49d74de60c75b1d7cbcda2d01e147",
+      "family": "20",
+      "hidden": false,
+      "source": "d7f2c12455a16c06ddd17b64d1944935df4b1810f195755c8e8753a0ac8233bd",
+      "uv": "Pattern"
+    },
+    "Boot shaft": {
+      "evaluated": "7d536da1e655e4bd7e48f79bca11337bd626cb1d796bb31dfcb74dbbcbf01f0f",
+      "family": "20",
+      "hidden": false,
+      "source": "7d536da1e655e4bd7e48f79bca11337bd626cb1d796bb31dfcb74dbbcbf01f0f",
+      "uv": "Pattern"
+    },
+    "Boot shaft.001": {
+      "evaluated": "5f798a962d8500ce15825e1079943d04644ee12ed25c98956e24913bb355599b",
+      "family": "20",
+      "hidden": false,
+      "source": "5f798a962d8500ce15825e1079943d04644ee12ed25c98956e24913bb355599b",
+      "uv": "Pattern"
+    },
+    "Brooch": {
+      "evaluated": "41da39e33166948f7a552986cca80bf3720f80c0de2a93cabd813077646cfaf9",
+      "family": "20",
+      "hidden": false,
+      "source": "41da39e33166948f7a552986cca80bf3720f80c0de2a93cabd813077646cfaf9",
+      "uv": "Pattern"
+    },
+    "Brooch.001": {
+      "evaluated": "356df949d6b938a98868eda85d85182b697f349bd4d02d9a99a80205fa67ef49",
+      "family": "20",
+      "hidden": false,
+      "source": "356df949d6b938a98868eda85d85182b697f349bd4d02d9a99a80205fa67ef49",
+      "uv": "Pattern"
+    },
+    "Brooch.002": {
+      "evaluated": "f8548066e7b4b0e12f5e63f2d16540600d67998839357581e68b06800438fce6",
+      "family": "20",
+      "hidden": false,
+      "source": "f8548066e7b4b0e12f5e63f2d16540600d67998839357581e68b06800438fce6",
+      "uv": "Pattern"
+    },
+    "Brooch.003": {
+      "evaluated": "b8c6b62704cd4d7bd6810907d3ecf8eb9c5ba10f68de820ae3ae6f22819c63ed",
+      "family": "20",
+      "hidden": false,
+      "source": "b8c6b62704cd4d7bd6810907d3ecf8eb9c5ba10f68de820ae3ae6f22819c63ed",
+      "uv": "Pattern"
+    },
+    "Brow.L": {
+      "evaluated": "74e488ff35a8f9162628f9b253f08af0125667d1bb730260a3f209f3edbc6a16",
+      "family": "03",
+      "hidden": false,
+      "source": "74e488ff35a8f9162628f9b253f08af0125667d1bb730260a3f209f3edbc6a16",
+      "uv": null
+    },
+    "Brow.R": {
+      "evaluated": "ddf5fb57a3a2b45118f5fae6d54ad9b02acc3d59297231e0e07b511f9c3ffaaf",
+      "family": "03",
+      "hidden": false,
+      "source": "ddf5fb57a3a2b45118f5fae6d54ad9b02acc3d59297231e0e07b511f9c3ffaaf",
+      "uv": null
+    },
+    "Cabochon": {
+      "evaluated": "2d8921573273d8619b8cc196460381bff6e33c20c42fca86cddaceb164e28cc6",
+      "family": "20",
+      "hidden": false,
+      "source": "2d8921573273d8619b8cc196460381bff6e33c20c42fca86cddaceb164e28cc6",
+      "uv": "Pattern"
+    },
+    "Cabochon.001": {
+      "evaluated": "3bab4ccf21b6e57ffff9168418f46cd0ac6bb74f9860f6004f67e4a56bc48e39",
+      "family": "20",
+      "hidden": false,
+      "source": "3bab4ccf21b6e57ffff9168418f46cd0ac6bb74f9860f6004f67e4a56bc48e39",
+      "uv": "Pattern"
+    },
+    "Cabochon.002": {
+      "evaluated": "1bd8a671a114b070ada88f1dc7d8d91bbedac124814847bb96b8599335e213e5",
+      "family": "20",
+      "hidden": false,
+      "source": "1bd8a671a114b070ada88f1dc7d8d91bbedac124814847bb96b8599335e213e5",
+      "uv": "Pattern"
+    },
+    "Cabochon.003": {
+      "evaluated": "4228fbc71f1e4e3762563948ac0174d7a467d41c0bc9062dbb1cf89f96816a99",
+      "family": "20",
+      "hidden": false,
+      "source": "4228fbc71f1e4e3762563948ac0174d7a467d41c0bc9062dbb1cf89f96816a99",
+      "uv": "Pattern"
+    },
+    "Catchlight.L": {
+      "evaluated": "c2351ec4cd90de9367f5bc5cf7963336e6808027b18af2d868f6f6341dee2231",
+      "family": "03",
+      "hidden": false,
+      "source": "c2351ec4cd90de9367f5bc5cf7963336e6808027b18af2d868f6f6341dee2231",
+      "uv": null
+    },
+    "Catchlight.R": {
+      "evaluated": "666b1fefc2cdbb0ef9cf292b242009f27b63b56504360d7d028958a47283281e",
+      "family": "03",
+      "hidden": false,
+      "source": "666b1fefc2cdbb0ef9cf292b242009f27b63b56504360d7d028958a47283281e",
+      "uv": null
+    },
+    "Circlet underfelt": {
+      "evaluated": "e64dd1ff2fc6571e647c459d921953b520b08ebada7070e0980074bced82f4a6",
+      "family": "11",
+      "hidden": false,
+      "source": "468f27d1be1a3dfe446f67c6627b82eefe58123444dce991937224a77da5a703",
+      "uv": "Pattern"
+    },
+    "Circlet • lower piping": {
+      "evaluated": "4e3a2cc88cc5a2b045fada573ccca97caa1995871abd65f87df237992da89561",
+      "family": "11",
+      "hidden": false,
+      "source": "dcadb089848ca3af8408b7d89aa44d4e3ff75d55e3278d737371961852c72e3d",
+      "uv": "Pattern"
+    },
+    "Circlet • satin gold": {
+      "evaluated": "2c07cf4141a226c6ce5d50203209fc5ed06ac07efd64de8bd9ce294d6e34fe90",
+      "family": "11",
+      "hidden": false,
+      "source": "573407a1f0522e5b78a75dde539dcbfc7862d25c57cb2e9d90d7a44ddc6822b3",
+      "uv": "Pattern"
+    },
+    "Circlet • upper piping": {
+      "evaluated": "dbde802a2019a873a087fde386d05b2fd0d889d5e3303a952a18a94857683fb1",
+      "family": "11",
+      "hidden": false,
+      "source": "04faaf2e5ead527da660e072a7ab195157b2df7213f49fe20d5cda978c97e074",
+      "uv": "Pattern"
+    },
+    "Collar inset": {
+      "evaluated": "409208513a9dbaa5a10e5bd405d107e23a0fbfa7e88fa51f372755cad3acac33",
+      "family": "20",
+      "hidden": false,
+      "source": "409208513a9dbaa5a10e5bd405d107e23a0fbfa7e88fa51f372755cad3acac33",
+      "uv": "Pattern"
+    },
+    "Crown petal": {
+      "evaluated": "c2d308e1f3c9a1089b214461d8c734c63636428b9337e5ca7c7c863b4c5aa646",
+      "family": "10",
+      "hidden": false,
+      "source": "c2d308e1f3c9a1089b214461d8c734c63636428b9337e5ca7c7c863b4c5aa646",
+      "uv": "Pattern"
+    },
+    "Crown petal.001": {
+      "evaluated": "00dd5bf564fcf40a1cd91663dcf0c5a981a6067891e1183a2127ba2335d81b6f",
+      "family": "10",
+      "hidden": false,
+      "source": "00dd5bf564fcf40a1cd91663dcf0c5a981a6067891e1183a2127ba2335d81b6f",
+      "uv": "Pattern"
+    },
+    "Crown petal.002": {
+      "evaluated": "8d471fb2e180940c7ebba0e1564a53909542822ff28452d416fcf8176f1e1313",
+      "family": "10",
+      "hidden": false,
+      "source": "8d471fb2e180940c7ebba0e1564a53909542822ff28452d416fcf8176f1e1313",
+      "uv": "Pattern"
+    },
+    "Crown petal.003": {
+      "evaluated": "8ccbc8646b02172c66f499cfe062c2fedd5888cfb30d6f0207b89b6e21a06cd0",
+      "family": "10",
+      "hidden": false,
+      "source": "8ccbc8646b02172c66f499cfe062c2fedd5888cfb30d6f0207b89b6e21a06cd0",
+      "uv": "Pattern"
+    },
+    "Crown petal.004": {
+      "evaluated": "453adf9b13ae6f1103237af86cb1d4398e6494d3f8bddc34f2656b6d3b559a57",
+      "family": "10",
+      "hidden": false,
+      "source": "453adf9b13ae6f1103237af86cb1d4398e6494d3f8bddc34f2656b6d3b559a57",
+      "uv": "Pattern"
+    },
+    "Crown petal.005": {
+      "evaluated": "8f02da1869f82dd054c85657e740f9312fe7e109cce9c954e8e8d844d2c11c42",
+      "family": "10",
+      "hidden": false,
+      "source": "8f02da1869f82dd054c85657e740f9312fe7e109cce9c954e8e8d844d2c11c42",
+      "uv": "Pattern"
+    },
+    "Crown petal.006": {
+      "evaluated": "6e4fab4e19b87710b0982634f26bb21af51672344ed92a960a49dfbba051081f",
+      "family": "10",
+      "hidden": false,
+      "source": "6e4fab4e19b87710b0982634f26bb21af51672344ed92a960a49dfbba051081f",
+      "uv": "Pattern"
+    },
+    "Crown petal.007": {
+      "evaluated": "262075022962297ce13683d66ade1ad4e8255116eaf95f86e4fd89c92d5f2412",
+      "family": "10",
+      "hidden": false,
+      "source": "262075022962297ce13683d66ade1ad4e8255116eaf95f86e4fd89c92d5f2412",
+      "uv": "Pattern"
+    },
+    "Crown petal.008": {
+      "evaluated": "70e057a945ee4934c40d8fc33cd036006896105b333794f6b5a2fd465869390a",
+      "family": "10",
+      "hidden": false,
+      "source": "70e057a945ee4934c40d8fc33cd036006896105b333794f6b5a2fd465869390a",
+      "uv": "Pattern"
+    },
+    "Crown petal.009": {
+      "evaluated": "1b28e96a9addb131c55e99c95877355cd4ec7ab1bf130490ef47a6cd8f8154ad",
+      "family": "10",
+      "hidden": false,
+      "source": "1b28e96a9addb131c55e99c95877355cd4ec7ab1bf130490ef47a6cd8f8154ad",
+      "uv": "Pattern"
+    },
+    "Crown petal.010": {
+      "evaluated": "0dd82370a9a53dcf43f2955f5f64ddf6c3480171e1e4363c3cc6aaf602978338",
+      "family": "10",
+      "hidden": false,
+      "source": "0dd82370a9a53dcf43f2955f5f64ddf6c3480171e1e4363c3cc6aaf602978338",
+      "uv": "Pattern"
+    },
+    "Crown petal.011": {
+      "evaluated": "5c275e2c8318e99428c7d285dfd96bacce6658d46621d7f14345ba6e03c3cd43",
+      "family": "10",
+      "hidden": false,
+      "source": "5c275e2c8318e99428c7d285dfd96bacce6658d46621d7f14345ba6e03c3cd43",
+      "uv": "Pattern"
+    },
+    "Crown petal.012": {
+      "evaluated": "7932a3fc61b7c9086a4e2218648a4373d0b1cfd9a6f8a842c0abac6cf91073b9",
+      "family": "10",
+      "hidden": false,
+      "source": "7932a3fc61b7c9086a4e2218648a4373d0b1cfd9a6f8a842c0abac6cf91073b9",
+      "uv": "Pattern"
+    },
+    "Crown petal.013": {
+      "evaluated": "84abbc51e4854a1477d9f0689f7b60bb0565330595f42b2006767887efb822e8",
+      "family": "10",
+      "hidden": false,
+      "source": "84abbc51e4854a1477d9f0689f7b60bb0565330595f42b2006767887efb822e8",
+      "uv": "Pattern"
+    },
+    "Crown petal.014": {
+      "evaluated": "eef417824977fb02342e6c3624a631ae09412597ebe0db8b6b9aa259bc82cdfb",
+      "family": "10",
+      "hidden": false,
+      "source": "eef417824977fb02342e6c3624a631ae09412597ebe0db8b6b9aa259bc82cdfb",
+      "uv": "Pattern"
+    },
+    "Crown petal.015": {
+      "evaluated": "d3b42bc3ca1f9f4c9f48578bf60d4027d85b666ed59bf1dfea2b01dda09c1734",
+      "family": "10",
+      "hidden": false,
+      "source": "d3b42bc3ca1f9f4c9f48578bf60d4027d85b666ed59bf1dfea2b01dda09c1734",
+      "uv": "Pattern"
+    },
+    "Crown swirl": {
+      "evaluated": "151b58925446fd814b458e1b5053cb33e9e6378a7d097ef0505c0e278979073e",
+      "family": "10",
+      "hidden": false,
+      "source": "151b58925446fd814b458e1b5053cb33e9e6378a7d097ef0505c0e278979073e",
+      "uv": "Pattern"
+    },
+    "Cuff piping": {
+      "evaluated": "ddf1d4ec87c1dd2a57d5f1fc8b490d6f6eada485de2db7840cd9242460afb9be",
+      "family": "20",
+      "hidden": false,
+      "source": "c0e5ab56a7bd6ffb6503398ce1c3cd7a4b602b1be61ddacdff3bc655169eed15",
+      "uv": "Pattern"
+    },
+    "Cuff piping.001": {
+      "evaluated": "6a06c08f93a3cf6ee240a5d7ac3d52036c7e9e0706e6e112f04e31be1ddb0867",
+      "family": "20",
+      "hidden": false,
+      "source": "1480041b294df8cb0d52491975d2b565ea268fc175171867c41cf1302b86d497",
+      "uv": "Pattern"
+    },
+    "Cuff piping.002": {
+      "evaluated": "467ff5ca94a8c49f74c6d36632514792ac1bb224100e6d94c847a18d48b29e5e",
+      "family": "20",
+      "hidden": false,
+      "source": "718ba9b4e21817770bbdd46ff3c3db026426ad813ddbb534daa0726d6eaa1f45",
+      "uv": "Pattern"
+    },
+    "Cuff piping.003": {
+      "evaluated": "0b37ff830088b61f946f8ca2e31c038aaffaa7ee1e1e9852b6f682676ce2cab8",
+      "family": "20",
+      "hidden": false,
+      "source": "3362a6de5971829aa8927c86a7b70e979157874c76acd20b1964480d130f3eae",
+      "uv": "Pattern"
+    },
+    "Curled shoe.L": {
+      "evaluated": "c69b240bee91fd047d0594514b676c6fc9d335acacddd9c115b7f85d6e261d53",
+      "family": "20",
+      "hidden": false,
+      "source": "c69b240bee91fd047d0594514b676c6fc9d335acacddd9c115b7f85d6e261d53",
+      "uv": "Pattern"
+    },
+    "Curled shoe.R": {
+      "evaluated": "645ebaafde436502ad2fb366011ae47cc4498fd60ea5bc0039f07b207d777d1e",
+      "family": "20",
+      "hidden": false,
+      "source": "645ebaafde436502ad2fb366011ae47cc4498fd60ea5bc0039f07b207d777d1e",
+      "uv": "Pattern"
+    },
+    "Diamond.L": {
+      "evaluated": "da65b5bb1c7460c8b038153f6e49c2b7ccd3ae740d4472e5a69e835d47276480",
+      "family": "04",
+      "hidden": false,
+      "source": "da65b5bb1c7460c8b038153f6e49c2b7ccd3ae740d4472e5a69e835d47276480",
+      "uv": null
+    },
+    "Double curl.R": {
+      "evaluated": "d69bcd2c5d8ee58f356aa5c5846ddc327e717e982e7e8f5f6d4b837dc19a2c25",
+      "family": "04",
+      "hidden": false,
+      "source": "d69bcd2c5d8ee58f356aa5c5846ddc327e717e982e7e8f5f6d4b837dc19a2c25",
+      "uv": null
+    },
+    "Double curl.R.001": {
+      "evaluated": "5b6b6fced74c58d3f6b7f12dd511408a0e9423eeb0ae44b8cd8e1f41df111039",
+      "family": "04",
+      "hidden": false,
+      "source": "5b6b6fced74c58d3f6b7f12dd511408a0e9423eeb0ae44b8cd8e1f41df111039",
+      "uv": null
+    },
+    "Ear • helix L": {
+      "evaluated": "98405afea54f2bab21aea0b4adc3ed7ae3ef320ee91496c8f1b7b20c5efe1be6",
+      "family": "01",
+      "hidden": false,
+      "source": "e6408f918aeb52631a77612ce4c9df3ccbfab33ba8aad104f1a885fd3e6b5332",
+      "uv": null
+    },
+    "Ear • helix R": {
+      "evaluated": "b068cf04fe292dbb5cd682e78514cd69bd4182e8f81dc3e9cb1532c96de49e96",
+      "family": "01",
+      "hidden": false,
+      "source": "b1f7eb3f12308712eb45646c0df73e90951d102b425da56f7ada5febb407f340",
+      "uv": null
+    },
+    "Eye insert.L": {
+      "evaluated": "7808b0d9025a2f0cef008b0a04fb2de488a1aea7c42d4e247222746f1cc4a554",
+      "family": "02",
+      "hidden": false,
+      "source": "7808b0d9025a2f0cef008b0a04fb2de488a1aea7c42d4e247222746f1cc4a554",
+      "uv": null
+    },
+    "Eye insert.R": {
+      "evaluated": "08034f06684fc16a5462368afc825a51096caa7ee34ba1026060aee84a39d019",
+      "family": "02",
+      "hidden": false,
+      "source": "08034f06684fc16a5462368afc825a51096caa7ee34ba1026060aee84a39d019",
+      "uv": null
+    },
+    "Fan pleats": {
+      "evaluated": "10b4751fcda22f555c60c1c1ba0b2e9344881e0af59bff7639bfb4b046655153",
+      "family": "20",
+      "hidden": false,
+      "source": "10b4751fcda22f555c60c1c1ba0b2e9344881e0af59bff7639bfb4b046655153",
+      "uv": "Pattern"
+    },
+    "Fitted corsage": {
+      "evaluated": "3baf05136f3258c9f041c4a6ce223ab25f8a4531527517a139b9f5203b0363a3",
+      "family": "20",
+      "hidden": false,
+      "source": "3baf05136f3258c9f041c4a6ce223ab25f8a4531527517a139b9f5203b0363a3",
+      "uv": "Pattern"
+    },
+    "Flick": {
+      "evaluated": "1a2e9e6322f188c167de1f7a616716179d0c416530afe37b6a2fa8636936fa36",
+      "family": "10",
+      "hidden": false,
+      "source": "1a2e9e6322f188c167de1f7a616716179d0c416530afe37b6a2fa8636936fa36",
+      "uv": "Pattern"
+    },
+    "Flick.001": {
+      "evaluated": "d34e055f02ba38def5750387e048fb7a7ceaa46e0f9c0f375beb08d5a558aa85",
+      "family": "10",
+      "hidden": false,
+      "source": "d34e055f02ba38def5750387e048fb7a7ceaa46e0f9c0f375beb08d5a558aa85",
+      "uv": "Pattern"
+    },
+    "Flyaway": {
+      "evaluated": "85a8e2c973b4a7690a51a05d85256ff344f38c48d42b98bbc60a0fd98e4a6b43",
+      "family": "10",
+      "hidden": false,
+      "source": "85a8e2c973b4a7690a51a05d85256ff344f38c48d42b98bbc60a0fd98e4a6b43",
+      "uv": "Pattern"
+    },
+    "Flyaway.001": {
+      "evaluated": "8d36f744d14dc42914b5b9940fa22f70fe1a7ced2a3751c9093d41bd81794eeb",
+      "family": "10",
+      "hidden": false,
+      "source": "8d36f744d14dc42914b5b9940fa22f70fe1a7ced2a3751c9093d41bd81794eeb",
+      "uv": "Pattern"
+    },
+    "Flyaway.002": {
+      "evaluated": "fd62627dc1e7e09a1a4c0bb7302e1ce5bbc42e1d8e21731981223ec4643263e7",
+      "family": "10",
+      "hidden": false,
+      "source": "fd62627dc1e7e09a1a4c0bb7302e1ce5bbc42e1d8e21731981223ec4643263e7",
+      "uv": "Pattern"
+    },
+    "Flyaway.003": {
+      "evaluated": "85fdf0eb112ff5aaed09ba1b9dd2045e545ff2a05746b7418d3d713d4838b146",
+      "family": "10",
+      "hidden": false,
+      "source": "85fdf0eb112ff5aaed09ba1b9dd2045e545ff2a05746b7418d3d713d4838b146",
+      "uv": "Pattern"
+    },
+    "Flyaway.004": {
+      "evaluated": "70d1ee5e9811f85769ac3c9982ddeb955991c02dc595c6bfffcce7bff65e5d22",
+      "family": "10",
+      "hidden": false,
+      "source": "70d1ee5e9811f85769ac3c9982ddeb955991c02dc595c6bfffcce7bff65e5d22",
+      "uv": "Pattern"
+    },
+    "Flyaway.005": {
+      "evaluated": "cdb41106883c9cea1803e5cf1dfb25784b363a74916d67e7f2eb61036231fbee",
+      "family": "10",
+      "hidden": false,
+      "source": "cdb41106883c9cea1803e5cf1dfb25784b363a74916d67e7f2eb61036231fbee",
+      "uv": "Pattern"
+    },
+    "Fold accent.L": {
+      "evaluated": "78b57b2c391b00f64ccadca61f30a98229fb5203c5557086034070c3bb1affff",
+      "family": "03",
+      "hidden": false,
+      "source": "78b57b2c391b00f64ccadca61f30a98229fb5203c5557086034070c3bb1affff",
+      "uv": null
+    },
+    "Fold accent.R": {
+      "evaluated": "1c41318db5f4761d4de619196272416d405d2dc2238e32eee4139bc91d8d4b49",
+      "family": "03",
+      "hidden": false,
+      "source": "1c41318db5f4761d4de619196272416d405d2dc2238e32eee4139bc91d8d4b49",
+      "uv": null
+    },
+    "Fringe • arch": {
+      "evaluated": "f7247320e48e051e1be9744efea555aba3e6d2b934f469ee40e239699416484e",
+      "family": "10",
+      "hidden": false,
+      "source": "f7247320e48e051e1be9744efea555aba3e6d2b934f469ee40e239699416484e",
+      "uv": "Pattern"
+    },
+    "Fringe • arch.001": {
+      "evaluated": "811a0925427384b541cd6d575313f8a0f7e0332e479dccfc5e70b15b346a882c",
+      "family": "10",
+      "hidden": false,
+      "source": "811a0925427384b541cd6d575313f8a0f7e0332e479dccfc5e70b15b346a882c",
+      "uv": "Pattern"
+    },
+    "Fringe • centre sweep": {
+      "evaluated": "314bd990b09c687feb43cd32a8867ccf4336065f27ad2a6b1dfee28cb457aaa9",
+      "family": "10",
+      "hidden": false,
+      "source": "314bd990b09c687feb43cd32a8867ccf4336065f27ad2a6b1dfee28cb457aaa9",
+      "uv": "Pattern"
+    },
+    "Fringe • inner": {
+      "evaluated": "6f75b27d4ec1b045d752864dec0fd73f32018f8ed4df89673891543d41582b9a",
+      "family": "10",
+      "hidden": false,
+      "source": "6f75b27d4ec1b045d752864dec0fd73f32018f8ed4df89673891543d41582b9a",
+      "uv": "Pattern"
+    },
+    "Fringe • split": {
+      "evaluated": "0c93b0b37800e5c45461487cc9b4ffeb016678af8f68a0c8acc38c4ff22b6e53",
+      "family": "10",
+      "hidden": false,
+      "source": "0c93b0b37800e5c45461487cc9b4ffeb016678af8f68a0c8acc38c4ff22b6e53",
+      "uv": "Pattern"
+    },
+    "Fringe • split tip": {
+      "evaluated": "56440b19e84fcf1d16df6c96205213b4e594a5a45de6e4ec33b655778388e114",
+      "family": "10",
+      "hidden": false,
+      "source": "56440b19e84fcf1d16df6c96205213b4e594a5a45de6e4ec33b655778388e114",
+      "uv": "Pattern"
+    },
+    "Fringe • split tip.001": {
+      "evaluated": "3120d449c6a65822404b28307c8867b46158772c56400dd2ee1c6faaf883159f",
+      "family": "10",
+      "hidden": false,
+      "source": "3120d449c6a65822404b28307c8867b46158772c56400dd2ee1c6faaf883159f",
+      "uv": "Pattern"
+    },
+    "Gather": {
+      "evaluated": "ef04a04dac6b0269587a87bf7a7ac6ad63d8d1e5df820294acc45604a7058875",
+      "family": "20",
+      "hidden": false,
+      "source": "583c62f965b7dc816d5b77765c51dffcbf63171eeec190f4d29c87a14a2384f6",
+      "uv": "Pattern"
+    },
+    "Gather.001": {
+      "evaluated": "1afe5451dda951e95b193e24c593fd05c48ee538f8d48cb233db6c6c95161247",
+      "family": "20",
+      "hidden": false,
+      "source": "a877cf12e2684c2e5dea565845540a81b9426572926949795b3b7bebc80311f7",
+      "uv": "Pattern"
+    },
+    "Gilt ridge": {
+      "evaluated": "cdd00ffe0afbb72f3eab69a12dfa7f2984cb676f6bf5d9b1b3a5b40ac6927cb2",
+      "family": "20",
+      "hidden": false,
+      "source": "cdd00ffe0afbb72f3eab69a12dfa7f2984cb676f6bf5d9b1b3a5b40ac6927cb2",
+      "uv": "Pattern"
+    },
+    "Gilt ridge.001": {
+      "evaluated": "68bdc4da1d717aebdcf4f1ee872d606957667a9d5e33b9a9fc7b8a3d9f2c5d9f",
+      "family": "20",
+      "hidden": false,
+      "source": "68bdc4da1d717aebdcf4f1ee872d606957667a9d5e33b9a9fc7b8a3d9f2c5d9f",
+      "uv": "Pattern"
+    },
+    "Gilt ridge.002": {
+      "evaluated": "3b68aee0a4fbd08e9679dc170d7307b3a9d97a50a6583af65b61ade00bd76520",
+      "family": "20",
+      "hidden": false,
+      "source": "3b68aee0a4fbd08e9679dc170d7307b3a9d97a50a6583af65b61ade00bd76520",
+      "uv": "Pattern"
+    },
+    "Gilt ridge.003": {
+      "evaluated": "9c1020d403ea1795a248594d1c2f390cc2eeb053d4eafd2fbc9483fadcb9ce63",
+      "family": "20",
+      "hidden": false,
+      "source": "9c1020d403ea1795a248594d1c2f390cc2eeb053d4eafd2fbc9483fadcb9ce63",
+      "uv": "Pattern"
+    },
+    "Gilt ridge.004": {
+      "evaluated": "cd1dccd9fd33de7519b184cb2a235265a192eec927a701083b62ea0432b493e3",
+      "family": "20",
+      "hidden": false,
+      "source": "cd1dccd9fd33de7519b184cb2a235265a192eec927a701083b62ea0432b493e3",
+      "uv": "Pattern"
+    },
+    "Gilt ridge.005": {
+      "evaluated": "45feefbe6fe20bb0b8490c0c55dbd9a8afd798327ecb3c9a4070f86ecf336166",
+      "family": "20",
+      "hidden": false,
+      "source": "45feefbe6fe20bb0b8490c0c55dbd9a8afd798327ecb3c9a4070f86ecf336166",
+      "uv": "Pattern"
+    },
+    "Hat bell": {
+      "evaluated": "8682f92400cee587d5c2fa9debb38b7bdc58d04667d68f2724ea12edbdc99e39",
+      "family": "11",
+      "hidden": false,
+      "source": "8682f92400cee587d5c2fa9debb38b7bdc58d04667d68f2724ea12edbdc99e39",
+      "uv": "Pattern"
+    },
+    "Hat bell.001": {
+      "evaluated": "f70d4f9f499511b7ed9436c332bd3f2a4103341751c8daa27a877ac6de1478bd",
+      "family": "11",
+      "hidden": false,
+      "source": "f70d4f9f499511b7ed9436c332bd3f2a4103341751c8daa27a877ac6de1478bd",
+      "uv": "Pattern"
+    },
+    "Hat keyhole": {
+      "evaluated": "66a6d9f98e732c16c440c97174eac5d409acc10a0060938296047b5258e3dedc",
+      "family": "11",
+      "hidden": false,
+      "source": "66a6d9f98e732c16c440c97174eac5d409acc10a0060938296047b5258e3dedc",
+      "uv": "Pattern"
+    },
+    "Hat keyhole.001": {
+      "evaluated": "8e73a28ed5e4734c3c3c8a13ad3d27d8a039bc356a68ef30876142985ef27536",
+      "family": "11",
+      "hidden": false,
+      "source": "8e73a28ed5e4734c3c3c8a13ad3d27d8a039bc356a68ef30876142985ef27536",
+      "uv": "Pattern"
+    },
+    "Hat keyhole.002": {
+      "evaluated": "1a53660a4c00ec82aa4a4ac76722ca49151338827e6a0a52b3271a33b0480830",
+      "family": "11",
+      "hidden": false,
+      "source": "1a53660a4c00ec82aa4a4ac76722ca49151338827e6a0a52b3271a33b0480830",
+      "uv": "Pattern"
+    },
+    "Hat keyhole.003": {
+      "evaluated": "6ec121a0056e7ffbed7d6e279976dfea926e32114118860c98e77875b2a9053f",
+      "family": "11",
+      "hidden": false,
+      "source": "6ec121a0056e7ffbed7d6e279976dfea926e32114118860c98e77875b2a9053f",
+      "uv": "Pattern"
+    },
+    "Hat slit": {
+      "evaluated": "56e1d3caf2c7b8af1cd0790a837b12e9ee83eed12454029cabfc6edb3fd0b5af",
+      "family": "11",
+      "hidden": false,
+      "source": "56e1d3caf2c7b8af1cd0790a837b12e9ee83eed12454029cabfc6edb3fd0b5af",
+      "uv": "Pattern"
+    },
+    "Hat slit.001": {
+      "evaluated": "0302888e958ca1ef1120611aec12cdda398c3c19a59f01d6d34d3921d5e13446",
+      "family": "11",
+      "hidden": false,
+      "source": "0302888e958ca1ef1120611aec12cdda398c3c19a59f01d6d34d3921d5e13446",
+      "uv": "Pattern"
+    },
+    "Hat slit.002": {
+      "evaluated": "d8ff676663fd87ddc7bbecceff6610bb0e819c48b2fc6263b9721ca78b2515f3",
+      "family": "11",
+      "hidden": false,
+      "source": "d8ff676663fd87ddc7bbecceff6610bb0e819c48b2fc6263b9721ca78b2515f3",
+      "uv": "Pattern"
+    },
+    "Hat slit.003": {
+      "evaluated": "bc7e537eb88fe20c5ae0cbb1ae8cfd6c034567558b8e0c9e5594903ff2e71cf4",
+      "family": "11",
+      "hidden": false,
+      "source": "bc7e537eb88fe20c5ae0cbb1ae8cfd6c034567558b8e0c9e5594903ff2e71cf4",
+      "uv": "Pattern"
+    },
+    "Hat stud": {
+      "evaluated": "e4bf9336826f8f9c4170781ff46115ee9c1a6a7179c33e3e56e7df4bd7ab9a74",
+      "family": "11",
+      "hidden": false,
+      "source": "e4bf9336826f8f9c4170781ff46115ee9c1a6a7179c33e3e56e7df4bd7ab9a74",
+      "uv": "Pattern"
+    },
+    "Hat stud.001": {
+      "evaluated": "77a1eeceb37b2da0f9487ef32581ad115f30f742143a53db0dcb974a84f7b27b",
+      "family": "11",
+      "hidden": false,
+      "source": "77a1eeceb37b2da0f9487ef32581ad115f30f742143a53db0dcb974a84f7b27b",
+      "uv": "Pattern"
+    },
+    "Head pad": {
+      "evaluated": "91d92a3e755dd5591545dbcbfcf583cc9080e426a2cbe1fb69b423df87ce7fcb",
+      "family": "11",
+      "hidden": false,
+      "source": "91d92a3e755dd5591545dbcbfcf583cc9080e426a2cbe1fb69b423df87ce7fcb",
+      "uv": "Pattern"
+    },
+    "Heart yoke": {
+      "evaluated": "58b90b2365a38a5f0a0f760a752230b2218cf8ad2d41cfbbff0970486f1060e3",
+      "family": "20",
+      "hidden": false,
+      "source": "58b90b2365a38a5f0a0f760a752230b2218cf8ad2d41cfbbff0970486f1060e3",
+      "uv": "Pattern"
+    },
+    "Hip bridge": {
+      "evaluated": "26013b8beb0d43fdc5660e8840d0d2854d90d40f7e869d7f8404f9d2a82c3dd6",
+      "family": "20",
+      "hidden": false,
+      "source": "26013b8beb0d43fdc5660e8840d0d2854d90d40f7e869d7f8404f9d2a82c3dd6",
+      "uv": "Pattern"
+    },
+    "Hip skirt.L": {
+      "evaluated": "e88a7dd45873fcc629812efd3156c149976f76dd2a01359c2c8c8c4ef6c5a4ba",
+      "family": "20",
+      "hidden": false,
+      "source": "e88a7dd45873fcc629812efd3156c149976f76dd2a01359c2c8c8c4ef6c5a4ba",
+      "uv": "Pattern"
+    },
+    "Hip skirt.R": {
+      "evaluated": "778719bea69318c42dcf8b5ca1f96b116175610ce63d85c428eb68f632937750",
+      "family": "20",
+      "hidden": false,
+      "source": "778719bea69318c42dcf8b5ca1f96b116175610ce63d85c428eb68f632937750",
+      "uv": "Pattern"
+    },
+    "Hook": {
+      "evaluated": "0500007031f5a14c948a1f8ae657429f14952ee741907b3f610e91c3da0ffb21",
+      "family": "11",
+      "hidden": false,
+      "source": "0500007031f5a14c948a1f8ae657429f14952ee741907b3f610e91c3da0ffb21",
+      "uv": "Pattern"
+    },
+    "Hook.001": {
+      "evaluated": "c588c6e163c0b179e7b6b3cb10518d03a63956d008ae7398a2a1177aa2944ced",
+      "family": "11",
+      "hidden": false,
+      "source": "c588c6e163c0b179e7b6b3cb10518d03a63956d008ae7398a2a1177aa2944ced",
+      "uv": "Pattern"
+    },
+    "Horn • check L": {
+      "evaluated": "c6853e4fe755edfeb38b8d08b08d5865e20dbad4becd82f9d64686b19e50ebf3",
+      "family": "11",
+      "hidden": false,
+      "source": "c6853e4fe755edfeb38b8d08b08d5865e20dbad4becd82f9d64686b19e50ebf3",
+      "uv": "Pattern"
+    },
+    "Horn • solid R": {
+      "evaluated": "d3a243e164ff15d4b5f76617168fbbf7557e179a4f06206dee664802333b61be",
+      "family": "11",
+      "hidden": false,
+      "source": "d3a243e164ff15d4b5f76617168fbbf7557e179a4f06206dee664802333b61be",
+      "uv": "Pattern"
+    },
+    "Iris rim.L": {
+      "evaluated": "326b2bd3e287f163dfaf3a42c3a9bcd10f7d6305bfd736220c9ee1ef780ab317",
+      "family": "03",
+      "hidden": false,
+      "source": "326b2bd3e287f163dfaf3a42c3a9bcd10f7d6305bfd736220c9ee1ef780ab317",
+      "uv": null
+    },
+    "Iris rim.R": {
+      "evaluated": "df91796a0f7f3ed3084fd4eb2bd55bd4ace8c797f93cffcec9c5a0b32576cefe",
+      "family": "03",
+      "hidden": false,
+      "source": "df91796a0f7f3ed3084fd4eb2bd55bd4ace8c797f93cffcec9c5a0b32576cefe",
+      "uv": null
+    },
+    "Iris.L": {
+      "evaluated": "73cc58cd26d353a4cf1873e3831f69454a2a61e09a433af2881ebe8a87b4957f",
+      "family": "03",
+      "hidden": false,
+      "source": "73cc58cd26d353a4cf1873e3831f69454a2a61e09a433af2881ebe8a87b4957f",
+      "uv": null
+    },
+    "Iris.R": {
+      "evaluated": "f13f075b93c3b9ff99abc01fc107a1f0b8a250585a33c64eee78546d7f6beabc",
+      "family": "03",
+      "hidden": false,
+      "source": "f13f075b93c3b9ff99abc01fc107a1f0b8a250585a33c64eee78546d7f6beabc",
+      "uv": null
+    },
+    "Lash.L": {
+      "evaluated": "e971cc8e4c9afcee7c0b951db6a10fc05d0b6f5ec8ec275bb18d62f9a44c1be5",
+      "family": "03",
+      "hidden": false,
+      "source": "e971cc8e4c9afcee7c0b951db6a10fc05d0b6f5ec8ec275bb18d62f9a44c1be5",
+      "uv": null
+    },
+    "Lash.L.001": {
+      "evaluated": "175678366004f80535a354dd068106ce760cee9467578bef459a5e49a785ccdd",
+      "family": "03",
+      "hidden": false,
+      "source": "175678366004f80535a354dd068106ce760cee9467578bef459a5e49a785ccdd",
+      "uv": null
+    },
+    "Lash.R": {
+      "evaluated": "01c075ae90f560fb2513b50d48e01cb029c7c113874e8342bd002a64ab77390a",
+      "family": "03",
+      "hidden": false,
+      "source": "01c075ae90f560fb2513b50d48e01cb029c7c113874e8342bd002a64ab77390a",
+      "uv": null
+    },
+    "Lash.R.001": {
+      "evaluated": "91309270a2195f8642fc7c68c4be39f1828f7e82b2ddfee86ce6f2c4ad05e508",
+      "family": "03",
+      "hidden": false,
+      "source": "91309270a2195f8642fc7c68c4be39f1828f7e82b2ddfee86ce6f2c4ad05e508",
+      "uv": null
+    },
+    "Lower arc.L": {
+      "evaluated": "01e5b7021a41bc1c289eb9ddcf47dd273a214898e4f5e08a98699659702be4da",
+      "family": "03",
+      "hidden": false,
+      "source": "01e5b7021a41bc1c289eb9ddcf47dd273a214898e4f5e08a98699659702be4da",
+      "uv": null
+    },
+    "Lower arc.R": {
+      "evaluated": "757d444619d6d9796133110eefa3f0814358b9a315f4d7f1ce318c76a0222545",
+      "family": "03",
+      "hidden": false,
+      "source": "757d444619d6d9796133110eefa3f0814358b9a315f4d7f1ce318c76a0222545",
+      "uv": null
+    },
+    "Lower line.L": {
+      "evaluated": "ff079abbb5c1c8c6b29e2e85eff1b00938850b02e6a433cdce32b86243744ca7",
+      "family": "03",
+      "hidden": false,
+      "source": "ff079abbb5c1c8c6b29e2e85eff1b00938850b02e6a433cdce32b86243744ca7",
+      "uv": null
+    },
+    "Lower line.R": {
+      "evaluated": "1053f39ec8267ae8e56278e4ed9cf925708a3dd98b6c42de8554506a9fb53cd7",
+      "family": "03",
+      "hidden": false,
+      "source": "1053f39ec8267ae8e56278e4ed9cf925708a3dd98b6c42de8554506a9fb53cd7",
+      "uv": null
+    },
+    "Mantle back": {
+      "evaluated": "bd4104895a65bc09b95c32ec83b77085ee2ec2c18e91d64a1e1c1227c4161164",
+      "family": "20",
+      "hidden": false,
+      "source": "bd4104895a65bc09b95c32ec83b77085ee2ec2c18e91d64a1e1c1227c4161164",
+      "uv": "Pattern"
+    },
+    "Marisa • continuous anatomy": {
+      "evaluated": "9a85f6692f832e21ec965361726e530f0c53f3c6e4596e73c1305e2c7817dd99",
+      "family": "01",
+      "hidden": false,
+      "source": "26ecb37817e4a4a52049f0296828da7c4a814dbc8609be9c0a865dd71e7bac8a",
+      "uv": null
+    },
+    "Nape feather": {
+      "evaluated": "591b561cf2f122aab2e314cdb3abfdb9afdbd0d6c658e4dbbffbb84e34c055af",
+      "family": "10",
+      "hidden": false,
+      "source": "591b561cf2f122aab2e314cdb3abfdb9afdbd0d6c658e4dbbffbb84e34c055af",
+      "uv": "Pattern"
+    },
+    "Nape feather.001": {
+      "evaluated": "c552bfa3c130dbe20bae046184910258917c01ed21f8209ae61ed33ff8aac751",
+      "family": "10",
+      "hidden": false,
+      "source": "c552bfa3c130dbe20bae046184910258917c01ed21f8209ae61ed33ff8aac751",
+      "uv": "Pattern"
+    },
+    "Nape feather.002": {
+      "evaluated": "b5ebf36eeebe4b1ef1a0b62ddfb6f13c1ee0a8a4b730c52b3a093dbc40e8fe80",
+      "family": "10",
+      "hidden": false,
+      "source": "b5ebf36eeebe4b1ef1a0b62ddfb6f13c1ee0a8a4b730c52b3a093dbc40e8fe80",
+      "uv": "Pattern"
+    },
+    "Nape feather.003": {
+      "evaluated": "5f05d35b20204a425a5a551ac5164a1511f83ca537798e1c6255ceeac6bb7f74",
+      "family": "10",
+      "hidden": false,
+      "source": "5f05d35b20204a425a5a551ac5164a1511f83ca537798e1c6255ceeac6bb7f74",
+      "uv": "Pattern"
+    },
+    "Nape feather.004": {
+      "evaluated": "71a157b285dff9e582d90b1de54eacff6aa1aa9780b4cd0ac90ddd83ccd29cbc",
+      "family": "10",
+      "hidden": false,
+      "source": "71a157b285dff9e582d90b1de54eacff6aa1aa9780b4cd0ac90ddd83ccd29cbc",
+      "uv": "Pattern"
+    },
+    "Nape feather.005": {
+      "evaluated": "771b7892c4909466bfbf586118ae25235479feb90a1653757284cf4ba9e32848",
+      "family": "10",
+      "hidden": false,
+      "source": "771b7892c4909466bfbf586118ae25235479feb90a1653757284cf4ba9e32848",
+      "uv": "Pattern"
+    },
+    "Nape feather.006": {
+      "evaluated": "54d7ef4f3984971b6d3906d889a626b48f7421672d320d76a2f75affef1b6bf5",
+      "family": "10",
+      "hidden": false,
+      "source": "54d7ef4f3984971b6d3906d889a626b48f7421672d320d76a2f75affef1b6bf5",
+      "uv": "Pattern"
+    },
+    "Nape feather.007": {
+      "evaluated": "ac666a29e034fa1f6579bb046924974b2000d0548389b5b94786d1a49a20e160",
+      "family": "10",
+      "hidden": false,
+      "source": "ac666a29e034fa1f6579bb046924974b2000d0548389b5b94786d1a49a20e160",
+      "uv": "Pattern"
+    },
+    "Nape feather.008": {
+      "evaluated": "627e8bdd52816786d5885687ad5bb56aab9d64ea17b9d5b18b8700a8a1cc7e07",
+      "family": "10",
+      "hidden": false,
+      "source": "627e8bdd52816786d5885687ad5bb56aab9d64ea17b9d5b18b8700a8a1cc7e07",
+      "uv": "Pattern"
+    },
+    "Nape feather.009": {
+      "evaluated": "fca68e135a3d1876fe094c3e27a08374f005f1373e6027da60356d277008cc61",
+      "family": "10",
+      "hidden": false,
+      "source": "fca68e135a3d1876fe094c3e27a08374f005f1373e6027da60356d277008cc61",
+      "uv": "Pattern"
+    },
+    "Nape feather.010": {
+      "evaluated": "f419043a58d29e2ea9ce2dacef55ffd32f219cd181a266f04e8f45150b045856",
+      "family": "10",
+      "hidden": false,
+      "source": "f419043a58d29e2ea9ce2dacef55ffd32f219cd181a266f04e8f45150b045856",
+      "uv": "Pattern"
+    },
+    "Nape feather.011": {
+      "evaluated": "f9292466cc2405daa3c199d80d879c4f0c3cdd469c3b3bdf11aab41df4fcc021",
+      "family": "10",
+      "hidden": false,
+      "source": "f9292466cc2405daa3c199d80d879c4f0c3cdd469c3b3bdf11aab41df4fcc021",
+      "uv": "Pattern"
+    },
+    "Nape feather.012": {
+      "evaluated": "6e37cf35b55c1e85d1f3bc4130e802707ed5de06d002f68ece82cf9cc34fd7dd",
+      "family": "10",
+      "hidden": false,
+      "source": "6e37cf35b55c1e85d1f3bc4130e802707ed5de06d002f68ece82cf9cc34fd7dd",
+      "uv": "Pattern"
+    },
+    "Nape feather.013": {
+      "evaluated": "103bc8572559c54ec6bfcc557aac942cea0db8312f7e07581bd4f414c49873f9",
+      "family": "10",
+      "hidden": false,
+      "source": "103bc8572559c54ec6bfcc557aac942cea0db8312f7e07581bd4f414c49873f9",
+      "uv": "Pattern"
+    },
+    "Nape feather.014": {
+      "evaluated": "98ab0b60a5abc8a7a386d8c63f5f5f63af5a17fc02fcd2d2dcc1096dea5fc9ba",
+      "family": "10",
+      "hidden": false,
+      "source": "98ab0b60a5abc8a7a386d8c63f5f5f63af5a17fc02fcd2d2dcc1096dea5fc9ba",
+      "uv": "Pattern"
+    },
+    "Nape feather.015": {
+      "evaluated": "abec161061ef62b691f4d812a7074f27a0b3e03d0dc20823978ffcac78a2d9c2",
+      "family": "10",
+      "hidden": false,
+      "source": "abec161061ef62b691f4d812a7074f27a0b3e03d0dc20823978ffcac78a2d9c2",
+      "uv": "Pattern"
+    },
+    "Nape feather.016": {
+      "evaluated": "e1c28f151740b0e58318860db4d344a58ac8e1c34a2d5cd0bfa70102fd644810",
+      "family": "10",
+      "hidden": false,
+      "source": "e1c28f151740b0e58318860db4d344a58ac8e1c34a2d5cd0bfa70102fd644810",
+      "uv": "Pattern"
+    },
+    "Nape feather.017": {
+      "evaluated": "20315fb3730bbdb3d145687a1c2a9dce7de5f3138038420488e16225dddb5e55",
+      "family": "10",
+      "hidden": false,
+      "source": "20315fb3730bbdb3d145687a1c2a9dce7de5f3138038420488e16225dddb5e55",
+      "uv": "Pattern"
+    },
+    "Nape feather.018": {
+      "evaluated": "3eb5dd70e6681379228e63e3fef697c5d5d625f106d4839f972bb0e5a532a148",
+      "family": "10",
+      "hidden": false,
+      "source": "3eb5dd70e6681379228e63e3fef697c5d5d625f106d4839f972bb0e5a532a148",
+      "uv": "Pattern"
+    },
+    "Nape feather.019": {
+      "evaluated": "708cf2c1a7c216b074c84141bf88cc383f5c4fe92e41b61167b15292d5c9abeb",
+      "family": "10",
+      "hidden": false,
+      "source": "708cf2c1a7c216b074c84141bf88cc383f5c4fe92e41b61167b15292d5c9abeb",
+      "uv": "Pattern"
+    },
+    "Nape feather.020": {
+      "evaluated": "c44826ca8d8cc25e0d58c2dbc31c4c5321d04ac91b1feda4692b6cc63bc0d8dd",
+      "family": "10",
+      "hidden": false,
+      "source": "c44826ca8d8cc25e0d58c2dbc31c4c5321d04ac91b1feda4692b6cc63bc0d8dd",
+      "uv": "Pattern"
+    },
+    "Nape feather.021": {
+      "evaluated": "30643c61ec33a78df1df38e180008a13587917011057a69b5ba620f2081896bf",
+      "family": "10",
+      "hidden": false,
+      "source": "30643c61ec33a78df1df38e180008a13587917011057a69b5ba620f2081896bf",
+      "uv": "Pattern"
+    },
+    "Nape feather.022": {
+      "evaluated": "502a026022dad32e39aebca75ba91132a745be64dfbb579705a3f2c6808e981f",
+      "family": "10",
+      "hidden": false,
+      "source": "502a026022dad32e39aebca75ba91132a745be64dfbb579705a3f2c6808e981f",
+      "uv": "Pattern"
+    },
+    "Nape feather.023": {
+      "evaluated": "eec2f2ecd82aef731bf28fc70b2cfa3b1943a7883ea45aefdae903d067c9df5a",
+      "family": "10",
+      "hidden": false,
+      "source": "eec2f2ecd82aef731bf28fc70b2cfa3b1943a7883ea45aefdae903d067c9df5a",
+      "uv": "Pattern"
+    },
+    "Opaque underlayer": {
+      "evaluated": "a0a330d84ef7e95f6106a47f464859dd3e17ef4da2704c84f583242ccdf6d8ee",
+      "family": "10",
+      "hidden": false,
+      "source": "a0a330d84ef7e95f6106a47f464859dd3e17ef4da2704c84f583242ccdf6d8ee",
+      "uv": "Pattern"
+    },
+    "Outer flick.L": {
+      "evaluated": "c26d8517f6f41e1776c23cde3e762200244225b28a1e5171014bd32c8286fd10",
+      "family": "03",
+      "hidden": false,
+      "source": "c26d8517f6f41e1776c23cde3e762200244225b28a1e5171014bd32c8286fd10",
+      "uv": null
+    },
+    "Outer flick.R": {
+      "evaluated": "8000fba2172933f614f14029274540db989dcd21a920510ed42bee37c54f9efb",
+      "family": "03",
+      "hidden": false,
+      "source": "8000fba2172933f614f14029274540db989dcd21a920510ed42bee37c54f9efb",
+      "uv": null
+    },
+    "Petal shoulder.L": {
+      "evaluated": "0ff65eeb970c307e2072c5586df497f29273e9d06ab91feec08163b5c2909666",
+      "family": "20",
+      "hidden": false,
+      "source": "0ff65eeb970c307e2072c5586df497f29273e9d06ab91feec08163b5c2909666",
+      "uv": "Pattern"
+    },
+    "Petal shoulder.R": {
+      "evaluated": "ec5442d70f0e03ccf9fac6c5470029b435cc1d83c8d32e36b4913ea7987842ea",
+      "family": "20",
+      "hidden": false,
+      "source": "ec5442d70f0e03ccf9fac6c5470029b435cc1d83c8d32e36b4913ea7987842ea",
+      "uv": "Pattern"
+    },
+    "Pin light.L": {
+      "evaluated": "8d34f15272a07fa45d597fa1212d30470043d2fbe553d757fad141a47f8b1eae",
+      "family": "03",
+      "hidden": false,
+      "source": "8d34f15272a07fa45d597fa1212d30470043d2fbe553d757fad141a47f8b1eae",
+      "uv": null
+    },
+    "Pin light.R": {
+      "evaluated": "aa6c32b5445be9f9c39f59bb42b5c66e4b0f0f4d8bb326d1f8e8fb35db1354f3",
+      "family": "03",
+      "hidden": false,
+      "source": "aa6c32b5445be9f9c39f59bb42b5c66e4b0f0f4d8bb326d1f8e8fb35db1354f3",
+      "uv": null
+    },
+    "Placket": {
+      "evaluated": "b2eb832f2709af10c0a6af277f02360c8b2c4090325ad63f8f79b6c82f8b84d7",
+      "family": "20",
+      "hidden": false,
+      "source": "b2eb832f2709af10c0a6af277f02360c8b2c4090325ad63f8f79b6c82f8b84d7",
+      "uv": "Pattern"
+    },
+    "Placket.001": {
+      "evaluated": "87bfb9358003995c5d68689ba25cd50ad0b321c5c721db7e0db29071a58d1d46",
+      "family": "20",
+      "hidden": false,
+      "source": "87bfb9358003995c5d68689ba25cd50ad0b321c5c721db7e0db29071a58d1d46",
+      "uv": "Pattern"
+    },
+    "Puff band": {
+      "evaluated": "5c5ad1dc1c8cedc3db5622fecfeab314a4dd06e7495360a90685052ce67a20e3",
+      "family": "20",
+      "hidden": false,
+      "source": "10145cd12e760aeb9608bca109b83306de7f4db6f0eee89e1043b4fb450641e4",
+      "uv": "Pattern"
+    },
+    "Puff band.001": {
+      "evaluated": "e2a843de188953feda59289bb4d83e553696eb9ef4dfd3550424b318c331255a",
+      "family": "20",
+      "hidden": false,
+      "source": "7e2bb85304680a5947aac26314efece8bb78f4637594f281328747661303af13",
+      "uv": "Pattern"
+    },
+    "Puff welt": {
+      "evaluated": "8e04fb71359e55ddccfee0de404937f70a9ec343455ffef12a987404fed9769b",
+      "family": "20",
+      "hidden": false,
+      "source": "e9bd8be08bee53d434d468efef82ff2a300e840f1d8fc6e6a2921130002dda33",
+      "uv": "Pattern"
+    },
+    "Puff welt.001": {
+      "evaluated": "771f77563172fe3d6b200bccf520c02463412205076316dcdee3e5707201e33d",
+      "family": "20",
+      "hidden": false,
+      "source": "9664c4f22d8badcf26a86a9d7f25bada936689cf8d1203170358209828a194f3",
+      "uv": "Pattern"
+    },
+    "Puff.L": {
+      "evaluated": "f57e267c8c44dfa887324ea27abdafd856589740d6c6eed4bfbda88ccca21af7",
+      "family": "20",
+      "hidden": false,
+      "source": "f57e267c8c44dfa887324ea27abdafd856589740d6c6eed4bfbda88ccca21af7",
+      "uv": "Pattern"
+    },
+    "Puff.R": {
+      "evaluated": "1ae48ae22316285c5b619cdbe0726f8458cc45a5ad3f366cca1c5f0f59ba24e9",
+      "family": "20",
+      "hidden": false,
+      "source": "1ae48ae22316285c5b619cdbe0726f8458cc45a5ad3f366cca1c5f0f59ba24e9",
+      "uv": "Pattern"
+    },
+    "Pupil.L": {
+      "evaluated": "c61bf5e4ec92d933f9840d0fa3d02909635460dcacc868c075bdb58ff4ddcbdd",
+      "family": "03",
+      "hidden": false,
+      "source": "c61bf5e4ec92d933f9840d0fa3d02909635460dcacc868c075bdb58ff4ddcbdd",
+      "uv": null
+    },
+    "Pupil.R": {
+      "evaluated": "fc58c50b882e5e5e58cc8e156c64c100a3a67690c42d86a14f167b452c6ccbe3",
+      "family": "03",
+      "hidden": false,
+      "source": "fc58c50b882e5e5e58cc8e156c64c100a3a67690c42d86a14f167b452c6ccbe3",
+      "uv": null
+    },
+    "Quilted lining": {
+      "evaluated": "f7f2be9521056aac5ae415146005b260746bc56a1f1fa58c105145eede358f0d",
+      "family": "11",
+      "hidden": false,
+      "source": "f7f2be9521056aac5ae415146005b260746bc56a1f1fa58c105145eede358f0d",
+      "uv": "Pattern"
+    },
+    "Sash": {
+      "evaluated": "f33615294772618b36669bfcdf2718aa9cb2b3f3024c599400c08ec8dee162f5",
+      "family": "20",
+      "hidden": false,
+      "source": "f33615294772618b36669bfcdf2718aa9cb2b3f3024c599400c08ec8dee162f5",
+      "uv": "Pattern"
+    },
+    "Shoe bell": {
+      "evaluated": "37d62370170ecc49d99b4c51b7d1ceb944dd1b34348ef48b1931abcb7fdabc98",
+      "family": "20",
+      "hidden": false,
+      "source": "37d62370170ecc49d99b4c51b7d1ceb944dd1b34348ef48b1931abcb7fdabc98",
+      "uv": "Pattern"
+    },
+    "Shoe bell.001": {
+      "evaluated": "9ce5efd25f9b4ce4e88b5032b885d00c688bad41c179547926d4a35140e2854b",
+      "family": "20",
+      "hidden": false,
+      "source": "9ce5efd25f9b4ce4e88b5032b885d00c688bad41c179547926d4a35140e2854b",
+      "uv": "Pattern"
+    },
+    "Shoe braid": {
+      "evaluated": "5759b01cab3ba4715c7ceb683b1b91b77a422450e6e7a7a7bb5a61d01dc4fba5",
+      "family": "20",
+      "hidden": false,
+      "source": "5759b01cab3ba4715c7ceb683b1b91b77a422450e6e7a7a7bb5a61d01dc4fba5",
+      "uv": "Pattern"
+    },
+    "Shoe braid.001": {
+      "evaluated": "7e97cea00813d4eec22633d07c7174a71f9e1a309a1844d8a2463d8965a3e928",
+      "family": "20",
+      "hidden": false,
+      "source": "7e97cea00813d4eec22633d07c7174a71f9e1a309a1844d8a2463d8965a3e928",
+      "uv": "Pattern"
+    },
+    "Shoe braid.002": {
+      "evaluated": "525c1774f0e88686e8c60864567b30470e026c854ebba8637e34b55c2c3148c5",
+      "family": "20",
+      "hidden": false,
+      "source": "525c1774f0e88686e8c60864567b30470e026c854ebba8637e34b55c2c3148c5",
+      "uv": "Pattern"
+    },
+    "Shoe braid.003": {
+      "evaluated": "6cd36452a74a0e684006dc361dcc328c9a0b11d2340354068d22587cc12df113",
+      "family": "20",
+      "hidden": false,
+      "source": "6cd36452a74a0e684006dc361dcc328c9a0b11d2340354068d22587cc12df113",
+      "uv": "Pattern"
+    },
+    "Shoe keyhole": {
+      "evaluated": "ebc10e4ae36c3f3073d9873a7b039b33fbc524c8fe7a084c432a32985fc31480",
+      "family": "20",
+      "hidden": false,
+      "source": "ebc10e4ae36c3f3073d9873a7b039b33fbc524c8fe7a084c432a32985fc31480",
+      "uv": "Pattern"
+    },
+    "Shoe keyhole.001": {
+      "evaluated": "4b89c7d01716a094f8136907238fa350a3a71ca54dfd0661e2051aa15ef98719",
+      "family": "20",
+      "hidden": false,
+      "source": "4b89c7d01716a094f8136907238fa350a3a71ca54dfd0661e2051aa15ef98719",
+      "uv": "Pattern"
+    },
+    "Shoe keyhole.002": {
+      "evaluated": "98d7a8d6cbcb7e957e3c4e2885a201426df1d732e766bfc8cac959f4e8d298d7",
+      "family": "20",
+      "hidden": false,
+      "source": "98d7a8d6cbcb7e957e3c4e2885a201426df1d732e766bfc8cac959f4e8d298d7",
+      "uv": "Pattern"
+    },
+    "Shoe keyhole.003": {
+      "evaluated": "9b2d0554bc7068aa48b37d5506b1548147335be766c721b76e83e9f7b27be567",
+      "family": "20",
+      "hidden": false,
+      "source": "9b2d0554bc7068aa48b37d5506b1548147335be766c721b76e83e9f7b27be567",
+      "uv": "Pattern"
+    },
+    "Shoe slit": {
+      "evaluated": "a4680b4fde9bca16ee9285c537801f582ee36c82a9c921ba24a69d8847a845d3",
+      "family": "20",
+      "hidden": false,
+      "source": "a4680b4fde9bca16ee9285c537801f582ee36c82a9c921ba24a69d8847a845d3",
+      "uv": "Pattern"
+    },
+    "Shoe slit.001": {
+      "evaluated": "15f1a3865bed7390adff7bcad0a061d76f9a4340e370bc908f4c3a4987d6e1b3",
+      "family": "20",
+      "hidden": false,
+      "source": "15f1a3865bed7390adff7bcad0a061d76f9a4340e370bc908f4c3a4987d6e1b3",
+      "uv": "Pattern"
+    },
+    "Shoe slit.002": {
+      "evaluated": "593253c5abd4af647fc9b9ab07c2e8f9b68266a8383ff372ee362ec671eecb76",
+      "family": "20",
+      "hidden": false,
+      "source": "593253c5abd4af647fc9b9ab07c2e8f9b68266a8383ff372ee362ec671eecb76",
+      "uv": "Pattern"
+    },
+    "Shoe slit.003": {
+      "evaluated": "9f26807dcaa905793d6f62be20ce1c8675040f628f34291de297ff68d919a569",
+      "family": "20",
+      "hidden": false,
+      "source": "9f26807dcaa905793d6f62be20ce1c8675040f628f34291de297ff68d919a569",
+      "uv": "Pattern"
+    },
+    "Shoe stud": {
+      "evaluated": "014f81c2ae0e36403622681e2891e7f73a29322d98a1fde0e477c54439601431",
+      "family": "20",
+      "hidden": false,
+      "source": "014f81c2ae0e36403622681e2891e7f73a29322d98a1fde0e477c54439601431",
+      "uv": "Pattern"
+    },
+    "Shoe stud.001": {
+      "evaluated": "559058830dd4b9f5522c4f4da038681d758bd593b8cfcbbfc3524efcc4ada3ba",
+      "family": "20",
+      "hidden": false,
+      "source": "559058830dd4b9f5522c4f4da038681d758bd593b8cfcbbfc3524efcc4ada3ba",
+      "uv": "Pattern"
+    },
+    "Shoulder finial": {
+      "evaluated": "26251ebd1a72904509b4b89ca4a5a70152430182b724065bd6d2cba1b5359250",
+      "family": "20",
+      "hidden": false,
+      "source": "26251ebd1a72904509b4b89ca4a5a70152430182b724065bd6d2cba1b5359250",
+      "uv": "Pattern"
+    },
+    "Shoulder finial.001": {
+      "evaluated": "5c41c6d425ab644360d80ee46ca29ce60db91853be50dba1d2d3161dc7a3f34e",
+      "family": "20",
+      "hidden": false,
+      "source": "5c41c6d425ab644360d80ee46ca29ce60db91853be50dba1d2d3161dc7a3f34e",
+      "uv": "Pattern"
+    },
+    "Skirt border": {
+      "evaluated": "ebcb40a1008ad0b776b9cd7193999b63db77015eb9554351966ecc28c1d97ad3",
+      "family": "20",
+      "hidden": false,
+      "source": "ebcb40a1008ad0b776b9cd7193999b63db77015eb9554351966ecc28c1d97ad3",
+      "uv": "Pattern"
+    },
+    "Skirt border.001": {
+      "evaluated": "ea5496aaeb080de5b4a6509d74e01466262438b428447a79b382d25c8d2d3d40",
+      "family": "20",
+      "hidden": false,
+      "source": "ea5496aaeb080de5b4a6509d74e01466262438b428447a79b382d25c8d2d3d40",
+      "uv": "Pattern"
+    },
+    "Skirt border.002": {
+      "evaluated": "75feb1bfd2c24bee8d16e3fd23efe09eb95c978e5bc553e843e77c3229904697",
+      "family": "20",
+      "hidden": false,
+      "source": "75feb1bfd2c24bee8d16e3fd23efe09eb95c978e5bc553e843e77c3229904697",
+      "uv": "Pattern"
+    },
+    "Skirt border.003": {
+      "evaluated": "ad4f4b9475d0d56e0176ed78d8c7052f4f9bb39b64cc8f73fa9f6eec9c253886",
+      "family": "20",
+      "hidden": false,
+      "source": "ad4f4b9475d0d56e0176ed78d8c7052f4f9bb39b64cc8f73fa9f6eec9c253886",
+      "uv": "Pattern"
+    },
+    "Skirt hem": {
+      "evaluated": "ae38a0dead2b327f7ed87ec6a8525d93e0754d0e3e09ab8b254cc4cd82ec4ce6",
+      "family": "20",
+      "hidden": false,
+      "source": "ae38a0dead2b327f7ed87ec6a8525d93e0754d0e3e09ab8b254cc4cd82ec4ce6",
+      "uv": "Pattern"
+    },
+    "Skirt hem.001": {
+      "evaluated": "2686a8a065c6dbb4bb7b29e3a5b8009a6e1032a6dd07702c8c53aa1022ee91ef",
+      "family": "20",
+      "hidden": false,
+      "source": "2686a8a065c6dbb4bb7b29e3a5b8009a6e1032a6dd07702c8c53aa1022ee91ef",
+      "uv": "Pattern"
+    },
+    "Sleeve inset": {
+      "evaluated": "0d4808d1e7ce5bbadf4de2a93dbb5ef9e051f1641ada61735eb573bb3aeb4fee",
+      "family": "20",
+      "hidden": false,
+      "source": "0d4808d1e7ce5bbadf4de2a93dbb5ef9e051f1641ada61735eb573bb3aeb4fee",
+      "uv": "Pattern"
+    },
+    "Sleeve inset.001": {
+      "evaluated": "32cb48936fcab61f18b000fcbdc71dc1fab487a97c382ff8c5165ffa19e302cf",
+      "family": "20",
+      "hidden": false,
+      "source": "32cb48936fcab61f18b000fcbdc71dc1fab487a97c382ff8c5165ffa19e302cf",
+      "uv": "Pattern"
+    },
+    "Sole lily": {
+      "evaluated": "3005f8c21247182f3802ad4a47326c77a0deb15c48d2f241cafb139e20777d68",
+      "family": "20",
+      "hidden": false,
+      "source": "3005f8c21247182f3802ad4a47326c77a0deb15c48d2f241cafb139e20777d68",
+      "uv": "Pattern"
+    },
+    "Sole lily.001": {
+      "evaluated": "03bcfb0c1635a36b76bc056a52d85f819a3327227a19dc531ef42d8060649e2d",
+      "family": "20",
+      "hidden": false,
+      "source": "03bcfb0c1635a36b76bc056a52d85f819a3327227a19dc531ef42d8060649e2d",
+      "uv": "Pattern"
+    },
+    "Sole lily.002": {
+      "evaluated": "9ae7cdc84c9fcdcf63e5cbaea5910d0a968fd83e991b6b936e4ceba136af9db4",
+      "family": "20",
+      "hidden": false,
+      "source": "9ae7cdc84c9fcdcf63e5cbaea5910d0a968fd83e991b6b936e4ceba136af9db4",
+      "uv": "Pattern"
+    },
+    "Sole lily.003": {
+      "evaluated": "18bbef41c2f39096eba3f0b595177727a8f68b92c0b3a27435300026cb71c919",
+      "family": "20",
+      "hidden": false,
+      "source": "18bbef41c2f39096eba3f0b595177727a8f68b92c0b3a27435300026cb71c919",
+      "uv": "Pattern"
+    },
+    "Sole lily.004": {
+      "evaluated": "0ede63f96fe5d94a784bb7f2fbf2a4923d55d70131ad4e31fb659c0f47d74daa",
+      "family": "20",
+      "hidden": false,
+      "source": "0ede63f96fe5d94a784bb7f2fbf2a4923d55d70131ad4e31fb659c0f47d74daa",
+      "uv": "Pattern"
+    },
+    "Sole lily.005": {
+      "evaluated": "3b5d3a0cfaad67ef716195ddac97927858f96db0591cff03f407efbec2cae084",
+      "family": "20",
+      "hidden": false,
+      "source": "3b5d3a0cfaad67ef716195ddac97927858f96db0591cff03f407efbec2cae084",
+      "uv": "Pattern"
+    },
+    "Sole.L": {
+      "evaluated": "79fb4a03a223fefebef0c540a9a05a655c9032a8f7c6914091801c0363b7a0cd",
+      "family": "20",
+      "hidden": false,
+      "source": "79fb4a03a223fefebef0c540a9a05a655c9032a8f7c6914091801c0363b7a0cd",
+      "uv": "Pattern"
+    },
+    "Sole.R": {
+      "evaluated": "5136920f046cd9ce5a7b2bbcedb24396b71d75d174f4fe1d207cd4f5c00b7195",
+      "family": "20",
+      "hidden": false,
+      "source": "5136920f046cd9ce5a7b2bbcedb24396b71d75d174f4fe1d207cd4f5c00b7195",
+      "uv": "Pattern"
+    },
+    "Tabard point": {
+      "evaluated": "b0316b1fe881d58d4703578b0abbb5c478c54496f89eee0184e8f72151760b2c",
+      "family": "20",
+      "hidden": false,
+      "source": "b0316b1fe881d58d4703578b0abbb5c478c54496f89eee0184e8f72151760b2c",
+      "uv": "Pattern"
+    },
+    "Tabard point.001": {
+      "evaluated": "2750cc93cf7946b9b7755eee0aa71795f99a874312156bc708d3810ac919f972",
+      "family": "20",
+      "hidden": false,
+      "source": "2750cc93cf7946b9b7755eee0aa71795f99a874312156bc708d3810ac919f972",
+      "uv": "Pattern"
+    },
+    "Tabard rail": {
+      "evaluated": "520d40c159a8488f1b7b6aec51ad7c9cc49b2ccafc9d39ad77527354f99484cc",
+      "family": "20",
+      "hidden": false,
+      "source": "520d40c159a8488f1b7b6aec51ad7c9cc49b2ccafc9d39ad77527354f99484cc",
+      "uv": "Pattern"
+    },
+    "Tabard rail.001": {
+      "evaluated": "59a243c56569c6b17c33891585d36303f42b5c009fda4195280ce9c736b5e2ad",
+      "family": "20",
+      "hidden": false,
+      "source": "59a243c56569c6b17c33891585d36303f42b5c009fda4195280ce9c736b5e2ad",
+      "uv": "Pattern"
+    },
+    "Tabard rail.002": {
+      "evaluated": "095fc0d3ba3f3a6d961a9d1d49e91180425ffe94db46feb0142e604d0c79e79c",
+      "family": "20",
+      "hidden": false,
+      "source": "095fc0d3ba3f3a6d961a9d1d49e91180425ffe94db46feb0142e604d0c79e79c",
+      "uv": "Pattern"
+    },
+    "Tabard rail.003": {
+      "evaluated": "e5fb6eb87c2adfa91b1dd39218475ffcb206d7e0b8ca897a9392207ce789228d",
+      "family": "20",
+      "hidden": false,
+      "source": "e5fb6eb87c2adfa91b1dd39218475ffcb206d7e0b8ca897a9392207ce789228d",
+      "uv": "Pattern"
+    },
+    "Tabard • back": {
+      "evaluated": "91fda4f10e84bc556f7e47c7cdf5cfb0aa22b8ebcccf59c4ac1bdc39eca32da5",
+      "family": "20",
+      "hidden": false,
+      "source": "91fda4f10e84bc556f7e47c7cdf5cfb0aa22b8ebcccf59c4ac1bdc39eca32da5",
+      "uv": "Pattern"
+    },
+    "Tabard • front": {
+      "evaluated": "cead119d3b56561ccad685d1de0b3d4725570dd3944ea76f3382e95f1297911f",
+      "family": "20",
+      "hidden": false,
+      "source": "cead119d3b56561ccad685d1de0b3d4725570dd3944ea76f3382e95f1297911f",
+      "uv": "Pattern"
+    },
+    "Temple cascade": {
+      "evaluated": "de640eb2a849e9f7140f8b510aaa9d9020ede38b75e736509bb2af7a6f7e330f",
+      "family": "10",
+      "hidden": false,
+      "source": "de640eb2a849e9f7140f8b510aaa9d9020ede38b75e736509bb2af7a6f7e330f",
+      "uv": "Pattern"
+    },
+    "Temple cascade.001": {
+      "evaluated": "810a27c09104764a0565398e7e8cc412ab4855d312d20015695a4ad75754a08f",
+      "family": "10",
+      "hidden": false,
+      "source": "810a27c09104764a0565398e7e8cc412ab4855d312d20015695a4ad75754a08f",
+      "uv": "Pattern"
+    },
+    "Temple cascade.002": {
+      "evaluated": "6a6aabc9836ffcbda2ebbb081d32bf209c6acd955722a759a06f7ee88811b800",
+      "family": "10",
+      "hidden": false,
+      "source": "6a6aabc9836ffcbda2ebbb081d32bf209c6acd955722a759a06f7ee88811b800",
+      "uv": "Pattern"
+    },
+    "Temple cascade.003": {
+      "evaluated": "0a825c2fb598f922f1c726c476289854c86165095ebbc42c2a59f8da8277d764",
+      "family": "10",
+      "hidden": false,
+      "source": "0a825c2fb598f922f1c726c476289854c86165095ebbc42c2a59f8da8277d764",
+      "uv": "Pattern"
+    },
+    "Temple cascade.004": {
+      "evaluated": "b40e82fdff4d517976499d1a82b4a16230c6bd05ebdbe1e0a7798a31c4028a27",
+      "family": "10",
+      "hidden": false,
+      "source": "b40e82fdff4d517976499d1a82b4a16230c6bd05ebdbe1e0a7798a31c4028a27",
+      "uv": "Pattern"
+    },
+    "Temple cascade.005": {
+      "evaluated": "17ec9791c7d888034d83cc0a957e68a69371840a950b22778d12955d9104e443",
+      "family": "10",
+      "hidden": false,
+      "source": "17ec9791c7d888034d83cc0a957e68a69371840a950b22778d12955d9104e443",
+      "uv": "Pattern"
+    },
+    "Temple • upsweep": {
+      "evaluated": "27d4429e4e1b3917dbc269c9a6178fa7bbe806524be6eb47e49f178868b0530d",
+      "family": "10",
+      "hidden": false,
+      "source": "27d4429e4e1b3917dbc269c9a6178fa7bbe806524be6eb47e49f178868b0530d",
+      "uv": "Pattern"
+    },
+    "Temple • upsweep.001": {
+      "evaluated": "e1035c302dbef8205674cb78dd91c73b8b448ac2a2f98566f2f5538a89438e94",
+      "family": "10",
+      "hidden": false,
+      "source": "e1035c302dbef8205674cb78dd91c73b8b448ac2a2f98566f2f5538a89438e94",
+      "uv": "Pattern"
+    },
+    "Throat fillet": {
+      "evaluated": "42b1a97d4b7312fd830affbe971d2b020eb0efc91fdeebd4069bb148bdd34679",
+      "family": "20",
+      "hidden": false,
+      "source": "267c9804a89b059780eac83599f82ec50d81bae81c20cf8eb40c8f291d1e94ba",
+      "uv": "Pattern"
+    },
+    "Toe scroll": {
+      "evaluated": "9803b5986ccd07e3da80798e0c46867e474536b94da1322a2a0b5fef777e0d79",
+      "family": "20",
+      "hidden": false,
+      "source": "9803b5986ccd07e3da80798e0c46867e474536b94da1322a2a0b5fef777e0d79",
+      "uv": "Pattern"
+    },
+    "Toe scroll.001": {
+      "evaluated": "8297e9fc636cac5e9397d441054b0a6477d98eafc563f94edc5e42be5608696c",
+      "family": "20",
+      "hidden": false,
+      "source": "8297e9fc636cac5e9397d441054b0a6477d98eafc563f94edc5e42be5608696c",
+      "uv": "Pattern"
+    },
+    "Toe scroll.002": {
+      "evaluated": "0cbf7ec5c7c0cc4aa1607caeaded2b5035f2948f4ec0b0aeda99b6ea703279f8",
+      "family": "20",
+      "hidden": false,
+      "source": "0cbf7ec5c7c0cc4aa1607caeaded2b5035f2948f4ec0b0aeda99b6ea703279f8",
+      "uv": "Pattern"
+    },
+    "Toe scroll.003": {
+      "evaluated": "b9a4389bac9bedd52abfa09a60c8b36cf8c05cc01ea01f955bc9596c6ff0bfea",
+      "family": "20",
+      "hidden": false,
+      "source": "b9a4389bac9bedd52abfa09a60c8b36cf8c05cc01ea01f955bc9596c6ff0bfea",
+      "uv": "Pattern"
+    },
+    "Trousers.L": {
+      "evaluated": "47a90ce9f07b386f6f34972655809f814bd01995645b237c29da099b5da38d42",
+      "family": "20",
+      "hidden": false,
+      "source": "47a90ce9f07b386f6f34972655809f814bd01995645b237c29da099b5da38d42",
+      "uv": "Pattern"
+    },
+    "Trousers.R": {
+      "evaluated": "94834b1bdcb6a56a29980728093cd8e87a9bdafaaedca70d1250cb55a9a3bb8b",
+      "family": "20",
+      "hidden": false,
+      "source": "94834b1bdcb6a56a29980728093cd8e87a9bdafaaedca70d1250cb55a9a3bb8b",
+      "uv": "Pattern"
+    },
+    "Upper line.L": {
+      "evaluated": "4f0e2984305d2f14a68667db06856f836977a6189c11dc5dad098a67d8268b24",
+      "family": "03",
+      "hidden": false,
+      "source": "4f0e2984305d2f14a68667db06856f836977a6189c11dc5dad098a67d8268b24",
+      "uv": null
+    },
+    "Upper line.R": {
+      "evaluated": "04a1a316584ee8196f2b2ece32e77a665ca3d4ed679ea910adf696b84ad0fb86",
+      "family": "03",
+      "hidden": false,
+      "source": "04a1a316584ee8196f2b2ece32e77a665ca3d4ed679ea910adf696b84ad0fb86",
+      "uv": null
+    },
+    "Wrist guard": {
+      "evaluated": "05407ea76efc8077bf91055739d0784d6e60c4dd0997e8669465749d74978428",
+      "family": "20",
+      "hidden": false,
+      "source": "67a4e09ec3b4a6108999dcfbaadf618652b5e4033418949e904fb0f129b3f059",
+      "uv": "Pattern"
+    },
+    "Wrist guard.001": {
+      "evaluated": "93d81cfb05a63f40702c4709aeffee819f7547925aa351271d375f9f69982584",
+      "family": "20",
+      "hidden": false,
+      "source": "6a655f7a0533d71b65d08c50efbc1a7de8c62b84b35746e8c4a3383d0943cda1",
+      "uv": "Pattern"
+    },
+    "Wrist ruffle": {
+      "evaluated": "d37c64b438b7bd49ae072e13cac3791790b9b44ae6c6d5e05b145ff81553b60e",
+      "family": "20",
+      "hidden": false,
+      "source": "d37c64b438b7bd49ae072e13cac3791790b9b44ae6c6d5e05b145ff81553b60e",
+      "uv": "Pattern"
+    },
+    "Wrist ruffle.001": {
+      "evaluated": "ce3109896651641a6cf385a410fede2e7856c0fcd3699ff88ce655ef8911474b",
+      "family": "20",
+      "hidden": false,
+      "source": "ce3109896651641a6cf385a410fede2e7856c0fcd3699ff88ce655ef8911474b",
+      "uv": "Pattern"
+    },
+    "Yoke • piping": {
+      "evaluated": "91e68921213eb41046ff93e744e53a1605b7b9d710acce394c8cf017e2cb2564",
+      "family": "20",
+      "hidden": false,
+      "source": "91e68921213eb41046ff93e744e53a1605b7b9d710acce394c8cf017e2cb2564",
+      "uv": "Pattern"
+    },
+    "Yoke • piping.001": {
+      "evaluated": "740c55120ce5e0adf88cfc0212533aca1e68f95ef1ed1b05db43afa145ba0cc9",
+      "family": "20",
+      "hidden": false,
+      "source": "740c55120ce5e0adf88cfc0212533aca1e68f95ef1ed1b05db43afa145ba0cc9",
+      "uv": "Pattern"
+    }
+  },
+  "sha256": "2edda2408dc5c082dfbba29d75cd716bd9381ea9b93340d02b9253d534974da3",
+  "slots": {
+    "Ankle welt": [
+      "Gold trim and bells"
+    ],
+    "Ankle welt.001": [
+      "Gold trim and bells"
+    ],
+    "Bell cap": [
+      "Gold trim and bells"
+    ],
+    "Bell cap.001": [
+      "Gold trim and bells"
+    ],
+    "Belt clasp": [
+      "Gold trim and bells"
+    ],
+    "Belt gold": [
+      "Gold trim and bells"
+    ],
+    "Belt gold.001": [
+      "Gold trim and bells"
+    ],
+    "Bias braid": [
+      "Gold trim and bells"
+    ],
+    "Bias braid.001": [
+      "Violet cloth"
+    ],
+    "Bishop sleeve.L": [
+      "Ivory cloth"
+    ],
+    "Bishop sleeve.R": [
+      "Ivory cloth"
+    ],
+    "Bodice princess seam": [
+      "Gold trim and bells"
+    ],
+    "Bodice princess seam.001": [
+      "Gold trim and bells"
+    ],
+    "Bodice princess seam.002": [
+      "Gold trim and bells"
+    ],
+    "Bodice princess seam.003": [
+      "Gold trim and bells"
+    ],
+    "Boot piping": [
+      "Gold trim and bells"
+    ],
+    "Boot piping.001": [
+      "Gold trim and bells"
+    ],
+    "Boot shaft": [
+      "Polished aubergine leather"
+    ],
+    "Boot shaft.001": [
+      "Polished aubergine leather"
+    ],
+    "Brooch": [
+      "Gold trim and bells"
+    ],
+    "Brooch.001": [
+      "Gold trim and bells"
+    ],
+    "Brooch.002": [
+      "Gold trim and bells"
+    ],
+    "Brooch.003": [
+      "Gold trim and bells"
+    ],
+    "Brow.L": [
+      "Violet brows"
+    ],
+    "Brow.R": [
+      "Violet brows"
+    ],
+    "Cabochon": [
+      "Gold trim and bells"
+    ],
+    "Cabochon.001": [
+      "Gold trim and bells"
+    ],
+    "Cabochon.002": [
+      "Gold trim and bells"
+    ],
+    "Cabochon.003": [
+      "Gold trim and bells"
+    ],
+    "Catchlight.L": [
+      "Catchlight"
+    ],
+    "Catchlight.R": [
+      "Catchlight"
+    ],
+    "Circlet underfelt": [
+      "Felt"
+    ],
+    "Circlet • lower piping": [
+      "Gold trim and bells"
+    ],
+    "Circlet • satin gold": [
+      "Gold trim and bells"
+    ],
+    "Circlet • upper piping": [
+      "Gold trim and bells"
+    ],
+    "Collar inset": [
+      "Ivory cloth"
+    ],
+    "Crown petal": [
+      "Hair / Lilac"
+    ],
+    "Crown petal.001": [
+      "Hair / Silk"
+    ],
+    "Crown petal.002": [
+      "Hair / Silk"
+    ],
+    "Crown petal.003": [
+      "Hair / Light"
+    ],
+    "Crown petal.004": [
+      "Hair / Lilac"
+    ],
+    "Crown petal.005": [
+      "Hair / Silk"
+    ],
+    "Crown petal.006": [
+      "Hair / Silk"
+    ],
+    "Crown petal.007": [
+      "Hair / Light"
+    ],
+    "Crown petal.008": [
+      "Hair / Lilac"
+    ],
+    "Crown petal.009": [
+      "Hair / Silk"
+    ],
+    "Crown petal.010": [
+      "Hair / Silk"
+    ],
+    "Crown petal.011": [
+      "Hair / Light"
+    ],
+    "Crown petal.012": [
+      "Hair / Lilac"
+    ],
+    "Crown petal.013": [
+      "Hair / Silk"
+    ],
+    "Crown petal.014": [
+      "Hair / Silk"
+    ],
+    "Crown petal.015": [
+      "Hair / Light"
+    ],
+    "Crown swirl": [
+      "Hair / Silk"
+    ],
+    "Cuff piping": [
+      "Gold trim and bells"
+    ],
+    "Cuff piping.001": [
+      "Gold trim and bells"
+    ],
+    "Cuff piping.002": [
+      "Gold trim and bells"
+    ],
+    "Cuff piping.003": [
+      "Gold trim and bells"
+    ],
+    "Curled shoe.L": [
+      "Polished aubergine leather"
+    ],
+    "Curled shoe.R": [
+      "Polished aubergine leather"
+    ],
+    "Diamond.L": [
+      "Diamond / wearer left"
+    ],
+    "Double curl.R": [
+      "Curl / wearer right"
+    ],
+    "Double curl.R.001": [
+      "Curl / wearer right"
+    ],
+    "Ear • helix L": [
+      "Peach skin"
+    ],
+    "Ear • helix R": [
+      "Peach skin"
+    ],
+    "Eye insert.L": [
+      "Sclera"
+    ],
+    "Eye insert.R": [
+      "Sclera"
+    ],
+    "Fan pleats": [
+      "Ivory cloth"
+    ],
+    "Fitted corsage": [
+      "Ivory cloth",
+      "Violet cloth"
+    ],
+    "Flick": [
+      "Hair / Light"
+    ],
+    "Flick.001": [
+      "Hair / Light"
+    ],
+    "Flyaway": [
+      "Hair / Light"
+    ],
+    "Flyaway.001": [
+      "Hair / Silk"
+    ],
+    "Flyaway.002": [
+      "Hair / Silk"
+    ],
+    "Flyaway.003": [
+      "Hair / Light"
+    ],
+    "Flyaway.004": [
+      "Hair / Silk"
+    ],
+    "Flyaway.005": [
+      "Hair / Silk"
+    ],
+    "Fold accent.L": [
+      "Lid fold"
+    ],
+    "Fold accent.R": [
+      "Lid fold"
+    ],
+    "Fringe • arch": [
+      "Hair / Silk"
+    ],
+    "Fringe • arch.001": [
+      "Hair / Light"
+    ],
+    "Fringe • centre sweep": [
+      "Hair / Light"
+    ],
+    "Fringe • inner": [
+      "Hair / Silk"
+    ],
+    "Fringe • split": [
+      "Hair / Silk"
+    ],
+    "Fringe • split tip": [
+      "Hair / Lilac"
+    ],
+    "Fringe • split tip.001": [
+      "Hair / Lilac"
+    ],
+    "Gather": [
+      "Violet cloth"
+    ],
+    "Gather.001": [
+      "Violet cloth"
+    ],
+    "Gilt ridge": [
+      "Gold trim and bells"
+    ],
+    "Gilt ridge.001": [
+      "Gold trim and bells"
+    ],
+    "Gilt ridge.002": [
+      "Gold trim and bells"
+    ],
+    "Gilt ridge.003": [
+      "Gold trim and bells"
+    ],
+    "Gilt ridge.004": [
+      "Gold trim and bells"
+    ],
+    "Gilt ridge.005": [
+      "Gold trim and bells"
+    ],
+    "Hat bell": [
+      "Gold trim and bells"
+    ],
+    "Hat bell.001": [
+      "Gold trim and bells"
+    ],
+    "Hat keyhole": [
+      "Bell aperture"
+    ],
+    "Hat keyhole.001": [
+      "Bell aperture"
+    ],
+    "Hat keyhole.002": [
+      "Bell aperture"
+    ],
+    "Hat keyhole.003": [
+      "Bell aperture"
+    ],
+    "Hat slit": [
+      "Bell aperture"
+    ],
+    "Hat slit.001": [
+      "Bell aperture"
+    ],
+    "Hat slit.002": [
+      "Bell aperture"
+    ],
+    "Hat slit.003": [
+      "Bell aperture"
+    ],
+    "Hat stud": [
+      "Gold trim and bells"
+    ],
+    "Hat stud.001": [
+      "Gold trim and bells"
+    ],
+    "Head pad": [
+      "Violet cloth",
+      "Ivory cloth"
+    ],
+    "Heart yoke": [
+      "Violet cloth",
+      "Magenta piping"
+    ],
+    "Hip bridge": [
+      "Violet cloth"
+    ],
+    "Hip skirt.L": [
+      "Berry cloth"
+    ],
+    "Hip skirt.R": [
+      "Violet cloth",
+      "Ivory cloth"
+    ],
+    "Hook": [
+      "Gold trim and bells"
+    ],
+    "Hook.001": [
+      "Gold trim and bells"
+    ],
+    "Horn • check L": [
+      "Violet cloth",
+      "Ivory cloth"
+    ],
+    "Horn • solid R": [
+      "Violet cloth"
+    ],
+    "Iris rim.L": [
+      "Iris rim"
+    ],
+    "Iris rim.R": [
+      "Iris rim"
+    ],
+    "Iris.L": [
+      "Violet iris"
+    ],
+    "Iris.R": [
+      "Violet iris"
+    ],
+    "Lash.L": [
+      "Aubergine lashes"
+    ],
+    "Lash.L.001": [
+      "Aubergine lashes"
+    ],
+    "Lash.R": [
+      "Aubergine lashes"
+    ],
+    "Lash.R.001": [
+      "Aubergine lashes"
+    ],
+    "Lower arc.L": [
+      "Lower iris"
+    ],
+    "Lower arc.R": [
+      "Lower iris"
+    ],
+    "Lower line.L": [
+      "Waterline"
+    ],
+    "Lower line.R": [
+      "Waterline"
+    ],
+    "Mantle back": [
+      "Violet cloth"
+    ],
+    "Marisa • continuous anatomy": [
+      "Peach skin",
+      "Trickster smile"
+    ],
+    "Nape feather": [
+      "Hair / Shade"
+    ],
+    "Nape feather.001": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.002": [
+      "Hair / Shade"
+    ],
+    "Nape feather.003": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.004": [
+      "Hair / Shade"
+    ],
+    "Nape feather.005": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.006": [
+      "Hair / Shade"
+    ],
+    "Nape feather.007": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.008": [
+      "Hair / Shade"
+    ],
+    "Nape feather.009": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.010": [
+      "Hair / Shade"
+    ],
+    "Nape feather.011": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.012": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.013": [
+      "Hair / Silk"
+    ],
+    "Nape feather.014": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.015": [
+      "Hair / Silk"
+    ],
+    "Nape feather.016": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.017": [
+      "Hair / Silk"
+    ],
+    "Nape feather.018": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.019": [
+      "Hair / Silk"
+    ],
+    "Nape feather.020": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.021": [
+      "Hair / Silk"
+    ],
+    "Nape feather.022": [
+      "Hair / Lilac"
+    ],
+    "Nape feather.023": [
+      "Hair / Silk"
+    ],
+    "Opaque underlayer": [
+      "Hair / Shade"
+    ],
+    "Outer flick.L": [
+      "Aubergine lashes"
+    ],
+    "Outer flick.R": [
+      "Aubergine lashes"
+    ],
+    "Petal shoulder.L": [
+      "Violet cloth"
+    ],
+    "Petal shoulder.R": [
+      "Violet cloth"
+    ],
+    "Pin light.L": [
+      "Catchlight"
+    ],
+    "Pin light.R": [
+      "Catchlight"
+    ],
+    "Placket": [
+      "Gold trim and bells"
+    ],
+    "Placket.001": [
+      "Gold trim and bells"
+    ],
+    "Puff band": [
+      "Violet cloth"
+    ],
+    "Puff band.001": [
+      "Violet cloth"
+    ],
+    "Puff welt": [
+      "Gold trim and bells"
+    ],
+    "Puff welt.001": [
+      "Gold trim and bells"
+    ],
+    "Puff.L": [
+      "Violet cloth",
+      "Ivory cloth"
+    ],
+    "Puff.R": [
+      "Violet cloth",
+      "Ivory cloth"
+    ],
+    "Pupil.L": [
+      "Oval pupil"
+    ],
+    "Pupil.R": [
+      "Oval pupil"
+    ],
+    "Quilted lining": [
+      "Lining"
+    ],
+    "Sash": [
+      "Violet cloth"
+    ],
+    "Shoe bell": [
+      "Gold trim and bells"
+    ],
+    "Shoe bell.001": [
+      "Gold trim and bells"
+    ],
+    "Shoe braid": [
+      "Gold trim and bells"
+    ],
+    "Shoe braid.001": [
+      "Gold trim and bells"
+    ],
+    "Shoe braid.002": [
+      "Gold trim and bells"
+    ],
+    "Shoe braid.003": [
+      "Gold trim and bells"
+    ],
+    "Shoe keyhole": [
+      "Bell aperture"
+    ],
+    "Shoe keyhole.001": [
+      "Bell aperture"
+    ],
+    "Shoe keyhole.002": [
+      "Bell aperture"
+    ],
+    "Shoe keyhole.003": [
+      "Bell aperture"
+    ],
+    "Shoe slit": [
+      "Bell aperture"
+    ],
+    "Shoe slit.001": [
+      "Bell aperture"
+    ],
+    "Shoe slit.002": [
+      "Bell aperture"
+    ],
+    "Shoe slit.003": [
+      "Bell aperture"
+    ],
+    "Shoe stud": [
+      "Gold trim and bells"
+    ],
+    "Shoe stud.001": [
+      "Gold trim and bells"
+    ],
+    "Shoulder finial": [
+      "Gold trim and bells"
+    ],
+    "Shoulder finial.001": [
+      "Gold trim and bells"
+    ],
+    "Skirt border": [
+      "Gold trim and bells"
+    ],
+    "Skirt border.001": [
+      "Gold trim and bells"
+    ],
+    "Skirt border.002": [
+      "Gold trim and bells"
+    ],
+    "Skirt border.003": [
+      "Gold trim and bells"
+    ],
+    "Skirt hem": [
+      "Gold trim and bells"
+    ],
+    "Skirt hem.001": [
+      "Gold trim and bells"
+    ],
+    "Sleeve inset": [
+      "Ivory cloth"
+    ],
+    "Sleeve inset.001": [
+      "Ivory cloth"
+    ],
+    "Sole lily": [
+      "Gold trim and bells"
+    ],
+    "Sole lily.001": [
+      "Gold trim and bells"
+    ],
+    "Sole lily.002": [
+      "Gold trim and bells"
+    ],
+    "Sole lily.003": [
+      "Gold trim and bells"
+    ],
+    "Sole lily.004": [
+      "Gold trim and bells"
+    ],
+    "Sole lily.005": [
+      "Gold trim and bells"
+    ],
+    "Sole.L": [
+      "Dark sole"
+    ],
+    "Sole.R": [
+      "Dark sole"
+    ],
+    "Tabard point": [
+      "Gold trim and bells"
+    ],
+    "Tabard point.001": [
+      "Gold trim and bells"
+    ],
+    "Tabard rail": [
+      "Gold trim and bells"
+    ],
+    "Tabard rail.001": [
+      "Gold trim and bells"
+    ],
+    "Tabard rail.002": [
+      "Gold trim and bells"
+    ],
+    "Tabard rail.003": [
+      "Gold trim and bells"
+    ],
+    "Tabard • back": [
+      "Berry cloth"
+    ],
+    "Tabard • front": [
+      "Magenta piping"
+    ],
+    "Temple cascade": [
+      "Hair / Silk"
+    ],
+    "Temple cascade.001": [
+      "Hair / Lilac"
+    ],
+    "Temple cascade.002": [
+      "Hair / Shade"
+    ],
+    "Temple cascade.003": [
+      "Hair / Silk"
+    ],
+    "Temple cascade.004": [
+      "Hair / Lilac"
+    ],
+    "Temple cascade.005": [
+      "Hair / Shade"
+    ],
+    "Temple • upsweep": [
+      "Hair / Silk"
+    ],
+    "Temple • upsweep.001": [
+      "Hair / Silk"
+    ],
+    "Throat fillet": [
+      "Gold trim and bells"
+    ],
+    "Toe scroll": [
+      "Gold trim and bells"
+    ],
+    "Toe scroll.001": [
+      "Gold trim and bells"
+    ],
+    "Toe scroll.002": [
+      "Gold trim and bells"
+    ],
+    "Toe scroll.003": [
+      "Gold trim and bells"
+    ],
+    "Trousers.L": [
+      "Violet cloth",
+      "Ivory cloth"
+    ],
+    "Trousers.R": [
+      "Violet cloth"
+    ],
+    "Upper line.L": [
+      "Aubergine lashes"
+    ],
+    "Upper line.R": [
+      "Aubergine lashes"
+    ],
+    "Wrist guard": [
+      "Violet cloth"
+    ],
+    "Wrist guard.001": [
+      "Violet cloth"
+    ],
+    "Wrist ruffle": [
+      "Ivory cloth"
+    ],
+    "Wrist ruffle.001": [
+      "Ivory cloth"
+    ],
+    "Yoke • piping": [
+      "Gold trim and bells"
+    ],
+    "Yoke • piping.001": [
+      "Gold trim and bells"
+    ]
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "back_material": {
+    "bytes": 1178342,
+    "foreground_px": 381665,
+    "height_px": 1301,
+    "margin_LTRB": [
+      196,
+      71,
+      196,
+      68
+    ],
+    "sha256": "4c3a315561f35b1f928a54617ed53ab54fca4fc30853fcac5ded8593f8f30df2",
+    "size": [
+      864,
+      1440
+    ]
+  },
+  "clay_comparison": {
+    "bytes": 1264525,
+    "foreground_px": 358808,
+    "height_px": 1302,
+    "margin_LTRB": [
+      242,
+      70,
+      230,
+      68
+    ],
+    "sha256": "8736e8ed4ddc32b5c7de0134cfc5dbfa35f82b5d43b9d127b4a59d33d18a5597",
+    "size": [
+      864,
+      1440
+    ]
+  },
+  "costume_material_closeup": {
+    "bytes": 1755494,
+    "sha256": "dfa4495dfe79baf5b1d85e62243653deca013da6dd98043a8cc7e686b2241e67",
+    "size": [
+      1200,
+      1410
+    ]
+  },
+  "face_material_closeup": {
+    "bytes": 1668116,
+    "median_rgb": {
+      "bridge": [
+        255,
+        235,
+        223
+      ],
+      "cheek_L": [
+        255,
+        227,
+        214
+      ],
+      "cheek_R": [
+        254,
+        225,
+        214
+      ],
+      "chin": [
+        255,
+        232,
+        219
+      ],
+      "curl_R": [
+        122,
+        61,
+        166
+      ],
+      "diamond_L": [
+        190,
+        56,
+        120
+      ],
+      "glint_L": [
+        255,
+        255,
+        255
+      ],
+      "glint_R": [
+        255,
+        255,
+        255
+      ],
+      "iris_L": [
+        235,
+        176,
+        244
+      ],
+      "iris_R": [
+        235,
+        176,
+        244
+      ],
+      "pupil_L": [
+        55,
+        19,
+        75
+      ],
+      "pupil_R": [
+        52,
+        18,
+        72
+      ]
+    },
+    "sha256": "34f9dd5d20f6a85247fad1e1455f6beb87d5279b090c0672f2752bb190e6013f",
+    "size": [
+      1344,
+      1100
+    ]
+  },
+  "front_material": {
+    "bytes": 1217194,
+    "foreground_px": 381670,
+    "height_px": 1301,
+    "margin_LTRB": [
+      196,
+      71,
+      196,
+      68
+    ],
+    "sha256": "47fdfb7d6ba1651d9a49010f5ab4d136c9b82b23f600c660f955d030ae96f839",
+    "size": [
+      864,
+      1440
+    ]
+  },
+  "gold_material_closeup": {
+    "bytes": 1414234,
+    "sha256": "94502e648de92f8028cce8314de1105378b2fb4cdbf59dbbc62d4ba6dc1b71a0",
+    "size": [
+      1280,
+      1080
+    ]
+  },
+  "hair_material_closeup": {
+    "bytes": 1568506,
+    "sha256": "471fbbcc5f9f85efe70f582f8ae8edd2520a11df9a2c8e6b6cd476574ea19a61",
+    "size": [
+      1320,
+      1210
+    ]
+  },
+  "moba_scale": {
+    "bytes": 127250,
+    "foreground_px": 14596,
+    "height_px": 229,
+    "margin_LTRB": [
+      164,
+      39,
+      162,
+      32
+    ],
+    "sha256": "fb98d6dce8a3515712898badddca22c5ee76a809dfa641f13e2239034c811665",
+    "size": [
+      420,
+      300
+    ]
+  },
+  "side_material": {
+    "bytes": 1098478,
+    "foreground_px": 216135,
+    "height_px": 1301,
+    "margin_LTRB": [
+      298,
+      71,
+      293,
+      68
+    ],
+    "sha256": "1705b7f28de4757e75f688ec365f1f4e4bbfe2d5946baf55ffa904a6fcdaaaa6",
+    "size": [
+      864,
+      1440
+    ]
+  },
+  "silhouette": {
+    "bytes": 387025,
+    "foreground_px": 375398,
+    "height_px": 1300,
+    "margin_LTRB": [
+      197,
+      71,
+      197,
+      69
+    ],
+    "mask_pixel_delta": 0,
+    "rgb_pixel_delta": 0,
+    "sha256": "a48fef7b6eba08ef45b302e3317692b40c639391cee26058b70fbb408c48ef9f",
+    "size": [
+      864,
+      1440
+    ]
+  },
+  "three_quarter_material": {
+    "bytes": 1190017,
+    "foreground_px": 359018,
+    "height_px": 1301,
+    "margin_LTRB": [
+      242,
+      71,
+      230,
+      68
+    ],
+    "sha256": "17532c504d8b96dd8b01a2c2f2b9e7b1b4c85cd52b50678d177fdbd37d9a006e",
+    "size": [
+      864,
+      1440
+    ]
+  }
+}

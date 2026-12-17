@@ -1,3 +1,12 @@
+# D04 · Mandat dan keputusan
+
+- Pengasas meluluskan D04 sahaja pada salinan 003R serta penerbitan ke phase-004-marisa. Hentian lama untuk D04 telah diganti oleh mandat ini. E05 kekal tertangguh.
+- Gunakan palet sRGB yang dibekalkan pengasas untuk 13 peranan, termasuk dua kegunaan magenta. Gunakan warna sokongan berasingan dan kekalkan indeks poligon, UV dan keseluruhan geometri.
+- Gunakan arah studio bersama dan tiga tona dalam Cycles. Elakkan pergantungan pada tekstur luar dan shader khusus enjin. Corak dam terikat pada poligon asal. Pemindahan memerlukan semakan masa depan.
+- Hidupkan semula adegan asal bagi setiap pandangan supaya turutan kamera tidak mempengaruhi sempadan piksel. Simpan salinan ujian dan arkib pemulihan akhir secara berasingan.
+
+---
+
 # Log keputusan · Fasa 001
 
 | ID | Asal dan taraf | Keputusan dan sebab |

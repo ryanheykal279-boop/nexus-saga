@@ -1,3 +1,13 @@
+# D04 · MARISA_001 · Bahan v001
+
+- Cabang phase-004-marisa, asas 9e93c00756ebb3eed1a771516cfb1c39673eb7fd. Dapatkan commit sebenar dengan `git log -1 --format=%H -- art/marisa/models/MARISA_001_D04_materials_v001.blend` dari akar repo dan semak GitHub.
+- Model models/MARISA_001_D04_materials_v001.blend, 5,358,488 bait. SHA-256 `2edda2408dc5c082dfbba29d75cd716bd9381ea9b93340d02b9253d534974da3`. 28 bahan bebas fail luar, 9 kumpulan, 13 warna tepat, geometri 003R kekal dan 11 render lulus.
+- Blender 4.3.2, Python Blender 3.13.5, NumPy 2.2.4, Cycles CPU empat bebenang. Python sistem 3.12.14, NumPy 2.3.5 dan Pillow 13.0.0 untuk semakan PNG.
+- Fail baharu dalam models, review/D04, src/D04, tests/*D04.py, documentation dan recovery. Rekod akar dan manifest dikemas kini. Lihat [arahan pemulihan](RECOVERY_INSTRUCTIONS.md) dan recovery/D04_RESTORE.md pada GitHub untuk keputusan ujian selepas pembungkusan. SHA arkib direkodkan di luar ZIP.
+- Baki kerja meliputi semakan pengasas terhadap rambut, emas dan keterbacaan jarak jauh. Kunci geometri, sumber dan model lama. Jangan mulakan E05.
+
+---
+
 # 003R · Geometri bersih
 
 Cabang phase-004-marisa. Asas GitHub 6dcf4e9828f03a6a50d95cbe3a92dfdeedde3888. Blender 4.3.2 CPU. Model models/MARISA_001_D03R_clean.blend SHA-256 8a393322525b01a03def944cf4cf35caa8234aec0f5d16bb1eb8dcb0362980ed. Semua 11 PNG, ujian neutral dan daftar sentuhan berada di review/003R. Skrip src/003R dan tests/*003R.py. R01–R03 direkod di review/003R/STAGES.md. Bukti R04 dan hash arkib disimpan bersebelahan ZIP di recovery/ untuk mengelakkan rujukan hash kepada diri sendiri.

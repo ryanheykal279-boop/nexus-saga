@@ -1,3 +1,17 @@
+# D04 · Batas bahan dan paparan
+
+| ID | Perhatian | Semakan disyorkan |
+|---|---|---|
+| D04-01 | Arah cahaya dan pantulan emas menggunakan studio matematik. Jalur ufuk pada loceng boleh kelihatan tegas di pandangan dekat. | Nilai kecerahan pada potret dan kamera tinggi sebelum menukar parameter Horizon atau Glint. |
+| D04-02 | Sorotan lavender hampir putih pada puncak kepala tanpa topi. Jalur kecil berulang pada beberapa kelompok poni. | Periksa [rambut](../review/D04/hair_material_closeup.png) pada 100% dan tentukan sama ada Gloss perlu dikurangkan. |
+| D04-03 | Pipi dan mata sukar dibaca di bawah topi pada kamera tinggi 229 px. Kontras petak dam berpotensi berkelip apabila bergerak. | Semak jarak kamera sebenar apabila dibenarkan. Ujian D04 ialah imej pegun. Tiada bukti prestasi atau kestabilan temporal pada telefon. |
+| D04-04 | Topeng hidung, bibir, pipi dan iris menggunakan koordinat objek dalam pose rehat. Perubahan pose atau ekspresi boleh mengalihkan topeng. | Jika E05 diluluskan, uji koordinat rehat, ruang kepala dan UV sebelum menerima deformasi. Kekalkan tanda pipi asimetri. |
+| D04-05 | AO Cycles dan graf warna Blender memerlukan penyesuaian untuk Godot. 172,294 segi tiga melebihi sasaran LOD0 permainan. | Kekalkan model induk. Tangguhkan pemindahan, LOD dan pengukuran GPU sehingga diberi mandat. |
+
+Isu lama di bawah kekal sebagai sejarah fasa terdahulu. Tiada rig, shape key atau animasi dalam D04.
+
+---
+
 # 002B · Had yang masih terbuka
 
 | ID | Pemerhatian | Syarat sebelum kunci |

@@ -1,3 +1,9 @@
+# D04 · Had semasa
+
+Rujuk [daftar isu D04](documentation/KNOWN_ISSUES.md). Sorotan rambut dan emas menunggu penilaian artistik. Topeng koordinat rehat, kestabilan semasa gerakan dan pemindahan shader ke Godot belum diuji. Baki kuota tidak tersedia.
+
+---
+
 # Isu terbuka
 
 - I00 · Tiada bacaan baki kuota. Gunakan checkpoint kecil yang telah dipulihkan. Muat turun arkib untuk simpanan bebas daripada mesin awan.

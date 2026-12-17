@@ -1,3 +1,42 @@
+# Pemulihan D04 · MARISA_001
+
+Gunakan cabang `phase-004-marisa` dan semak SHA penerbitan yang dilaporkan dengan `git ls-remote origin refs/heads/phase-004-marisa`. Jika cabang sudah bergerak, semak commit khusus D04 dalam klon baharu. Asas terdahulu ialah `9e93c00756ebb3eed1a771516cfb1c39673eb7fd`. Dari art/marisa dalam klon, sahkan `sha256sum --check --strict SHA256SUMS` dan baca CHECKPOINT.md, CURRENT_TASK_STATUS.md, NEXT_TASK.md, DECISION_LOG.md dan KNOWN_ISSUES.md.
+
+Untuk pemulihan tanpa Git, muat turun kedua-dua fail dalam recovery, iaitu `Marisa_D04.zip` dan `Marisa_D04.zip.sha256`. Mulakan dalam folder yang mengandungi kedua-duanya. Semak juga SHA arkib dengan nilai yang dilaporkan pengasas. Pakej mengandungi model sumber 003R Clean dan D04, 11 PNG D04, siluet dan audit 003R, skrip, dokumentasi serta manifest khusus arkib. Fail Git, sejarah binari lain, ZIP lama, rujukan asal dan folder kerja tempatan kekal di luar pakej. Bukti ujian selepas pembungkusan disimpan berasingan dalam `recovery/D04_RESTORE.md` di GitHub.
+
+Gunakan Blender 4.3.2, Cycles CPU, Python 3.12.14, NumPy 2.3.5 dan Pillow 13.0.0 bagi ujian ini. Untuk membuka model sahaja, hanya Blender diperlukan.
+
+```bash
+set -eu
+sha256sum --check --strict Marisa_D04.zip.sha256
+python3 -m zipfile -t Marisa_D04.zip
+RESTORE=$(mktemp -d "$PWD/recovered-D04.XXXXXXXX")
+python3 -m zipfile -e Marisa_D04.zip "$RESTORE"
+cd "$RESTORE/art/marisa"
+sha256sum --check --strict SHA256SUMS
+D=models/MARISA_001_D04_materials_v001.blend
+Q=$(mktemp -d "$PWD/check-D04.XXXXXXXX")
+blender -b --factory-startup --disable-autoexec -t 4 "$D" --python-exit-code 1 -P src/003R/audit.py -- "$Q/geometry.json"
+cmp review/D04/geometry.json "$Q/geometry.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$D" --python-exit-code 1 -P tests/verify_D04.py -- "$Q/verified.json"
+cmp review/D04/verified.json "$Q/verified.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$D" --python-exit-code 1 -P src/D04/review.py -- "$Q/img" 100 32 face_material_closeup silhouette moba_scale
+python3 tests/renders_D04.py "$Q/renders.json" "$Q/img"
+cmp review/D04/renders.json "$Q/renders.json"
+```
+
+SHA-256 model D04 ialah `2edda2408dc5c082dfbba29d75cd716bd9381ea9b93340d02b9253d534974da3`. Semak 236 mesh, 28 bahan dan 13 warna. Ujian render membandingkan piksel RGB tanpa metadata. Jika sistem lain menghasilkan perbezaan, simpan output dalam Q, semak versi, pengurusan warna dan CPU sebelum menerima hasil. Jangan ganti model atau render asal.
+
+Untuk menjana semua pandangan, jalankan arahan review.py dengan destinasi baharu dan tinggalkan argumen selepas `100 32`. Untuk membina semula bahan daripada model 003R secara pilihan, jalankan arahan berikut dalam direktori sama. Fail Blender yang disimpan semula mempunyai metadata sendiri dan mungkin mempunyai hash berbeza.
+
+```bash
+blender -b --factory-startup --disable-autoexec -t 4 models/MARISA_001_D03R_clean.blend --python-exit-code 1 -P src/D04/shade.py -- "$Q/rebuilt.blend"
+```
+
+Henti di D04. Jangan gunakan arahan pemulihan fasa lama untuk menyambung tanpa kelulusan pengasas.
+
+---
+
 # Pemulihan 003R · Semakan neutral
 
 Pada GitHub semak branch phase-004-marisa, commit penerbitan dan SHA-256 daripada laporan pengasas. Gunakan Blender 4.3.2. Pakej mengandungi model asal A02 hingga D03R, model baharu, dokumentasi, sumber dan bukti 003R. Arkib lama, folder ujian sementara, imej rujukan asal dan fail sejarah render sebelum 003R tidak diperlukan. Fail .git hanya ada dalam klon Git. Manifest dalaman merangkumi kandungan ZIP. Manifest akar repo turut merangkumi fail sejarah dan ZIP.
