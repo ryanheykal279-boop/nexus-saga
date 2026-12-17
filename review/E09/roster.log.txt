@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Objective 0 outcome 0 pin (12.5, -0.000002) ["01.68   R   −900 MAG  •  M2", "00.78   Horn of Catastrophe", "00.72   M2   Deception ×1", "00.72   E   −400 MAG  •  M2", "00.12   Splitting Dynamite", "00.00   Musnahkan kristal merah"]
+E09 checks=105 failures=[]

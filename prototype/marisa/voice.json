@@ -1,0 +1,13 @@
+{
+  "idle": ["MARISA_IDLE", 0, "Sunyi betul. Siapa nak main?", "idle_01.wav"],
+  "basic": ["MARISA_ATTACK", 0, "Tangkap!", "attack_01.wav"],
+  "trap_cast": ["MARISA_TRAP", 0, "Langkah baik-baik.", "trap_01.wav"],
+  "card_cast": ["MARISA_DYNAMITE", 0, "Kad istimewa!", "dynamite_01.wav"],
+  "dash": ["MARISA_FEINT", 0, "Yang mana satu?", "feint_01.wav"],
+  "horn": ["MARISA_ULTIMATE", 0, "Mari mulakan karnival!", "ultimate_01.wav"],
+  "trap": ["MARISA_CAUGHT", 6, "Dah kena!", "caught_01.wav"],
+  "hit": ["MARISA_HIT", 0, "Eh!", "hit_01.wav"],
+  "low": ["MARISA_LOW", 12, "Masih ada satu helah.", "low_01.wav"],
+  "death": ["MARISA_FALL", 3, "Tirai... labuh.", "fall_01.wav"],
+  "reset": ["MARISA_RESPAWN", 6, "Satu lagi pusingan!", "respawn_01.wav"]
+}
