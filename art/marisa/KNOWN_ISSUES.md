@@ -23,3 +23,7 @@ Keputusan baharu menggantikan I04–I05 seperti mandat pengasas. U08 ditafsir be
 ## Pemeriksaan silang A01F
 
 Enam pasangan objek bertemu pada pose neutral. Tiga sambungan isipadu ialah kepala dengan badan dan dengan setiap telinga. Dua pertemuan pada sayap garis mata dengan bulu mata luar, satu lagi pada simpang dua lobus lengkung kanan. Semua disengajakan untuk blok ini. Sentuhan pada tepi ungu dan bayang halus di bawah tanda boleh terbaca pada sudut serong. Garisan muka ialah proksi permukaan, bukan butiran kulit siap. Tiada gerakan diuji.
+
+## 002B
+
+Sila guna [senarai semasa](documentation/KNOWN_ISSUES.md). Pertindihan kepala dan leher A02 telah diselesaikan pada v002B. Telinga dan sambungan lengkung masih disentuhkan dengan sengaja.

@@ -1,3 +1,58 @@
+# Pulih BFinal · Fasa 002B · MARISA_001
+
+BFinal ialah kod arkib checkpoint 002B. Semua bahagian terdahulu di bawah hanya untuk sejarah. Bekerja dalam direktori kosong di bawah art/marisa/experiments/002/work atau lokasi pemulihan bersih tanpa menimpa mana-mana fail. Dapatkan kedua-dua fail ZIP dan .sha256 daripada pemilik. Jalankan dari direktori yang mengandungi kedua-duanya.
+
+```bash
+set -euo pipefail
+sha256sum --check Marisa_002_BFinal.zip.sha256
+python3 -m zipfile -t Marisa_002_BFinal.zip
+D=$(mktemp -d "$PWD/pulih.XXXXXXXX")
+python3 -m zipfile -e Marisa_002_BFinal.zip "$D"
+cd "$D/art/marisa"
+sha256sum --check --strict SHA256SUMS
+cat CHECKPOINT.md CURRENT_TASK_STATUS.md NEXT_TASK.md
+cat AGENTS.md PROGRESS.md DECISION_LOG.md documentation/KNOWN_ISSUES.md
+```
+
+Pilihan GitHub untuk direktori kerja baharu jika tiada ZIP. Pastikan hash penuh checkpoint sepadan dengan laporan pengasas. Jika hujung cabang bergerak, gunakan commit tepat melalui git archive tanpa menukar cawangan kerja. Jalankan dari checkout yang disahkan.
+
+```bash
+set -euo pipefail
+test "$(git branch --show-current)" = phase-004-marisa
+git rev-parse HEAD
+git ls-remote origin refs/heads/{main,phase-003-hana,phase-004-marisa}
+git merge-base --is-ancestor 829dd9fc983b84815396868b7a2ae71bd5433016 HEAD
+C=$(git log -1 --format=%H --fixed-strings --grep='Marisa 002B BFinal')
+test -n "$C"
+echo "$C"
+# Bandingkan C dengan SHA penuh dalam laporan penerbitan sebelum ekstrak.
+D=$(mktemp -d)
+git archive "$C" art/marisa | tar -x -C "$D"
+cd "$D/art/marisa"
+sha256sum -c --strict SHA256SUMS
+```
+
+Semak Blender 4.3.2, Python dan versi di CHECKPOINT. Dari salinan art/marisa yang telah disahkan, buka semula serta uji. Tiada rangkaian, tekstur luar atau fail rujukan diperlukan untuk membuka model.
+
+```bash
+set -euo pipefail
+mkdir -p experiments/002/work
+Q=$(mktemp -d "$PWD/experiments/002/work/verify.XXXXXXXX")
+B=models/MARISA_001_blockout_v002B.blend
+blender -b --factory-startup --disable-autoexec -t 4 "$B" --python-exit-code 1 -P tests/inspect_002B.py -- "$Q/geometry.json"
+cmp review/002B/geometry.json "$Q/geometry.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$B" --python-exit-code 1 -P tests/sections_002B.py -- "$Q/sections.json"
+cmp review/002B/sections.json "$Q/sections.json"
+python3 tests/review_002B.py > "$Q/checks.txt"
+cmp review/002B/render_checks.txt "$Q/checks.txt"
+blender -b --factory-startup --disable-autoexec -t 4 "$B" --python-exit-code 1 -P src/002B/render.py -- "$Q/renders" silhouette
+```
+
+Untuk menjana semula semua paparan, gunakan direktori output kosong baharu dan gugurkan argumen silhouette. Skrip render disematkan kepada SHA model. Bina semula geometri hanya untuk diagnosis dalam salinan ujian melalui blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 1 -P src/002B/refine.py -- "$Q/calon.blend" dengan nama fail baharu. Binaan semula boleh berbeza bait kerana metadata. Kekalkan binari asal sebagai rujukan sah. Jangan abaikan kegagalan perbandingan. Simpan log dan hentikan perubahan sehingga punca difahami. Rujuk lampiran perbualan asal bagi R01 dan R02 untuk penilaian seni. Henti pada keputusan pengasas.
+
+---
+
+
 # Pulih Marisa Fasa 002
 
 Simpan ZIP bersama fail .sha256 di lokasi bebas daripada mesin ini. Guna nama sebenar arkib yang diterima, contohnya A00 di bawah. Ekstrak hanya ke direktori baharu.

@@ -1,0 +1,13 @@
+# 002B · Had yang masih terbuka
+
+| ID | Pemerhatian | Syarat sebelum kunci |
+|---|---|---|
+| B-I01 | Mata terbuka dan hujung celak agak berat. Dari 37° mata jauh kelihatan lebar. | Pengasas nilai sama ada ekspresi nakal R02 terbaca tanpa kesan terlalu terkejut. Bandingkan kiri, kanan dan depan. |
+| B-I02 | Di sisi hidung terdapat kesan bersegi kecil. Bayang melintang halus pada belakang tempurung dan dagu agak bulat. | Periksa tanah liat dan profil penuh. Jika pemurnian diluluskan, semak pengagihan bucu di peralihan sebelum menambah kepadatan. |
+| B-I03 | Iris, bulu mata dan tanda pipi ialah lapisan tetap. Telinga dan dua lengkung menggunakan sentuhan disengajakan. | Sahkan kedudukan dan ketebalan dalam pose neutral. Belum ada bukti kelipan atau tanda melekat apabila pipi berubah. |
+| B-I04 | Bibir bercantum dan dasar soket ada kipas segi tiga. Mulut terbuka dan gerakan mata belum disokong. | Asingkan batas bibir, rancangkan rongga dan uji aliran selepas ada mandat. Jangan kunci indeks shape key dahulu. |
+| B-I05 | Badan warisan masih padat. Jaringan kerja jauh melebihi 40–60 ribu segi tiga bagi LOD0 masa depan. | Tiada keputusan prestasi peranti atau keserasian rig. Pengoptimuman belum diluluskan. |
+| B-I06 | Dahi, kedalaman kepala dan panjang leher dianggarkan dari seni yang terlindung sebahagiannya. | Terima atau minta perubahan berdasarkan siluet dan profil. R05 hanya petunjuk mutu. Fail asal rujukan kekal di luar pakej. |
+| B-I07 | Laporan SHA dan geometri mengesahkan fail dan pose tertentu sahaja. | Semakan visual pengasas tetap diperlukan. Indikator baki kuota tidak tersedia. Arkib mesin perlu disimpan secara bebas jika mahu mengekalkan ZIP tepat. |
+
+[Ujian topologi dan sentuhan](TOPOLOGY_NOTES.md) · [Rekod masalah calon terdahulu](../review/002B/ITERATIONS.md) · [Sejarah A02](../KNOWN_ISSUES.md)

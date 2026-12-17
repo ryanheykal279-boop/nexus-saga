@@ -22,3 +22,9 @@
 Pengasas membenarkan cabang daripada main dan satu blok awal. Lihat review/002/MANDAT.md bagi U01–U10 yang menggantikan rekod keputusan tertunda. Simpan 9d317fe sebagai salinan C03. Tiada push. A00 mendahului sebarang geometri. Skala kerja 1H = 0.25 unit meter hanyalah tetapan paparan, bukan tinggi rasmi.
 
 A02 — Gunakan peragawati legap dan penanda berasingan untuk menguji identiti sebelum menyelesaikan anatomi wajah. Skala kamera badan 7.22H, potret 1.36H. Semakan QA teknikal memberi bukti ukuran, bukan kelulusan seni. Tiada perubahan reka bentuk selepas render pertama yang dihantar.
+
+## 002B
+
+- Pengasas membenarkan 002B dan push khusus checkpoint pada phase-004-marisa selepas ujian pemulihan. Tiada izin melangkaui 002B. Mandat ini mengatasi catatan A02 yang lebih lama.
+- Gunakan R02 dan R01 sahaja untuk membentuk wajah dan nisbah. Keutamaan sisi mengikut pemakai. R05 menunjukkan mutu sasaran. Tiga helaian selain R01 dan R02 tidak digunakan untuk membina geometri.
+- Gantikan sambungan bertindih dengan satu permukaan, kekalkan sisipan mata dan tanda berasingan serta bibir tertutup. Sebab, alternatif dan had dinyatakan dalam documentation/TOPOLOGY_NOTES.md dan review/002B/ITERATIONS.md. Tiada kunci rupa akhir.

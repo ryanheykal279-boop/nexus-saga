@@ -28,3 +28,7 @@ A01 — Model boleh sunting models/002/MARISA_001_blockout_v001.blend disimpan s
 A01F — Empat render kepala Cycles CPU 1120 × 1120 selesai. Ujian tests/review_002.py --heads mengesahkan PNG berbeza dan kedua-dua tanda kelihatan pada sisi depan yang dipersetujui. Laporan sections.json memeriksa ukuran tujuh keratan dan sentuhan silang objek. Model A01 dibuka daripada arkib yang dipulihkan dan laporan geometri sepadan bait demi bait.
 
 A02 — **Henti untuk semakan pengasas.** Bacaan pertama di [panduan blok](review/002/README.md) dan [PDF 4 halaman](review/002/MARISA_002_v001.pdf). Model v001 sama seperti A01. 11 PNG sebenar daripada Blender 4.3.2, profil kiri dan kanan, hadapan, belakang, tiga suku, tiga potret, tanah liat, siluet dan rangka. Pendaftaran rupa depan mengesahkan sisi dan ruang penanda secara kasar sahaja. Status seni masih terbuka. Tiada fail atau sistem luar art/marisa diubah. Tiada push atau Actions. Rekod pemulihan ZIP di snapshots bersebelahan pakej.
+
+## Fasa 002B · BFinal
+
+Pengasas membenarkan pemurnian wajah serta penerbitan khusus 002B di phase-004-marisa. A02, model asal dan helaian persendirian kekal dilindungi. B00 mengesahkan titik mula dan pemulihan, B01 merekod ralat, B02 menyimpan geometri yang lulus dan B02F enam paparan wajah. BFinal melengkapkan 13 render, PDF lima halaman, ujian, sumber, nota dan pemulihan. [Laporan](documentation/PHASE_002B_REPORT.md) · [Rekod semasa](CHECKPOINT.md) · [Had](documentation/KNOWN_ISSUES.md). Henti untuk pengasas. Tiada Fasa 003.

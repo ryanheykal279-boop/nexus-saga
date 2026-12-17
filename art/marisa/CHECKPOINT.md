@@ -1,3 +1,14 @@
+# BFinal · Fasa 002B · Wajah dan topologi neutral
+
+- **Cabang** phase-004-marisa. Asas jauh A02 829dd9fc983b84815396868b7a2ae71bd5433016. B00 0e585f0 sebelum geometri, B01 e25b11d titik ralat awal, B02 507a674 selepas buka semula dan B02F 06c600c untuk enam paparan. Kenal pasti commit akhir melalui git log --oneline --grep='Marisa 002B BFinal' dan banding dengan laporan jauh. Izin pengasas merangkumi penerbitan 002B sahaja.
+- **Lokasi** art/marisa/models/MARISA_001_blockout_v002B.blend, src/002B, tests/*002B.py, review/002B, empat dokumen baharu di documentation, rekod akar dan SHA256SUMS. SHA-256 Blender 13847a83a01948e4b04c8ba6b882a0a5e11bed9488512fab36b85ec671129952. A02 asal kekal di models/002 dan Git. Fail rujukan asal tiada dalam pakej.
+- **Hasil** Sambungan kepala, leher dan badan berterusan. Gelung mata serta bibir dan tanda pipi berasingan untuk semakan. 6.50005H, 250,496 segi tiga asas dan 254,104 dinilai. Ujian proses kedua, geometri neutral, tiga sentuhan dijangka, 13 PNG dan semakan PDF lima halaman selesai. Tiada kebergantungan luar. Semak laporan penuh di documentation/PHASE_002B_REPORT.md.
+- **Peralatan** Blender 4.3.2, Cycles CPU 4 bebenang, Python Blender 3.13.5 dan NumPy 2.2.4. Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, ReportLab 4.4.9. Godot 4.7.2 tidak digunakan. RM0, baki kuota tidak dipaparkan.
+- **Pemulihan** Gunakan snapshots/Marisa_002_BFinal.zip dan .zip.sha256, jalankan sha256sum --check Marisa_002_BFinal.zip.sha256 dari snapshots, kemudian ikut RECOVERY_INSTRUCTIONS.md. Log ekstraksi dan ujian pascaarkib berada di sisi ZIP. ZIP tempatan dikecualikan daripada Git. Sahkan fail jauh secara berasingan.
+- **Belum selesai** Pengasas perlu menilai tatapan, profil dan kesan bersegi halus pada hidung. Tiada pengesahan ekspresi, rig atau prestasi. Baca NEXT_TASK.md dan tunggu arahan. Semua rekod A02 di bawah ialah sejarah.
+
+---
+
 # A02 · Blok pertama Fasa 002 · Untuk pengasas
 
 - Selesai — v001 boleh sunting, 11 render Blender dan PDF, audit geometri dan arahan pulih di art/marisa. C03 dikekalkan dalam 9d317fe, sebelum geometri cee61f0, model f3ad188 dan rekod kepala be96cc6. Cari commit A02 melalui git log pada cabang phase-004-marisa.

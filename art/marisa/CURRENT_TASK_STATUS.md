@@ -1,3 +1,9 @@
+# 002B · BFinal · Semakan pengasas
+
+Model v002B dan 13 render siap. Ujian geometri pada pose neutral lulus. Penilaian seni bersyarat, belum dikunci. Baca [laporan](documentation/PHASE_002B_REPORT.md), [isu](documentation/KNOWN_ISSUES.md) dan [PDF](review/002B/MARISA_002B.pdf). Sahkan penerbitan melalui SHA jauh yang dilaporkan selepas push. Tiada mandat untuk langkah penghasilan lain.
+
+---
+
 # A02 · Henti untuk pengasas
 
 Blok awal Fasa 002 v001 dan 11 render lengkap. Model boleh disunting. 6.50017H, 338684 segi tiga selepas pengubah. Semak review/002/README.md. Tiada pengesahan akhir rupa, tiada pengoptimuman atau ujian deformasi. Semua sandaran di mesin tempatan sahaja. Muat turun ZIP dan SHA-256 untuk simpanan bebas sesi.
