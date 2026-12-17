@@ -1,3 +1,9 @@
+# 002C · CFinal · Menunggu pengasas
+
+Model v002C, lapan render dan PDF perbandingan siap. Ujian teknikal pose neutral lulus. Lihat [laporan](documentation/PHASE_002C_REPORT.md) dan [isu semasa](documentation/KNOWN_ISSUES.md). Semak status GitHub dengan SHA yang dilaporkan selepas penerbitan. Bahagian 002B dan A02 ialah rekod sejarah.
+
+---
+
 # 002B · BFinal · Semakan pengasas
 
 Model v002B dan 13 render siap. Ujian geometri pada pose neutral lulus. Penilaian seni bersyarat, belum dikunci. Baca [laporan](documentation/PHASE_002B_REPORT.md), [isu](documentation/KNOWN_ISSUES.md) dan [PDF](review/002B/MARISA_002B.pdf). Sahkan penerbitan melalui SHA jauh yang dilaporkan selepas push. Tiada mandat untuk langkah penghasilan lain.

@@ -1,0 +1,71 @@
+{
+  "002B": {
+    "L": {
+      "far_eye_width_H": 0.12831964483190222,
+      "front_height_H": 0.1413102149963379,
+      "front_width_H": 0.23800013959407806,
+      "max_Z_H": 5.9749250411987305,
+      "max_flick_Z_thickness_H": 0.024650096893310547,
+      "min_Z_H": 5.833614826202393,
+      "pupil_Z_over_X": 1.7013076537355278
+    },
+    "R": {
+      "far_eye_width_H": 0.12831963979579147,
+      "front_height_H": 0.1413102149963379,
+      "front_width_H": 0.23800013959407806,
+      "max_Z_H": 5.9749250411987305,
+      "max_flick_Z_thickness_H": 0.024650096893310547,
+      "min_Z_H": 5.833614826202393,
+      "pupil_Z_over_X": 1.7013076537355278
+    }
+  },
+  "002C": {
+    "L": {
+      "far_eye_width_H": 0.11811567201475243,
+      "front_height_H": 0.12501049041748047,
+      "front_width_H": 0.2342001348733902,
+      "max_Z_H": 5.958625316619873,
+      "max_flick_Z_thickness_H": 0.01080322265625,
+      "min_Z_H": 5.833614826202393,
+      "pupil_Z_over_X": 1.7013076537355278
+    },
+    "R": {
+      "far_eye_width_H": 0.11811566732552797,
+      "front_height_H": 0.12501049041748047,
+      "front_width_H": 0.2342001348733902,
+      "max_Z_H": 5.958625316619873,
+      "max_flick_Z_thickness_H": 0.01080322265625,
+      "min_Z_H": 5.833614826202393,
+      "pupil_Z_over_X": 1.7013076537355278
+    }
+  },
+  "back": {
+    "changed": 1243,
+    "max_mm": 1.9654386520687743
+  },
+  "chin": {
+    "changed": 316,
+    "max_mm": 3.5326480584202375
+  },
+  "hashes": {
+    "002B": "13847a83a01948e4b04c8ba6b882a0a5e11bed9488512fab36b85ec671129952",
+    "002C": "386495f38057d69aed77c053a53a12daa9e29b495ee96b213aa422d8b4d9323d"
+  },
+  "identical_cameras_and_lights": 15,
+  "identical_indexed_meshes": 34,
+  "mouth_transition": {
+    "changed": 40,
+    "max_mm": 0.06414908489985222
+  },
+  "nose": {
+    "changed": 45,
+    "max_mm": 1.2997239828109741
+  },
+  "same_lip_and_basal_neck_rings_and_ear_cheek_objects": true,
+  "same_selection_groups": 42,
+  "same_vertices_at_or_below_5_49H": 111403,
+  "throat_at_or_below_5_50H": {
+    "changed": 2,
+    "max_mm": 0.0004526840887607386
+  }
+}

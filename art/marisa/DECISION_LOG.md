@@ -28,3 +28,7 @@ A02 — Gunakan peragawati legap dan penanda berasingan untuk menguji identiti s
 - Pengasas membenarkan 002B dan push khusus checkpoint pada phase-004-marisa selepas ujian pemulihan. Tiada izin melangkaui 002B. Mandat ini mengatasi catatan A02 yang lebih lama.
 - Gunakan R02 dan R01 sahaja untuk membentuk wajah dan nisbah. Keutamaan sisi mengikut pemakai. R05 menunjukkan mutu sasaran. Tiga helaian selain R01 dan R02 tidak digunakan untuk membina geometri.
 - Gantikan sambungan bertindih dengan satu permukaan, kekalkan sisipan mata dan tanda berasingan serta bibir tertutup. Sebab, alternatif dan had dinyatakan dalam documentation/TOPOLOGY_NOTES.md dan review/002B/ITERATIONS.md. Tiada kunci rupa akhir.
+
+## 002C
+
+Pengasas membenarkan pemurnian wajah dan push 002C di phase-004-marisa. Kekalkan topologi, kamera, bahan dan penanda pipi 002B. R01 untuk tubuh, R02 untuk wajah, R05 hanya untuk mutu. Pelarasan geometri kelopak mengatasi pemampatan imej atau perubahan kamera. Rujuk review/002C/ITERATIONS.md. Tiada mandat seterusnya.

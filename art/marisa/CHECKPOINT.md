@@ -1,3 +1,14 @@
+# CFinal · Fasa 002C · Tatapan dan kontur
+
+- Cabang phase-004-marisa. Asas abfedd298b8147c418e751c6575d39b7c094179c. C00 6c7a601 sebelum suntingan, C01 c661652 model disahkan. Dapatkan commit akhir melalui git log -1 --format=%H --grep='Marisa 002C CFinal' dan sahkan dengan laporan penerbitan.
+- Model models/MARISA_001_blockout_v002C.blend. SHA-256 386495f38057d69aed77c053a53a12daa9e29b495ee96b213aa422d8b4d9323d. Sumber src/002C, ujian tests/*002C.py, review/002C, laporan serta nota dalam documentation, rekod akar dan manifest. Hanya art/marisa diubah.
+- Blender 4.3.2, Cycles CPU 4 bebenang, Python Blender 3.13.5, NumPy 2.2.4. Python sistem 3.12.14, NumPy 2.3.5, Pillow 13.0.0, SciPy 1.17.0 dan ReportLab 4.4.9. Tiada bacaan kuota. RM0.
+- Hasil teknikal 6.50005H, 254,104 segi tiga dinilai, tiga sentuhan dijangka, sambungan badan kekal. Tiada perubahan indeks. Lapan render dan PDF lima halaman disemak. Tatapan, celak dan profil menunggu kelulusan. Tiada ujian deformasi atau permainan.
+- Pulih melalui snapshots/Marisa_002_CFinal.zip dan .zip.sha256, jalankan sha256sum -c Marisa_002_CFinal.zip.sha256 dari snapshots dan ikut RECOVERY_INSTRUCTIONS.md. Log ujian bersih di sisi ZIP. ZIP tempatan tidak dimuat naik ke Git. Sahkan kandungan jauh melalui pembacaan semula commit.
+- Tindakan seterusnya semakan pengasas sahaja. Rekod di bawah ialah sejarah.
+
+---
+
 # BFinal · Fasa 002B · Wajah dan topologi neutral
 
 - **Cabang** phase-004-marisa. Asas jauh A02 829dd9fc983b84815396868b7a2ae71bd5433016. B00 0e585f0 sebelum geometri, B01 e25b11d titik ralat awal, B02 507a674 selepas buka semula dan B02F 06c600c untuk enam paparan. Kenal pasti commit akhir melalui git log --oneline --grep='Marisa 002B BFinal' dan banding dengan laporan jauh. Izin pengasas merangkumi penerbitan 002B sahaja.

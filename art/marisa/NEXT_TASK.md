@@ -1,3 +1,9 @@
+# 002C · Henti untuk keputusan pengasas
+
+Bandingkan halaman 1–3 dalam review/002C/MARISA_002C.pdf dengan R02. Nilai tatapan, hujung celak dan sama ada senyuman nakal masih terbaca. Semak hidung, dagu, tengkuk dan siluet di halaman 4–5. Tunggu keputusan sebelum sebarang suntingan baharu. Izin hanya untuk penerbitan 002C pada phase-004-marisa. Tiada rambut, topi, aksesori, kostum, rig, animasi, LOD, permainan atau 003.
+
+---
+
 # 002B · Tunggu pengasas
 
 Semak dahulu PDF review/002B/MARISA_002B.pdf halaman 1–3 dengan R02. Nilai keluasan mata jauh, celak, ekspresi senyum, sisi hidung, bentuk dagu dan sambungan tengkuk. Halaman 4–5 untuk topologi serta siluet R01. Catat keputusan pengasas sebelum sebarang suntingan baharu. Jangan timpa A02 atau v002B. Tiada Fasa 003, rambut, topi, pakaian, rig, animasi, shader akhir, LOD, APK atau Track B. Izin menerbitkan hanya untuk checkpoint 002B ke phase-004-marisa.

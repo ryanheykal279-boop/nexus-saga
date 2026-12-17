@@ -1,3 +1,41 @@
+# Pemulihan 002C · CFinal
+
+Gunakan ZIP serta fail .sha256 daripada sumber dipercayai dan direktori kosong. Jika menggunakan GitHub, sahkan cabang phase-004-marisa, git rev-parse HEAD dan git ls-remote origin refs/heads/phase-004-marisa dengan SHA pengasas. Jika cabang telah bergerak, ekstrak commit tepat melalui git archive ke direktori kosong. Jangan tukar cabang atau timpa aset.
+
+Dari direktori yang mengandungi arkib dan tandatangan SHA-256, jalankan
+
+```bash
+set -euo pipefail
+sha256sum -c Marisa_002_CFinal.zip.sha256
+python3 -m zipfile -t Marisa_002_CFinal.zip
+D=$(mktemp -d "$PWD/restore.XXXXXXXX")
+python3 -m zipfile -e Marisa_002_CFinal.zip "$D"
+cd "$D/art/marisa"
+```
+
+Dalam salinan art/marisa yang dipulihkan daripada Git atau ZIP, semak versi Blender 4.3.2 dan pakej CHECKPOINT.md. Baca mandat dan sahkan keputusan dalam proses berasingan.
+
+```bash
+set -euo pipefail
+sha256sum --check --strict SHA256SUMS
+cat AGENTS.md CHECKPOINT.md CURRENT_TASK_STATUS.md NEXT_TASK.md
+cat PROGRESS.md DECISION_LOG.md documentation/KNOWN_ISSUES.md
+mkdir -p experiments/002/work
+Q=$(mktemp -d "$PWD/experiments/002/work/test.XXXXXXXX")
+C=models/MARISA_001_blockout_v002C.blend
+blender -b --factory-startup --disable-autoexec -t 4 "$C" --python-exit-code 1 -P tests/inspect_002C.py -- "$Q/geometry.json"
+cmp review/002C/geometry.json "$Q/geometry.json"
+blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 1 -P tests/compare_002C.py -- "$Q/comparison.json"
+cmp review/002C/comparison.json "$Q/comparison.json"
+python3 tests/review_002C.py > "$Q/render_checks.txt"
+cmp review/002C/render_checks.txt "$Q/render_checks.txt"
+blender -b --factory-startup --disable-autoexec -t 4 "$C" --python-exit-code 1 -P src/002C/render.py -- "$Q/preview" silhouette
+```
+
+Untuk menjana semua paparan dalam salinan ujian gunakan direktori baharu dan gugurkan argumen silhouette. Skrip render memeriksa hash binari asal. Skrip src/002C/refine.py membaca 002B dan memerlukan nama destinasi .blend yang belum digunakan. Jangan bina semula untuk menyambung kerja biasa. Simpan log jika ada perbezaan. Model asal, geometri dan penanda boleh dibuka tanpa imej rujukan. Gunakan R01 dan R02 daripada lampiran pengasas untuk semakan artistik. Tunggu mandat selepas 002C.
+
+---
+
 # Pulih BFinal · Fasa 002B · MARISA_001
 
 BFinal ialah kod arkib checkpoint 002B. Semua bahagian terdahulu di bawah hanya untuk sejarah. Bekerja dalam direktori kosong di bawah art/marisa/experiments/002/work atau lokasi pemulihan bersih tanpa menimpa mana-mana fail. Dapatkan kedua-dua fail ZIP dan .sha256 daripada pemilik. Jalankan dari direktori yang mengandungi kedua-duanya.

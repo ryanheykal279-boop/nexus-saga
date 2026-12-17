@@ -1,0 +1,19 @@
+Source 386495f38057d69aed77c053a53a12daa9e29b495ee96b213aa422d8b4d9323d 002B cameras and lower body checked
+face_front 1120 1120 8f0fa68ad802cc7bd1f72b14b9b831df24413048850d9c5c7e483135fe413730
+Cheek band violet / magenta 2030 2642
+face_three_quarter_right 1120 1120 f2842578ed076e429da8ddf231f2b56d1593a6404c58ca411ca6f47018f8ebf8
+Cheek band violet / magenta 2395 1196
+face_three_quarter_left 1120 1120 78031f0f0848a49979b33d866e711301e55c9b394347ab6b72a0efb677d7f83c
+Cheek band violet / magenta 812 3022
+face_profile 1120 1120 41dd18c1d14f50dca437f12b96cb76d7cfdb96d0b3206af57bf036d18f0137c9
+Cheek band violet / magenta 0 1515
+face_profile_right 1120 1120 2dd52492b919503014d2910acee49b8b376b79ae006783f58d6fa79b1c9b9b12
+Cheek band violet / magenta 1242 0
+clay 1120 1120 3f999cf7e6af579c252e629f1f0e20f560c550b407a525e033e03841420d9dc1
+Cheek band violet / magenta 0 0
+wireframe 1120 1120 a504d750b54c91f9423f83cad28cd1b4cb5844d815a01d7fe068c0473191d3d0
+Cheek band violet / magenta 0 0
+silhouette 864 1512 697932d8eff8da67960ab8af5c059e32e943a87807907dc213e978afce367427
+Bounds 171 76 692 1435
+One connected front silhouette
+PASS 8 distinct checksummed Blender renders

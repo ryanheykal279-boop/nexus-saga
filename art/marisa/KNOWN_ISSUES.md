@@ -27,3 +27,7 @@ Enam pasangan objek bertemu pada pose neutral. Tiga sambungan isipadu ialah kepa
 ## 002B
 
 Sila guna [senarai semasa](documentation/KNOWN_ISSUES.md). Pertindihan kepala dan leher A02 telah diselesaikan pada v002B. Telinga dan sambungan lengkung masih disentuhkan dengan sengaja.
+
+## 002C
+
+Baca [had terkini](documentation/KNOWN_ISSUES.md) dan [log calon](review/002C/ITERATIONS.md). Semakan seni pengasas masih diperlukan.

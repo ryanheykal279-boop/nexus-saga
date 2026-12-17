@@ -32,3 +32,7 @@ A02 — **Henti untuk semakan pengasas.** Bacaan pertama di [panduan blok](revie
 ## Fasa 002B · BFinal
 
 Pengasas membenarkan pemurnian wajah serta penerbitan khusus 002B di phase-004-marisa. A02, model asal dan helaian persendirian kekal dilindungi. B00 mengesahkan titik mula dan pemulihan, B01 merekod ralat, B02 menyimpan geometri yang lulus dan B02F enam paparan wajah. BFinal melengkapkan 13 render, PDF lima halaman, ujian, sumber, nota dan pemulihan. [Laporan](documentation/PHASE_002B_REPORT.md) · [Rekod semasa](CHECKPOINT.md) · [Had](documentation/KNOWN_ISSUES.md). Henti untuk pengasas. Tiada Fasa 003.
+
+## 002C · CFinal
+
+Pengasas membenarkan satu pusingan kecil dan push 002C sahaja. C00 6c7a601 mengesahkan A02 dan BFinal. C01 c661652 menyimpan model v002C sebelum render. CFinal merangkumi lapan PNG, PDF perbandingan, semakan mesh, sumber, manifest dan pemulihan. [Laporan](documentation/PHASE_002C_REPORT.md) · [Semakan pengasas](review/002C/MARISA_002C.pdf). Henti sehingga pengasas membuat keputusan.

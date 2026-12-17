@@ -11,3 +11,10 @@
 | B-I07 | Laporan SHA dan geometri mengesahkan fail dan pose tertentu sahaja. | Semakan visual pengasas tetap diperlukan. Indikator baki kuota tidak tersedia. Arkib mesin perlu disimpan secara bebas jika mahu mengekalkan ZIP tepat. |
 
 [Ujian topologi dan sentuhan](TOPOLOGY_NOTES.md) · [Rekod masalah calon terdahulu](../review/002B/ITERATIONS.md) · [Sejarah A02](../KNOWN_ISSUES.md)
+
+## 002C · Kedudukan semasa
+
+- **B-I01** Tatapan lebih santai dan sapuan luar lebih ringan. Garis atas masih membentuk bahagian tebal pada pertemuan bulu mata. Sahkan sama ada sifat nakal Marisa cukup jelas walaupun kelopak diturunkan.
+- **B-I02** Bayang di atas tengkuk lebih sekata dan satah sisi hidung lebih lembut. Hujung hidung serta bawah dagu masih kelihatan sedikit bersudut dalam profil rapat. Kesan pada pencahayaan lain belum diuji.
+- **B-I03 hingga B-I07** Had terdahulu kekal bagi lapisan penanda statik, kelipan, bibir tertutup, deformasi dan prestasi. Topologi asal dipelihara. Penerimaan akhir seni, eksport permainan dan kesesuaian rig belum disahkan. Kuota tidak dipaparkan.
+- **Kawalan** Gunakan [pengukuran 002C](../review/002C/comparison.json) dan [pasangan render](../review/002C/MARISA_002C.pdf) sebelum memutuskan sama ada suntingan lain diperlukan. Tiada mandat penghasilan seterusnya.
