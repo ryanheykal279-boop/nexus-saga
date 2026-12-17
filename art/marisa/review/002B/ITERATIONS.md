@@ -1,0 +1,1 @@
+B01 · Sebelum fail calon disimpan, nama b bertindih antara gelung dan pemegang pustaka Blender. AttributeError pada b.objects. Kod dibekukan dan A02 tidak terjejas. Baiki rujukan khusus, kemudian uji semula.
