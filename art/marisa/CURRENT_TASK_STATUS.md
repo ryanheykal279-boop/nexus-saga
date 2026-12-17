@@ -1,3 +1,9 @@
+# E07 · Menunggu semakan pengasas
+
+Prototaip terasing, tujuh animasi, kawalan lapan arah, tiga sudut kamera dan sepuluh tangkapan lulus semakan teknikal. Pemulihan daripada ZIP lulus. [Laporan dan pautan](documentation/PHASE_E07_REPORT.md). Tiada perubahan pada scene utama atau Hana.
+
+---
+
 # E06 · Menunggu semakan pengasas
 Pengesahan teknikal rig dan ujian klip selesai. Semak [laporan E06](documentation/PHASE_E06_REPORT.md) dan bukti pemulihan bersebelahan arkib. Tiada skop seterusnya diluluskan.
 

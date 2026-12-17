@@ -1,0 +1,9 @@
+sampled Idle 41
+sampled Walk 21
+sampled Run 21
+sampled BasicAttack 21
+sampled SkillCast1 31
+sampled HitReaction 17
+sampled DeathFall 31
+GLB 99810 172294 max influences 6 16325324
+Blender readback: 236 53 119 28 ['BasicAttack', 'DeathFall', 'HitReaction', 'Idle', 'Run', 'SkillCast1', 'Walk']

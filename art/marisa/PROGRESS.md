@@ -1,3 +1,9 @@
+# E07 · GLB dan arena latihan
+
+236 mesh, 53 tulang, 28 bahan, 119 sasaran bentuk. 183 sampel animasi disemak terhadap GLB. Ujian lapan arah dan lintasan lambang lulus. [Bukti](review/E07/godot_validation.json) · [Pemulihan](recovery/E07_RESTORE.md).
+
+---
+
 # E06 · Pemurnian rig
 35 tulang asal dikekalkan. Empat rantai IK, empat pole dan sepuluh tulang jari ditambah. 40 ujian statik, 183 sampel animasi dan 23 PNG lulus. Lihat [laporan](documentation/PHASE_E06_REPORT.md).
 

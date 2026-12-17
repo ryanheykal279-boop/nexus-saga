@@ -1,0 +1,142 @@
+{
+  "clips": {
+    "BasicAttack": {
+      "blink_L_peak": 0.239999994635582,
+      "end_to_start_deg": 0.0395646811852521,
+      "hand_L_excursion": 0.38491627573967,
+      "look_up_peak": 0.0,
+      "max_step_deg": 34.4597591930075,
+      "samples": 21,
+      "seconds": 1.0,
+      "shoe_max": 0.000000309962770117522,
+      "shoe_min": 0.000000264309338859903,
+      "tracks": 173
+    },
+    "DeathFall": {
+      "blink_L_peak": 1.0,
+      "end_to_start_deg": 88.9999876779074,
+      "hand_L_excursion": 1.26158154010773,
+      "look_up_peak": 0.0,
+      "max_step_deg": 10.8335448963439,
+      "samples": 31,
+      "seconds": 1.5,
+      "shoe_max": 0.203467405084069,
+      "shoe_min": 0.000000211447471087922,
+      "tracks": 173
+    },
+    "HitReaction": {
+      "blink_L_peak": 1.0,
+      "end_to_start_deg": 0.0395646811852521,
+      "hand_L_excursion": 0.266507267951965,
+      "look_up_peak": 0.34894734621048,
+      "max_step_deg": 13.4061732132696,
+      "samples": 17,
+      "seconds": 0.800000011920929,
+      "shoe_max": 0.000000309962770117522,
+      "shoe_min": 0.000000264309338859903,
+      "tracks": 173
+    },
+    "Idle": {
+      "blink_L_peak": 1.00000023841858,
+      "end_to_start_deg": 0.0395646811852521,
+      "hand_L_excursion": 0.0382856391370296,
+      "look_up_peak": 0.0,
+      "max_step_deg": 0.704433587761675,
+      "samples": 41,
+      "seconds": 2.0,
+      "shoe_max": 0.000000389249632206832,
+      "shoe_min": 0.000000384819489658469,
+      "tracks": 173
+    },
+    "Run": {
+      "blink_L_peak": 0.15599998831749,
+      "end_to_start_deg": 0.0559529096807445,
+      "hand_L_excursion": 0.362337231636047,
+      "look_up_peak": 0.0,
+      "max_step_deg": 17.3162797819571,
+      "samples": 21,
+      "seconds": 1.0,
+      "shoe_max": 0.0406043190797835,
+      "shoe_min": -0.000000156182791144488,
+      "tracks": 173
+    },
+    "SkillCast1": {
+      "blink_L_peak": 0.358799993991852,
+      "end_to_start_deg": 0.0395646811852521,
+      "hand_L_excursion": 0.600354552268982,
+      "look_up_peak": 0.625,
+      "max_step_deg": 12.2322395723155,
+      "samples": 31,
+      "seconds": 1.5,
+      "shoe_max": 0.000000309962770117522,
+      "shoe_min": 0.000000264309338859903,
+      "tracks": 173
+    },
+    "Walk": {
+      "blink_L_peak": 0.0,
+      "end_to_start_deg": 0.0395646811852521,
+      "hand_L_excursion": 0.294427901506424,
+      "look_up_peak": 0.0,
+      "max_step_deg": 13.5149747116533,
+      "samples": 21,
+      "seconds": 1.0,
+      "shoe_max": 0.0000111728638818738,
+      "shoe_min": -0.0000000816956138294245,
+      "tracks": 173
+    }
+  },
+  "controls": "WASD x8, Shift+Right, stick, 3 views, Space/Q/H/K/R, HUD x5",
+  "errors": [],
+  "floor": {
+    "max_y": 0.122900016605854,
+    "min_y": -0.00199999520555139,
+    "physics_frames": 240
+  },
+  "geometry": {
+    "bones": 53,
+    "materials": 28,
+    "parts": 236,
+    "shapes": 119,
+    "shoe_surfaces": 10,
+    "triangles": 172294
+  },
+  "max_pos_error": 0.0000000596046447753906,
+  "max_quat_error": 0.000000191408886962563,
+  "max_shape_error": 0.000000476837158203125,
+  "spawn_y": 0.0729000344872475,
+  "version": "4.7.2-stable (official)",
+  "walk_directions": [
+    [
+      0.923077046871185,
+      -0.384615004062653
+    ],
+    [
+      0.924678027629852,
+      0.380749851465225
+    ],
+    [
+      0.384613633155823,
+      0.923077583312988
+    ],
+    [
+      -0.380748242139816,
+      0.92467874288559
+    ],
+    [
+      -0.923077046871185,
+      0.384615004062653
+    ],
+    [
+      -0.924677610397339,
+      -0.380751043558121
+    ],
+    [
+      -0.384613633155823,
+      -0.923077583312988
+    ],
+    [
+      0.380748242139816,
+      -0.92467874288559
+    ]
+  ]
+}

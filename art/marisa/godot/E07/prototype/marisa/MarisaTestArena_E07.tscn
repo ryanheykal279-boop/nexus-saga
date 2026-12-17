@@ -1,0 +1,42 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://prototype/marisa/arena.gd" id="1_arena"]
+[ext_resource type="PackedScene" path="res://prototype/marisa/MarisaHero_E07.tscn" id="2_hero"]
+[ext_resource type="PackedScene" path="res://assets/models/courtyard.glb" id="3_court"]
+[ext_resource type="Shader" path="res://assets/shaders/water.gdshader" id="4_sea"]
+[ext_resource type="Script" path="res://prototype/marisa/hud.gd" id="5_hud"]
+
+[sub_resource type="ShaderMaterial" id="sea"]
+shader = ExtResource("4_sea")
+
+[sub_resource type="PlaneMesh" id="water"]
+material = SubResource("sea")
+size = Vector2(100, 100)
+
+[node name="MarisaTestArena_E07" type="Node3D"]
+script = ExtResource("1_arena")
+
+[node name="Courtyard" parent="." instance=ExtResource("3_court")]
+
+[node name="Water" type="MeshInstance3D" parent="."]
+position = Vector3(0, -1.4, 0)
+mesh = SubResource("water")
+
+[node name="Hero" parent="." instance=ExtResource("2_hero")]
+position = Vector3(-2.8, 0.08, 0.6)
+
+[node name="Camera" type="Camera3D" parent="."]
+projection = 1
+current = true
+size = 14.1
+near = 0.1
+far = 80.0
+
+[node name="HUD" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("5_hud")

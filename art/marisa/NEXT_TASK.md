@@ -1,3 +1,9 @@
+# Selepas E07
+
+Berhenti untuk semakan pengasas. Semak [kamera MOBA](review/E07/top_down_gameplay.png), [pose lari](review/E07/move_run.png) dan [wajah](review/E07/close_up.png). Tiada mandat untuk fasa seterusnya, sistem skill, VFX akhir atau integrasi hero penuh.
+
+---
+
 # Selepas E06
 Tunggu keputusan pengasas mengenai [pose](review/E06/poses_sheet.png), [ekspresi](review/E06/face_sheet.png) dan [gerakan](review/E06/clip_sheet.png). Jangan mulakan E07, kerja enjin atau gameplay tanpa arahan baharu.
 

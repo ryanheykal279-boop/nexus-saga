@@ -1,3 +1,9 @@
+# Pulih E07 · Godot 4.7.2
+
+Semak [SHA-256, cara ekstrak dan bukti pemulihan](recovery/E07_RESTORE.md). Ekstrak ZIP E07 ke direktori kosong. Dari `art/marisa` jalankan `sha256sum --check --strict SHA256SUMS` sebelum membuka `godot/E07/project.godot`. Tekan F5. [Kawalan](documentation/ANIMATION_MAPPING.md) · [Bina semula](documentation/GODOT_IMPORT_NOTES.md).
+
+---
+
 # Pulih E06 · Blender 4.3.2
 
 1. Muat turun recovery/Marisa_E06.zip dan recovery/Marisa_E06.zip.sha256 daripada commit E06 yang sama. Dalam folder muat turun, jalankan `sha256sum --strict -c Marisa_E06.zip.sha256` dan `python3 -m zipfile -t Marisa_E06.zip`. Berhenti jika semakan gagal.

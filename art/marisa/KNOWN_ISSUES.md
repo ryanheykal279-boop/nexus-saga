@@ -1,3 +1,9 @@
+# E07 · Had prototaip
+
+[Senarai lengkap](documentation/KNOWN_ISSUES_E07.md). Pencahayaan prosedur Godot menghampiri Blender. Kaki boleh menggelincir secara mendatar dan butiran wajah memerlukan kamera dekat. Prestasi peranti mudah alih belum diukur.
+
+---
+
 # E06 · Had ujian
 Lihat [catatan E06](documentation/KNOWN_ISSUES_E06.md). Lipatan petak pada lutut ekstrem, genggaman penuh, pertukaran FK dan IK serta sentuhan tapak memerlukan semakan artistik. Tiada clipping kritikal yang dikenal pasti dalam set ujian.
 

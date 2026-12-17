@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+top_down_gameplay  (1280, 720)  (-2.8, 0.0729, 0.6)
+three_quarter_gameplay  (1280, 720)  (-2.8, 0.0729, 0.6)
+close_up  (1280, 720)  (-2.8, 0.0729, 0.6)
+move_run  (1280, 720)  (-2.8, 0.0729, 0.6)
+basic_attack  (1280, 720)  (-2.8, 0.061, 0.6)
+skill_cast  (1280, 720)  (-2.8, 0.0729, 0.6)
+walk  (1280, 720)  (-2.8, 0.0729, 0.6)
+hit_reaction  (1280, 720)  (-2.8, 0.0729, 0.6)
+death_fall  (1280, 720)  (-2.8, 0.0729, 0.6)
+blink  (1280, 720)  (-2.8, 0.0729, 0.6)

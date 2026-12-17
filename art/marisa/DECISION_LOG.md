@@ -1,3 +1,9 @@
+# E07 · Arahan baharu pengasas
+
+Pengasas meluluskan eksport daripada E06, prototaip Godot, ujian serta push bersyarat ke phase-004-marisa. Gunakan projek terasing [godot/E07](godot/E07) kerana art/.gdignore. Kekalkan bahan melalui parameter D04 dan shader Godot. Kunci semua sampel melalui .import. Gunakan arena dan kamera permainan sebagai ukuran. Pengawal memaparkan animasi sahaja. Rekod teknikal di [GODOT_IMPORT_NOTES](documentation/GODOT_IMPORT_NOTES.md).
+
+---
+
 # E06 · Mandat dan kaedah
 Pengasas membenarkan pemurnian IK dan jari, pandangan, tujuh klip ujian dan penerbitan pada phase-004-marisa selepas validasi termasuk pemulihan. Had E05 mengenai animasi digantikan hanya bagi klip tersebut. Kadar 20 fps memberi bilangan sela bulat untuk semua tempoh. Kekalkan FK lalai dan semua bentuk asal. Laraskan pemberat dan gerakan tanpa mengubah koordinat asas atau shader. [Rekod calon](review/E06/STAGES.md). E07 dan integrasi permainan belum diluluskan.
 
