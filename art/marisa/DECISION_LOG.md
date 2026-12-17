@@ -1,3 +1,8 @@
+# E06 · Mandat dan kaedah
+Pengasas membenarkan pemurnian IK dan jari, pandangan, tujuh klip ujian dan penerbitan pada phase-004-marisa selepas validasi termasuk pemulihan. Had E05 mengenai animasi digantikan hanya bagi klip tersebut. Kadar 20 fps memberi bilangan sela bulat untuk semua tempoh. Kekalkan FK lalai dan semua bentuk asal. Laraskan pemberat dan gerakan tanpa mengubah koordinat asas atau shader. [Rekod calon](review/E06/STAGES.md). E07 dan integrasi permainan belum diluluskan.
+
+---
+
 # E05 · Keputusan
 
 - Mandat pengasas menggantikan hentian D04 untuk rig, shape keys, ujian deformasi dan penerbitan E05 sahaja. Tiada kebenaran E06.

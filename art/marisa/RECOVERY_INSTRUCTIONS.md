@@ -1,3 +1,23 @@
+# Pulih E06 · Blender 4.3.2
+
+1. Muat turun recovery/Marisa_E06.zip dan recovery/Marisa_E06.zip.sha256 daripada commit E06 yang sama. Dalam folder muat turun, jalankan `sha256sum --strict -c Marisa_E06.zip.sha256` dan `python3 -m zipfile -t Marisa_E06.zip`. Berhenti jika semakan gagal.
+2. Ekstrak dengan `python3 -m zipfile -e Marisa_E06.zip pulih_E06` ke destinasi baharu. Masuk ke `pulih_E06/art/marisa`. Jalankan `sha256sum --strict -c SHA256SUMS`. Manifes dalaman merangkumi kandungan arkib. Manifes repositori turut meliputi ZIP dan rekod pascapembungkusan.
+3. Buka `models/MARISA_001_E06_rig_refined_v001.blend` dengan autoexec dimatikan. Pilih armature MARISA_001 • E06 dan ikuti [panduan pelaras serta Action](documentation/RIG_REFINEMENT.md). Simpan suntingan dalam versi lain. Model ini boleh dibuka tanpa E05 atau sumber luaran.
+4. Untuk semakan berulang, gunakan terminal dalam art/marisa dan destinasi kosong. Semakan fail hasil ekstrak menggunakan cap jari E05 dan D04 dalam review/E06/reference.json. Pembinaan dari sumber dengan build.py memerlukan model E05 asal di commit d4c3da64083849353f08311421b4f20b8377e685. Arkib ini hanya membungkus model E06.
+
+```bash
+set -eu
+model=models/MARISA_001_E06_rig_refined_v001.blend
+mkdir semak_E06
+blender -b --factory-startup --disable-autoexec -t 4 "$model" --python-exit-code 1 -P tests/verify_E06.py -- semak_E06/verify.json
+blender -b --factory-startup --disable-autoexec -t 4 "$model" --python-exit-code 1 -P src/E06/review.py -- semak_E06/render poses 12 idle_neutral attack ik_pole
+python3 tests/renders_E06.py semak_E06/renders.json semak_E06/render
+```
+
+Perbandingan piksel tepat menggunakan binaan Blender, CPU dan tetapan yang sama. Python sistem memerlukan NumPy dan Pillow untuk ujian PNG. Di GitHub, semak recovery/E06_RESTORE.md bagi keputusan yang direkodkan selepas ZIP ditutup. Arahan fasa terdahulu di bawah terpakai hanya untuk arkib masing-masing.
+
+---
+
 # Pemulihan E05 · MARISA_001
 
 Semak cabang phase-004-marisa, commit penerbitan E05 dan GitHub melalui `git ls-remote origin refs/heads/phase-004-marisa`. Jika cabang sudah bergerak, gunakan klon khusus commit E05. Asas sebelumnya ialah 3017ca1de132b3f3a9c4e67c9de902ccebc380e4. Dari art/marisa dalam klon baharu, jalankan `sha256sum --check --strict SHA256SUMS` dan baca fail status serta isu semasa.

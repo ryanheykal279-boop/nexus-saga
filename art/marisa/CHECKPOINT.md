@@ -1,3 +1,8 @@
+# E06 · MARISA_001
+Cabang phase-004-marisa. Asas E05 d4c3da64083849353f08311421b4f20b8377e685. Fail models/MARISA_001_E06_rig_refined_v001.blend, 22,872,282 bait. SHA-256 `5976161bbe1f4cd195404f5096702f18d02e69bd5de08ee87511c6d38d692072`. Blender 4.3.2. Semak SHA256SUMS dan [panduan pemulihan](RECOVERY_INSTRUCTIONS.md). Di GitHub, rujuk recovery/E06_RESTORE.md dan recovery/Marisa_E06.zip.sha256 untuk semakan arkib. Rekod di bawah ialah sejarah.
+
+---
+
 # E05 · Rig humanoid v001
 
 - Cabang phase-004-marisa daripada 3017ca1de132b3f3a9c4e67c9de902ccebc380e4. Dari akar klon, semak penerbitan melalui `git log -1 --format=%H -- art/marisa/models/MARISA_001_E05_rig_v001.blend` dan bandingkan dengan GitHub.

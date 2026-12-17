@@ -1,3 +1,8 @@
+# E06 · Menunggu semakan pengasas
+Pengesahan teknikal rig dan ujian klip selesai. Semak [laporan E06](documentation/PHASE_E06_REPORT.md) dan bukti pemulihan bersebelahan arkib. Tiada skop seterusnya diluluskan.
+
+---
+
 # E05 · Sedia untuk semakan pengasas
 
 Model v001 disimpan neutral. [Laporan](documentation/PHASE_E05_REPORT.md) dan [ujian](documentation/DEFORMATION_TESTS.md) menyatakan julat disahkan. Rujuk recovery/E05_RESTORE.md pada GitHub untuk hasil pembungkusan. Hanya penerbitan E05 dibenarkan. Tiada animasi penuh, gameplay atau E06.

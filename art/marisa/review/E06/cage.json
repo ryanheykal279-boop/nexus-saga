@@ -1,0 +1,226 @@
+{
+  "Asymmetric": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0001,
+    "knee_max_motion_mm": 0.0001,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Attack/11": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 162.7387,
+    "knee_max_motion_mm": 196.3248,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Attack/7": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 96.2786,
+    "knee_max_motion_mm": 83.1051,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Close": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Combo": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 275.6738,
+    "knee_max_motion_mm": 352.788,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Digits": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Dodge": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 396.8134,
+    "knee_max_motion_mm": 251.3479,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Elbow": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Fall/15": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 201.5741,
+    "knee_max_motion_mm": 239.552,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Fall/31": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 409.4078,
+    "knee_max_motion_mm": 557.4057,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Hit/5": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 96.2786,
+    "knee_max_motion_mm": 83.1052,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Hit/9": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 96.2786,
+    "knee_max_motion_mm": 83.1051,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "IK_mix": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 17.7015,
+    "knee_max_motion_mm": 42.2491,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "IK_pole": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 39.0768,
+    "knee_max_motion_mm": 90.116,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "IK_reach": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 40.6545,
+    "knee_max_motion_mm": 84.408,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Knockback": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 167.8937,
+    "knee_max_motion_mm": 191.9802,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Leg_extreme": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 408.219,
+    "knee_max_motion_mm": 437.4781,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Neutral": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Run/14": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 531.018,
+    "knee_max_motion_mm": 129.5037,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Run/15": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 374.3085,
+    "knee_max_motion_mm": 109.052,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Run/4": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 531.0179,
+    "knee_max_motion_mm": 129.5037,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Run/5": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 374.3085,
+    "knee_max_motion_mm": 109.052,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Shoulder": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "SkillCast1/10": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 96.2786,
+    "knee_max_motion_mm": 83.1051,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "SkillCast1/19": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 96.2786,
+    "knee_max_motion_mm": 83.1051,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Thigh": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 459.3518,
+    "knee_max_motion_mm": 493.469,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Twist": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Walk/1": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 341.6397,
+    "knee_max_motion_mm": 165.177,
+    "vertices": 118430,
+    "zero": 0
+  }
+}

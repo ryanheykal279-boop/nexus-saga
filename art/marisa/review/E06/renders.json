@@ -1,0 +1,300 @@
+{
+  "arms_close": {
+    "bytes": 172200,
+    "margin_LTRB": [
+      178,
+      43,
+      177,
+      43
+    ],
+    "sha256": "7be6a2265df7884195e78221d0195ccd26043360aae57b8ebca575a516edba57",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "attack": {
+    "bytes": 146680,
+    "margin_LTRB": [
+      171,
+      43,
+      170,
+      43
+    ],
+    "sha256": "9a4987ec3eae631339fe11db0f698fadf9e198a11bcabc3891d425a668080f0c",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "clip_sheet": {
+    "bytes": 1907161,
+    "sha256": "86d05d7d793fc6fdbb0a714d1854fe2a8aa19dc2b6ce0c5b71ce0373df300177",
+    "size": [
+      1820,
+      2630
+    ]
+  },
+  "death_fall": {
+    "bytes": 215452,
+    "margin_LTRB": [
+      51,
+      121,
+      51,
+      121
+    ],
+    "sha256": "c342e1448ed4248c96b74c9c66ceef368c93a481c4a17ae6893c8aa62f97d508",
+    "size": [
+      960,
+      600
+    ]
+  },
+  "dodge": {
+    "bytes": 181792,
+    "margin_LTRB": [
+      132,
+      43,
+      132,
+      43
+    ],
+    "sha256": "c93463ba4ec8ee0c4b2fb3b8cec5e51539055130b6eca0bd2537dfa0b6229822",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "elbow_max": {
+    "bytes": 146756,
+    "margin_LTRB": [
+      178,
+      43,
+      177,
+      43
+    ],
+    "sha256": "f1a2a0e30de4e44342a6d15945c9bba5abd3dac51d416a5aa200cefd124adc94",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "expression_extreme": {
+    "bytes": 159578,
+    "margin_LTRB": [
+      130,
+      43,
+      129,
+      43
+    ],
+    "sha256": "9baa8bc502a517711a16770c342b16b30fb2149321f363f04dfab70f17fbb703",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "face_sheet": {
+    "bytes": 1849316,
+    "sha256": "40ad06fd3798b836cc1b1118b1fa2e484f1e4cb6b4adf6c587ed73182c908c47",
+    "size": [
+      2020,
+      1012
+    ]
+  },
+  "finger_curl": {
+    "bytes": 232903,
+    "sha256": "ebf6702689d70ab911a0eed2509eb58a7475991e6b44fcd7649d0709399ee59c",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "hip_knee_ankle": {
+    "bytes": 158355,
+    "margin_LTRB": [
+      186,
+      43,
+      186,
+      43
+    ],
+    "sha256": "321bb6de96572e5f08a78160c3cc724494a12c987ea7015a5e65bceaefac1789",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "hit_reaction": {
+    "bytes": 160966,
+    "margin_LTRB": [
+      156,
+      43,
+      155,
+      43
+    ],
+    "sha256": "5c5c5240b3917195d3c9d5a1fa8c2d4d8bcb833254e50f827db7d77547581a8f",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "idle_asymmetrical": {
+    "bytes": 178332,
+    "margin_LTRB": [
+      148,
+      43,
+      148,
+      43
+    ],
+    "sha256": "73469b16a9434927b09d850da58958897bf504a883df67aa87760cca0994c697",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "idle_neutral": {
+    "bytes": 179085,
+    "margin_LTRB": [
+      179,
+      43,
+      179,
+      43
+    ],
+    "sha256": "75e82e4699a96f9a719ab36415c818f886695fac7929028ac3c4edebe4c4001a",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "ik_pole": {
+    "bytes": 168604,
+    "margin_LTRB": [
+      153,
+      43,
+      153,
+      43
+    ],
+    "sha256": "164189bb84a9b1302072396fbbac2be0f293035af06b09c27d13dbaa8dde174c",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "ik_reach": {
+    "bytes": 170497,
+    "margin_LTRB": [
+      156,
+      43,
+      155,
+      43
+    ],
+    "sha256": "7a5768d03e5c6faf95826625ccd64bbeb83f0869fc582fa86e4421331af9b01d",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "knockback": {
+    "bytes": 164588,
+    "margin_LTRB": [
+      89,
+      43,
+      89,
+      43
+    ],
+    "sha256": "3b9f4ca1907b8a2196903ea613442d92fb6dc8f1166678eceb47a149aad0a2cf",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "poses_sheet": {
+    "bytes": 1427417,
+    "sha256": "d743ccdfe47470bf8f44323a76a143ee864e49d97b68d3b7061b0b0f9bf8aba5",
+    "size": [
+      1750,
+      2090
+    ]
+  },
+  "run": {
+    "bytes": 163761,
+    "margin_LTRB": [
+      153,
+      43,
+      152,
+      43
+    ],
+    "sha256": "238043dfb60d03caf07662e58b5d32d0e4b17f21e5e62f7d5168ded50afd7675",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "shoulder_rotation": {
+    "bytes": 175368,
+    "margin_LTRB": [
+      33,
+      44,
+      33,
+      44
+    ],
+    "sha256": "a48f7b09e32d133ce66827b80654d08f6c059e4c245c34d0ed83339c899cf955",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "skill_cast": {
+    "bytes": 170659,
+    "margin_LTRB": [
+      118,
+      43,
+      118,
+      43
+    ],
+    "sha256": "af2cdf6b878e7425c721846a05806d8e8eb790d3d65cbbb763e6777fd8964c8d",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "thigh_tabard": {
+    "bytes": 142173,
+    "margin_LTRB": [
+      186,
+      43,
+      186,
+      43
+    ],
+    "sha256": "ef64123ad2199c005b6073fd99d1f28b3088830e64fab2ff3fb4890c41963206",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "torso_head": {
+    "bytes": 174041,
+    "margin_LTRB": [
+      176,
+      43,
+      176,
+      43
+    ],
+    "sha256": "e0c2c010799f21b0f93656c05d360481b5957a5a6725037573af8e88ec4b0740",
+    "size": [
+      620,
+      808
+    ]
+  },
+  "walk_contact": {
+    "bytes": 165639,
+    "margin_LTRB": [
+      133,
+      43,
+      133,
+      43
+    ],
+    "sha256": "cc0640ef6a2215857068493503f93e412deaefcb7113125d0414cf0d228c51cb",
+    "size": [
+      620,
+      808
+    ]
+  }
+}

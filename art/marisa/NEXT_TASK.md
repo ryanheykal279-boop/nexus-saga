@@ -1,3 +1,8 @@
+# Selepas E06
+Tunggu keputusan pengasas mengenai [pose](review/E06/poses_sheet.png), [ekspresi](review/E06/face_sheet.png) dan [gerakan](review/E06/clip_sheet.png). Jangan mulakan E07, kerja enjin atau gameplay tanpa arahan baharu.
+
+---
+
 # E05 · Henti
 
 Pengasas semak [helaian ekspresi](review/E05/expression_sheet.png), peralihan bahu dan tabard. Jika E06 diluluskan, cadangan awal ialah ujian pose antara had bahu, lutut dan pandangan mata serta penilaian perbezaan Thinking dan Determined dalam salinan versi baharu. Tunggu mandat khusus untuk animasi atau integrasi permainan.

@@ -1,3 +1,8 @@
+# E06 · Had ujian
+Lihat [catatan E06](documentation/KNOWN_ISSUES_E06.md). Lipatan petak pada lutut ekstrem, genggaman penuh, pertukaran FK dan IK serta sentuhan tapak memerlukan semakan artistik. Tiada clipping kritikal yang dikenal pasti dalam set ujian.
+
+---
+
 # E05 · Had semasa
 
 Lihat [daftar isu](documentation/KNOWN_ISSUES.md). Julat mata terhad, bentuk mulut tertutup secara topologi, gerakan tabard manual, batas bahu ketika lengan rapat dan penilaian 37 keadaan statik. Pergerakan berterusan dan enjin belum diuji.

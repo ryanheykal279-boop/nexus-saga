@@ -1,3 +1,8 @@
+# E06 · Pemurnian rig
+35 tulang asal dikekalkan. Empat rantai IK, empat pole dan sepuluh tulang jari ditambah. 40 ujian statik, 183 sampel animasi dan 23 PNG lulus. Lihat [laporan](documentation/PHASE_E06_REPORT.md).
+
+---
+
 # E05 · Rig dan ekspresi Marisa
 
 Asas D04 di GitHub 3017ca1de132b3f3a9c4e67c9de902ccebc380e4 disahkan. 35 tulang, 16 bentuk utama, 15 imej. Semakan pemberat, kelopak, pangkal paha serta 37 pose dan 10 semakan badan tanpa topeng selesai. Lihat [peringkat pemulihan](review/E05/STAGES.md) serta [laporan](documentation/PHASE_E05_REPORT.md). RM0. Menunggu keputusan pengasas.

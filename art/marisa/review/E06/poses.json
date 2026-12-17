@@ -1,0 +1,6458 @@
+{
+  "Annoyed": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Annoyed": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Asymmetric": {
+    "centre_mm": {
+      "Catchlight.L": [
+        57.59531,
+        -93.4968,
+        1484.6759
+      ],
+      "Catchlight.R": [
+        -30.41127,
+        -88.90318,
+        1478.37651
+      ],
+      "Diamond.L": [
+        68.77162,
+        -85.54699,
+        1438.1208
+      ],
+      "Double curl.R": [
+        -20.03089,
+        -85.23457,
+        1421.63948
+      ],
+      "Double curl.R.001": [
+        -21.29848,
+        -90.49622,
+        1441.04435
+      ],
+      "Eye insert.L": [
+        66.66582,
+        -83.65859,
+        1477.26098
+      ],
+      "Eye insert.R": [
+        -25.94135,
+        -85.33263,
+        1470.75783
+      ],
+      "Fringe • centre sweep": [
+        10.71158,
+        -103.51729,
+        1543.1568
+      ],
+      "Hat bell": [
+        -220.15731,
+        3.33424,
+        1446.25504
+      ],
+      "Hat bell.001": [
+        259.08436,
+        11.99737,
+        1479.90935
+      ],
+      "Iris.L": [
+        64.35356,
+        -89.08894,
+        1477.2498
+      ],
+      "Iris.R": [
+        -23.45643,
+        -90.67626,
+        1471.08353
+      ],
+      "Puff.L": [
+        191.1162,
+        28.12045,
+        1213.29341
+      ],
+      "Puff.R": [
+        -160.77401,
+        -16.75456,
+        1234.92724
+      ],
+      "Pupil.L": [
+        64.377,
+        -90.61335,
+        1478.36639
+      ],
+      "Pupil.R": [
+        -23.58079,
+        -92.20334,
+        1472.18974
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -296.49496,
+        -22.25553,
+        902.59472
+      ],
+      "Wrist guard.001": [
+        329.97674,
+        -160.35152,
+        993.66694
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Belt gold.001 | Fitted corsage": 84,
+      "Belt gold.001 | Placket": 26,
+      "Belt gold.001 | Placket.001": 14,
+      "Bishop sleeve.L | Cuff piping.003": 120,
+      "Bishop sleeve.L | Wrist guard.001": 162,
+      "Bodice princess seam | Fitted corsage": 206,
+      "Bodice princess seam.002 | Fitted corsage": 215,
+      "Bodice princess seam.003 | Puff.L": 4,
+      "Brooch.002 | Puff.R": 70,
+      "Brooch.003 | Puff.L": 68,
+      "Cabochon | Fitted corsage": 28,
+      "Cabochon | Heart yoke": 11,
+      "Cabochon | Placket": 28,
+      "Cabochon.001 | Placket": 28,
+      "Cabochon.002 | Placket.001": 30,
+      "Cabochon.003 | Placket.001": 28,
+      "Circlet • lower piping | Circlet • satin gold": 509,
+      "Circlet • satin gold | Circlet • upper piping": 515,
+      "Circlet • satin gold | Head pad": 271,
+      "Crown petal | Crown petal.015": 75,
+      "Crown petal.007 | Crown petal.008": 73,
+      "Crown petal.011 | Nape feather.021": 101,
+      "Crown swirl | Opaque underlayer": 130,
+      "Cuff piping | Wrist guard": 504,
+      "Cuff piping.001 | Wrist guard": 501,
+      "Cuff piping.002 | Wrist guard.001": 501,
+      "Cuff piping.003 | Wrist guard.001": 505,
+      "Fan pleats | Throat fillet": 591,
+      "Fitted corsage | Placket.001": 99,
+      "Fitted corsage | Puff.L": 137,
+      "Fitted corsage | Puff.R": 128,
+      "Fitted corsage | Yoke • piping": 330,
+      "Fitted corsage | Yoke • piping.001": 299,
+      "Flyaway.003 | Temple cascade.004": 72,
+      "Gilt ridge | Petal shoulder.R": 88,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Petal shoulder.R": 184,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Petal shoulder.L": 188,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hat bell | Hat keyhole": 49,
+      "Hat bell | Hat keyhole.001": 49,
+      "Hat bell | Hat slit": 117,
+      "Hat bell | Hat slit.001": 111,
+      "Hat bell | Hat stud": 75,
+      "Hat bell.001 | Hat keyhole.002": 50,
+      "Hat bell.001 | Hat slit.003": 111,
+      "Heart yoke | Placket": 6,
+      "Heart yoke | Throat fillet": 140,
+      "Heart yoke | Yoke • piping": 175,
+      "Horn • check L | Horn • solid R": 84,
+      "Mantle back | Puff.L": 24,
+      "Mantle back | Puff.R": 17,
+      "Mantle back | Yoke • piping.001": 170,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Placket | Yoke • piping": 22,
+      "Placket.001 | Yoke • piping.001": 13,
+      "Puff band | Puff welt": 313,
+      "Puff band.001 | Puff welt.001": 308,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 36,
+      "Puff.R | Yoke • piping": 32,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 516,
+    "controls": {
+      "Chest": [
+        0,
+        1,
+        6
+      ],
+      "Head": [
+        0,
+        -8,
+        -9
+      ],
+      "LowerArm_L": [
+        -47,
+        0,
+        0
+      ],
+      "Smile": 0.56,
+      "Spine": [
+        0,
+        3,
+        4
+      ],
+      "UpperArm_L": [
+        -16,
+        -10,
+        0
+      ],
+      "UpperArm_R": [
+        5,
+        5,
+        0
+      ]
+    },
+    "lost": [
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Blink_L": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Blink_L": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Blink_R": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Blink_R": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Close": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        175.13097,
+        1.41758,
+        1230.49607
+      ],
+      "Puff.R": [
+        -175.13098,
+        1.41756,
+        1230.49591
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -267.31354,
+        -155.04,
+        948.03366
+      ],
+      "Wrist guard.001": [
+        267.22981,
+        -157.16752,
+        950.43144
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Bishop sleeve.L | Cuff piping.003": 112,
+      "Bishop sleeve.L | Wrist guard.001": 158,
+      "Bishop sleeve.R | Cuff piping.001": 102,
+      "Bishop sleeve.R | Wrist guard": 144,
+      "Bodice princess seam.002 | Puff.R": 4,
+      "Bodice princess seam.003 | Puff.L": 8,
+      "Brooch.002 | Puff.R": 70,
+      "Cuff piping | Wrist guard": 503,
+      "Cuff piping.001 | Wrist guard": 504,
+      "Cuff piping.002 | Wrist guard.001": 504,
+      "Cuff piping.003 | Wrist guard.001": 507,
+      "Fitted corsage | Puff band": 42,
+      "Fitted corsage | Puff band.001": 42,
+      "Fitted corsage | Puff.L": 140,
+      "Fitted corsage | Puff.R": 133,
+      "Gilt ridge | Petal shoulder.R": 88,
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Mantle back | Puff.L": 25,
+      "Petal shoulder.L | Shoulder finial.001": 32,
+      "Petal shoulder.R | Shoulder finial": 32,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 311,
+      "Puff band.001 | Puff welt.001": 309,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.R | Yoke • piping": 28,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Clavicle_L": [
+        0,
+        -6,
+        0
+      ],
+      "Clavicle_R": [
+        0,
+        6,
+        0
+      ],
+      "LowerArm_L": [
+        -34,
+        0,
+        0
+      ],
+      "LowerArm_R": [
+        -33,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        -9,
+        4,
+        0
+      ],
+      "UpperArm_R": [
+        -9,
+        -4,
+        0
+      ]
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Combo": {
+    "centre_mm": {
+      "Catchlight.L": [
+        30.65533,
+        -143.04578,
+        1462.35872
+      ],
+      "Catchlight.R": [
+        -57.35714,
+        -135.32836,
+        1461.92456
+      ],
+      "Diamond.L": [
+        39.69399,
+        -127.21278,
+        1417.37976
+      ],
+      "Double curl.R": [
+        -49.77578,
+        -121.87835,
+        1406.22975
+      ],
+      "Double curl.R.001": [
+        -50.22334,
+        -130.47432,
+        1424.44374
+      ],
+      "Eye insert.L": [
+        39.65642,
+        -132.26313,
+        1456.29566
+      ],
+      "Eye insert.R": [
+        -53.1666,
+        -130.5669,
+        1454.81532
+      ],
+      "Fringe • centre sweep": [
+        -13.48318,
+        -162.19265,
+        1520.69986
+      ],
+      "Hat bell": [
+        -245.33031,
+        -34.39491,
+        1457.2783
+      ],
+      "Hat bell.001": [
+        235.02841,
+        -43.17302,
+        1464.93946
+      ],
+      "Iris.L": [
+        37.1676,
+        -137.54886,
+        1455.45767
+      ],
+      "Iris.R": [
+        -50.84707,
+        -135.94049,
+        1454.05401
+      ],
+      "Puff.L": [
+        152.21228,
+        -117.07174,
+        1245.68177
+      ],
+      "Puff.R": [
+        -192.68374,
+        54.53163,
+        1259.3744
+      ],
+      "Pupil.L": [
+        37.19747,
+        -139.24761,
+        1456.28502
+      ],
+      "Pupil.R": [
+        -50.96534,
+        -137.63653,
+        1454.87901
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -149.62701,
+        -174.46306,
+        206.59711
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -216.02347,
+        882.49225
+      ],
+      "Wrist guard": [
+        -402.33489,
+        -82.96185,
+        1237.13523
+      ],
+      "Wrist guard.001": [
+        155.72312,
+        -448.60278,
+        1142.56967
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 310,
+      "Belt clasp | Tabard • front": 29,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 42,
+      "Belt gold.001 | Placket": 26,
+      "Belt gold.001 | Placket.001": 14,
+      "Bias braid | Tabard rail": 44,
+      "Bias braid | Tabard • front": 153,
+      "Bias braid.001 | Tabard rail": 42,
+      "Bias braid.001 | Tabard • front": 152,
+      "Bishop sleeve.L | Cuff piping.003": 88,
+      "Bishop sleeve.L | Wrist guard.001": 136,
+      "Bishop sleeve.R | Cuff piping.001": 164,
+      "Bishop sleeve.R | Wrist guard": 156,
+      "Bodice princess seam | Fitted corsage": 216,
+      "Bodice princess seam.002 | Fitted corsage": 215,
+      "Bodice princess seam.003 | Fitted corsage": 215,
+      "Boot shaft | Curled shoe.R": 183,
+      "Boot shaft | Shoe braid": 130,
+      "Brooch | Puff.R": 58,
+      "Brooch.001 | Puff.L": 66,
+      "Brooch.002 | Puff.R": 70,
+      "Cabochon | Fitted corsage": 28,
+      "Cabochon | Heart yoke": 11,
+      "Cabochon | Placket": 28,
+      "Cabochon.001 | Placket": 28,
+      "Cabochon.002 | Fitted corsage": 27,
+      "Cabochon.002 | Placket.001": 31,
+      "Cabochon.003 | Placket.001": 28,
+      "Circlet • lower piping | Circlet • satin gold": 509,
+      "Circlet • satin gold | Circlet • upper piping": 513,
+      "Circlet • satin gold | Head pad": 272,
+      "Crown petal | Crown petal.015": 75,
+      "Crown petal.007 | Crown petal.008": 74,
+      "Crown swirl | Opaque underlayer": 131,
+      "Cuff piping | Wrist guard": 509,
+      "Cuff piping.001 | Wrist guard": 500,
+      "Cuff piping.002 | Wrist guard.001": 507,
+      "Cuff piping.003 | Wrist guard.001": 505,
+      "Fitted corsage | Placket.001": 104,
+      "Fitted corsage | Puff.L": 127,
+      "Fitted corsage | Puff.R": 112,
+      "Fitted corsage | Yoke • piping": 330,
+      "Fitted corsage | Yoke • piping.001": 299,
+      "Gilt ridge | Petal shoulder.R": 90,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Petal shoulder.L": 186,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hat bell | Hat keyhole.001": 50,
+      "Hat bell | Hat slit": 117,
+      "Hat bell | Hat slit.001": 111,
+      "Hat bell | Hat stud": 78,
+      "Hat bell.001 | Hat keyhole.003": 49,
+      "Hat bell.001 | Hat stud.001": 77,
+      "Hat keyhole | Hat slit": 37,
+      "Hat keyhole.001 | Hat slit.001": 37,
+      "Heart yoke | Placket": 6,
+      "Heart yoke | Puff.L": 21,
+      "Heart yoke | Puff.R": 28,
+      "Heart yoke | Yoke • piping": 174,
+      "Hip bridge | Trousers.L": 158,
+      "Hip bridge | Trousers.R": 160,
+      "Hip skirt.R | Skirt border": 71,
+      "Hip skirt.R | Skirt hem": 135,
+      "Hook | Horn • solid R": 25,
+      "Hook.001 | Horn • check L": 25,
+      "Horn • check L | Horn • solid R": 91,
+      "Mantle back | Puff.L": 24,
+      "Mantle back | Puff.R": 17,
+      "Mantle back | Yoke • piping.001": 169,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Placket | Yoke • piping": 22,
+      "Placket.001 | Yoke • piping.001": 12,
+      "Puff band | Puff welt": 311,
+      "Puff band.001 | Puff welt.001": 310,
+      "Puff.R | Yoke • piping": 32,
+      "Sash | Skirt border.001": 12,
+      "Shoe bell | Shoe slit": 116,
+      "Shoe bell | Shoe stud": 78,
+      "Shoe bell.001 | Shoe stud.001": 77,
+      "Shoe keyhole.001 | Shoe slit.001": 36,
+      "Skirt border | Skirt hem": 25,
+      "Skirt border.001 | Skirt hem": 22,
+      "Sole lily | Sole lily.001": 36,
+      "Sole lily | Sole lily.002": 25,
+      "Sole lily.001 | Sole lily.002": 34,
+      "Tabard point | Tabard rail": 23,
+      "Tabard point | Tabard rail.001": 19,
+      "Tabard point | Tabard • front": 117,
+      "Tabard rail | Tabard • front": 94,
+      "Tabard rail.001 | Tabard • front": 94
+    },
+    "contacts": 513,
+    "controls": {
+      "Chest": [
+        1,
+        0,
+        -13
+      ],
+      "Curl": 11,
+      "Foot_R": [
+        -20,
+        0,
+        0
+      ],
+      "Head": [
+        5,
+        0,
+        21
+      ],
+      "Jaw_Open": 0.34,
+      "LowerArm_L": [
+        -18,
+        0,
+        0
+      ],
+      "LowerArm_R": [
+        -85,
+        0,
+        0
+      ],
+      "LowerLeg_R": [
+        74,
+        0,
+        0
+      ],
+      "Smile": 0.2,
+      "Spine": [
+        4,
+        0,
+        -9
+      ],
+      "TabardFront": [
+        -42,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        -57,
+        -28,
+        0
+      ],
+      "UpperArm_R": [
+        -12,
+        55,
+        0
+      ],
+      "UpperLeg_R": [
+        -46,
+        5,
+        0
+      ],
+      "Wink_R": 0.8
+    },
+    "lost": [
+      "Bodice princess seam.002 | Puff.R",
+      "Bodice princess seam.003 | Puff.L",
+      "Brooch.003 | Gilt ridge.004",
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Curious": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Curious": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Determined": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Determined": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Digits": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Curl": 18
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Dodge": {
+    "centre_mm": {
+      "Catchlight.L": [
+        -84.66891,
+        -173.01848,
+        1455.55316
+      ],
+      "Catchlight.R": [
+        -170.75874,
+        -168.6873,
+        1436.16951
+      ],
+      "Diamond.L": [
+        -66.71416,
+        -159.26184,
+        1412.6129
+      ],
+      "Double curl.R": [
+        -151.89404,
+        -157.93249,
+        1382.60887
+      ],
+      "Double curl.R.001": [
+        -155.96954,
+        -165.56086,
+        1400.80335
+      ],
+      "Eye insert.L": [
+        -74.87003,
+        -162.23822,
+        1450.88265
+      ],
+      "Eye insert.R": [
+        -165.28132,
+        -164.15381,
+        1429.82769
+      ],
+      "Fringe • centre sweep": [
+        -139.66039,
+        -190.70777,
+        1504.35392
+      ],
+      "Hat bell": [
+        -356.02921,
+        -75.36344,
+        1386.0838
+      ],
+      "Hat bell.001": [
+        111.84873,
+        -65.4503,
+        1495.04368
+      ],
+      "Iris.L": [
+        -76.98656,
+        -167.65177,
+        1449.8584
+      ],
+      "Iris.R": [
+        -162.71443,
+        -169.46813,
+        1429.89411
+      ],
+      "Puff.L": [
+        106.82649,
+        -110.70121,
+        1268.88916
+      ],
+      "Puff.R": [
+        -238.99928,
+        46.53954,
+        1201.05701
+      ],
+      "Pupil.L": [
+        -77.08868,
+        -169.30187,
+        1450.77377
+      ],
+      "Pupil.R": [
+        -162.96085,
+        -171.12129,
+        1430.77588
+      ],
+      "Sole.L": [
+        456.41222,
+        -109.23253,
+        134.40756
+      ],
+      "Sole.R": [
+        -268.35372,
+        -77.15061,
+        46.43843
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -167.85118,
+        839.64252
+      ],
+      "Wrist guard": [
+        -429.38938,
+        291.75029,
+        1028.49298
+      ],
+      "Wrist guard.001": [
+        194.71343,
+        -384.50009,
+        1133.81785
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 316,
+      "Ankle welt.001 | Gather.001": 312,
+      "Belt clasp | Tabard • front": 27,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 26,
+      "Belt gold.001 | Placket": 26,
+      "Belt gold.001 | Placket.001": 14,
+      "Bias braid | Tabard rail": 35,
+      "Bias braid | Tabard • front": 153,
+      "Bias braid.001 | Tabard rail": 38,
+      "Bias braid.001 | Tabard • front": 151,
+      "Bishop sleeve.L | Cuff piping.003": 122,
+      "Bishop sleeve.L | Wrist guard.001": 162,
+      "Bodice princess seam | Fitted corsage": 214,
+      "Bodice princess seam.001 | Fitted corsage": 220,
+      "Bodice princess seam.002 | Fitted corsage": 217,
+      "Bodice princess seam.003 | Fitted corsage": 215,
+      "Boot piping | Boot shaft": 258,
+      "Boot piping.001 | Boot shaft.001": 262,
+      "Boot shaft | Shoe braid": 128,
+      "Boot shaft.001 | Curled shoe.L": 173,
+      "Boot shaft.001 | Shoe braid.002": 124,
+      "Brooch | Puff.R": 56,
+      "Brooch.001 | Puff.L": 62,
+      "Brooch.002 | Puff.R": 72,
+      "Brooch.003 | Gilt ridge.004": 4,
+      "Brooch.003 | Puff.L": 72,
+      "Cabochon | Fitted corsage": 28,
+      "Cabochon | Heart yoke": 11,
+      "Cabochon | Placket": 28,
+      "Cabochon.001 | Placket": 28,
+      "Cabochon.002 | Fitted corsage": 27,
+      "Cabochon.002 | Mantle back": 29,
+      "Cabochon.002 | Placket.001": 31,
+      "Cabochon.003 | Placket.001": 28,
+      "Circlet • lower piping | Circlet • satin gold": 511,
+      "Circlet • satin gold | Circlet • upper piping": 516,
+      "Circlet • satin gold | Head pad": 271,
+      "Collar inset | Fan pleats": 256,
+      "Crown petal | Crown petal.015": 74,
+      "Crown petal.007 | Crown petal.008": 73,
+      "Crown petal.011 | Nape feather.021": 101,
+      "Crown swirl | Opaque underlayer": 130,
+      "Cuff piping | Wrist guard": 504,
+      "Cuff piping.001 | Wrist guard": 503,
+      "Cuff piping.002 | Wrist guard.001": 507,
+      "Cuff piping.003 | Wrist guard.001": 505,
+      "Curled shoe.R | Shoe bell": 121,
+      "Fan pleats | Throat fillet": 594,
+      "Fitted corsage | Placket": 8,
+      "Fitted corsage | Placket.001": 103,
+      "Fitted corsage | Puff.L": 129,
+      "Fitted corsage | Puff.R": 112,
+      "Fitted corsage | Yoke • piping": 330,
+      "Fitted corsage | Yoke • piping.001": 299,
+      "Flyaway.003 | Temple cascade.004": 72,
+      "Gilt ridge | Petal shoulder.R": 88,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Heart yoke": 10,
+      "Gilt ridge.002 | Petal shoulder.R": 183,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hat bell | Hat keyhole": 50,
+      "Hat bell | Hat keyhole.001": 49,
+      "Hat bell | Hat slit": 117,
+      "Hat bell | Hat slit.001": 111,
+      "Hat bell | Hat stud": 77,
+      "Hat bell.001 | Hat keyhole.002": 49,
+      "Hat bell.001 | Hat keyhole.003": 49,
+      "Hat bell.001 | Hat stud.001": 75,
+      "Hat keyhole | Hat slit": 37,
+      "Hat keyhole.001 | Hat slit.001": 37,
+      "Heart yoke | Placket": 6,
+      "Heart yoke | Puff.L": 21,
+      "Heart yoke | Puff.R": 27,
+      "Heart yoke | Throat fillet": 140,
+      "Heart yoke | Yoke • piping": 175,
+      "Hip bridge | Trousers.L": 149,
+      "Hip bridge | Trousers.R": 157,
+      "Hip skirt.L | Skirt border.002": 70,
+      "Hip skirt.L | Skirt hem.001": 131,
+      "Hip skirt.R | Skirt hem": 133,
+      "Hook | Horn • solid R": 25,
+      "Hook.001 | Horn • check L": 25,
+      "Horn • check L | Horn • solid R": 89,
+      "Mantle back | Puff.L": 24,
+      "Mantle back | Puff.R": 22,
+      "Mantle back | Yoke • piping.001": 172,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Placket | Yoke • piping": 22,
+      "Placket.001 | Yoke • piping.001": 12,
+      "Puff band | Puff welt": 310,
+      "Puff band.001 | Puff welt.001": 311,
+      "Puff.R | Yoke • piping.001": 38,
+      "Shoe bell | Shoe keyhole": 49,
+      "Shoe bell | Shoe stud": 78,
+      "Shoe keyhole.001 | Shoe slit.001": 36,
+      "Shoe keyhole.002 | Shoe slit.002": 37,
+      "Skirt border | Skirt hem": 25,
+      "Skirt border.001 | Skirt hem": 28,
+      "Skirt border.003 | Skirt hem.001": 27,
+      "Sole lily | Sole lily.001": 34,
+      "Sole lily.003 | Sole lily.004": 35,
+      "Sole lily.003 | Sole lily.005": 28,
+      "Sole lily.004 | Sole lily.005": 35,
+      "Tabard point | Tabard rail": 26,
+      "Tabard point | Tabard rail.001": 22,
+      "Tabard point | Tabard • front": 118,
+      "Tabard rail.001 | Tabard • front": 92
+    },
+    "contacts": 515,
+    "controls": {
+      "Chest": [
+        6,
+        -7,
+        -7
+      ],
+      "Determined": 0.85,
+      "Foot_L": [
+        -12,
+        0,
+        0
+      ],
+      "Foot_R": [
+        -10,
+        0,
+        0
+      ],
+      "Head": [
+        -4,
+        6,
+        18
+      ],
+      "LowerArm_L": [
+        -48,
+        0,
+        0
+      ],
+      "LowerLeg_L": [
+        31,
+        0,
+        0
+      ],
+      "LowerLeg_R": [
+        23,
+        0,
+        0
+      ],
+      "Spine": [
+        9,
+        -9,
+        -10
+      ],
+      "TabardFront": [
+        -18,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        -35,
+        -23,
+        0
+      ],
+      "UpperArm_R": [
+        26,
+        50,
+        0
+      ],
+      "UpperLeg_L": [
+        -19,
+        -26,
+        0
+      ],
+      "UpperLeg_R": [
+        -13,
+        12,
+        0
+      ]
+    },
+    "lost": [
+      "Bodice princess seam.003 | Puff.L",
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Elbow": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        186.67087,
+        -5.05199,
+        1232.40337
+      ],
+      "Puff.R": [
+        -190.87794,
+        -8.25612,
+        1238.40723
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -254.13186,
+        -133.05284,
+        1286.5946
+      ],
+      "Wrist guard.001": [
+        279.07961,
+        -194.02427,
+        1213.47693
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Bishop sleeve.L | Cuff piping.003": 180,
+      "Bishop sleeve.L | Wrist guard.001": 154,
+      "Bishop sleeve.R | Cuff piping.001": 192,
+      "Bishop sleeve.R | Wrist guard": 164,
+      "Brooch.002 | Puff.R": 70,
+      "Brooch.003 | Puff.L": 72,
+      "Cuff piping | Wrist guard": 503,
+      "Cuff piping.001 | Wrist guard": 504,
+      "Cuff piping.002 | Wrist guard.001": 510,
+      "Cuff piping.003 | Wrist guard.001": 505,
+      "Fitted corsage | Puff.L": 131,
+      "Fitted corsage | Puff.R": 118,
+      "Gilt ridge | Petal shoulder.R": 88,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Heart yoke | Puff.R": 28,
+      "Mantle back | Puff.L": 24,
+      "Mantle back | Puff.R": 17,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 308,
+      "Puff band.001 | Puff welt.001": 308,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 36,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 514,
+    "controls": {
+      "Curl": 16,
+      "LowerArm_L": [
+        -104,
+        0,
+        0
+      ],
+      "LowerArm_R": [
+        -130,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        -17,
+        -21,
+        0
+      ],
+      "UpperArm_R": [
+        -21,
+        29,
+        0
+      ]
+    },
+    "lost": [
+      "Bodice princess seam.002 | Puff.R",
+      "Bodice princess seam.003 | Puff.L",
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Gaze_DL": {
+    "centre_mm": {
+      "Catchlight.L": [
+        39.60123,
+        -96.0618,
+        1481.50003
+      ],
+      "Catchlight.R": [
+        -48.53039,
+        -91.69184,
+        1481.40562
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        45.72658,
+        -91.49449,
+        1473.72418
+      ],
+      "Iris.R": [
+        -42.31397,
+        -93.08549,
+        1473.72418
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        45.99437,
+        -92.89146,
+        1474.73311
+      ],
+      "Pupil.R": [
+        -42.19437,
+        -94.73879,
+        1474.73311
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_X": 1,
+      "Look_Z": -1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Gaze_DR": {
+    "centre_mm": {
+      "Catchlight.L": [
+        35.83951,
+        -97.34531,
+        1481.50003
+      ],
+      "Catchlight.R": [
+        -52.29786,
+        -89.35992,
+        1481.40562
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        42.31397,
+        -93.08549,
+        1473.72418
+      ],
+      "Iris.R": [
+        -45.72658,
+        -91.49449,
+        1473.72418
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        42.19437,
+        -94.73879,
+        1474.73311
+      ],
+      "Pupil.R": [
+        -45.99437,
+        -92.89146,
+        1474.73311
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_X": -1,
+      "Look_Z": -1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Gaze_UL": {
+    "centre_mm": {
+      "Catchlight.L": [
+        39.60123,
+        -95.93201,
+        1483.38086
+      ],
+      "Catchlight.R": [
+        -48.53039,
+        -91.56433,
+        1483.28932
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        45.72658,
+        -91.55427,
+        1475.43045
+      ],
+      "Iris.R": [
+        -42.31397,
+        -93.14527,
+        1475.43046
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        45.99437,
+        -92.94958,
+        1476.63306
+      ],
+      "Pupil.R": [
+        -42.19437,
+        -94.79691,
+        1476.63307
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_X": 1,
+      "Look_Z": 1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Gaze_UR": {
+    "centre_mm": {
+      "Catchlight.L": [
+        35.83951,
+        -97.21551,
+        1483.38086
+      ],
+      "Catchlight.R": [
+        -52.29786,
+        -89.23242,
+        1483.28932
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        42.31397,
+        -93.14527,
+        1475.43045
+      ],
+      "Iris.R": [
+        -45.72658,
+        -91.55427,
+        1475.43046
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        42.19437,
+        -94.79691,
+        1476.63306
+      ],
+      "Pupil.R": [
+        -45.99437,
+        -92.94958,
+        1476.63307
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_X": -1,
+      "Look_Z": 1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Gaze_blink": {
+    "centre_mm": {
+      "Catchlight.L": [
+        38.6608,
+        -96.32205,
+        1482.91071
+      ],
+      "Catchlight.R": [
+        -49.47226,
+        -91.04456,
+        1482.81845
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.87342,
+        -91.96688,
+        1475.00393
+      ],
+      "Iris.R": [
+        -43.16712,
+        -92.76234,
+        1475.00394
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        45.04437,
+        -93.43136,
+        1476.15813
+      ],
+      "Pupil.R": [
+        -43.14437,
+        -94.35531,
+        1476.15814
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Blink_L": 0.5,
+      "Blink_R": 0.5,
+      "Look_X": 1,
+      "Look_Z": 1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "IK_mix": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        177.41322,
+        4.46488,
+        1223.69823
+      ],
+      "Puff.R": [
+        -177.41318,
+        4.46486,
+        1223.69811
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        99.24587,
+        -39.01292,
+        1.91217
+      ],
+      "Sole.R": [
+        -99.24586,
+        -39.01288,
+        1.91218
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -138.18503,
+        826.58288
+      ],
+      "Wrist guard": [
+        -298.6758,
+        -94.18989,
+        907.94475
+      ],
+      "Wrist guard.001": [
+        298.6758,
+        -94.18989,
+        907.94475
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 304,
+      "Belt clasp | Tabard • front": 25,
+      "Belt gold | Tabard • front": 24,
+      "Bishop sleeve.L | Cuff piping.003": 86,
+      "Bishop sleeve.L | Wrist guard.001": 136,
+      "Bishop sleeve.R | Cuff piping.001": 86,
+      "Bishop sleeve.R | Wrist guard": 134,
+      "Bodice princess seam.002 | Puff.R": 12,
+      "Brooch | Puff.R": 58,
+      "Brooch.002 | Puff.R": 70,
+      "Brooch.003 | Puff.L": 72,
+      "Cuff piping | Wrist guard": 505,
+      "Cuff piping.001 | Wrist guard": 504,
+      "Cuff piping.002 | Wrist guard.001": 507,
+      "Cuff piping.003 | Wrist guard.001": 502,
+      "Fitted corsage | Puff.L": 139,
+      "Fitted corsage | Puff.R": 130,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hip bridge | Trousers.R": 157,
+      "Hip skirt.L | Skirt hem.001": 135,
+      "Hip skirt.R | Skirt hem": 135,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 306,
+      "Puff band.001 | Puff welt.001": 308,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 36,
+      "Shoe bell | Shoe keyhole": 49,
+      "Shoe bell | Shoe slit": 116,
+      "Shoe bell | Shoe stud": 79,
+      "Shoe bell.001 | Shoe keyhole.002": 50,
+      "Shoe bell.001 | Shoe stud.001": 77,
+      "Shoe keyhole | Shoe slit": 36,
+      "Shoe keyhole.002 | Shoe slit.002": 37,
+      "Skirt border.001 | Skirt hem": 29,
+      "Skirt border.003 | Skirt hem.001": 23,
+      "Sole lily | Sole lily.002": 28,
+      "Sole lily.003 | Sole lily.004": 35,
+      "Sole lily.003 | Sole lily.005": 28,
+      "Sole lily.004 | Sole lily.005": 37,
+      "Tabard point | Tabard rail.001": 24,
+      "Tabard point | Tabard • front": 118,
+      "Tabard rail | Tabard • front": 90,
+      "Tabard rail.001 | Tabard • front": 92
+    },
+    "contacts": 516,
+    "controls": {
+      "@IK_Foot_L": [
+        0.015,
+        -0.02,
+        0.025
+      ],
+      "@IK_Foot_R": [
+        -0.015,
+        -0.02,
+        0.025
+      ],
+      "@IK_Hand_L": [
+        0.09,
+        -0.19,
+        0.13
+      ],
+      "@IK_Hand_R": [
+        -0.09,
+        -0.19,
+        0.13
+      ],
+      "@Pole_Elbow_L": [
+        0.0,
+        0,
+        0
+      ],
+      "@Pole_Elbow_R": [
+        -0.0,
+        0,
+        0
+      ],
+      "@Pole_Knee_L": [
+        0.0,
+        0,
+        0
+      ],
+      "@Pole_Knee_R": [
+        -0.0,
+        0,
+        0
+      ],
+      "IK_Arm_L": 0.5,
+      "IK_Arm_R": 0.5,
+      "IK_Leg_L": 0.5,
+      "IK_Leg_R": 0.5,
+      "TabardFront": [
+        -6.0,
+        0,
+        0
+      ]
+    },
+    "lost": [
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "IK_pole": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        185.40976,
+        -0.04958,
+        1229.99181
+      ],
+      "Puff.R": [
+        -185.40989,
+        -0.04962,
+        1229.99164
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        113.28134,
+        -37.94161,
+        14.96403
+      ],
+      "Sole.R": [
+        -113.28131,
+        -37.94161,
+        14.96402
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -153.35815,
+        832.33988
+      ],
+      "Wrist guard": [
+        -339.27471,
+        -165.8131,
+        978.3737
+      ],
+      "Wrist guard.001": [
+        339.27454,
+        -165.81311,
+        978.37348
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 305,
+      "Ankle welt.001 | Gather.001": 303,
+      "Belt clasp | Tabard • front": 26,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 26,
+      "Bias braid | Tabard rail": 35,
+      "Bishop sleeve.L | Cuff piping.003": 106,
+      "Bishop sleeve.L | Wrist guard.001": 156,
+      "Bishop sleeve.R | Cuff piping.001": 102,
+      "Bishop sleeve.R | Wrist guard": 142,
+      "Bodice princess seam.002 | Puff.R": 4,
+      "Bodice princess seam.003 | Puff.L": 4,
+      "Brooch.002 | Puff.R": 70,
+      "Cuff piping | Wrist guard": 504,
+      "Cuff piping.001 | Wrist guard": 504,
+      "Cuff piping.002 | Wrist guard.001": 508,
+      "Cuff piping.003 | Wrist guard.001": 502,
+      "Curled shoe.L | Shoe bell.001": 122,
+      "Fitted corsage | Puff.L": 131,
+      "Fitted corsage | Puff.R": 122,
+      "Gilt ridge.001 | Petal shoulder.R": 89,
+      "Gilt ridge.002 | Petal shoulder.R": 187,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.004 | Petal shoulder.L": 89,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hip bridge | Trousers.L": 163,
+      "Hip bridge | Trousers.R": 161,
+      "Hip skirt.L | Skirt hem.001": 135,
+      "Hip skirt.R | Skirt border": 75,
+      "Hip skirt.R | Skirt hem": 134,
+      "Mantle back | Puff.L": 25,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 308,
+      "Puff band.001 | Puff welt.001": 308,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 36,
+      "Shoe bell | Shoe keyhole": 49,
+      "Shoe bell | Shoe stud": 77,
+      "Shoe bell.001 | Shoe keyhole.002": 50,
+      "Shoe bell.001 | Shoe slit.002": 117,
+      "Shoe bell.001 | Shoe stud.001": 78,
+      "Shoe keyhole.002 | Shoe slit.002": 37,
+      "Skirt border | Skirt hem": 25,
+      "Skirt border.001 | Skirt hem": 29,
+      "Skirt border.003 | Skirt hem.001": 25,
+      "Sole lily | Sole lily.002": 26,
+      "Sole lily.001 | Sole lily.002": 35,
+      "Sole lily.003 | Sole lily.004": 39,
+      "Sole lily.003 | Sole lily.005": 27,
+      "Sole lily.004 | Sole lily.005": 41,
+      "Tabard point | Tabard • front": 119,
+      "Tabard rail.001 | Tabard • front": 92
+    },
+    "contacts": 516,
+    "controls": {
+      "@IK_Foot_L": [
+        0.015,
+        -0.02,
+        0.025
+      ],
+      "@IK_Foot_R": [
+        -0.015,
+        -0.02,
+        0.025
+      ],
+      "@IK_Hand_L": [
+        0.09,
+        -0.19,
+        0.13
+      ],
+      "@IK_Hand_R": [
+        -0.09,
+        -0.19,
+        0.13
+      ],
+      "@Pole_Elbow_L": [
+        0.074,
+        0,
+        0
+      ],
+      "@Pole_Elbow_R": [
+        -0.074,
+        0,
+        0
+      ],
+      "@Pole_Knee_L": [
+        0.048,
+        0,
+        0
+      ],
+      "@Pole_Knee_R": [
+        -0.048,
+        0,
+        0
+      ],
+      "IK_Arm_L": 1.0,
+      "IK_Arm_R": 1.0,
+      "IK_Leg_L": 1.0,
+      "IK_Leg_R": 1.0,
+      "TabardFront": [
+        -12.0,
+        0,
+        0
+      ]
+    },
+    "lost": [
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "IK_reach": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        182.90135,
+        0.87752,
+        1227.79103
+      ],
+      "Puff.R": [
+        -182.90128,
+        0.87751,
+        1227.79077
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        109.09813,
+        -40.13256,
+        14.94525
+      ],
+      "Sole.R": [
+        -109.09811,
+        -40.13262,
+        14.94532
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -153.35815,
+        832.33988
+      ],
+      "Wrist guard": [
+        -336.22517,
+        -165.70273,
+        976.31719
+      ],
+      "Wrist guard.001": [
+        336.22515,
+        -165.70267,
+        976.31719
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 304,
+      "Ankle welt.001 | Gather.001": 305,
+      "Belt clasp | Tabard • front": 26,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 26,
+      "Bias braid | Tabard rail": 35,
+      "Bishop sleeve.L | Cuff piping.003": 106,
+      "Bishop sleeve.L | Wrist guard.001": 156,
+      "Bishop sleeve.R | Cuff piping.001": 102,
+      "Bishop sleeve.R | Wrist guard": 142,
+      "Bodice princess seam.002 | Puff.R": 12,
+      "Bodice princess seam.003 | Puff.L": 16,
+      "Brooch.001 | Puff.L": 54,
+      "Brooch.002 | Puff.R": 70,
+      "Brooch.003 | Gilt ridge.004": 10,
+      "Brooch.003 | Puff.L": 72,
+      "Cuff piping | Wrist guard": 502,
+      "Cuff piping.001 | Wrist guard": 503,
+      "Cuff piping.002 | Wrist guard.001": 504,
+      "Cuff piping.003 | Wrist guard.001": 509,
+      "Fitted corsage | Puff.L": 131,
+      "Fitted corsage | Puff.R": 124,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Petal shoulder.R": 187,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hip bridge | Trousers.L": 163,
+      "Hip bridge | Trousers.R": 161,
+      "Hip skirt.L | Skirt hem.001": 137,
+      "Hip skirt.R | Skirt border": 74,
+      "Mantle back | Puff.L": 24,
+      "Mantle back | Puff.R": 17,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 309,
+      "Puff band.001 | Puff welt.001": 313,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 36,
+      "Shoe bell | Shoe slit": 116,
+      "Shoe bell | Shoe stud": 77,
+      "Shoe bell.001 | Shoe slit.002": 117,
+      "Shoe bell.001 | Shoe stud.001": 80,
+      "Skirt border | Skirt hem": 27,
+      "Skirt border.001 | Skirt hem": 29,
+      "Skirt border.002 | Skirt hem.001": 28,
+      "Skirt border.003 | Skirt hem.001": 24,
+      "Sole lily | Sole lily.001": 34,
+      "Sole lily | Sole lily.002": 29,
+      "Sole lily.001 | Sole lily.002": 38,
+      "Sole lily.003 | Sole lily.004": 39,
+      "Sole lily.003 | Sole lily.005": 28,
+      "Sole lily.004 | Sole lily.005": 43,
+      "Tabard point | Tabard • front": 119,
+      "Tabard rail.001 | Tabard • front": 92
+    },
+    "contacts": 516,
+    "controls": {
+      "@IK_Foot_L": [
+        0.015,
+        -0.02,
+        0.025
+      ],
+      "@IK_Foot_R": [
+        -0.015,
+        -0.02,
+        0.025
+      ],
+      "@IK_Hand_L": [
+        0.09,
+        -0.19,
+        0.13
+      ],
+      "@IK_Hand_R": [
+        -0.09,
+        -0.19,
+        0.13
+      ],
+      "@Pole_Elbow_L": [
+        0.0,
+        0,
+        0
+      ],
+      "@Pole_Elbow_R": [
+        -0.0,
+        0,
+        0
+      ],
+      "@Pole_Knee_L": [
+        0.0,
+        0,
+        0
+      ],
+      "@Pole_Knee_R": [
+        -0.0,
+        0,
+        0
+      ],
+      "IK_Arm_L": 1.0,
+      "IK_Arm_R": 1.0,
+      "IK_Leg_L": 1.0,
+      "IK_Leg_R": 1.0,
+      "TabardFront": [
+        -12.0,
+        0,
+        0
+      ]
+    },
+    "lost": [
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "IK_rest": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.7265,
+        8.73499,
+        1220.78294
+      ],
+      "Puff.R": [
+        -171.72649,
+        8.735,
+        1220.78294
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.49253,
+        -37.75337,
+        -3.36618
+      ],
+      "Sole.R": [
+        -90.49249,
+        -37.75335,
+        -3.36616
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.24984,
+        -5.00013,
+        871.2499
+      ],
+      "Wrist guard.001": [
+        253.24984,
+        -5.00013,
+        871.2499
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 300,
+      "Ankle welt.001 | Gather.001": 299,
+      "Cuff piping | Wrist guard": 498,
+      "Cuff piping.001 | Wrist guard": 499,
+      "Cuff piping.002 | Wrist guard.001": 496,
+      "Cuff piping.003 | Wrist guard.001": 498,
+      "Curled shoe.L | Shoe bell.001": 122,
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Hip skirt.R | Skirt border": 71,
+      "Petal shoulder.R | Shoulder finial": 32,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 306,
+      "Puff band.001 | Puff welt.001": 306,
+      "Shoe bell | Shoe keyhole": 49,
+      "Shoe bell | Shoe stud": 79,
+      "Shoe bell.001 | Shoe stud.001": 79,
+      "Shoe keyhole.001 | Shoe slit.001": 36,
+      "Skirt border | Skirt hem": 25,
+      "Skirt border.003 | Skirt hem.001": 22,
+      "Sole lily | Sole lily.001": 36,
+      "Sole lily | Sole lily.002": 29,
+      "Sole lily.001 | Sole lily.002": 37,
+      "Sole lily.003 | Sole lily.004": 39,
+      "Sole lily.003 | Sole lily.005": 27,
+      "Sole lily.004 | Sole lily.005": 38
+    },
+    "contacts": 518,
+    "controls": {
+      "@IK_Foot_L": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "@IK_Foot_R": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "@IK_Hand_L": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "@IK_Hand_R": [
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "@Pole_Elbow_L": [
+        0.0,
+        0,
+        0
+      ],
+      "@Pole_Elbow_R": [
+        -0.0,
+        0,
+        0
+      ],
+      "@Pole_Knee_L": [
+        0.0,
+        0,
+        0
+      ],
+      "@Pole_Knee_R": [
+        -0.0,
+        0,
+        0
+      ],
+      "IK_Arm_L": 1.0,
+      "IK_Arm_R": 1.0,
+      "IK_Leg_L": 1.0,
+      "IK_Leg_R": 1.0,
+      "TabardFront": [
+        -0.0,
+        0,
+        0
+      ]
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Jaw_Open": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Jaw_Open": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Knockback": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        581.06835,
+        1385.22057
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        585.95122,
+        1381.42464
+      ],
+      "Diamond.L": [
+        45.75,
+        559.06172,
+        1342.71516
+      ],
+      "Double curl.R": [
+        -43.96869,
+        554.49207,
+        1333.37205
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        561.91333,
+        1352.10079
+      ],
+      "Eye insert.L": [
+        46.42516,
+        584.01909,
+        1372.99088
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        584.01909,
+        1372.99088
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        610.53514,
+        1440.12478
+      ],
+      "Hat bell": [
+        -240.25002,
+        651.38181,
+        1309.14565
+      ],
+      "Hat bell.001": [
+        240.25002,
+        651.38181,
+        1309.14565
+      ],
+      "Iris.L": [
+        44.02027,
+        579.7928,
+        1376.33606
+      ],
+      "Iris.R": [
+        -44.02027,
+        579.7928,
+        1376.33606
+      ],
+      "Puff.L": [
+        184.19893,
+        507.26134,
+        1144.35906
+      ],
+      "Puff.R": [
+        -186.70031,
+        509.38115,
+        1144.78761
+      ],
+      "Pupil.L": [
+        44.09437,
+        579.23582,
+        1378.14035
+      ],
+      "Pupil.R": [
+        -44.09437,
+        579.23582,
+        1378.14035
+      ],
+      "Sole.L": [
+        90.493,
+        -35.85594,
+        12.27821
+      ],
+      "Sole.R": [
+        -90.49328,
+        -119.65661,
+        121.8581
+      ],
+      "Tabard • back": [
+        0.0,
+        471.66433,
+        708.36114
+      ],
+      "Tabard • front": [
+        0.0,
+        180.65115,
+        846.56383
+      ],
+      "Wrist guard": [
+        -374.86582,
+        207.19186,
+        1150.66283
+      ],
+      "Wrist guard.001": [
+        322.32447,
+        199.56204,
+        1215.82233
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 299,
+      "Belt clasp | Tabard • front": 28,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 26,
+      "Bias braid | Tabard rail": 35,
+      "Bias braid | Tabard • front": 153,
+      "Bias braid.001 | Tabard rail": 41,
+      "Bias braid.001 | Tabard • front": 151,
+      "Bishop sleeve.L | Cuff piping.003": 96,
+      "Bishop sleeve.L | Wrist guard.001": 142,
+      "Bodice princess seam.001 | Fitted corsage": 212,
+      "Bodice princess seam.002 | Fitted corsage": 215,
+      "Bodice princess seam.003 | Fitted corsage": 215,
+      "Brooch | Puff.R": 68,
+      "Brooch.001 | Puff.L": 64,
+      "Brooch.002 | Gilt ridge.001": 4,
+      "Brooch.002 | Puff.R": 70,
+      "Brooch.003 | Gilt ridge.004": 4,
+      "Cabochon.002 | Placket.001": 30,
+      "Collar inset | Fan pleats": 255,
+      "Crown petal | Crown petal.015": 75,
+      "Crown petal.007 | Crown petal.008": 74,
+      "Crown petal.011 | Nape feather.021": 101,
+      "Crown swirl | Opaque underlayer": 130,
+      "Cuff piping | Wrist guard": 501,
+      "Cuff piping.001 | Wrist guard": 503,
+      "Cuff piping.002 | Wrist guard.001": 507,
+      "Cuff piping.003 | Wrist guard.001": 507,
+      "Fan pleats | Throat fillet": 593,
+      "Fitted corsage | Placket.001": 102,
+      "Fitted corsage | Puff.L": 125,
+      "Fitted corsage | Puff.R": 117,
+      "Gilt ridge | Petal shoulder.R": 88,
+      "Gilt ridge.001 | Petal shoulder.R": 89,
+      "Gilt ridge.002 | Petal shoulder.R": 181,
+      "Gilt ridge.004 | Petal shoulder.L": 90,
+      "Gilt ridge.005 | Petal shoulder.L": 184,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hat bell | Hat stud": 77,
+      "Hat bell.001 | Hat stud.001": 77,
+      "Heart yoke | Puff.L": 21,
+      "Heart yoke | Puff.R": 28,
+      "Heart yoke | Yoke • piping": 174,
+      "Hip bridge | Trousers.R": 164,
+      "Hip skirt.L | Skirt hem.001": 137,
+      "Hip skirt.R | Skirt border": 71,
+      "Hip skirt.R | Skirt hem": 130,
+      "Hook | Horn • solid R": 26,
+      "Hook.001 | Horn • check L": 26,
+      "Mantle back | Puff.L": 24,
+      "Mantle back | Puff.R": 15,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Puff band | Puff welt": 311,
+      "Puff band.001 | Puff welt.001": 310,
+      "Puff.R | Yoke • piping": 28,
+      "Sash | Skirt border.001": 12,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 76,
+      "Skirt border | Skirt hem": 25,
+      "Skirt border.001 | Skirt hem": 25,
+      "Sole lily | Sole lily.002": 25,
+      "Sole lily.001 | Sole lily.002": 35,
+      "Sole lily.003 | Sole lily.004": 38,
+      "Sole lily.004 | Sole lily.005": 38,
+      "Tabard point | Tabard rail.001": 24,
+      "Tabard point | Tabard • front": 118,
+      "Tabard rail | Tabard • front": 93,
+      "Tabard rail.001 | Tabard • front": 93,
+      "Tabard rail.002 | Tabard • back": 91,
+      "Tabard rail.003 | Tabard • back": 88
+    },
+    "contacts": 514,
+    "controls": {
+      "Head": [
+        -7,
+        0,
+        0
+      ],
+      "LowerArm_L": [
+        -22,
+        0,
+        0
+      ],
+      "LowerLeg_R": [
+        37,
+        0,
+        0
+      ],
+      "Root": [
+        -24,
+        0,
+        0
+      ],
+      "Spine": [
+        -6,
+        0,
+        0
+      ],
+      "Surprised": 1,
+      "TabardFront": [
+        -23,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        -51,
+        -28,
+        0
+      ],
+      "UpperArm_R": [
+        -48,
+        33,
+        0
+      ],
+      "UpperLeg_R": [
+        -27,
+        0,
+        0
+      ]
+    },
+    "lost": [
+      "Bodice princess seam.002 | Puff.R",
+      "Bodice princess seam.003 | Puff.L",
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Laugh": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Laugh": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Leg_extreme": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        180.99207,
+        8.73517,
+        1225.98621
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        163.09404,
+        -138.78445,
+        366.21664
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -237.50881,
+        922.96263
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        332.27876,
+        -5.0,
+        900.83989
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt.001 | Gather.001": 328,
+      "Belt clasp | Tabard • front": 29,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 49,
+      "Bias braid | Tabard rail": 42,
+      "Bias braid | Tabard • front": 156,
+      "Bias braid.001 | Tabard • front": 154,
+      "Bodice princess seam.003 | Puff.L": 16,
+      "Boot shaft.001 | Shoe braid.002": 102,
+      "Cuff piping.002 | Wrist guard.001": 501,
+      "Cuff piping.003 | Wrist guard.001": 500,
+      "Curled shoe.L | Shoe bell.001": 122,
+      "Curled shoe.L | Sole.L": 174,
+      "Fitted corsage | Puff.L": 137,
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Hip bridge | Trousers.L": 174,
+      "Hip skirt.L | Skirt border.002": 69,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Placket | Sash": 10,
+      "Puff band.001 | Puff welt.001": 305,
+      "Puff.L | Yoke • piping.001": 36,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe keyhole.002": 49,
+      "Shoe bell.001 | Shoe slit.002": 117,
+      "Shoe bell.001 | Shoe stud.001": 79,
+      "Shoe keyhole.002 | Shoe slit.002": 37,
+      "Skirt border.002 | Skirt hem.001": 28,
+      "Skirt border.003 | Skirt hem.001": 23,
+      "Sole lily.003 | Sole lily.004": 35,
+      "Sole lily.003 | Sole lily.005": 28,
+      "Sole lily.003 | Sole.L": 75,
+      "Sole lily.004 | Sole lily.005": 37,
+      "Sole lily.004 | Sole.L": 67,
+      "Sole lily.005 | Sole.L": 71,
+      "Tabard point | Tabard rail": 25,
+      "Tabard point | Tabard rail.001": 21,
+      "Tabard point | Tabard • front": 121,
+      "Tabard rail | Tabard • front": 93,
+      "Tabard rail.001 | Tabard • front": 94
+    },
+    "contacts": 517,
+    "controls": {
+      "Foot_L": [
+        -36,
+        0,
+        0
+      ],
+      "LowerLeg_L": [
+        105,
+        0,
+        0
+      ],
+      "TabardFront": [
+        -59,
+        0,
+        0
+      ],
+      "Toe_L": [
+        -14,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        0,
+        -12,
+        0
+      ],
+      "UpperLeg_L": [
+        -58,
+        -8,
+        0
+      ]
+    },
+    "lost": [
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Look_down": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.79139,
+        1480.55962
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.60494,
+        1480.46377
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.2767,
+        1472.87105
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.2767,
+        1472.87105
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.80551,
+        1473.78313
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.80551,
+        1473.78313
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_Z": -1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Look_left": {
+    "centre_mm": {
+      "Catchlight.L": [
+        41.4821,
+        -95.23621,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -46.64666,
+        -92.69327,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        47.43288,
+        -90.63402,
+        1474.57732
+      ],
+      "Iris.R": [
+        -40.60766,
+        -93.81643,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        47.89437,
+        -91.88744,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -40.29437,
+        -95.57741,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_X": 1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Look_right": {
+    "centre_mm": {
+      "Catchlight.L": [
+        33.95864,
+        -97.79865,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -54.1816,
+        -88.03403,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        40.60766,
+        -93.81643,
+        1474.57732
+      ],
+      "Iris.R": [
+        -47.43288,
+        -90.63402,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        40.29437,
+        -95.57741,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -47.89437,
+        -91.88744,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_X": -1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Look_up": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.5318,
+        1484.32127
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.34992,
+        1484.23116
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.39626,
+        1476.28359
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.39626,
+        1476.28359
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.92175,
+        1477.58304
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.92175,
+        1477.58305
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Look_Z": 1
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Mouth_Frown": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Mouth_Frown": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Mouth_Open": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Mouth_Open": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Neutral": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {},
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Sad": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Sad": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Shoulder": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        203.29167,
+        -7.96309,
+        1297.97398
+      ],
+      "Puff.R": [
+        -204.62945,
+        18.66948,
+        1277.35085
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -542.47132,
+        76.48166,
+        1189.10252
+      ],
+      "Wrist guard.001": [
+        485.69721,
+        -196.15332,
+        1340.20561
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Bishop sleeve.L | Cuff piping.003": 98,
+      "Bishop sleeve.L | Wrist guard.001": 148,
+      "Brooch | Puff.R": 54,
+      "Brooch.002 | Puff.R": 74,
+      "Brooch.003 | Gilt ridge.004": 4,
+      "Cuff piping | Wrist guard": 506,
+      "Cuff piping.001 | Wrist guard": 502,
+      "Cuff piping.002 | Wrist guard.001": 509,
+      "Cuff piping.003 | Wrist guard.001": 506,
+      "Fitted corsage | Puff.L": 114,
+      "Fitted corsage | Puff.R": 109,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Heart yoke": 10,
+      "Gilt ridge.002 | Petal shoulder.R": 196,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Petal shoulder.L": 198,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Mantle back | Puff.L": 25,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 313,
+      "Puff band.001 | Puff welt.001": 313,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 34,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 514,
+    "controls": {
+      "Clavicle_L": [
+        0,
+        -11,
+        0
+      ],
+      "Clavicle_R": [
+        0,
+        9,
+        0
+      ],
+      "LowerArm_L": [
+        -23,
+        0,
+        0
+      ],
+      "UpperArm_L": [
+        -20,
+        -71,
+        0
+      ],
+      "UpperArm_R": [
+        12,
+        53,
+        0
+      ]
+    },
+    "lost": [
+      "Bodice princess seam.002 | Puff.R",
+      "Bodice princess seam.003 | Puff.L",
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Smile": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Smile": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Surprised": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Surprised": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Thigh": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -183.66943,
+        -1.02776,
+        1228.69413
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -142.72279,
+        -375.43704,
+        285.52662
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -242.12216,
+        938.51187
+      ],
+      "Wrist guard": [
+        -354.04879,
+        -86.00097,
+        924.7016
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Ankle welt | Gather": 303,
+      "Belt clasp | Tabard • front": 29,
+      "Belt gold | Tabard rail": 69,
+      "Belt gold | Tabard • front": 64,
+      "Bias braid | Tabard rail": 42,
+      "Bias braid | Tabard • front": 156,
+      "Bias braid.001 | Tabard rail": 38,
+      "Bias braid.001 | Tabard • front": 154,
+      "Bodice princess seam.002 | Puff.R": 4,
+      "Brooch.002 | Puff.R": 70,
+      "Cuff piping | Wrist guard": 502,
+      "Cuff piping.001 | Wrist guard": 500,
+      "Curled shoe.R | Shoe bell": 121,
+      "Fitted corsage | Puff.R": 124,
+      "Gilt ridge.001 | Petal shoulder.R": 89,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Hip bridge | Trousers.L": 162,
+      "Hip bridge | Trousers.R": 182,
+      "Hip skirt.R | Skirt border": 74,
+      "Hip skirt.R | Skirt hem": 132,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Puff band | Puff welt": 312,
+      "Sash | Skirt border.001": 12,
+      "Shoe bell | Shoe keyhole": 49,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77,
+      "Skirt border | Skirt hem": 25,
+      "Skirt border.001 | Skirt hem": 26,
+      "Sole lily | Sole lily.001": 36,
+      "Sole lily.001 | Sole lily.002": 32,
+      "Tabard point | Tabard rail": 25,
+      "Tabard point | Tabard rail.001": 19,
+      "Tabard point | Tabard • front": 118,
+      "Tabard rail | Tabard • front": 94,
+      "Tabard rail.001 | Tabard • front": 94
+    },
+    "contacts": 517,
+    "controls": {
+      "LowerLeg_R": [
+        71,
+        0,
+        0
+      ],
+      "TabardFront": [
+        -65,
+        0,
+        0
+      ],
+      "UpperArm_R": [
+        -12,
+        16,
+        0
+      ],
+      "UpperLeg_R": [
+        -65,
+        5,
+        0
+      ]
+    },
+    "lost": [
+      "Fitted corsage | Puff band"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Thinking": {
+    "centre_mm": {
+      "Catchlight.L": [
+        40.29418,
+        -95.667,
+        1483.28185
+      ],
+      "Catchlight.R": [
+        -47.83639,
+        -91.97091,
+        1483.19016
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        46.35521,
+        -91.22977,
+        1475.34063
+      ],
+      "Iris.R": [
+        -41.68533,
+        -93.40705,
+        1475.34064
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        46.69437,
+        -92.57357,
+        1476.53305
+      ],
+      "Pupil.R": [
+        -41.49437,
+        -95.10056,
+        1476.53305
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Thinking": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Twist": {
+    "centre_mm": {
+      "Catchlight.L": [
+        49.6639,
+        -93.94329,
+        1482.44033
+      ],
+      "Catchlight.R": [
+        -38.6742,
+        -95.46416,
+        1482.34735
+      ],
+      "Diamond.L": [
+        56.96529,
+        -85.26881,
+        1435.25
+      ],
+      "Double curl.R": [
+        -32.58398,
+        -91.12248,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -32.11819,
+        -96.4465,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        57.48871,
+        -83.50501,
+        1474.44906
+      ],
+      "Eye insert.R": [
+        -35.00828,
+        -91.59744,
+        1474.44907
+      ],
+      "Fringe • centre sweep": [
+        7.81013,
+        -107.15031,
+        1544.02237
+      ],
+      "Hat bell": [
+        -236.13306,
+        -16.62008,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        242.5383,
+        25.25823,
+        1464.00011
+      ],
+      "Iris.L": [
+        55.56261,
+        -89.08256,
+        1474.5772
+      ],
+      "Iris.R": [
+        -32.14291,
+        -96.75579,
+        1474.5772
+      ],
+      "Puff.L": [
+        155.14457,
+        -99.63188,
+        1234.29335
+      ],
+      "Puff.R": [
+        -157.35559,
+        101.8754,
+        1229.71592
+      ],
+      "Pupil.L": [
+        55.76983,
+        -90.60095,
+        1475.68296
+      ],
+      "Pupil.R": [
+        -32.08332,
+        -98.28709,
+        1475.68297
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -307.15664,
+        210.47481,
+        922.60508
+      ],
+      "Wrist guard.001": [
+        190.9235,
+        -371.97006,
+        1030.62645
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Belt gold.001 | Placket": 26,
+      "Belt gold.001 | Placket.001": 14,
+      "Bishop sleeve.L | Cuff piping.003": 106,
+      "Bishop sleeve.L | Wrist guard.001": 152,
+      "Bodice princess seam | Fitted corsage": 220,
+      "Bodice princess seam.002 | Fitted corsage": 219,
+      "Bodice princess seam.003 | Fitted corsage": 217,
+      "Brooch | Puff.R": 58,
+      "Brooch.001 | Puff.L": 58,
+      "Brooch.002 | Puff.R": 70,
+      "Brooch.003 | Puff.L": 72,
+      "Cabochon | Fitted corsage": 28,
+      "Cabochon | Heart yoke": 11,
+      "Cabochon | Placket": 28,
+      "Cabochon.001 | Placket": 28,
+      "Cabochon.002 | Placket.001": 30,
+      "Cabochon.003 | Placket.001": 28,
+      "Circlet • lower piping | Circlet • satin gold": 509,
+      "Circlet • satin gold | Circlet • upper piping": 513,
+      "Circlet • satin gold | Head pad": 271,
+      "Collar inset | Fan pleats": 256,
+      "Crown petal | Crown petal.015": 75,
+      "Crown petal.007 | Crown petal.008": 73,
+      "Cuff piping | Wrist guard": 501,
+      "Cuff piping.001 | Wrist guard": 506,
+      "Cuff piping.002 | Wrist guard.001": 503,
+      "Cuff piping.003 | Wrist guard.001": 508,
+      "Fan pleats | Throat fillet": 596,
+      "Fitted corsage | Placket.001": 99,
+      "Fitted corsage | Puff.L": 129,
+      "Fitted corsage | Puff.R": 119,
+      "Fitted corsage | Throat fillet": 52,
+      "Fitted corsage | Yoke • piping": 330,
+      "Flyaway.003 | Temple cascade.004": 72,
+      "Gilt ridge | Petal shoulder.R": 88,
+      "Gilt ridge.001 | Petal shoulder.R": 90,
+      "Gilt ridge.002 | Petal shoulder.R": 183,
+      "Gilt ridge.002 | Shoulder finial": 24,
+      "Gilt ridge.005 | Petal shoulder.L": 181,
+      "Gilt ridge.005 | Shoulder finial.001": 24,
+      "Hat bell | Hat slit": 117,
+      "Hat bell | Hat slit.001": 111,
+      "Hat bell | Hook": 67,
+      "Hat bell.001 | Hat keyhole.002": 49,
+      "Hat bell.001 | Hat keyhole.003": 49,
+      "Hat bell.001 | Hat slit.002": 117,
+      "Hat bell.001 | Hat slit.003": 111,
+      "Hat bell.001 | Hat stud.001": 74,
+      "Hat stud | Hook": 104,
+      "Heart yoke | Placket": 6,
+      "Heart yoke | Puff.L": 21,
+      "Heart yoke | Puff.R": 28,
+      "Heart yoke | Throat fillet": 138,
+      "Heart yoke | Yoke • piping": 173,
+      "Hook.001 | Horn • check L": 25,
+      "Horn • check L | Horn • solid R": 83,
+      "Mantle back | Puff.L": 25,
+      "Mantle back | Puff.R": 15,
+      "Mantle back | Throat fillet": 102,
+      "Mantle back | Yoke • piping.001": 172,
+      "Petal shoulder.L | Shoulder finial.001": 34,
+      "Petal shoulder.R | Shoulder finial": 34,
+      "Placket | Sash": 10,
+      "Placket | Yoke • piping": 22,
+      "Placket.001 | Yoke • piping.001": 12,
+      "Puff band | Puff welt": 311,
+      "Puff band.001 | Puff welt.001": 313,
+      "Puff.L | Yoke • piping": 26,
+      "Puff.L | Yoke • piping.001": 36,
+      "Puff.R | Yoke • piping": 32,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 514,
+    "controls": {
+      "Chest": [
+        0,
+        0,
+        -16
+      ],
+      "Head": [
+        0,
+        0,
+        22
+      ],
+      "LowerArm_L": [
+        -28,
+        0,
+        0
+      ],
+      "Neck": [
+        0,
+        0,
+        12
+      ],
+      "Spine": [
+        0,
+        0,
+        -13
+      ],
+      "UpperArm_L": [
+        -25,
+        -21,
+        0
+      ],
+      "UpperArm_R": [
+        6,
+        18,
+        0
+      ]
+    },
+    "lost": [
+      "Bodice princess seam.003 | Puff.L",
+      "Fitted corsage | Placket",
+      "Fitted corsage | Puff band",
+      "Fitted corsage | Puff band.001"
+    ],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Wink_L": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Wink_L": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  },
+  "Wink_R": {
+    "centre_mm": {
+      "Catchlight.L": [
+        37.72037,
+        -96.6878,
+        1482.44045
+      ],
+      "Catchlight.R": [
+        -50.41413,
+        -90.50372,
+        1482.34747
+      ],
+      "Diamond.L": [
+        45.75,
+        -88.68269,
+        1435.25
+      ],
+      "Double curl.R": [
+        -43.96869,
+        -86.70935,
+        1425.03817
+      ],
+      "Double curl.R.001": [
+        -43.96869,
+        -92.0537,
+        1444.46183
+      ],
+      "Eye insert.L": [
+        46.42516,
+        -86.97122,
+        1474.44918
+      ],
+      "Eye insert.R": [
+        -46.42516,
+        -86.97122,
+        1474.44919
+      ],
+      "Fringe • centre sweep": [
+        -5.1252,
+        -106.19678,
+        1544.02237
+      ],
+      "Hat bell": [
+        -240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Hat bell.001": [
+        240.24998,
+        5.25,
+        1464.00011
+      ],
+      "Iris.L": [
+        44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Iris.R": [
+        -44.02027,
+        -92.35968,
+        1474.57732
+      ],
+      "Puff.L": [
+        171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Puff.R": [
+        -171.72666,
+        8.73517,
+        1220.78295
+      ],
+      "Pupil.L": [
+        44.09437,
+        -93.89034,
+        1475.68308
+      ],
+      "Pupil.R": [
+        -44.09437,
+        -93.89034,
+        1475.68309
+      ],
+      "Sole.L": [
+        90.493,
+        -37.75,
+        -3.36719
+      ],
+      "Sole.R": [
+        -90.49299,
+        -37.75,
+        -3.36719
+      ],
+      "Tabard • back": [
+        0.0,
+        142.77029,
+        838.96325
+      ],
+      "Tabard • front": [
+        0.0,
+        -122.4965,
+        822.43383
+      ],
+      "Wrist guard": [
+        -253.25003,
+        -5.00001,
+        871.25024
+      ],
+      "Wrist guard.001": [
+        253.25003,
+        -5.00001,
+        871.25024
+      ]
+    },
+    "changed_tri_pair_counts": {
+      "Gilt ridge.002 | Petal shoulder.R": 185,
+      "Placket | Sash": 10,
+      "Shoe bell | Shoe stud": 76,
+      "Shoe bell.001 | Shoe stud.001": 77
+    },
+    "contacts": 518,
+    "controls": {
+      "Wink_R": 1.0
+    },
+    "lost": [],
+    "new": {},
+    "self_pairs": {},
+    "triangles": 172294,
+    "zero": {}
+  }
+}

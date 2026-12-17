@@ -1,0 +1,165 @@
+{
+ "actions": {
+  "Attack": {
+   "lost_across_samples": [
+    "Bodice princess seam.002 | Puff.R",
+    "Bodice princess seam.003 | Puff.L",
+    "Crown petal.001 | Flick.001",
+    "Crown petal.014 | Flick",
+    "Fitted corsage | Puff band",
+    "Fitted corsage | Puff band.001",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 516,
+   "min_contacts": 511,
+   "new_pairs": 0,
+   "samples": 21,
+   "self_pairs": 0,
+   "zero_area": 0
+  },
+  "Fall": {
+   "lost_across_samples": [
+    "Bodice princess seam.002 | Puff.R",
+    "Bodice princess seam.003 | Puff.L",
+    "Crown petal.001 | Flick.001",
+    "Crown petal.014 | Flick",
+    "Fitted corsage | Placket",
+    "Fitted corsage | Puff band",
+    "Fitted corsage | Puff band.001",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 516,
+   "min_contacts": 510,
+   "new_pairs": 0,
+   "samples": 31,
+   "self_pairs": 0,
+   "zero_area": 0
+  },
+  "Hit": {
+   "lost_across_samples": [
+    "Bodice princess seam.002 | Puff.R",
+    "Bodice princess seam.003 | Puff.L",
+    "Crown petal.001 | Flick.001",
+    "Crown petal.014 | Flick",
+    "Fitted corsage | Placket",
+    "Fitted corsage | Puff band",
+    "Fitted corsage | Puff band.001",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 516,
+   "min_contacts": 511,
+   "new_pairs": 0,
+   "samples": 17,
+   "self_pairs": 0,
+   "zero_area": 0
+  },
+  "Idle": {
+   "lost_across_samples": [
+    "Crown petal.001 | Flick.001",
+    "Crown petal.014 | Flick",
+    "Fitted corsage | Placket",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 518,
+   "min_contacts": 513,
+   "new_pairs": 0,
+   "samples": 41,
+   "self_pairs": 0,
+   "zero_area": 0
+  },
+  "Run": {
+   "lost_across_samples": [
+    "Bodice princess seam.002 | Puff.R",
+    "Bodice princess seam.003 | Puff.L",
+    "Crown petal.001 | Flick.001",
+    "Fitted corsage | Puff band",
+    "Fitted corsage | Puff band.001",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 514,
+   "min_contacts": 513,
+   "new_pairs": 0,
+   "samples": 21,
+   "self_pairs": 0,
+   "zero_area": 0
+  },
+  "SkillCast1": {
+   "lost_across_samples": [
+    "Bodice princess seam.002 | Puff.R",
+    "Bodice princess seam.003 | Puff.L",
+    "Brooch.003 | Gilt ridge.004",
+    "Crown petal.001 | Flick.001",
+    "Crown petal.014 | Flick",
+    "Fitted corsage | Placket",
+    "Fitted corsage | Puff band",
+    "Fitted corsage | Puff band.001",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 516,
+   "min_contacts": 508,
+   "new_pairs": 0,
+   "samples": 31,
+   "self_pairs": 0,
+   "zero_area": 0
+  },
+  "Walk": {
+   "lost_across_samples": [
+    "Crown petal.001 | Flick.001",
+    "Fitted corsage | Puff band",
+    "Fitted corsage | Puff band.001",
+    "Flyaway.001 | Opaque underlayer",
+    "Flyaway.004 | Opaque underlayer"
+   ],
+   "max_contacts": 515,
+   "min_contacts": 513,
+   "new_pairs": 0,
+   "samples": 21,
+   "self_pairs": 0,
+   "zero_area": 0
+  }
+ },
+ "cage": 28,
+ "frames": {
+  "lost_across_samples": [
+   "Bodice princess seam.002 | Puff.R",
+   "Bodice princess seam.003 | Puff.L",
+   "Brooch.003 | Gilt ridge.004",
+   "Crown petal.001 | Flick.001",
+   "Crown petal.014 | Flick",
+   "Fitted corsage | Placket",
+   "Fitted corsage | Puff band",
+   "Fitted corsage | Puff band.001",
+   "Flyaway.001 | Opaque underlayer",
+   "Flyaway.004 | Opaque underlayer"
+  ],
+  "max_contacts": 518,
+  "min_contacts": 508,
+  "new_pairs": 0,
+  "samples": 183,
+  "self_pairs": 0,
+  "zero_area": 0
+ },
+ "poses": {
+  "lost_across_samples": [
+   "Bodice princess seam.002 | Puff.R",
+   "Bodice princess seam.003 | Puff.L",
+   "Brooch.003 | Gilt ridge.004",
+   "Fitted corsage | Placket",
+   "Fitted corsage | Puff band",
+   "Fitted corsage | Puff band.001"
+  ],
+  "max_contacts": 518,
+  "min_contacts": 513,
+  "new_pairs": 0,
+  "samples": 40,
+  "self_pairs": 0,
+  "zero_area": 0
+ },
+ "sha256": "5976161bbe1f4cd195404f5096702f18d02e69bd5de08ee87511c6d38d692072"
+}

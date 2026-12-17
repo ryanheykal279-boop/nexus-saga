@@ -1,0 +1,716 @@
+{
+  "IK": {
+    "IK_mix": {
+      "LowerArm_L": {
+        "joint_mm": [
+          230.77726364135742,
+          -7.277464494109154,
+          1062.6139640808105
+        ],
+        "offset_mm": 34.51663290311222,
+        "target_error_mm": 125.094468
+      },
+      "LowerArm_R": {
+        "joint_mm": [
+          -230.77726364135742,
+          -7.2774626314640045,
+          1062.6139640808105
+        ],
+        "offset_mm": 34.516631638338026,
+        "target_error_mm": 125.094468
+      },
+      "LowerLeg_L": {
+        "joint_mm": [
+          74.7065469622612,
+          -58.15663933753967,
+          442.910760641098
+        ],
+        "offset_mm": 41.468753799513706,
+        "target_error_mm": 20.370141
+      },
+      "LowerLeg_R": {
+        "joint_mm": [
+          -74.7065618634224,
+          -58.156635612249374,
+          442.9107904434204
+        ],
+        "offset_mm": 41.46875265493494,
+        "target_error_mm": 20.370124
+      }
+    },
+    "IK_pole": {
+      "LowerArm_L": {
+        "joint_mm": [
+          267.6270008087158,
+          -24.83496442437172,
+          1083.6280584335327
+        ],
+        "offset_mm": 79.42365485228376,
+        "target_error_mm": 0.007885
+      },
+      "LowerArm_R": {
+        "joint_mm": [
+          -267.6270008087158,
+          -24.83496442437172,
+          1083.6280584335327
+        ],
+        "offset_mm": 79.42365485228376,
+        "target_error_mm": 0.007885
+      },
+      "LowerLeg_L": {
+        "joint_mm": [
+          88.41259777545929,
+          -99.81368482112885,
+          452.0004391670227
+        ],
+        "offset_mm": 84.90106529053647,
+        "target_error_mm": 0.007394
+      },
+      "LowerLeg_R": {
+        "joint_mm": [
+          -88.41261267662048,
+          -99.81369227170944,
+          452.0004689693451
+        ],
+        "offset_mm": 84.90108611545165,
+        "target_error_mm": 0.0074
+      }
+    },
+    "IK_reach": {
+      "LowerArm_L": {
+        "joint_mm": [
+          256.1616897583008,
+          -25.822393596172333,
+          1076.8659114837646
+        ],
+        "offset_mm": 68.74729469175782,
+        "target_error_mm": 0.007896
+      },
+      "LowerArm_R": {
+        "joint_mm": [
+          -256.1616897583008,
+          -25.822393596172333,
+          1076.8659114837646
+        ],
+        "offset_mm": 68.74729469175782,
+        "target_error_mm": 0.007896
+      },
+      "LowerLeg_L": {
+        "joint_mm": [
+          72.70815968513489,
+          -98.65418821573257,
+          451.6356289386749
+        ],
+        "offset_mm": 82.85030783770327,
+        "target_error_mm": 0.007235
+      },
+      "LowerLeg_R": {
+        "joint_mm": [
+          -72.70817458629608,
+          -98.65419566631317,
+          451.6356885433197
+        ],
+        "offset_mm": 82.85031708081311,
+        "target_error_mm": 0.007239
+      }
+    },
+    "IK_rest": {
+      "LowerArm_L": {
+        "joint_mm": [
+          205.00005781650543,
+          13.999897986650467,
+          1054.0001392364502
+        ],
+        "offset_mm": 0.00016810307975662487,
+        "target_error_mm": 0.000197
+      },
+      "LowerArm_R": {
+        "joint_mm": [
+          -205.00005781650543,
+          13.999897986650467,
+          1054.0001392364502
+        ],
+        "offset_mm": 0.00016810307975662487,
+        "target_error_mm": 0.000225
+      },
+      "LowerLeg_L": {
+        "joint_mm": [
+          75.99983364343643,
+          -17.001423984766006,
+          438.0002021789551
+        ],
+        "offset_mm": 0.0014475808950897189,
+        "target_error_mm": 0.000772
+      },
+      "LowerLeg_R": {
+        "joint_mm": [
+          -75.99983364343643,
+          -17.001476138830185,
+          438.00029158592224
+        ],
+        "offset_mm": 0.001513916910545679,
+        "target_error_mm": 0.000796
+      }
+    },
+    "Neutral": {
+      "LowerArm_L": {
+        "joint_mm": [
+          204.99998331069946,
+          13.999993912875652,
+          1054.0000200271606
+        ],
+        "offset_mm": 1.626484952547865e-05,
+        "target_error_mm": 6.7e-05
+      },
+      "LowerArm_R": {
+        "joint_mm": [
+          -204.99998331069946,
+          13.999993912875652,
+          1054.0000200271606
+        ],
+        "offset_mm": 1.626484952547865e-05,
+        "target_error_mm": 6.7e-05
+      },
+      "LowerLeg_L": {
+        "joint_mm": [
+          75.99999010562897,
+          -16.999993473291397,
+          438.0000829696655
+        ],
+        "offset_mm": 9.00257078826023e-05,
+        "target_error_mm": 9.9e-05
+      },
+      "LowerLeg_R": {
+        "joint_mm": [
+          -76.00000500679016,
+          -16.999997198581696,
+          438.0000829696655
+        ],
+        "offset_mm": 8.979417974646352e-05,
+        "target_error_mm": 9.8e-05
+      }
+    }
+  },
+  "actions": {
+    "Attack": {
+      "curves": 146,
+      "loop": false,
+      "samples": 21,
+      "seconds": 1.0
+    },
+    "Fall": {
+      "curves": 146,
+      "loop": false,
+      "samples": 31,
+      "seconds": 1.5
+    },
+    "Hit": {
+      "curves": 146,
+      "loop": false,
+      "samples": 17,
+      "seconds": 0.8
+    },
+    "Idle": {
+      "curves": 146,
+      "loop": true,
+      "samples": 41,
+      "seconds": 2.0
+    },
+    "Run": {
+      "curves": 146,
+      "loop": true,
+      "samples": 21,
+      "seconds": 1.0
+    },
+    "SkillCast1": {
+      "curves": 146,
+      "loop": false,
+      "samples": 31,
+      "seconds": 1.5
+    },
+    "Walk": {
+      "curves": 146,
+      "loop": true,
+      "samples": 21,
+      "seconds": 1.0
+    }
+  },
+  "base_triangles": 352692,
+  "base_vertices": 179734,
+  "bind": {
+    "Ankle welt": 2,
+    "Ankle welt.001": 2,
+    "Bell cap": 1,
+    "Bell cap.001": 1,
+    "Belt clasp": 1,
+    "Belt gold": 1,
+    "Belt gold.001": 1,
+    "Bias braid": 2,
+    "Bias braid.001": 2,
+    "Bishop sleeve.L": 2,
+    "Bishop sleeve.R": 2,
+    "Bodice princess seam": 2,
+    "Bodice princess seam.001": 2,
+    "Bodice princess seam.002": 2,
+    "Bodice princess seam.003": 2,
+    "Boot piping": 2,
+    "Boot piping.001": 2,
+    "Boot shaft": 3,
+    "Boot shaft.001": 3,
+    "Brooch": 1,
+    "Brooch.001": 1,
+    "Brooch.002": 2,
+    "Brooch.003": 2,
+    "Brow.L": "Head",
+    "Brow.R": "Head",
+    "Cabochon": 2,
+    "Cabochon.001": 2,
+    "Cabochon.002": 1,
+    "Cabochon.003": 2,
+    "Catchlight.L": "Eye_L",
+    "Catchlight.R": "Eye_R",
+    "Circlet underfelt": 1,
+    "Circlet • lower piping": 1,
+    "Circlet • satin gold": 1,
+    "Circlet • upper piping": 1,
+    "Collar inset": 2,
+    "Crown petal": 1,
+    "Crown petal.001": 1,
+    "Crown petal.002": 1,
+    "Crown petal.003": 2,
+    "Crown petal.004": 2,
+    "Crown petal.005": 2,
+    "Crown petal.006": 2,
+    "Crown petal.007": 2,
+    "Crown petal.008": 2,
+    "Crown petal.009": 2,
+    "Crown petal.010": 2,
+    "Crown petal.011": 2,
+    "Crown petal.012": 2,
+    "Crown petal.013": 1,
+    "Crown petal.014": 1,
+    "Crown petal.015": 1,
+    "Crown swirl": 1,
+    "Cuff piping": 2,
+    "Cuff piping.001": 1,
+    "Cuff piping.002": 2,
+    "Cuff piping.003": 1,
+    "Curled shoe.L": 2,
+    "Curled shoe.R": 2,
+    "Diamond.L": "Head",
+    "Double curl.R": "Head",
+    "Double curl.R.001": "Head",
+    "Ear • helix L": "Head",
+    "Ear • helix R": "Head",
+    "Eye insert.L": "Eye_L",
+    "Eye insert.R": "Eye_R",
+    "Fan pleats": 2,
+    "Fitted corsage": 2,
+    "Flick": 2,
+    "Flick.001": 2,
+    "Flyaway": 2,
+    "Flyaway.001": 2,
+    "Flyaway.002": 2,
+    "Flyaway.003": 2,
+    "Flyaway.004": 2,
+    "Flyaway.005": 2,
+    "Fold accent.L": "Head",
+    "Fold accent.R": "Head",
+    "Fringe • arch": 2,
+    "Fringe • arch.001": 2,
+    "Fringe • centre sweep": 2,
+    "Fringe • inner": 2,
+    "Fringe • split": 2,
+    "Fringe • split tip": 2,
+    "Fringe • split tip.001": 2,
+    "Gather": 2,
+    "Gather.001": 2,
+    "Gilt ridge": 4,
+    "Gilt ridge.001": 4,
+    "Gilt ridge.002": 4,
+    "Gilt ridge.003": 4,
+    "Gilt ridge.004": 4,
+    "Gilt ridge.005": 4,
+    "Hat bell": 1,
+    "Hat bell.001": 1,
+    "Hat keyhole": 1,
+    "Hat keyhole.001": 1,
+    "Hat keyhole.002": 1,
+    "Hat keyhole.003": 1,
+    "Hat slit": 1,
+    "Hat slit.001": 1,
+    "Hat slit.002": 1,
+    "Hat slit.003": 1,
+    "Hat stud": 1,
+    "Hat stud.001": 1,
+    "Head pad": 1,
+    "Heart yoke": 2,
+    "Hip bridge": 3,
+    "Hip skirt.L": 2,
+    "Hip skirt.R": 2,
+    "Hook": 1,
+    "Hook.001": 1,
+    "Horn • check L": 2,
+    "Horn • solid R": 2,
+    "Iris rim.L": "Eye_L",
+    "Iris rim.R": "Eye_R",
+    "Iris.L": "Eye_L",
+    "Iris.R": "Eye_R",
+    "Lash.L": "Head",
+    "Lash.L.001": "Head",
+    "Lash.R": "Head",
+    "Lash.R.001": "Head",
+    "Lower arc.L": "Eye_L",
+    "Lower arc.R": "Eye_R",
+    "Lower line.L": "Head",
+    "Lower line.R": "Head",
+    "Mantle back": 2,
+    "Marisa • continuous anatomy": 6,
+    "Nape feather": 2,
+    "Nape feather.001": 2,
+    "Nape feather.002": 2,
+    "Nape feather.003": 2,
+    "Nape feather.004": 2,
+    "Nape feather.005": 2,
+    "Nape feather.006": 2,
+    "Nape feather.007": 2,
+    "Nape feather.008": 2,
+    "Nape feather.009": 2,
+    "Nape feather.010": 2,
+    "Nape feather.011": 2,
+    "Nape feather.012": 2,
+    "Nape feather.013": 2,
+    "Nape feather.014": 2,
+    "Nape feather.015": 2,
+    "Nape feather.016": 2,
+    "Nape feather.017": 2,
+    "Nape feather.018": 2,
+    "Nape feather.019": 2,
+    "Nape feather.020": 2,
+    "Nape feather.021": 2,
+    "Nape feather.022": 2,
+    "Nape feather.023": 2,
+    "Opaque underlayer": 1,
+    "Outer flick.L": "Head",
+    "Outer flick.R": "Head",
+    "Petal shoulder.L": 4,
+    "Petal shoulder.R": 4,
+    "Pin light.L": "Eye_L",
+    "Pin light.R": "Eye_R",
+    "Placket": 2,
+    "Placket.001": 2,
+    "Puff band": 1,
+    "Puff band.001": 1,
+    "Puff welt": 1,
+    "Puff welt.001": 1,
+    "Puff.L": 4,
+    "Puff.R": 4,
+    "Pupil.L": "Eye_L",
+    "Pupil.R": "Eye_R",
+    "Quilted lining": 1,
+    "Sash": 1,
+    "Shoe bell": 1,
+    "Shoe bell.001": 1,
+    "Shoe braid": 1,
+    "Shoe braid.001": 2,
+    "Shoe braid.002": 1,
+    "Shoe braid.003": 2,
+    "Shoe keyhole": 1,
+    "Shoe keyhole.001": 1,
+    "Shoe keyhole.002": 1,
+    "Shoe keyhole.003": 1,
+    "Shoe slit": 1,
+    "Shoe slit.001": 1,
+    "Shoe slit.002": 1,
+    "Shoe slit.003": 1,
+    "Shoe stud": 1,
+    "Shoe stud.001": 1,
+    "Shoulder finial": 3,
+    "Shoulder finial.001": 3,
+    "Skirt border": 2,
+    "Skirt border.001": 2,
+    "Skirt border.002": 2,
+    "Skirt border.003": 2,
+    "Skirt hem": 2,
+    "Skirt hem.001": 2,
+    "Sleeve inset": 1,
+    "Sleeve inset.001": 1,
+    "Sole lily": 2,
+    "Sole lily.001": 2,
+    "Sole lily.002": 2,
+    "Sole lily.003": 2,
+    "Sole lily.004": 2,
+    "Sole lily.005": 2,
+    "Sole.L": 2,
+    "Sole.R": 2,
+    "Tabard point": 1,
+    "Tabard point.001": 1,
+    "Tabard rail": 2,
+    "Tabard rail.001": 2,
+    "Tabard rail.002": 2,
+    "Tabard rail.003": 2,
+    "Tabard • back": 2,
+    "Tabard • front": 2,
+    "Temple cascade": 2,
+    "Temple cascade.001": 2,
+    "Temple cascade.002": 2,
+    "Temple cascade.003": 2,
+    "Temple cascade.004": 2,
+    "Temple cascade.005": 2,
+    "Temple • upsweep": 2,
+    "Temple • upsweep.001": 2,
+    "Throat fillet": 2,
+    "Toe scroll": 2,
+    "Toe scroll.001": 2,
+    "Toe scroll.002": 2,
+    "Toe scroll.003": 2,
+    "Trousers.L": 2,
+    "Trousers.R": 2,
+    "Upper line.L": "Head",
+    "Upper line.R": "Head",
+    "Wrist guard": 2,
+    "Wrist guard.001": 2,
+    "Wrist ruffle": 2,
+    "Wrist ruffle.001": 2,
+    "Yoke • piping": 2,
+    "Yoke • piping.001": 2
+  },
+  "body_max_mm": {
+    "Annoyed": 6.8966,
+    "Asymmetric": 396.3893,
+    "Blink_L": 17.4809,
+    "Blink_R": 17.4809,
+    "Close": 303.2194,
+    "Combo": 753.6053,
+    "Curious": 3.1038,
+    "Determined": 4.1954,
+    "Digits": 23.0288,
+    "Dodge": 675.8112,
+    "Elbow": 774.4516,
+    "Gaze_DL": 0.0,
+    "Gaze_DR": 0.0,
+    "Gaze_UL": 0.0,
+    "Gaze_UR": 0.0,
+    "Gaze_blink": 8.7405,
+    "IK_mix": 178.1559,
+    "IK_pole": 341.4257,
+    "IK_reach": 348.4364,
+    "IK_rest": 0.001,
+    "Jaw_Open": 9.5613,
+    "Knockback": 766.2947,
+    "Laugh": 18.9161,
+    "Leg_extreme": 121.0601,
+    "Look_down": 0.0,
+    "Look_left": 0.0,
+    "Look_right": 0.0,
+    "Look_up": 0.0,
+    "Mouth_Frown": 7.434,
+    "Mouth_Open": 4.9669,
+    "Neutral": 0.0,
+    "Sad": 7.1273,
+    "Shoulder": 789.8203,
+    "Smile": 5.8281,
+    "Surprised": 11.0296,
+    "Thigh": 201.2321,
+    "Thinking": 8.0412,
+    "Twist": 579.7984,
+    "Wink_L": 18.9161,
+    "Wink_R": 18.9161
+  },
+  "bones": {
+    "Bell_L": "Horn_L",
+    "Bell_R": "Horn_R",
+    "Chest": "Spine",
+    "Clavicle_L": "Chest",
+    "Clavicle_R": "Chest",
+    "Eye_L": "Head",
+    "Eye_R": "Head",
+    "Foot_L": "LowerLeg_L",
+    "Foot_R": "LowerLeg_R",
+    "HairBack": "Head",
+    "HairFront": "Head",
+    "HairSide_L": "Head",
+    "HairSide_R": "Head",
+    "Hand_L": "LowerArm_L",
+    "Hand_R": "LowerArm_R",
+    "Head": "Neck",
+    "Horn_L": "Head",
+    "Horn_R": "Head",
+    "IK_Foot_L": "Root",
+    "IK_Foot_R": "Root",
+    "IK_Hand_L": "Root",
+    "IK_Hand_R": "Root",
+    "Index_L": "Hand_L",
+    "Index_R": "Hand_R",
+    "Jaw": "Head",
+    "Little_L": "Hand_L",
+    "Little_R": "Hand_R",
+    "LowerArm_L": "UpperArm_L",
+    "LowerArm_R": "UpperArm_R",
+    "LowerLeg_L": "UpperLeg_L",
+    "LowerLeg_R": "UpperLeg_R",
+    "Middle_L": "Hand_L",
+    "Middle_R": "Hand_R",
+    "Neck": "Chest",
+    "Pelvis": "Root",
+    "Pole_Elbow_L": "Root",
+    "Pole_Elbow_R": "Root",
+    "Pole_Knee_L": "Root",
+    "Pole_Knee_R": "Root",
+    "Ring_L": "Hand_L",
+    "Ring_R": "Hand_R",
+    "Root": null,
+    "Spine": "Pelvis",
+    "TabardBack": "Pelvis",
+    "TabardFront": "Pelvis",
+    "Thumb_L": "Hand_L",
+    "Thumb_R": "Hand_R",
+    "Toe_L": "Foot_L",
+    "Toe_R": "Foot_R",
+    "UpperArm_L": "Clavicle_L",
+    "UpperArm_R": "Clavicle_R",
+    "UpperLeg_L": "Pelvis",
+    "UpperLeg_R": "Pelvis"
+  },
+  "delta_sizes": {
+    "Annoyed": [
+      449,
+      6.8966
+    ],
+    "Blink_L": [
+      343,
+      17.4809
+    ],
+    "Blink_R": [
+      343,
+      17.4809
+    ],
+    "Curious": [
+      449,
+      3.1038
+    ],
+    "Determined": [
+      320,
+      3.5439
+    ],
+    "Jaw_Open": [
+      451,
+      9.5613
+    ],
+    "Laugh": [
+      1137,
+      18.9161
+    ],
+    "Mouth_Frown": [
+      320,
+      7.434
+    ],
+    "Mouth_Open": [
+      449,
+      4.9669
+    ],
+    "Sad": [
+      320,
+      7.1273
+    ],
+    "Smile": [
+      449,
+      5.8281
+    ],
+    "Surprised": [
+      451,
+      11.0296
+    ],
+    "Thinking": [
+      320,
+      4.7491
+    ],
+    "Wink_L": [
+      663,
+      18.9161
+    ],
+    "Wink_R": [
+      663,
+      18.9161
+    ]
+  },
+  "external": [],
+  "groups": 9,
+  "keys": 86,
+  "marks_and_sclera_error_mm": 7.742870484923667e-05,
+  "materials": 28,
+  "mesh_count": 236,
+  "pole_offset_mm": {
+    "LowerArm_L": 13.347471866325458,
+    "LowerArm_R": 13.347471866325458,
+    "LowerLeg_L": 15.75140928975768,
+    "LowerLeg_R": 15.751408599549714
+  },
+  "pupil_XZ_mm": {
+    "Determined": {
+      "L": [
+        1.5240146922224085e-06,
+        1.5484937776477636e-05
+      ],
+      "R": [
+        -2.2012756062395056e-06,
+        1.111379877016816e-05
+      ]
+    },
+    "Look_down": {
+      "L": [
+        1.5240146922224085e-06,
+        -1.899942171922576
+      ],
+      "R": [
+        -2.2012756062395056e-06,
+        -1.8999465430615818
+      ]
+    },
+    "Look_left": {
+      "L": [
+        3.80000251941226,
+        1.5484937776477636e-05
+      ],
+      "R": [
+        3.7999987941219615,
+        1.111379877016816e-05
+      ]
+    },
+    "Look_right": {
+      "L": [
+        -3.7999994713828755,
+        1.5484937776477636e-05
+      ],
+      "R": [
+        -3.800003196673174,
+        1.111379877016816e-05
+      ]
+    },
+    "Look_up": {
+      "L": [
+        1.5240146922224085e-06,
+        1.8999731417981272
+      ],
+      "R": [
+        -2.2012756062395056e-06,
+        1.8999687706591213
+      ]
+    },
+    "Thinking": {
+      "L": [
+        2.600000832600813,
+        0.8499777194348468
+      ],
+      "R": [
+        2.5999971073105144,
+        0.84997334829584
+      ]
+    }
+  },
+  "sha256": "5976161bbe1f4cd195404f5096702f18d02e69bd5de08ee87511c6d38d692072",
+  "shape_drivers": 71,
+  "source_sha256": "9ee53b27619ac03a64c5b5417952910f459bb6387f771a7d241cedac0af82675",
+  "version": "4.3.2",
+  "world_neutral_max_m": 1.2338530392705795e-07
+}
