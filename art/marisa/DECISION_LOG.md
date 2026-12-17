@@ -1,3 +1,12 @@
+# E05 · Keputusan
+
+- Mandat pengasas menggantikan hentian D04 untuk rig, shape keys, ujian deformasi dan penerbitan E05 sahaja. Tiada kebenaran E06.
+- Gunakan FK dengan dua tulang selangka serta kawalan sekunder manual. Pengikatan kepala dan penukaran ruang sebelum skinning mengekalkan graf shader D04. Mata dibatasi mengikut ujian sentuhan.
+- Gunakan pelaras armature dan bentuk relatif berganda pada lapisan mata. Neutral ialah asas. Kekalkan permukaan mulut, wajah, rambut, topi dan pakaian asal.
+- Audit tambahan badan di bawah Mask membawa kepada pembetulan pemberat pelvis. Kekalkan semua calon pemulihan lama di snapshots tempatan. Gunakan ZIP akhir untuk pemulihan bersama GitHub.
+
+---
+
 # D04 · Mandat dan keputusan
 
 - Pengasas meluluskan D04 sahaja pada salinan 003R serta penerbitan ke phase-004-marisa. Hentian lama untuk D04 telah diganti oleh mandat ini. E05 kekal tertangguh.

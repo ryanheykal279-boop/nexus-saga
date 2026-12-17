@@ -1,0 +1,190 @@
+{
+  "blink_left": {
+    "bytes": 778606,
+    "changed_px_L_R_mouth": [
+      14662,
+      0,
+      0
+    ],
+    "dimensions": [
+      1056,
+      876
+    ],
+    "sha256": "2858e0818f22595fe7ddcc3cba736a36f829d588f5ab3f90a889621d8eb86afd"
+  },
+  "blink_right": {
+    "bytes": 779609,
+    "changed_px_L_R_mouth": [
+      0,
+      14588,
+      0
+    ],
+    "dimensions": [
+      1056,
+      876
+    ],
+    "sha256": "22bfac4180012a0a6246237ee3c881fad784213ea9253eaac3794a2376a56532"
+  },
+  "clay_deformation": {
+    "bytes": 539400,
+    "dimensions": [
+      864,
+      1440
+    ],
+    "margins_LTRB": [
+      211,
+      70,
+      199,
+      68
+    ],
+    "sha256": "5fbcaa8e497bfd2e56e99b8efa0860ec58fea709e256cb9b306630e1b9bb52cc"
+  },
+  "elbow_test": {
+    "bytes": 409682,
+    "dimensions": [
+      1056,
+      1112
+    ],
+    "sha256": "45c0430e2b87098e5b19e0afc6567b006c2d9e8b4f179f6275af08c2a22cf320"
+  },
+  "expression_sheet": {
+    "bytes": 3113440,
+    "dimensions": [
+      1720,
+      1712
+    ],
+    "sha256": "79eeaf4a0adc159dafa6a2a262edec1ae974697613b7b7661358ed038f915460"
+  },
+  "face_neutral": {
+    "bytes": 785308,
+    "dimensions": [
+      1056,
+      876
+    ],
+    "sha256": "fffd99a8f9f2f654672156bc8f8746e9063e7fd6793ac0c0aef0f751b8811e98"
+  },
+  "hair_control_test": {
+    "bytes": 619790,
+    "dimensions": [
+      1160,
+      944
+    ],
+    "margins_LTRB": [
+      36,
+      55,
+      36,
+      0
+    ],
+    "sha256": "6e15afe6dab74bf9793c323db6e89e6c58a63eb394984884ed862c5faf610a2b"
+  },
+  "jaw_open": {
+    "bytes": 786237,
+    "changed_px_L_R_mouth": [
+      0,
+      0,
+      4688
+    ],
+    "dimensions": [
+      1056,
+      876
+    ],
+    "sha256": "a70868ca0411995a045d47af61ee0076a8fbfec2dc400d39e96b1d64fdff0e7b"
+  },
+  "knee_test": {
+    "bytes": 410798,
+    "dimensions": [
+      1032,
+      1216
+    ],
+    "margins_LTRB": [
+      264,
+      0,
+      247,
+      52
+    ],
+    "sha256": "16375f430c8d32bf0e4e678c780431803b0d4915678a6a8d8c264eab4505bafd"
+  },
+  "rig_front": {
+    "bytes": 495444,
+    "dimensions": [
+      864,
+      1440
+    ],
+    "margins_LTRB": [
+      195,
+      71,
+      195,
+      67
+    ],
+    "sha256": "a28d624c127ab7346deb59355013c06536d6fe049f28a152fcba6fcd10bd4754"
+  },
+  "rig_neutral": {
+    "bytes": 451935,
+    "dimensions": [
+      864,
+      1440
+    ],
+    "margins_LTRB": [
+      195,
+      71,
+      196,
+      68
+    ],
+    "sha256": "b2a7d137dfd16285d7c667a02929af01b49375d985be2c134ab176fc78dfa86a"
+  },
+  "rig_side": {
+    "bytes": 275084,
+    "dimensions": [
+      864,
+      1440
+    ],
+    "margins_LTRB": [
+      298,
+      71,
+      292,
+      68
+    ],
+    "sha256": "7f7865ede7be0df2ae0a7bc0b49c3399cf969c8ded61154cb44f4227a0a37df5"
+  },
+  "shoulder_test": {
+    "bytes": 537468,
+    "dimensions": [
+      1192,
+      1120
+    ],
+    "margins_LTRB": [
+      274,
+      51,
+      33,
+      0
+    ],
+    "sha256": "0dde150b9be0921c3d33c4eadf655432b209ee7e540040f855377c735a22dd3d"
+  },
+  "smile": {
+    "bytes": 787437,
+    "changed_px_L_R_mouth": [
+      0,
+      0,
+      1794
+    ],
+    "dimensions": [
+      1056,
+      876
+    ],
+    "sha256": "e6bb78b110e982942cd4aee5e82c08d06160f8231d8ee7b9096509ff86eb7a06"
+  },
+  "wireframe_rig": {
+    "bytes": 608900,
+    "dimensions": [
+      1152,
+      1680
+    ],
+    "margins_LTRB": [
+      318,
+      82,
+      303,
+      80
+    ],
+    "sha256": "2324183654ea82d0d216a5d008667f6a84e5f2c7a52eb3e8268ea63eb5a4c7ac"
+  }
+}

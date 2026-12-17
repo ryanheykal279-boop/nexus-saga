@@ -1,3 +1,9 @@
+# E05 · Rig dan ekspresi Marisa
+
+Asas D04 di GitHub 3017ca1de132b3f3a9c4e67c9de902ccebc380e4 disahkan. 35 tulang, 16 bentuk utama, 15 imej. Semakan pemberat, kelopak, pangkal paha serta 37 pose dan 10 semakan badan tanpa topeng selesai. Lihat [peringkat pemulihan](review/E05/STAGES.md) serta [laporan](documentation/PHASE_E05_REPORT.md). RM0. Menunggu keputusan pengasas.
+
+---
+
 # MARISA_001 · D04 · Bahan dan shader anime
 
 Asas GitHub 9e93c00756ebb3eed1a771516cfb1c39673eb7fd pada phase-004-marisa. M00 mengesahkan model dan arkib 003R. M01 menguji tindak balas warna. M02 memperbaiki pencahayaan belakang dan sorotan berarah. M03 mengesahkan 28 bahan serta 236 mesh. Semakan kamera berasingan mengunci hasil siluet. Lihat [peringkat](review/D04/STAGES.md), [laporan](documentation/PHASE_D04_REPORT.md) dan [pemulihan](RECOVERY_INSTRUCTIONS.md). Kos tambahan RM0. Semakan artistik dan kelulusan pengasas masih diperlukan.

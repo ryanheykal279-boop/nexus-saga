@@ -1,3 +1,9 @@
+# E05 · Had semasa
+
+Lihat [daftar isu](documentation/KNOWN_ISSUES.md). Julat mata terhad, bentuk mulut tertutup secara topologi, gerakan tabard manual, batas bahu ketika lengan rapat dan penilaian 37 keadaan statik. Pergerakan berterusan dan enjin belum diuji.
+
+---
+
 # D04 · Had semasa
 
 Rujuk [daftar isu D04](documentation/KNOWN_ISSUES.md). Sorotan rambut dan emas menunggu penilaian artistik. Topeng koordinat rehat, kestabilan semasa gerakan dan pemindahan shader ke Godot belum diuji. Baki kuota tidak tersedia.

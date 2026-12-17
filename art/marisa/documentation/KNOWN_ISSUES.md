@@ -1,3 +1,18 @@
+# E05 · Had semasa
+
+| Perkara | Had yang diperhatikan | Tindakan semasa semakan |
+|---|---|---|
+| Mata | Kawalan pandangan mendatar ±0.4° mengikut sisipan cetek. Ujian awal menunjukkan hubungan pantulan dengan kelopak ketika mata dipusing dan ditutup. Binaan akhir lulus kedua-dua arah pada had tersebut. | Kekalkan had sehingga geometri mata yang lebih bebas diluluskan. |
+| Ekspresi | Poni menutup sebahagian kening. Thinking dan Determined kelihatan hampir sama. Bayang pada garis bibir kanan boleh membentuk lekuk tajam ketika mengerut. | Nilai pada saiz potret dan jarak MOBA. Tiada pembentukan semula wajah atau bahan D04. |
+| Mulut | Warna dalam mulut menggunakan permukaan tertutup D04 yang diregangkan. Tiada gigi, lidah atau rongga baharu. Topeng kilau bibir mungkin tidak sentiasa sepadan dengan bibir bergerak. | Gunakan bukaan sederhana. Elakkan mencampurkan Jaw dan Jaw_Open pada nilai ekstrem. |
+| Bahu dan baju | Mengapit lengan 4° tanpa imbangan selangka menghasilkan clipping dengan skirt dalam ujian awal. Sentuhan dalaman puff dan jahitan berubah dengan pose. | Gunakan putaran selangka yang disemak. Periksa jarak tangan dari pinggul sebelum memanjangkan julat. |
+| Kaki dan tabard | Panel perlu dikawal bersama paha. Ujian awal pada −14° panel dengan −23° paha mengesan hujung panel bersilang dengan seluar. | Pose lulus menggunakan −18° panel. Tiada perlanggaran automatik atau simulasi. |
+| Ujian | Ujian BVH membandingkan pasangan objek dan persilangan kendiri. Kedalaman setiap sentuhan sedia ada dan gerakan antara pose tidak diukur. | Periksa julat pertengahan, putaran melampau dan kebolehpindahan modifier kepada enjin apabila diluluskan. |
+
+Tangan bergerak sebagai unit. Hanya FK, tiada tulang jari, IK, fizik atau animasi penuh dalam fasa ini. Isu D04 dan fasa lebih awal di bawah ialah rekod sejarah.
+
+---
+
 # D04 · Batas bahan dan paparan
 
 | ID | Perhatian | Semakan disyorkan |

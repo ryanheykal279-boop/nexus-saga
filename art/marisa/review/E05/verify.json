@@ -1,0 +1,911 @@
+{
+  "actions": 0,
+  "bind_max_influences_or_parent": {
+    "Ankle welt": 2,
+    "Ankle welt.001": 2,
+    "Bell cap": 1,
+    "Bell cap.001": 1,
+    "Belt clasp": 1,
+    "Belt gold": 1,
+    "Belt gold.001": 1,
+    "Bias braid": 2,
+    "Bias braid.001": 2,
+    "Bishop sleeve.L": 2,
+    "Bishop sleeve.R": 2,
+    "Bodice princess seam": 2,
+    "Bodice princess seam.001": 2,
+    "Bodice princess seam.002": 2,
+    "Bodice princess seam.003": 2,
+    "Boot piping": 2,
+    "Boot piping.001": 2,
+    "Boot shaft": 3,
+    "Boot shaft.001": 3,
+    "Brooch": 1,
+    "Brooch.001": 1,
+    "Brooch.002": 2,
+    "Brooch.003": 2,
+    "Brow.L": "Head",
+    "Brow.R": "Head",
+    "Cabochon": 2,
+    "Cabochon.001": 2,
+    "Cabochon.002": 1,
+    "Cabochon.003": 2,
+    "Catchlight.L": "Eye_L",
+    "Catchlight.R": "Eye_R",
+    "Circlet underfelt": 1,
+    "Circlet • lower piping": 1,
+    "Circlet • satin gold": 1,
+    "Circlet • upper piping": 1,
+    "Collar inset": 2,
+    "Crown petal": 1,
+    "Crown petal.001": 1,
+    "Crown petal.002": 1,
+    "Crown petal.003": 2,
+    "Crown petal.004": 2,
+    "Crown petal.005": 2,
+    "Crown petal.006": 2,
+    "Crown petal.007": 2,
+    "Crown petal.008": 2,
+    "Crown petal.009": 2,
+    "Crown petal.010": 2,
+    "Crown petal.011": 2,
+    "Crown petal.012": 2,
+    "Crown petal.013": 1,
+    "Crown petal.014": 1,
+    "Crown petal.015": 1,
+    "Crown swirl": 1,
+    "Cuff piping": 2,
+    "Cuff piping.001": 1,
+    "Cuff piping.002": 2,
+    "Cuff piping.003": 1,
+    "Curled shoe.L": 3,
+    "Curled shoe.R": 3,
+    "Diamond.L": "Head",
+    "Double curl.R": "Head",
+    "Double curl.R.001": "Head",
+    "Ear • helix L": "Head",
+    "Ear • helix R": "Head",
+    "Eye insert.L": "Eye_L",
+    "Eye insert.R": "Eye_R",
+    "Fan pleats": 2,
+    "Fitted corsage": 2,
+    "Flick": 2,
+    "Flick.001": 2,
+    "Flyaway": 2,
+    "Flyaway.001": 2,
+    "Flyaway.002": 2,
+    "Flyaway.003": 2,
+    "Flyaway.004": 2,
+    "Flyaway.005": 2,
+    "Fold accent.L": "Head",
+    "Fold accent.R": "Head",
+    "Fringe • arch": 2,
+    "Fringe • arch.001": 2,
+    "Fringe • centre sweep": 2,
+    "Fringe • inner": 2,
+    "Fringe • split": 2,
+    "Fringe • split tip": 2,
+    "Fringe • split tip.001": 2,
+    "Gather": 2,
+    "Gather.001": 2,
+    "Gilt ridge": 3,
+    "Gilt ridge.001": 3,
+    "Gilt ridge.002": 3,
+    "Gilt ridge.003": 3,
+    "Gilt ridge.004": 3,
+    "Gilt ridge.005": 3,
+    "Hat bell": 1,
+    "Hat bell.001": 1,
+    "Hat keyhole": 1,
+    "Hat keyhole.001": 1,
+    "Hat keyhole.002": 1,
+    "Hat keyhole.003": 1,
+    "Hat slit": 1,
+    "Hat slit.001": 1,
+    "Hat slit.002": 1,
+    "Hat slit.003": 1,
+    "Hat stud": 1,
+    "Hat stud.001": 1,
+    "Head pad": 1,
+    "Heart yoke": 2,
+    "Hip bridge": 3,
+    "Hip skirt.L": 2,
+    "Hip skirt.R": 2,
+    "Hook": 1,
+    "Hook.001": 1,
+    "Horn • check L": 2,
+    "Horn • solid R": 2,
+    "Iris rim.L": "Eye_L",
+    "Iris rim.R": "Eye_R",
+    "Iris.L": "Eye_L",
+    "Iris.R": "Eye_R",
+    "Lash.L": "Head",
+    "Lash.L.001": "Head",
+    "Lash.R": "Head",
+    "Lash.R.001": "Head",
+    "Lower arc.L": "Eye_L",
+    "Lower arc.R": "Eye_R",
+    "Lower line.L": "Head",
+    "Lower line.R": "Head",
+    "Mantle back": 2,
+    "Marisa • continuous anatomy": 4,
+    "Nape feather": 2,
+    "Nape feather.001": 2,
+    "Nape feather.002": 2,
+    "Nape feather.003": 2,
+    "Nape feather.004": 2,
+    "Nape feather.005": 2,
+    "Nape feather.006": 2,
+    "Nape feather.007": 2,
+    "Nape feather.008": 2,
+    "Nape feather.009": 2,
+    "Nape feather.010": 2,
+    "Nape feather.011": 2,
+    "Nape feather.012": 2,
+    "Nape feather.013": 2,
+    "Nape feather.014": 2,
+    "Nape feather.015": 2,
+    "Nape feather.016": 2,
+    "Nape feather.017": 2,
+    "Nape feather.018": 2,
+    "Nape feather.019": 2,
+    "Nape feather.020": 2,
+    "Nape feather.021": 2,
+    "Nape feather.022": 2,
+    "Nape feather.023": 2,
+    "Opaque underlayer": 1,
+    "Outer flick.L": "Head",
+    "Outer flick.R": "Head",
+    "Petal shoulder.L": 3,
+    "Petal shoulder.R": 3,
+    "Pin light.L": "Eye_L",
+    "Pin light.R": "Eye_R",
+    "Placket": 2,
+    "Placket.001": 2,
+    "Puff band": 1,
+    "Puff band.001": 1,
+    "Puff welt": 1,
+    "Puff welt.001": 1,
+    "Puff.L": 2,
+    "Puff.R": 2,
+    "Pupil.L": "Eye_L",
+    "Pupil.R": "Eye_R",
+    "Quilted lining": 1,
+    "Sash": 1,
+    "Shoe bell": 2,
+    "Shoe bell.001": 2,
+    "Shoe braid": 2,
+    "Shoe braid.001": 3,
+    "Shoe braid.002": 2,
+    "Shoe braid.003": 3,
+    "Shoe keyhole": 2,
+    "Shoe keyhole.001": 2,
+    "Shoe keyhole.002": 2,
+    "Shoe keyhole.003": 2,
+    "Shoe slit": 2,
+    "Shoe slit.001": 2,
+    "Shoe slit.002": 2,
+    "Shoe slit.003": 2,
+    "Shoe stud": 2,
+    "Shoe stud.001": 2,
+    "Shoulder finial": 3,
+    "Shoulder finial.001": 3,
+    "Skirt border": 2,
+    "Skirt border.001": 2,
+    "Skirt border.002": 2,
+    "Skirt border.003": 2,
+    "Skirt hem": 1,
+    "Skirt hem.001": 1,
+    "Sleeve inset": 1,
+    "Sleeve inset.001": 1,
+    "Sole lily": 2,
+    "Sole lily.001": 2,
+    "Sole lily.002": 2,
+    "Sole lily.003": 2,
+    "Sole lily.004": 2,
+    "Sole lily.005": 2,
+    "Sole.L": 2,
+    "Sole.R": 2,
+    "Tabard point": 1,
+    "Tabard point.001": 1,
+    "Tabard rail": 2,
+    "Tabard rail.001": 2,
+    "Tabard rail.002": 2,
+    "Tabard rail.003": 2,
+    "Tabard • back": 2,
+    "Tabard • front": 2,
+    "Temple cascade": 2,
+    "Temple cascade.001": 2,
+    "Temple cascade.002": 2,
+    "Temple cascade.003": 2,
+    "Temple cascade.004": 2,
+    "Temple cascade.005": 2,
+    "Temple • upsweep": 2,
+    "Temple • upsweep.001": 2,
+    "Throat fillet": 2,
+    "Toe scroll": 2,
+    "Toe scroll.001": 2,
+    "Toe scroll.002": 2,
+    "Toe scroll.003": 2,
+    "Trousers.L": 2,
+    "Trousers.R": 2,
+    "Upper line.L": "Head",
+    "Upper line.R": "Head",
+    "Wrist guard": 2,
+    "Wrist guard.001": 2,
+    "Wrist ruffle": 2,
+    "Wrist ruffle.001": 2,
+    "Yoke • piping": 2,
+    "Yoke • piping.001": 2
+  },
+  "body_and_hand_max_motion_mm": {
+    "Ankle": [
+      0.0,
+      0.0
+    ],
+    "Annoyed": [
+      6.8966,
+      0.0
+    ],
+    "Blend": [
+      17.4809,
+      0.0
+    ],
+    "BlinkGaze": [
+      17.4809,
+      0.0
+    ],
+    "BlinkGazeReverse": [
+      17.4809,
+      0.0
+    ],
+    "Blink_L": [
+      17.4809,
+      0.0
+    ],
+    "Blink_R": [
+      17.4809,
+      0.0
+    ],
+    "BothBlink": [
+      17.4809,
+      0.0
+    ],
+    "Combined": [
+      417.8016,
+      417.8016
+    ],
+    "Curious": [
+      3.1038,
+      0.0
+    ],
+    "Determined": [
+      3.5439,
+      0.0
+    ],
+    "Elbow": [
+      389.4002,
+      389.4002
+    ],
+    "Gaze": [
+      0.0,
+      0.0
+    ],
+    "GazeReverse": [
+      0.0,
+      0.0
+    ],
+    "Hair": [
+      0.0,
+      0.0
+    ],
+    "HalfBlink": [
+      8.7405,
+      0.0
+    ],
+    "Head": [
+      47.9929,
+      0.0001
+    ],
+    "JawBone": [
+      4.7842,
+      0.0
+    ],
+    "Jaw_Open": [
+      9.5613,
+      0.0
+    ],
+    "Knee": [
+      0.0,
+      0.0
+    ],
+    "KneeLeft": [
+      0.0,
+      0.0
+    ],
+    "Laugh": [
+      18.9161,
+      0.0
+    ],
+    "Mouth_Frown": [
+      7.434,
+      0.0
+    ],
+    "Mouth_Open": [
+      4.9669,
+      0.0
+    ],
+    "Neutral": [
+      0.0,
+      0.0
+    ],
+    "Reverse": [
+      367.5345,
+      367.5345
+    ],
+    "Sad": [
+      7.1273,
+      0.0
+    ],
+    "Shoulders": [
+      367.5345,
+      367.5345
+    ],
+    "Smile": [
+      5.8281,
+      0.0
+    ],
+    "SmileJaw": [
+      8.6318,
+      0.0
+    ],
+    "Surprised": [
+      11.0296,
+      0.0
+    ],
+    "Tabards": [
+      0.0,
+      0.0
+    ],
+    "Thinking": [
+      4.7491,
+      0.0
+    ],
+    "Torso": [
+      54.3182,
+      54.3182
+    ],
+    "Wink_L": [
+      18.9161,
+      0.0
+    ],
+    "Wink_R": [
+      18.9161,
+      0.0
+    ],
+    "Wrist": [
+      49.7459,
+      49.7459
+    ]
+  },
+  "drivers": 71,
+  "external": [],
+  "key_count": 86,
+  "key_names": {
+    "Brow.L": [
+      "Neutral",
+      "Smile",
+      "Laugh",
+      "Surprised",
+      "Curious",
+      "Thinking",
+      "Wink_L",
+      "Wink_R",
+      "Determined",
+      "Annoyed",
+      "Sad"
+    ],
+    "Brow.R": [
+      "Neutral",
+      "Smile",
+      "Laugh",
+      "Surprised",
+      "Curious",
+      "Thinking",
+      "Wink_L",
+      "Wink_R",
+      "Determined",
+      "Annoyed",
+      "Sad"
+    ],
+    "Fold accent.L": [
+      "Neutral",
+      "Laugh",
+      "Wink_L",
+      "Blink_L"
+    ],
+    "Fold accent.R": [
+      "Neutral",
+      "Laugh",
+      "Wink_R",
+      "Blink_R"
+    ],
+    "Lash.L": [
+      "Neutral",
+      "Laugh",
+      "Wink_L",
+      "Blink_L"
+    ],
+    "Lash.L.001": [
+      "Neutral",
+      "Laugh",
+      "Wink_L",
+      "Blink_L"
+    ],
+    "Lash.R": [
+      "Neutral",
+      "Laugh",
+      "Wink_R",
+      "Blink_R"
+    ],
+    "Lash.R.001": [
+      "Neutral",
+      "Laugh",
+      "Wink_R",
+      "Blink_R"
+    ],
+    "Lower line.L": [
+      "Neutral",
+      "Laugh",
+      "Wink_L",
+      "Blink_L"
+    ],
+    "Lower line.R": [
+      "Neutral",
+      "Laugh",
+      "Wink_R",
+      "Blink_R"
+    ],
+    "Marisa • continuous anatomy": [
+      "Neutral",
+      "Smile",
+      "Laugh",
+      "Surprised",
+      "Curious",
+      "Thinking",
+      "Wink_L",
+      "Wink_R",
+      "Determined",
+      "Annoyed",
+      "Sad",
+      "Blink_L",
+      "Blink_R",
+      "Jaw_Open",
+      "Mouth_Open",
+      "Mouth_Frown"
+    ],
+    "Outer flick.L": [
+      "Neutral",
+      "Laugh",
+      "Wink_L",
+      "Blink_L"
+    ],
+    "Outer flick.R": [
+      "Neutral",
+      "Laugh",
+      "Wink_R",
+      "Blink_R"
+    ],
+    "Upper line.L": [
+      "Neutral",
+      "Laugh",
+      "Wink_L",
+      "Blink_L"
+    ],
+    "Upper line.R": [
+      "Neutral",
+      "Laugh",
+      "Wink_R",
+      "Blink_R"
+    ]
+  },
+  "key_vertex_count_and_max_mm": {
+    "Annoyed": [
+      449,
+      6.8966
+    ],
+    "Blink_L": [
+      343,
+      17.4809
+    ],
+    "Blink_R": [
+      343,
+      17.4809
+    ],
+    "Curious": [
+      449,
+      3.1038
+    ],
+    "Determined": [
+      320,
+      3.5439
+    ],
+    "Jaw_Open": [
+      451,
+      9.5613
+    ],
+    "Laugh": [
+      1137,
+      18.9161
+    ],
+    "Mouth_Frown": [
+      320,
+      7.434
+    ],
+    "Mouth_Open": [
+      449,
+      4.9669
+    ],
+    "Sad": [
+      320,
+      7.1273
+    ],
+    "Smile": [
+      449,
+      5.8281
+    ],
+    "Surprised": [
+      451,
+      11.0296
+    ],
+    "Thinking": [
+      320,
+      4.7491
+    ],
+    "Wink_L": [
+      663,
+      18.9161
+    ],
+    "Wink_R": [
+      663,
+      18.9161
+    ]
+  },
+  "mark_and_eye_max_error_mm": 1.867e-05,
+  "material_graphs": {
+    "D04 • Aubergine lashes": [
+      "8f50729fb673508286648d80ab2e17647146c5c2c63f460a1e62c03fe3605a69",
+      [
+        0.03189603239297867,
+        0.005605391692370176,
+        0.01850022003054619,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Bell aperture": [
+      "c460474a10d0204562b632d16265203e55868150d95938beffa6ea2c05dd8c82",
+      [
+        0.03433980792760849,
+        0.00802319310605526,
+        0.017641954123973846,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Berry cloth": [
+      "614cfcaaa43cfea6cc267cc9c39eac32a8dd8add17b7163ed59bfa9ffdfd9225",
+      [
+        0.2345505803823471,
+        0.03688944876194,
+        0.13013647496700287,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Catchlight": [
+      "c11dcd47aac292f94f6ff0703fe0bf93f94f53a016f0d27735edcb6c9af43982",
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Curl / wearer right": [
+      "ff1778ecefafb0a1036886ea552f38f9ea9bfda002942457dfa45cc2123317b9",
+      [
+        0.1946178376674652,
+        0.04666508734226227,
+        0.38132601976394653,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Dark sole": [
+      "c746d0762db94fe28a1aa6aca2d655a9367462909ebde84cb57003e9555dc69f",
+      [
+        0.0382043719291687,
+        0.012983032502233982,
+        0.06480326503515244,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Diamond / wearer left": [
+      "cea4c3d592138a914ae7434f1ab0c426936aa3ff5750125f91cbf5cb1e893d67",
+      [
+        0.533276379108429,
+        0.0423114113509655,
+        0.1946178376674652,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Felt": [
+      "a6ad1e8fee12c1e4f16ccb626f4db64a73a9eacf3ee24cb671a848b52c0e72b9",
+      [
+        0.02955683507025242,
+        0.009134058840572834,
+        0.05126945674419403,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Gold trim and bells": [
+      "f7e7635140a1393c193fc04dc3eee12e8b795fe1a4be9f6b97761e7ca1ccc462",
+      [
+        0.6795424818992615,
+        0.37123769521713257,
+        0.10702310502529144,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Hair / Light": [
+      "3cb67af894a381c143ab6fd048beece5e1ed016c68b8ed1c3ba64da6789e9786",
+      [
+        0.6938717365264893,
+        0.577580451965332,
+        0.7379103899002075,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Hair / Lilac": [
+      "713655ce5a49004f6671260afdb8b272bb9e86427e7257396b66f9db99e8543c",
+      [
+        0.6938717365264893,
+        0.577580451965332,
+        0.7379103899002075,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Hair / Shade": [
+      "06672473ceb34456c7a69995d91171ac8e43127c1a11af2c57b6204f8deed664",
+      [
+        0.6938717365264893,
+        0.577580451965332,
+        0.7379103899002075,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Hair / Silk": [
+      "a592efcd78cb997d4cad68100a19ee1279648458ec47b645e156b02ff8d07bb2",
+      [
+        0.6938717365264893,
+        0.577580451965332,
+        0.7379103899002075,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Iris rim": [
+      "1b3f3182e3465248e7f893c6298a51505781ac36fdf69695fe74e2665659982a",
+      [
+        0.06480326503515244,
+        0.015208514407277107,
+        0.13286831974983215,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Ivory cloth": [
+      "188edfd5af2dfe040fce7c952544d7d902f68208e851dc08aae459783b3cec00",
+      [
+        0.9130986332893372,
+        0.7379103899002075,
+        0.5394794940948486,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Lid fold": [
+      "b7185959145543d5732e301169c5f4a9a2da05dc708c83a6ffa46bf21096af91",
+      [
+        0.48514994978904724,
+        0.18782077729701996,
+        0.21223075687885284,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Lining": [
+      "6a376b37e3cd2d72e6300a28e5c0665781e88e86ce2fc9dfd3400308f0d782b8",
+      [
+        0.4677838087081909,
+        0.20507873594760895,
+        0.42869049310684204,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Lower iris": [
+      "c0644768cb4c7631eccefcb1e00c26ae7c1e57b200a8749a6b23a2af6350db54",
+      [
+        0.38642942905426025,
+        0.12743768095970154,
+        0.6938717365264893,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Magenta piping": [
+      "c8485f798f91273a8dc2976dea0052c5e82062881fd61653e950437e828f0fef",
+      [
+        0.533276379108429,
+        0.0423114113509655,
+        0.1946178376674652,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Oval pupil": [
+      "03cf1ffd9d5cc102d05bb2bcebedae8e3064816f788ba590a888a2fe0a22e78b",
+      [
+        0.03433980792760849,
+        0.006048833020031452,
+        0.06480326503515244,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Peach skin": [
+      "cafb6ee4a4b1a05375c7bb20b8bbbd9a30086c0b9ca04a434e6e10fd82e67049",
+      [
+        1.0,
+        0.7991027235984802,
+        0.6938717365264893,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Polished aubergine leather": [
+      "82bacfaa19fafa92e28805bf9be56babeeb09d657aaee16958d1e9443ab14d7d",
+      [
+        0.09989872574806213,
+        0.016807375475764275,
+        0.1441284716129303,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Sclera": [
+      "5c2a995c05d2de46d2bca322c44a23b20de03de9cfdb0462056c306de8eb307b",
+      [
+        1.0,
+        0.9473065137863159,
+        0.9646862745285034,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Trickster smile": [
+      "5f51f4d277b1c1000f608108a2893802ef4db90d02ab8b369e112f0d8d0c4891",
+      [
+        0.23074005544185638,
+        0.028426039963960648,
+        0.06480326503515244,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Violet brows": [
+      "39322c3dce1f53ce51f1ad8f1fe697044efda305e75057924367c692ba1e9942",
+      [
+        0.13286831974983215,
+        0.052860647439956665,
+        0.14702726900577545,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Violet cloth": [
+      "f10c2e2c390f48e78ee597e85723d74ce72d2a191c0dd42411722068ff24746d",
+      [
+        0.07036009430885315,
+        0.020288562402129173,
+        0.13286831974983215,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Violet iris": [
+      "239a4d3ae01a75b7d5a79e0fff1b36d73b5cd335ed3d5b20d2d866d55c7f6a89",
+      [
+        0.38642942905426025,
+        0.12743768095970154,
+        0.6938717365264893,
+        1.0
+      ],
+      "NONE"
+    ],
+    "D04 • Waterline": [
+      "d703f35f1dc91445906ece6b88f75123bc1016abf401e223fa4ad1b2ea83abd2",
+      [
+        0.16826939582824707,
+        0.021219009533524513,
+        0.045186202973127365,
+        1.0
+      ],
+      "NONE"
+    ]
+  },
+  "max_neutral_world_mm": 0.00024053,
+  "mesh_data_sha256": "fa3ef7f224f814d20e48d12ae9b68d2a1ce03599e9965ae4d3fab53ecb813f72",
+  "model_sha256": "9ee53b27619ac03a64c5b5417952910f459bb6387f771a7d241cedac0af82675",
+  "original_meshes": 236,
+  "parent_map": {
+    "Bell_L": "Horn_L",
+    "Bell_R": "Horn_R",
+    "Chest": "Spine",
+    "Clavicle_L": "Chest",
+    "Clavicle_R": "Chest",
+    "Eye_L": "Head",
+    "Eye_R": "Head",
+    "Foot_L": "LowerLeg_L",
+    "Foot_R": "LowerLeg_R",
+    "HairBack": "Head",
+    "HairFront": "Head",
+    "HairSide_L": "Head",
+    "HairSide_R": "Head",
+    "Hand_L": "LowerArm_L",
+    "Hand_R": "LowerArm_R",
+    "Head": "Neck",
+    "Horn_L": "Head",
+    "Horn_R": "Head",
+    "Jaw": "Head",
+    "LowerArm_L": "UpperArm_L",
+    "LowerArm_R": "UpperArm_R",
+    "LowerLeg_L": "UpperLeg_L",
+    "LowerLeg_R": "UpperLeg_R",
+    "Neck": "Chest",
+    "Pelvis": "Root",
+    "Root": null,
+    "Spine": "Pelvis",
+    "TabardBack": "Pelvis",
+    "TabardFront": "Pelvis",
+    "Toe_L": "Foot_L",
+    "Toe_R": "Foot_R",
+    "UpperArm_L": "Clavicle_L",
+    "UpperArm_R": "Clavicle_R",
+    "UpperLeg_L": "Pelvis",
+    "UpperLeg_R": "Pelvis"
+  },
+  "shader_groups": {
+    "D04 • 01  Studio vectors": "479419786c7318145bba0b701f615139c8ffb7a95af49487da786e5f7d65d59b",
+    "D04 • 02  Three steps": "6531fe7e98a6ea039882b37298f9ffe172de1ef34f37264b3df7e809a2255860",
+    "D04 • 03  Porcelain": "7fc999c5f76fc78a24ad165ad8a823e95741e16204aa86beb8aa56db444de0ae",
+    "D04 • 04  Lavender locks": "883277e99fe8644fec6042bbad3dc4b9463424abc13acc20c5e47790b364a4b7",
+    "D04 • 05  Woven matte": "9ac0170281ba71af2ba19d4f410a3d4edf5eb2cc231c34745a3bf00504cb56c5",
+    "D04 • 06  Reflected gold": "45829e77a52599ccbb9ca0b27f7709e765b61720c1da4d33cae5fb56d6b2512d",
+    "D04 • 07  Amethyst": "72525201e1ed81b3848267c7961a282674fe0b79fad4d6d82524178a3324fde7",
+    "D04 • 08  Eye whites": "c5788e97d2f3c6f90ce5a84ed67ab2617bc5fb26de453a68010fdb6700cc8e30",
+    "D04 • 09  Ink detail": "5cedea35beeb9ce6c76186836dd3be3e3fbcee0d1a90525334be3a9ea467285e"
+  },
+  "source_sha256": "2edda2408dc5c082dfbba29d75cd716bd9381ea9b93340d02b9253d534974da3",
+  "version": "4.3.2"
+}

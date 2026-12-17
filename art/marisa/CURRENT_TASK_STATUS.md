@@ -1,3 +1,9 @@
+# E05 · Sedia untuk semakan pengasas
+
+Model v001 disimpan neutral. [Laporan](documentation/PHASE_E05_REPORT.md) dan [ujian](documentation/DEFORMATION_TESTS.md) menyatakan julat disahkan. Rujuk recovery/E05_RESTORE.md pada GitHub untuk hasil pembungkusan. Hanya penerbitan E05 dibenarkan. Tiada animasi penuh, gameplay atau E06.
+
+---
+
 # D04 · Henti untuk semakan pengasas
 
 Bahan, model v001, audit dalam proses Blender baharu dan 11 render tersedia. Lihat [laporan D04](documentation/PHASE_D04_REPORT.md) dan [langkah pemulihan](RECOVERY_INSTRUCTIONS.md). Dapatkan bukti pemulihan di recovery/D04_RESTORE.md dalam repositori dan semak SHA penerbitan daripada laporan pengasas. Tiada kebenaran untuk memulakan E05.

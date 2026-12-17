@@ -1,0 +1,82 @@
+{
+  "Ankle": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 36.2512,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Combined": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 85.0315,
+    "knee_max_motion_mm": 139.6956,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Elbow": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Knee": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 148.5696,
+    "knee_max_motion_mm": 178.3838,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "KneeLeft": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 148.5695,
+    "knee_max_motion_mm": 178.3838,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Neutral": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Reverse": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Shoulders": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Torso": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0001,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  },
+  "Wrist": {
+    "body_self_pairs_below_neck": 0,
+    "examples_mm": [],
+    "foot_max_motion_mm": 0.0,
+    "knee_max_motion_mm": 0.0,
+    "vertices": 118430,
+    "zero": 0
+  }
+}

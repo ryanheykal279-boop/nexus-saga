@@ -1,3 +1,49 @@
+# Pemulihan E05 · MARISA_001
+
+Semak cabang phase-004-marisa, commit penerbitan E05 dan GitHub melalui `git ls-remote origin refs/heads/phase-004-marisa`. Jika cabang sudah bergerak, gunakan klon khusus commit E05. Asas sebelumnya ialah 3017ca1de132b3f3a9c4e67c9de902ccebc380e4. Dari art/marisa dalam klon baharu, jalankan `sha256sum --check --strict SHA256SUMS` dan baca fail status serta isu semasa.
+
+Muat turun `Marisa_E05.zip` dan `Marisa_E05.zip.sha256` daripada recovery. Bandingkan SHA arkib dengan laporan penerbitan. Arkib mengandungi model sumber D04, E05, 15 PNG, kod E05, audit geometri, rekod status, sejarah dokumentasi dan manifest dalaman khusus pakej. Git, model lebih awal, arkib lama, salinan percubaan, gambar rujukan asal serta bukti pascapembungkusan kekal di luar ZIP. Pautan sejarah lain merujuk kepada klon penuh. Lihat recovery/E05_RESTORE.md di GitHub.
+
+Gunakan Blender 4.3.2. Untuk membuka model sahaja, tiada pemasangan tambahan diperlukan. Semakan PNG menggunakan Python 3.12.14, NumPy 2.3.5 dan Pillow 13.0.0. Mulakan dari direktori yang mengandungi ZIP serta fail sha256.
+
+```bash
+set -eu
+sha256sum --check --strict Marisa_E05.zip.sha256
+python3 -m zipfile -t Marisa_E05.zip
+RESTORE=$(mktemp -d "$PWD/restore-E05.XXXXXXXX")
+python3 -m zipfile -e Marisa_E05.zip "$RESTORE"
+cd "$RESTORE/art/marisa"
+sha256sum --check --strict SHA256SUMS
+E=models/MARISA_001_E05_rig_v001.blend
+Q=$(mktemp -d "$PWD/check-E05.XXXXXXXX")
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P tests/verify_E05.py -- "$Q/verify.json"
+cmp review/E05/verify.json "$Q/verify.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P src/003R/audit.py -- "$Q/geometry.json"
+cmp review/E05/geometry.json "$Q/geometry.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P src/E05/review.py -- "$Q/img" 100 24 blink_left knee_test
+python3 tests/renders_E05.py "$Q/renders.json" "$Q/img"
+cmp review/E05/renders.json "$Q/renders.json"
+```
+
+SHA-256 E05 ialah `9ee53b27619ac03a64c5b5417952910f459bb6387f771a7d241cedac0af82675`. Fail disimpan neutral dengan 35 tulang dan 15 pelaras. Semak resolusi dan piksel, kerana metadata PNG Blender boleh berubah. Jika ujian berbeza, simpan hasil dalam Q dan semak versi CPU, Blender dan pengurusan warna. Elakkan menulis ke atas mana-mana keluaran terdahulu.
+
+Untuk mengulang semua ujian pose atau membina semula model secara berasingan, gunakan folder Q yang sama. Panggilan terakhir menghasilkan fail baharu dengan metadata sendiri. Gunakan fail E05 dalam ZIP sebagai sumber pemulihan sebenar.
+
+```bash
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P tests/poses_E05.py -- "$Q/poses.json"
+cmp review/E05/poses.json "$Q/poses.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P tests/cage_E05.py -- "$Q/cage.json"
+cmp review/E05/cage.json "$Q/cage.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P src/E05/review.py -- "$Q/all" 100 24
+blender -b --factory-startup --disable-autoexec -t 4 "$E" --python-exit-code 1 -P src/E05/review.py -- "$Q/portraits" 100 10 expressions
+blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 1 -P src/E05/sheet.py -- "$Q/portraits" "$Q/all/expression_sheet.png"
+blender -b --factory-startup --disable-autoexec -t 4 models/MARISA_001_D04_materials_v001.blend --python-exit-code 1 -P src/E05/rig.py -- "$Q/rebuilt.blend"
+```
+
+Berhenti untuk pengasas selepas E05. Rekod lebih awal di bawah ialah sejarah pemulihan.
+
+---
+
 # Pemulihan D04 · MARISA_001
 
 Gunakan cabang `phase-004-marisa` dan semak SHA penerbitan yang dilaporkan dengan `git ls-remote origin refs/heads/phase-004-marisa`. Jika cabang sudah bergerak, semak commit khusus D04 dalam klon baharu. Asas terdahulu ialah `9e93c00756ebb3eed1a771516cfb1c39673eb7fd`. Dari art/marisa dalam klon, sahkan `sha256sum --check --strict SHA256SUMS` dan baca CHECKPOINT.md, CURRENT_TASK_STATUS.md, NEXT_TASK.md, DECISION_LOG.md dan KNOWN_ISSUES.md.

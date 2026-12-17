@@ -1,3 +1,13 @@
+# E05 · Rig humanoid v001
+
+- Cabang phase-004-marisa daripada 3017ca1de132b3f3a9c4e67c9de902ccebc380e4. Dari akar klon, semak penerbitan melalui `git log -1 --format=%H -- art/marisa/models/MARISA_001_E05_rig_v001.blend` dan bandingkan dengan GitHub.
+- models/MARISA_001_E05_rig_v001.blend, 22,463,245 bait. SHA-256 `9ee53b27619ac03a64c5b5417952910f459bb6387f771a7d241cedac0af82675`. Kekalkan semua versi terdahulu.
+- Blender 4.3.2, Python Blender 3.13.5, NumPy 2.2.4, Cycles CPU maksimum empat bebenang setiap proses. Python sistem 3.12.14, NumPy 2.3.5 dan Pillow 13.0.0. Baki kuota tidak dipaparkan.
+- Model, kod src/E05, ujian tests/*E05.py, imej dan audit review/E05, laporan documentation, rekod akar, manifest dan pemulihan. 236 mesh, 35 tulang, 16 bentuk utama, tiada Action atau sumber luar. Ujian 37 keadaan, 10 semakan badan dan 15 imej lulus. [Arahan](RECOVERY_INSTRUCTIONS.md) menerangkan pemulihan. Bukti ZIP di recovery/E05_RESTORE.md bersama SHA selepas pembungkusan.
+- Topeng bahan, lengan rapat dan julat mata mempunyai had. Hentikan kerja pada semakan pengasas. Tiada kelulusan E06.
+
+---
+
 # D04 · MARISA_001 · Bahan v001
 
 - Cabang phase-004-marisa, asas 9e93c00756ebb3eed1a771516cfb1c39673eb7fd. Dapatkan commit sebenar dengan `git log -1 --format=%H -- art/marisa/models/MARISA_001_D04_materials_v001.blend` dari akar repo dan semak GitHub.

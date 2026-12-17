@@ -1,3 +1,9 @@
+# E05 · Henti
+
+Pengasas semak [helaian ekspresi](review/E05/expression_sheet.png), peralihan bahu dan tabard. Jika E06 diluluskan, cadangan awal ialah ujian pose antara had bahu, lutut dan pandangan mata serta penilaian perbezaan Thinking dan Determined dalam salinan versi baharu. Tunggu mandat khusus untuk animasi atau integrasi permainan.
+
+---
+
 # Selepas D04 · Tunggu keputusan pengasas
 
 Semak muka dan rambut pada saiz sebenar, jalur emas loceng dan watak 229 px. Minta keputusan tentang keamatan sorotan dan tahap kontras. Jika pengasas meluluskan E05, mulakan pada salinan versi berasingan dengan pemeriksaan kestabilan topeng wajah, koordinat iris dan sambungan bahu dalam pose ujian. Jangan bina rig, shape key, animasi atau integrasi enjin tanpa kebenaran khusus.
