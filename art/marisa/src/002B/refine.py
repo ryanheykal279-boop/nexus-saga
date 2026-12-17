@@ -11,14 +11,18 @@ old=root/'models/002/MARISA_001_blockout_v001.blend'
 dest=Path(sys.argv[-1]).resolve()
 assert dest.is_relative_to(root) and not dest.exists()
 assert hashlib.sha256(old.read_bytes()).hexdigest()=='10c4a27ccc7b3a5f492951e73258e1a9bdeac4603517cf65959803a584526084'
-bpy.ops.wm.read_factory_settings(use_empty=True)
-with bpy.data.libraries.load(str(old),link=False) as (a,b):
-    b.materials=a.materials[:]
-    b.objects=[k for k in a.objects if k.startswith(('BODY','Ear','Studio')) or k in ('Front','Right','Left','Back','ThreeQuarter','Face','Face34','Profile')]
-    b.worlds=a.worlds[:]
-M={int(m.name[:2]):m for m in b.materials}
-S=bpy.context.scene;S.name='MARISA_001 • 002B'
-S.world=b.worlds[0];S.unit_settings.system='METRIC'
+bpy.ops.wm.open_mainfile(filepath=str(old),load_ui=False,use_scripts=False)
+prev=bpy.context.scene
+imported=[o for o in prev.objects if o.name.startswith(('BODY','Ear','Studio')) or o.type=='CAMERA']
+M={int(m.name[:2]):m for m in bpy.data.materials if m.name[:2].isdigit()}
+S=bpy.data.scenes.new('MARISA_001 • 002B')
+S.world=prev.world
+bpy.context.window.scene=S
+# Only the new in-memory scene goes into the destination file.
+bpy.data.scenes.remove(prev)
+for ob in bpy.data.objects:
+    if ob not in imported: ob.name='Source '+ob.name
+S.unit_settings.system='METRIC'
 S['H_m']=.25;S['orientation']='Front -Y / wearer right -X / up Z'
 S['baseline']='829dd9fc983b84815396868b7a2ae71bd5433016'
 def group(n):
@@ -26,7 +30,7 @@ def group(n):
     C=bpy.data.collections.new(n)
     S.collection.children.link(C)
 group('01 • Anatomy')
-for o in b.objects:
+for o in imported:
     if o.name.startswith('BODY'):body=o
     elif o.name.startswith('Ear'): C.objects.link(o)
 def mesh(name,P,F,material):
@@ -97,8 +101,8 @@ def G(x,z,a,b,u,v):
     return exp(-((x-a)/u)**2-((z-b)/v)**2)
 def relief(x,z):
     return (.021*G(x,z,.187,.412,.124,.083)-.017*G(x,z,.161,.509,.133,.043)
-     -.022*G(x,z,.207,.315,.123,.082)-.017*G(x,z,0,.351,.036,.092)
-     -.043*G(x,z,0,.283,.032,.028)-.011*G(x,z,.027,.268,.019,.019)
+     -.012*G(x,z,.207,.315,.123,.082)-.017*G(x,z,0,.351,.036,.092)
+     -.035*G(x,z,0,.283,.038,.033)-.011*G(x,z,.027,.268,.019,.019)
      +.005*G(x,z,0,.252,.021,.018)-.006*G(x,z,0,.218,.058,.028))
 # Absolute levels favour supporting rings at the nose, jaw and crown.
 keys=np.array([
@@ -164,17 +168,17 @@ def border(l,h,lo,hi):
 def interp(a,b,t):
     return (1-t)*np.asarray(a)+t*np.asarray(b)
 def orbital(x,z):
-    return -.427+.49*x*x+1.98*(abs(x)-.172)**2+2.42*(z-.416)**2
+    return -.406+.93*x*x+1.36*(abs(x)-.153)**2+1.85*(z-.411)**2
 def eye(sign,t,expand=0,depth=0):
     u=cos(t)*sign
     x=sign*(.187+(.119+expand)*u)
-    z=.397+.014*u+(.079+expand*.8 if sin(t)>0 else .061+expand*.8)*sin(t)*(1-.24*u*u)
+    z=.397+.021*u+(.076+expand*.8 if sin(t)>0 else .061+expand*.8)*sin(t)*(1-.24*u*u)
     return (x,orbital(x,z)-depth,5.5+z)
 def lip(t,rad,depth):
     u=cos(t)
     x=(.083+rad)*u
-    z=.171+.008*u+.013*u*u+(.004+.51*rad)*sin(t)
-    return x,-.403+.98*x*x-depth,5.5+z
+    z=.171+.011*u+.011*u*u+(.0046+.51*rad)*sin(t)
+    return x,-.399+.98*x*x-depth,5.5+z
 # Cyclopean axes are shared. Independent groups retain asymmetric editing.
 lids={}
 for l,h,lo,hi,name in windows:
@@ -183,30 +187,48 @@ for l,h,lo,hi,name in windows:
     mouth=name=='Mouth'
     sign=1 if name=='Eye.L' else -1
     if mouth: anchor=[lip(t,.032,.001) for t in angles]
-    else: anchor=[eye(sign,t,.027,.006) for t in angles]
+    else: anchor=[eye(sign,t,.027,.010) for t in angles]
     for w in [.24,.5,.76]:
         layer=[]
         for i,t in enumerate(angles):
             v=interp(P[outer[i]],anchor[i],w)
             if not mouth:
-                v[1]+=sin(pi*w)*(.011*max(0,sin(t))-.009*max(0,-sin(t)))
+                v[1]+=sin(pi*w)*(.002*max(0,sin(t))-.003*max(0,-sin(t)))
             layer.append(v)
         b=ring(name+'.Transition',layer);bridge(a,b);a=b
     if mouth:
-        for n,rad,dp,m in [('Orbit',.032,.001,0),('Roll',.021,.009,0),('Vermilion',.008,.011,0),('Line',0,.005,0),('Seal',-.004,.000,11)]:
+        for n,rad,dp,m in [('Orbit',.032,.001,0),('Roll',.021,.007,0),('Vermilion',.008,.009,0),('Line',0,.005,0),('Seal',-.004,.000,11)]:
             b=ring(name+'.'+n,[lip(t,rad,dp) for t in angles]);bridge(a,b,m);a=b
         for i in range(steps//2):
             corners=list(dict.fromkeys([a[i],a[i+1],a[-i-1],a[-i]]))
             slots[len(F)]=11;F.append(corners)
     else:
-        for n,rad,dp in [('Socket',.027,.006),('Fold',.019,.0035),('Ridge',.010,.012),('Aperture',0,.009),('Margin',-.0005,.005),('Return',.010,.004),('Fornix',.039,.003)]:
+        for n,rad,dp in [('Socket',.027,.010),('Fold',.019,.009),('Ridge',.010,.012),('Aperture',0,.009),('Margin',-.0005,.005),('Return',.010,.004),('Fornix',.020,.0028)]:
             b=ring(name+'.'+n,[eye(sign,t,rad,dp) for t in angles]);bridge(a,b);a=b
             if n=='Aperture':lids[sign]=b
         # Wrap around the scleral cap with a blind socket in the cranium.
-        for n,rad,dp in [('Rim',.044,-.014),('Back',.026,-.053),('Floor',-.029,-.075),('Core',-.083,-.082)]:
+        for n,rad,dp in [('Rim',.023,-.017),('Back',.014,-.053),('Floor',-.029,-.075),('Core',-.057,-.082)]:
             b=ring(name+'.'+n,[eye(sign,t,rad,dp) for t in angles]);bridge(a,b);a=b
-        ctr=pt(.187*sign,-.333,5.9)
+        ctr=pt(.187*sign,-.296,5.9)
         for i in range(steps):F.append((a[i-1],a[i],ctr))
+# Relax the outer cheek, lip transition and cranial shell, preserving aperture and seal.
+adj=defaultdict(set)
+for face in F:
+    for i,j in zip(face,face[1:]+face[:1]):
+        adj[i].add(j);adj[j].add(i)
+preserve=set(i for k,ids in bone.items() if not k.endswith('.Transition') and not k.startswith('Neck.') for i in ids)
+smooth=[i for i,(x,y,z) in enumerate(P) if i not in preserve and 5.34<z<6.29 and (abs(x)>.065 or y>-.27 or z<5.73 or z>5.99)]
+for step in range(6):
+    changes={i:np.mean([P[v] for v in adj[i]],axis=0) for i in smooth}
+    for i,m in changes.items():
+        P[i]=interp(P[i],m,.42).tolist()
+# Anchor the menton after smoothing, taper gently to the mandibular angle.
+shift=min(z for x,y,z in P if abs(x)<.004 and y<-.28 and z>5.4)-5.5
+for co in P:
+    x,y,z=co
+    if z>5.39 and y<-.12:
+        co[2]-=shift*exp(-(x/.119)**2-((y+.315)/.112)**2-((z-5.51)/.067)**2)
+        co[0]*=1-.05*exp(-((z-5.606)/.091)**2-((y+.24)/.18)**2)
 skin=mesh('Marisa • continuous anatomy',P,F,0)
 skin.data.materials.append(M[11])
 for f in slots:skin.data.polygons[f].material_index=1
@@ -242,23 +264,24 @@ for sign in [-1,1]:
     for i,(q,dy) in enumerate([(.18,0),(.35,0),(.5,0),(.65,0),(.78,0),(.9,0),(.98,0),(1,-.0),(1,.013),(.8,.03),(.41,.043)]):
         for k in range(64):
             t=k*pi/32
-            x=.187*sign+.148*q*cos(t)
-            z=.406+.096*q*sin(t)+.014*sign*q*cos(t)
+            X,_,Z1=eye(sign,t,.012)
+            x=.187*sign+q*(X-.187*sign)
+            z=.403+q*(Z1-5.903)
             v.append((x,orbital(x,z)+dy,5.5+z))
             if i:
                 j=i*64+k;l=i*64+(k+1)%64
                 f.append((j-64,j,l,l-64))
     for i,dy in [(0,0),(10,.047)]:
-        ctr=len(v);v.append((.187*sign,orbital(.187,.406)+dy,5.906))
+        ctr=len(v);v.append((.187*sign,orbital(.187,.403)+dy,5.903))
         for k in range(64):f.append((i*64+k,i*64+(k+1)%64,ctr)[::1 if i==0 else -1])
     mesh('Eye insert'+suffix,v,f,5)
 group('03 • Eyes and brows')
 for sign in [-1,1]:
     suffix='.R' if sign<0 else '.L'
     for key,x,z,rx,rz,d,m in [
-        ('Iris rim',.18,.414,.068,.074,.0006,4),('Iris',.18,.412,.061,.070,.001,3),
-        ('Lower arc',.18,.371,.047,.026,.0014,7),('Pupil',.18,.421,.020,.034,.0019,1),
-        ('Catchlight',.18-sign*.026,.449,.012,.012,.0022,6),('Pin light',.18+sign*.043,.387,.0048,.0048,.0024,6)]:
+        ('Iris rim',.177,.405,.068,.075,.0006,4),('Iris',.177,.402,.061,.070,.001,3),
+        ('Lower arc',.177,.367,.047,.024,.0014,7),('Pupil',.177,.409,.020,.034,.0019,1),
+        ('Catchlight',.177-sign*.026,.441,.012,.012,.0022,6),('Pin light',.177+sign*.043,.383,.0048,.0048,.0024,6)]:
         def disk(t,u):
             a=(t-.5)*.975*pi
             X=sign*x+rx*sin(a);Z=z+rz*cos(a)*(2*u-1)
@@ -266,23 +289,24 @@ for sign in [-1,1]:
         strip(key+suffix,disk,34 if rx>.03 else 16,12 if rx>.03 else 6,m)
     def eyelid(t,u,up):
         a=(pi*(1-t) if sign>0 else pi*t)*(1 if up else -1)
-        r=(.003+.017*taper(t)*(.33+1.06*t) if up else .0008+.0045*taper(t)*(.25+1.18*t))
+        r=(.003+.021*taper(t)*(.33+1.06*t) if up else .0008+.0045*taper(t)*(.25+1.18*t))
         x,y,z=eye(sign,a,(u-.24)*r,.0143 if up else .0137)
         return x,y,z
     for upper in [True,False]:
         strip(('Upper line' if upper else 'Lower line')+suffix,lambda t,u:eyelid(t,u,upper),48,3,1,sign if upper else -sign)
     def wing(t,u):
-        x=sign*(.265+.073*t)
-        z=.438-.052*t+.054*t*t+(.5-u)*(.019*(1-t)+.00065)
+        x=sign*(.260+.077*t)
+        z=.458-.069*t+.072*t*t+(.5-u)*(.024*(1-t)+.00065)
         return x,orbital(x,z)-.016,5.5+z
     strip('Outer flick'+suffix,wing,22,3,1,-sign)
     for i in [0,1]:
         def lash(t,u):
-            x=sign*(.229+i*.026+.036*t)
-            z=.46-.010*i+.022*t*t+(.5-u)*(.010*(1-t)+.0008)
+            x=sign*(.236+i*.024+.039*t)
+            z=.474-.012*i+.026*t*t+(.5-u)*(.011*(1-t)+.0008)
             return x,orbital(x,z)-.0151,5.5+z
         strip('Lash'+suffix,lash,16,2,1,-sign)
-    line('Brow'+suffix,lambda t:(sign*(.077+.205*t),.535+.023*sin(t*3.61)-.008*t+sign*.009*(1-t)),lambda t:.018*taper(t)*(.99-.6*t),.0022,2)
+    line('Fold accent'+suffix,lambda t:(sign*(.102+.169*t),.463+.031*sin(t*2.95)+.014*t),lambda t:.004*taper(t),.0019,11)
+    line('Brow'+suffix,lambda t:(sign*(.077+.205*t),.535+.026*sin(t*3.61)-.008*t+sign*.016*(1-t)),lambda t:.018*taper(t)*(.99-.6*t),.0022,2)
 group('04 • Cheek marks')
 def bez(path,t):
     n=len(path)-1
@@ -290,12 +314,12 @@ def bez(path,t):
 for sg in [-1,1]:
     path=[(-.169,.239),(-.218,.239+sg*.017),(-.195,.239+sg*.087),(-.143,.239+sg*.061),(-.156,.239+sg*.032)]
     line('Double curl.R',lambda t:bez(path,t),lambda t:.007+.014*sin(t*pi)**.7,.0027,9,42)
-strip('Diamond.L',lambda t,u:seat(.183+(u-.5)*.076*(1-.993*abs(2*t-1)),.239+(t-.5)*.132,.0025),28,8,10,-1)
+strip('Diamond.L',lambda t,u:seat(.183+(u-.5)*.066*(1-.993*abs(2*t-1)),.241+(t-.5)*.121,.0025),28,8,10,-1)
 group('05 • Fixed A02 cameras and lights')
-for o in b.objects:
+for o in imported:
     if o.type in ('LIGHT','CAMERA'): C.objects.link(o)
-for key in ['Face34','ThreeQuarter']:
-    a=C.objects[key];o=a.copy();o.name=key+'Left'
+for key in ['Face34','ThreeQuarter','Profile']:
+    a=C.objects[key];o=a.copy();o.name=key+('Right' if key=='Profile' else 'Left')
     o.location.x=-a.location.x;o.rotation_euler.z=-a.rotation_euler.z
     C.objects.link(o)
 S.camera=C.objects['Face']
@@ -310,4 +334,5 @@ for screen in bpy.data.screens:
             sp=area.spaces.active;sp.region_3d.view_perspective='CAMERA'
             sp.region_3d.view_camera_zoom=4;sp.overlay.show_overlays=False
             sp.shading.color_type='MATERIAL';sp.shading.light='STUDIO';sp.shading.show_specular_highlight=False
+bpy.data.orphans_purge(do_recursive=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(dest),compress=True)
