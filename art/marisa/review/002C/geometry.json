@@ -1,0 +1,1105 @@
+{
+  "blender": "4.3.2",
+  "contacts": {
+    "Double curl.R.001 | Double curl.R": 19,
+    "Marisa \u2022 continuous anatomy | Ear \u2022 helix L": 266,
+    "Marisa \u2022 continuous anatomy | Ear \u2022 helix R": 268
+  },
+  "external": [],
+  "group_vertex_gap_mm": {
+    "Eye.L.Aperture": 1.6069919802248478,
+    "Eye.L.Back": 6.798318587243557,
+    "Eye.L.Core": 7.949763908982277,
+    "Eye.L.Floor": 7.4667916633188725,
+    "Eye.L.Fold": 1.7419812502339482,
+    "Eye.L.Fornix": 1.5153934946283698,
+    "Eye.L.Margin": 0.8928300230763853,
+    "Eye.L.Return": 0.7020882330834866,
+    "Eye.L.Ridge": 2.1089762449264526,
+    "Eye.L.Rim": 2.36629624851048,
+    "Eye.L.Socket": 3.0653197318315506,
+    "Eye.L.Transition": 4.112247843295336,
+    "Eye.R.Aperture": 1.6066833632066846,
+    "Eye.R.Back": 6.798318587243557,
+    "Eye.R.Core": 7.949763908982277,
+    "Eye.R.Floor": 7.466793525964022,
+    "Eye.R.Fold": 1.7419812502339482,
+    "Eye.R.Fornix": 1.5153934946283698,
+    "Eye.R.Margin": 0.8931021438911557,
+    "Eye.R.Return": 0.7018611649982631,
+    "Eye.R.Ridge": 2.108496380969882,
+    "Eye.R.Rim": 2.36629624851048,
+    "Eye.R.Socket": 3.0653197318315506,
+    "Eye.R.Transition": 4.049791023135185
+  },
+  "meshes": {
+    "Brow.L": {
+      "area_min_m2": 1.900198220994298e-08,
+      "base_triangles": 216,
+      "boundary": 78,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.06969388574361801,
+        -0.07488268613815308,
+        1.5184869766235352
+      ],
+      "min": [
+        0.01923203654587269,
+        -0.10053320229053497,
+        1.5011368989944458
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 216,
+      "verts": 148,
+      "zero_area": 0
+    },
+    "Brow.R": {
+      "area_min_m2": 1.7293913856519794e-08,
+      "base_triangles": 216,
+      "boundary": 78,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.019225221127271652,
+        -0.07535704225301743,
+        1.5129671096801758
+      ],
+      "min": [
+        -0.06969136744737625,
+        -0.10185539722442627,
+        1.5011357069015503
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 216,
+      "verts": 148,
+      "zero_area": 0
+    },
+    "Catchlight.L": {
+      "area_min_m2": 1.5709581413503315e-09,
+      "base_triangles": 192,
+      "boundary": 44,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.04071805998682976,
+        -0.09560596942901611,
+        1.4854404926300049
+      ],
+      "min": [
+        0.03472268581390381,
+        -0.09769818186759949,
+        1.479440450668335
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 192,
+      "verts": 119,
+      "zero_area": 0
+    },
+    "Catchlight.R": {
+      "area_min_m2": 1.738278188057052e-09,
+      "base_triangles": 192,
+      "boundary": 44,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.04741644486784935,
+        -0.08860920369625092,
+        1.4853475093841553
+      ],
+      "min": [
+        -0.0534118190407753,
+        -0.09234176576137543,
+        1.4793474674224854
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 192,
+      "verts": 119,
+      "zero_area": 0
+    },
+    "Diamond.L": {
+      "area_min_m2": 8.624332359374876e-09,
+      "base_triangles": 448,
+      "boundary": 72,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.05400000140070915,
+        -0.0833471268415451,
+        1.450374960899353
+      ],
+      "min": [
+        0.03750000149011612,
+        -0.09326790273189545,
+        1.4201250076293945
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 448,
+      "verts": 261,
+      "zero_area": 0
+    },
+    "Double curl.R": {
+      "area_min_m2": 2.387882886978332e-07,
+      "base_triangles": 252,
+      "boundary": 90,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.03695819154381752,
+        -0.08072777837514877,
+        1.4355766773223877
+      ],
+      "min": [
+        -0.0508684404194355,
+        -0.09121701866388321,
+        1.4176889657974243
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 252,
+      "verts": 172,
+      "zero_area": 0
+    },
+    "Double curl.R.001": {
+      "area_min_m2": 1.8151193614812655e-07,
+      "base_triangles": 252,
+      "boundary": 90,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.03695819154381752,
+        -0.0881815031170845,
+        1.4518110752105713
+      ],
+      "min": [
+        -0.0508684404194355,
+        -0.09532449394464493,
+        1.433923363685608
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 252,
+      "verts": 172,
+      "zero_area": 0
+    },
+    "Ear \u2022 helix L": {
+      "area_min_m2": 9.545327372961765e-08,
+      "base_triangles": 644,
+      "boundary": 0,
+      "euler": 2,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.10928498208522797,
+        0.019511118531227112,
+        1.481674075126648
+      ],
+      "min": [
+        0.08109632879495621,
+        -0.007853723131120205,
+        1.4328259229660034
+      ],
+      "nonmanifold": 0,
+      "self_nonadjacent": 0,
+      "triangles": 2448,
+      "verts": 1226,
+      "volume_m3": 1.151513502646806e-05,
+      "zero_area": 0
+    },
+    "Ear \u2022 helix R": {
+      "area_min_m2": 9.547972013024264e-08,
+      "base_triangles": 644,
+      "boundary": 0,
+      "euler": 2,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.0810963362455368,
+        0.019511116668581963,
+        1.4816741943359375
+      ],
+      "min": [
+        -0.10928497463464737,
+        -0.007853723131120205,
+        1.432826042175293
+      ],
+      "nonmanifold": 0,
+      "self_nonadjacent": 0,
+      "triangles": 2448,
+      "verts": 1226,
+      "volume_m3": 1.1515144699001381e-05,
+      "zero_area": 0
+    },
+    "Eye insert.L": {
+      "area_min_m2": 4.377210700567957e-07,
+      "base_triangles": 1408,
+      "boundary": 0,
+      "euler": 2,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.07854999601840973,
+        -0.06295669823884964,
+        1.492032527923584
+      ],
+      "min": [
+        0.014000000432133675,
+        -0.09876149147748947,
+        1.4560730457305908
+      ],
+      "nonmanifold": 0,
+      "self_nonadjacent": 0,
+      "triangles": 1408,
+      "verts": 706,
+      "volume_m3": 1.3264391000192322e-05,
+      "zero_area": 0
+    },
+    "Eye insert.R": {
+      "area_min_m2": 4.37853685752998e-07,
+      "base_triangles": 1408,
+      "boundary": 0,
+      "euler": 2,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.014000000432133675,
+        -0.06295669823884964,
+        1.492032527923584
+      ],
+      "min": [
+        -0.07854999601840973,
+        -0.09876149147748947,
+        1.4560730457305908
+      ],
+      "nonmanifold": 0,
+      "self_nonadjacent": 0,
+      "triangles": 1408,
+      "verts": 706,
+      "volume_m3": 1.3267076860320454e-05,
+      "zero_area": 0
+    },
+    "Fold accent.L": {
+      "area_min_m2": 5.4277822236770135e-09,
+      "base_triangles": 216,
+      "boundary": 78,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.06690379977226257,
+        -0.07881605625152588,
+        1.496860384941101
+      ],
+      "min": [
+        0.025493383407592773,
+        -0.10110432654619217,
+        1.4876168966293335
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 216,
+      "verts": 148,
+      "zero_area": 0
+    },
+    "Fold accent.R": {
+      "area_min_m2": 5.42320188756662e-09,
+      "base_triangles": 216,
+      "boundary": 78,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.025493383407592773,
+        -0.07881662249565125,
+        1.496860384941101
+      ],
+      "min": [
+        -0.06690379977226257,
+        -0.10110156983137131,
+        1.4876168966293335
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 216,
+      "verts": 148,
+      "zero_area": 0
+    },
+    "Iris rim.L": {
+      "area_min_m2": 6.56350751526702e-09,
+      "base_triangles": 816,
+      "boundary": 92,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.060558777302503586,
+        -0.08299147337675095,
+        1.490888237953186
+      ],
+      "min": [
+        0.027263106778264046,
+        -0.09871743619441986,
+        1.4574999809265137
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 816,
+      "verts": 455,
+      "zero_area": 0
+    },
+    "Iris rim.R": {
+      "area_min_m2": 6.536818641933451e-09,
+      "base_triangles": 816,
+      "boundary": 92,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.027263106778264046,
+        -0.08299147337675095,
+        1.490888237953186
+      ],
+      "min": [
+        -0.060558777302503586,
+        -0.09871743619441986,
+        1.4574999809265137
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 816,
+      "verts": 455,
+      "zero_area": 0
+    },
+    "Iris.L": {
+      "area_min_m2": 5.621855425630429e-09,
+      "base_triangles": 816,
+      "boundary": 92,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.05886499211192131,
+        -0.08440535515546799,
+        1.4888882637023926
+      ],
+      "min": [
+        0.029011758044362068,
+        -0.0986357182264328,
+        1.4579999446868896
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 816,
+      "verts": 455,
+      "zero_area": 0
+    },
+    "Iris.R": {
+      "area_min_m2": 5.586164864013199e-09,
+      "base_triangles": 816,
+      "boundary": 92,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.029011758044362068,
+        -0.08440535515546799,
+        1.4888882637023926
+      ],
+      "min": [
+        -0.05886499211192131,
+        -0.0986357182264328,
+        1.4579999446868896
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 816,
+      "verts": 455,
+      "zero_area": 0
+    },
+    "Lash.L": {
+      "area_min_m2": 3.3133542132190996e-08,
+      "base_triangles": 64,
+      "boundary": 36,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.06787831336259842,
+        -0.07764416188001633,
+        1.496978521347046
+      ],
+      "min": [
+        0.058392465114593506,
+        -0.08751510083675385,
+        1.488497257232666
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 64,
+      "verts": 51,
+      "zero_area": 0
+    },
+    "Lash.L.001": {
+      "area_min_m2": 3.46794273298201e-08,
+      "base_triangles": 64,
+      "boundary": 36,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.07380346208810806,
+        -0.07266774028539658,
+        1.494612216949463
+      ],
+      "min": [
+        0.06421445310115814,
+        -0.08310962468385696,
+        1.4860754013061523
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 64,
+      "verts": 51,
+      "zero_area": 0
+    },
+    "Lash.R": {
+      "area_min_m2": 3.31861969016245e-08,
+      "base_triangles": 64,
+      "boundary": 36,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.058392465114593506,
+        -0.07764416188001633,
+        1.496978521347046
+      ],
+      "min": [
+        -0.06787831336259842,
+        -0.08751510083675385,
+        1.488497257232666
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 64,
+      "verts": 51,
+      "zero_area": 0
+    },
+    "Lash.R.001": {
+      "area_min_m2": 3.473092746730799e-08,
+      "base_triangles": 64,
+      "boundary": 36,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.06421445310115814,
+        -0.07266774028539658,
+        1.494612216949463
+      ],
+      "min": [
+        -0.07380346208810806,
+        -0.08310962468385696,
+        1.4860754013061523
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 64,
+      "verts": 51,
+      "zero_area": 0
+    },
+    "Lower arc.L": {
+      "area_min_m2": 1.8097537912709072e-09,
+      "base_triangles": 816,
+      "boundary": 92,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.05548274144530296,
+        -0.08614844083786011,
+        1.4727215766906738
+      ],
+      "min": [
+        0.032509058713912964,
+        -0.09742854535579681,
+        1.4607499837875366
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 816,
+      "verts": 455,
+      "zero_area": 0
+    },
+    "Lower arc.R": {
+      "area_min_m2": 1.809356220405789e-09,
+      "base_triangles": 816,
+      "boundary": 92,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.032509058713912964,
+        -0.08614844083786011,
+        1.4727215766906738
+      ],
+      "min": [
+        -0.05548274144530296,
+        -0.09742854535579681,
+        1.4607499837875366
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 816,
+      "verts": 455,
+      "zero_area": 0
+    },
+    "Lower line.L": {
+      "area_min_m2": 2.6088445181926545e-08,
+      "base_triangles": 288,
+      "boundary": 102,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.07589557021856308,
+        -0.07234325259923935,
+        1.478784203529358
+      ],
+      "min": [
+        0.016842655837535858,
+        -0.10133203864097595,
+        1.4577836990356445
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 288,
+      "verts": 196,
+      "zero_area": 0
+    },
+    "Lower line.R": {
+      "area_min_m2": 2.6209074022176537e-08,
+      "base_triangles": 288,
+      "boundary": 102,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.016842655837535858,
+        -0.07234325259923935,
+        1.478784203529358
+      ],
+      "min": [
+        -0.07589557021856308,
+        -0.10133203864097595,
+        1.4577836990356445
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 288,
+      "verts": 196,
+      "zero_area": 0
+    },
+    "Marisa \u2022 continuous anatomy": {
+      "area_min_m2": 2.42588793497589e-08,
+      "base_triangles": 236856,
+      "boundary": 0,
+      "euler": 2,
+      "face_types": {
+        "3": 216,
+        "4": 118320
+      },
+      "groups": {
+        "Eye.L.Aperture": 58,
+        "Eye.L.Back": 58,
+        "Eye.L.Core": 58,
+        "Eye.L.Floor": 58,
+        "Eye.L.Fold": 58,
+        "Eye.L.Fornix": 58,
+        "Eye.L.Margin": 58,
+        "Eye.L.Return": 58,
+        "Eye.L.Ridge": 58,
+        "Eye.L.Rim": 58,
+        "Eye.L.Socket": 58,
+        "Eye.L.Transition": 174,
+        "Eye.R.Aperture": 58,
+        "Eye.R.Back": 58,
+        "Eye.R.Core": 58,
+        "Eye.R.Floor": 58,
+        "Eye.R.Fold": 58,
+        "Eye.R.Fornix": 58,
+        "Eye.R.Margin": 58,
+        "Eye.R.Return": 58,
+        "Eye.R.Ridge": 58,
+        "Eye.R.Rim": 58,
+        "Eye.R.Socket": 58,
+        "Eye.R.Transition": 174,
+        "Mouth.Line": 40,
+        "Mouth.Orbit": 40,
+        "Mouth.Roll": 40,
+        "Mouth.Seal": 40,
+        "Mouth.Transition": 120,
+        "Mouth.Vermilion": 40,
+        "Neck.-0.027": 96,
+        "Neck.-0.053": 96,
+        "Neck.-0.085": 96,
+        "Neck.0.0": 96,
+        "Neck.0.003": 96,
+        "Neck.0.008": 96,
+        "Neck.0.012": 96,
+        "Neck.0.019": 96,
+        "Neck.0.022": 96,
+        "Neck.0.038": 96,
+        "Neck.0.068": 96,
+        "Neck.base": 94
+      },
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.31145429611206055,
+        0.12217105180025101,
+        1.625
+      ],
+      "min": [
+        -0.31145429611206055,
+        -0.14401589334011078,
+        0.0
+      ],
+      "nonmanifold": 0,
+      "self_nonadjacent": 0,
+      "triangles": 236856,
+      "unconnected": 0,
+      "verts": 118430,
+      "volume_m3": 0.040389138425874466,
+      "zero_area": 0
+    },
+    "Outer flick.L": {
+      "area_min_m2": 2.9966372494527604e-08,
+      "base_triangles": 132,
+      "boundary": 50,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.0828000009059906,
+        -0.06470552086830139,
+        1.4893397092819214
+      ],
+      "min": [
+        0.0629981979727745,
+        -0.08429358154535294,
+        1.48329496383667
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 132,
+      "verts": 92,
+      "zero_area": 0
+    },
+    "Outer flick.R": {
+      "area_min_m2": 2.99856459662351e-08,
+      "base_triangles": 132,
+      "boundary": 50,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.0629981979727745,
+        -0.06470552086830139,
+        1.4893397092819214
+      ],
+      "min": [
+        -0.0828000009059906,
+        -0.08429358154535294,
+        1.48329496383667
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 132,
+      "verts": 92,
+      "zero_area": 0
+    },
+    "Pin light.L": {
+      "area_min_m2": 2.9207136709175074e-10,
+      "base_triangles": 192,
+      "boundary": 44,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.05572407320141792,
+        -0.08682247996330261,
+        1.4719494581222534
+      ],
+      "min": [
+        0.05332592502236366,
+        -0.08851016312837601,
+        1.4695494174957275
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 192,
+      "verts": 119,
+      "zero_area": 0
+    },
+    "Pin light.R": {
+      "area_min_m2": 2.476010230179071e-10,
+      "base_triangles": 192,
+      "boundary": 44,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.03230060264468193,
+        -0.09750797599554062,
+        1.471949577331543
+      ],
+      "min": [
+        -0.03469875082373619,
+        -0.09813003242015839,
+        1.469549536705017
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 192,
+      "verts": 119,
+      "zero_area": 0
+    },
+    "Pupil.L": {
+      "area_min_m2": 7.64863372637592e-09,
+      "base_triangles": 192,
+      "boundary": 44,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.049090512096881866,
+        -0.09142611175775528,
+        1.4841830730438232
+      ],
+      "min": [
+        0.03909822180867195,
+        -0.09631974250078201,
+        1.4671831130981445
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 192,
+      "verts": 119,
+      "zero_area": 0
+    },
+    "Pupil.R": {
+      "area_min_m2": 7.648290889505915e-09,
+      "base_triangles": 192,
+      "boundary": 44,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.03909822180867195,
+        -0.09142611175775528,
+        1.4841830730438232
+      ],
+      "min": [
+        -0.049090512096881866,
+        -0.09631974250078201,
+        1.4671831130981445
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 192,
+      "verts": 119,
+      "zero_area": 0
+    },
+    "Upper line.L": {
+      "area_min_m2": 1.2871157650806708e-07,
+      "base_triangles": 288,
+      "boundary": 102,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        0.0772450715303421,
+        -0.07103567570447922,
+        1.4928302764892578
+      ],
+      "min": [
+        0.01619376800954342,
+        -0.10234247893095016,
+        1.468999981880188
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 288,
+      "verts": 196,
+      "zero_area": 0
+    },
+    "Upper line.R": {
+      "area_min_m2": 1.266761557872087e-07,
+      "base_triangles": 288,
+      "boundary": 102,
+      "inconsistent": 0,
+      "invalid": 0,
+      "invalid_mat": 0,
+      "loose": 0,
+      "max": [
+        -0.01619376800954342,
+        -0.07103567570447922,
+        1.4928302764892578
+      ],
+      "min": [
+        -0.0772450715303421,
+        -0.10234247893095016,
+        1.468999981880188
+      ],
+      "nonmanifold": 0,
+      "reversed": 0,
+      "self_nonadjacent": 0,
+      "triangles": 288,
+      "verts": 196,
+      "zero_area": 0
+    }
+  },
+  "orthographic": {
+    "Back": [
+      [
+        3.6739402930577075e-16,
+        3.0,
+        0.8125
+      ],
+      [
+        -1.570796251296997,
+        -3.141592502593994,
+        -0.0
+      ],
+      1.8049999475479126
+    ],
+    "Face": [
+      [
+        0.0,
+        -3.0,
+        1.4842499494552612
+      ],
+      [
+        1.5707964897155762,
+        -0.0,
+        0.0
+      ],
+      0.3400000035762787
+    ],
+    "Face34": [
+      [
+        -1.8054450750350952,
+        -2.395906448364258,
+        1.4842499494552612
+      ],
+      [
+        1.5707963705062866,
+        -5.995327967411868e-08,
+        -0.6457718014717102
+      ],
+      0.3400000035762787
+    ],
+    "Face34Left": [
+      [
+        1.8054450750350952,
+        -2.395906448364258,
+        1.4842499494552612
+      ],
+      [
+        1.5707963705062866,
+        -5.995327967411868e-08,
+        0.6457718014717102
+      ],
+      0.3400000035762787
+    ],
+    "Front": [
+      [
+        0.0,
+        -3.0,
+        0.8125
+      ],
+      [
+        1.5707964897155762,
+        -0.0,
+        0.0
+      ],
+      1.8049999475479126
+    ],
+    "Left": [
+      [
+        3.0,
+        -1.8369701465288538e-16,
+        0.8125
+      ],
+      [
+        1.5707963705062866,
+        -0.0,
+        1.5707963705062866
+      ],
+      1.8049999475479126
+    ],
+    "Profile": [
+      [
+        3.0,
+        -1.8369701465288538e-16,
+        1.4842499494552612
+      ],
+      [
+        1.5707963705062866,
+        -0.0,
+        1.5707963705062866
+      ],
+      0.3400000035762787
+    ],
+    "ProfileRight": [
+      [
+        -3.0,
+        -1.8369701465288538e-16,
+        1.4842499494552612
+      ],
+      [
+        1.5707963705062866,
+        -0.0,
+        -1.5707963705062866
+      ],
+      0.3400000035762787
+    ],
+    "Right": [
+      [
+        -3.0,
+        -1.8369701465288538e-16,
+        0.8125
+      ],
+      [
+        1.5707963705062866,
+        -0.0,
+        -1.5707963705062866
+      ],
+      1.8049999475479126
+    ],
+    "ThreeQuarter": [
+      [
+        -1.8469843864440918,
+        -2.36403226852417,
+        0.8125
+      ],
+      [
+        1.5707963705062866,
+        -6.72939748369572e-08,
+        -0.6632252335548401
+      ],
+      1.8049999475479126
+    ],
+    "ThreeQuarterLeft": [
+      [
+        1.8469843864440918,
+        -2.36403226852417,
+        0.8125
+      ],
+      [
+        1.5707963705062866,
+        -6.72939748369572e-08,
+        0.6632252335548401
+      ],
+      1.8049999475479126
+    ]
+  },
+  "sha256": "386495f38057d69aed77c053a53a12daa9e29b495ee96b213aa422d8b4d9323d",
+  "summary": {
+    "H_m": 0.24999797344207764,
+    "base_triangles": 250496,
+    "boundary": 2032,
+    "height_m": 1.625,
+    "inconsistent": 0,
+    "invalid": 0,
+    "invalid_mat": 0,
+    "loose": 0,
+    "nonmanifold": 0,
+    "ratio": 6.5000526909331064,
+    "reversed": 0,
+    "self_nonadjacent": 0,
+    "triangles": 254104,
+    "unconnected": 0,
+    "verts": 128107,
+    "zero_area": 0
+  }
+}
