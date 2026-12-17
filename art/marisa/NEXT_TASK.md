@@ -1,3 +1,9 @@
+# 003R · Menunggu arahan pengasas
+
+Semak sudut tiga suku, siluet, rambut, corak tanduk dan sambungan bahu. Jika diluluskan kelak, mulakan D04 pada salinan versi baharu dengan ujian kecil kulit tiga tona dan rambut lavender menggunakan kamera yang sama. Kekalkan D03R dan 003R. Jangan bina rig atau animasi tanpa izin.
+
+---
+
 # 002C · Henti untuk keputusan pengasas
 
 Bandingkan halaman 1–3 dalam review/002C/MARISA_002C.pdf dengan R02. Nilai tatapan, hujung celak dan sama ada senyuman nakal masih terbaca. Semak hidung, dagu, tengkuk dan siluet di halaman 4–5. Tunggu keputusan sebelum sebarang suntingan baharu. Izin hanya untuk penerbitan 002C pada phase-004-marisa. Tiada rambut, topi, aksesori, kostum, rig, animasi, LOD, permainan atau 003.

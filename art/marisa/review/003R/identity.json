@@ -1,0 +1,78 @@
+{
+  "base_objects": 34,
+  "changed_face": [],
+  "clean_sides": {
+    "Horn \u2022 check L": [
+      0.13610001162668808,
+      [
+        "003 / Plum",
+        "003 / Cream"
+      ]
+    ],
+    "Horn \u2022 solid R": [
+      -0.13610001164026617,
+      [
+        "003 / Plum"
+      ]
+    ],
+    "Trousers.L": [
+      0.09614533393037025,
+      [
+        "003 / Plum",
+        "003 / Cream"
+      ]
+    ],
+    "Trousers.R": [
+      -0.09614533393037025,
+      [
+        "003 / Plum"
+      ]
+    ]
+  },
+  "original_region_uv": {
+    "Head pad": "f98aa611e3bede6adaf22bc5f4242b3bdbb8933238a1da7a679db9accd1a8298",
+    "Hip skirt.R": "a8231de71783b5be48b149421db6b18728e35ec7f4a5096b2d21bf6163d2989e",
+    "Horn \u2022 check L": "4b54f74cd44e095884c0892e4dbb21ca4a79488fd3e2ae8d5383ac12349035bd",
+    "Puff.L": "843ef179aec31017a9f62c768f82325c1cb532895c5e5751ea4e75bcade7d7fe",
+    "Puff.R": "843ef179aec31017a9f62c768f82325c1cb532895c5e5751ea4e75bcade7d7fe",
+    "Trousers.L": "535fb9b5becfc9e228cab0a24a1d7b23cfb30e870b5771dc048e9c1e927550ce"
+  },
+  "original_sides": {
+    "Horn \u2022 check L": [
+      0.128418206855226,
+      [
+        "003 / Plum",
+        "003 / Cream"
+      ]
+    ],
+    "Horn \u2022 solid R": [
+      -0.1284182068688041,
+      [
+        "003 / Plum"
+      ]
+    ],
+    "Trousers.L": [
+      0.09216092383203431,
+      [
+        "003 / Plum",
+        "003 / Cream"
+      ]
+    ],
+    "Trousers.R": [
+      -0.09216092383203431,
+      [
+        "003 / Plum"
+      ]
+    ]
+  },
+  "source_uv": {
+    "Head pad": "f98aa611e3bede6adaf22bc5f4242b3bdbb8933238a1da7a679db9accd1a8298",
+    "Hip skirt.R": "a8231de71783b5be48b149421db6b18728e35ec7f4a5096b2d21bf6163d2989e",
+    "Horn \u2022 check L": "4b54f74cd44e095884c0892e4dbb21ca4a79488fd3e2ae8d5383ac12349035bd",
+    "Puff.L": "843ef179aec31017a9f62c768f82325c1cb532895c5e5751ea4e75bcade7d7fe",
+    "Puff.R": "843ef179aec31017a9f62c768f82325c1cb532895c5e5751ea4e75bcade7d7fe",
+    "Trousers.L": "535fb9b5becfc9e228cab0a24a1d7b23cfb30e870b5771dc048e9c1e927550ce"
+  },
+  "unchanged_002C": true,
+  "unchanged_D03R_slots": true
+}

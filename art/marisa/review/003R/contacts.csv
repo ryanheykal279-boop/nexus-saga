@@ -1,0 +1,549 @@
+group,object_a,object_b,before_triangle_pairs,after_triangle_pairs,change,class,reason
+20,Ankle welt,Gather,224,298,kekal,jahitan,Kemasan sendi dan lapik
+20,Ankle welt.001,Gather.001,224,298,kekal,jahitan,Kemasan sendi dan lapik
+11,Bell cap,Hook,34,34,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Bell cap,Horn • solid R,123,123,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Bell cap.001,Hook.001,34,34,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Bell cap.001,Horn • check L,129,129,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+20,Belt clasp,Belt gold,28,42,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt clasp,Fitted corsage,20,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt clasp,Sash,46,46,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt clasp,Tabard • front,25,24,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Bias braid,0,25,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Hip skirt.L,48,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Hip skirt.R,46,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Skirt border,26,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Skirt border.001,28,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Skirt border.002,28,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Skirt border.003,30,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Tabard rail,0,67,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Tabard rail.001,0,71,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Tabard rail.002,0,73,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Tabard rail.003,0,71,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Tabard • back,0,60,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Tabard • front,0,22,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold,Trousers.L,9,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Belt gold,Trousers.R,9,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Belt gold.001,Bodice princess seam,22,48,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Bodice princess seam.001,21,46,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Bodice princess seam.002,21,49,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Bodice princess seam.003,25,53,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Fitted corsage,94,86,kekal,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Placket,0,24,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Placket.001,0,12,baharu,jahitan,Pautan tali pinggang atau panel
+20,Belt gold.001,Sash,166,352,kekal,jahitan,Pautan tali pinggang atau panel
+20,Bias braid,Tabard rail,32,32,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bias braid,Tabard • front,151,151,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bias braid.001,Tabard rail,36,36,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bias braid.001,Tabard • front,149,149,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bishop sleeve.L,Cuff piping.003,60,66,kekal,jahitan,Kemasan sendi dan lapik
+20,Bishop sleeve.L,Puff.L,5,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Bishop sleeve.L,Wrist guard.001,176,120,kekal,jahitan,Kemasan sendi dan lapik
+20,Bishop sleeve.R,Cuff piping.001,55,70,kekal,jahitan,Kemasan sendi dan lapik
+20,Bishop sleeve.R,Puff.R,5,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Bishop sleeve.R,Wrist guard,177,122,kekal,jahitan,Kemasan sendi dan lapik
+20,Bodice princess seam,Brooch,28,28,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam,Fitted corsage,226,212,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam,Heart yoke,13,13,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam,Sash,10,10,kekal,jahitan,Pautan tali pinggang atau panel
+20,Bodice princess seam,Yoke • piping,58,58,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.001,Brooch.001,30,30,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.001,Fitted corsage,228,216,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.001,Heart yoke,14,14,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.001,Sash,7,7,kekal,jahitan,Pautan tali pinggang atau panel
+20,Bodice princess seam.001,Yoke • piping,54,54,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.002,Brooch.002,24,24,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.002,Fitted corsage,225,213,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.002,Puff.R,80,16,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Bodice princess seam.002,Sash,8,8,kekal,jahitan,Pautan tali pinggang atau panel
+20,Bodice princess seam.003,Brooch.003,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.003,Fitted corsage,225,211,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Bodice princess seam.003,Puff.L,88,18,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Bodice princess seam.003,Sash,12,12,kekal,jahitan,Pautan tali pinggang atau panel
+20,Boot piping,Boot shaft,0,260,baharu,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot piping.001,Boot shaft.001,0,260,baharu,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot shaft,Curled shoe.R,185,185,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot shaft,Shoe braid,92,92,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot shaft,Toe scroll.001,64,64,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot shaft.001,Curled shoe.L,171,171,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot shaft.001,Shoe braid.002,86,86,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Boot shaft.001,Toe scroll.002,64,64,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Brooch,Fitted corsage,58,58,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch,Heart yoke,36,36,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch,Puff.R,64,60,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Brooch,Yoke • piping,70,70,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.001,Fitted corsage,58,58,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.001,Heart yoke,36,36,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.001,Puff.L,62,56,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Brooch.001,Yoke • piping,70,70,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.002,Fitted corsage,58,58,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.002,Gilt ridge.001,8,8,kekal,jahitan,Lapisan dan kemasan bahu
+20,Brooch.002,Mantle back,44,44,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.002,Puff.R,68,68,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Brooch.002,Yoke • piping.001,72,72,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.003,Fitted corsage,58,58,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.003,Gilt ridge.004,10,8,kekal,jahitan,Lapisan dan kemasan bahu
+20,Brooch.003,Mantle back,42,42,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Brooch.003,Puff.L,68,70,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Brooch.003,Yoke • piping.001,72,72,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon,Fitted corsage,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon,Heart yoke,10,10,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon,Placket,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon,Yoke • piping,66,66,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon.001,Placket,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon.002,Fitted corsage,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon.002,Mantle back,28,28,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon.002,Placket.001,0,29,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon.002,Yoke • piping.001,70,70,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Cabochon.003,Placket.001,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+11,Circlet underfelt,Quilted lining,0,96,baharu,cantuman,"Lapik, jalur dan tepi berlipat"
+11,Circlet • lower piping,Circlet • satin gold,0,508,baharu,cantuman,"Lapik, jalur dan tepi berlipat"
+11,Circlet • satin gold,Circlet • upper piping,0,512,baharu,cantuman,"Lapik, jalur dan tepi berlipat"
+11,Circlet • satin gold,Head pad,0,270,baharu,cantuman,"Lapik, jalur dan tepi berlipat"
+20,Collar inset,Fan pleats,183,252,kekal,jahitan,Lapik dan pangkal kolar
+20,Collar inset,Fitted corsage,158,0,terlerai,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+10,Crown petal,Crown petal.001,80,80,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal,Crown petal.015,76,76,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal,Fringe • arch.001,62,62,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal,Fringe • centre sweep,28,12,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal,Fringe • inner,88,78,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.001,Crown petal.002,76,76,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.001,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.001,Flick.001,18,18,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.001,Fringe • arch.001,56,56,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.001,Fringe • split tip.001,90,86,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.002,Crown petal.003,66,66,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.002,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.002,Temple cascade.003,36,32,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.002,Temple • upsweep.001,56,54,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.003,Crown petal.004,72,72,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.003,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.003,Nape feather,52,50,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.003,Nape feather.001,55,55,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.003,Nape feather.012,65,63,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.003,Nape feather.013,40,40,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.003,Temple cascade.004,54,58,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.004,Crown petal.005,80,80,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.004,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.004,Flyaway.005,36,34,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.004,Nape feather.001,71,93,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.004,Nape feather.002,64,60,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.004,Nape feather.013,103,95,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.004,Nape feather.014,85,73,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.004,Temple cascade.005,38,38,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.005,Crown petal.006,94,94,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.005,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.005,Nape feather.002,72,68,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.005,Nape feather.003,61,84,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.005,Nape feather.014,82,84,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.005,Nape feather.015,114,96,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.006,Crown petal.007,96,96,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.006,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.006,Nape feather.003,54,48,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.006,Nape feather.004,76,88,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.006,Nape feather.015,70,78,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.006,Nape feather.016,139,119,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.007,Crown petal.008,72,72,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.007,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.007,Nape feather.004,40,38,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.007,Nape feather.005,74,76,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.007,Nape feather.006,50,42,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.007,Nape feather.016,60,60,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.007,Nape feather.017,139,113,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.007,Nape feather.018,46,48,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.008,Crown petal.009,86,86,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.008,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.008,Nape feather.005,40,18,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.008,Nape feather.006,82,74,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.008,Nape feather.007,54,48,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.008,Nape feather.017,60,54,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.008,Nape feather.018,111,107,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.008,Nape feather.019,60,54,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.009,Crown petal.010,90,90,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.009,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.009,Nape feather.007,82,82,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.009,Nape feather.008,68,62,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.009,Nape feather.018,38,28,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.009,Nape feather.019,112,106,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.009,Nape feather.020,71,67,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.010,Crown petal.011,84,84,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.010,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.010,Nape feather.008,70,90,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.010,Nape feather.009,81,71,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.010,Nape feather.020,108,106,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.010,Nape feather.021,74,70,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.011,Crown petal.012,86,86,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.011,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.011,Flyaway.002,34,38,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.011,Nape feather.009,71,69,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.011,Nape feather.010,68,94,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.011,Nape feather.021,88,102,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.011,Nape feather.022,72,72,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.011,Temple cascade.002,44,44,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.012,Crown petal.013,82,82,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.012,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.012,Nape feather.010,55,51,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.012,Nape feather.011,53,53,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.012,Nape feather.022,74,65,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.012,Nape feather.023,70,64,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.012,Temple cascade.001,50,50,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.012,Temple • upsweep,35,33,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.013,Crown petal.014,80,80,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.013,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.013,Nape feather.023,17,15,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.013,Temple cascade,32,30,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.013,Temple • upsweep,56,56,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.014,Crown petal.015,82,82,kekal,lapisan,Tindihan helaian sebaris
+10,Crown petal.014,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.014,Flick,14,16,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.014,Fringe • arch,98,100,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.014,Fringe • centre sweep,42,38,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.014,Fringe • split,58,50,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.014,Fringe • split tip,84,80,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.015,Crown swirl,14,14,kekal,lapisan,Akar dalam lapik atau pusar
+10,Crown petal.015,Fringe • arch.001,18,18,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.015,Fringe • centre sweep,52,58,kekal,lapisan,Pertemuan berkas rambut
+10,Crown petal.015,Fringe • inner,24,18,kekal,lapisan,Pertemuan berkas rambut
+10,Crown swirl,Opaque underlayer,128,128,kekal,lapisan,Akar dalam lapik atau pusar
+20,Cuff piping,Wrist guard,248,497,kekal,jahitan,Kemasan sendi dan lapik
+20,Cuff piping,Wrist ruffle,94,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Cuff piping.001,Wrist guard,248,497,kekal,jahitan,Kemasan sendi dan lapik
+20,Cuff piping.002,Wrist guard.001,248,497,kekal,jahitan,Kemasan sendi dan lapik
+20,Cuff piping.002,Wrist ruffle.001,91,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Cuff piping.003,Wrist guard.001,248,498,kekal,jahitan,Kemasan sendi dan lapik
+20,Curled shoe.L,Shoe bell.001,120,121,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Shoe braid.002,188,188,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Shoe braid.003,192,192,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Shoe slit.002,13,13,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Shoe slit.003,15,15,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Sole.L,148,144,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Toe scroll.002,418,418,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.L,Toe scroll.003,417,417,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Shoe bell,122,122,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Shoe braid,182,182,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Shoe braid.001,188,188,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Shoe slit,43,43,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Shoe slit.001,25,27,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Sole.R,142,138,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Toe scroll,411,411,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Curled shoe.R,Toe scroll.001,418,418,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+04,Double curl.R,Double curl.R.001,19,19,kekal,002C,Cantuman telinga atau dua lengkung ungu
+01,Ear • helix L,Marisa • continuous anatomy,266,266,kekal,002C,Cantuman telinga atau dua lengkung ungu
+01,Ear • helix R,Marisa • continuous anatomy,268,268,kekal,002C,Cantuman telinga atau dua lengkung ungu
+20,Fan pleats,Fitted corsage,399,0,terlerai,tembus,Kolar atau hujung bodis menembusi lapisan luar
+20,Fan pleats,Heart yoke,64,0,terlerai,tembus,Kolar atau hujung bodis menembusi lapisan luar
+20,Fan pleats,Mantle back,37,0,terlerai,tembus,Kolar atau hujung bodis menembusi lapisan luar
+20,Fan pleats,Throat fillet,481,588,kekal,jahitan,Lapik dan pangkal kolar
+20,Fitted corsage,Gilt ridge,28,28,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Gilt ridge.001,15,15,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Gilt ridge.002,24,24,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Gilt ridge.003,28,28,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Gilt ridge.004,15,15,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Gilt ridge.005,24,24,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Petal shoulder.L,85,85,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Petal shoulder.R,86,86,kekal,jahitan,Lapisan dan kemasan bahu
+20,Fitted corsage,Placket,6,6,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Fitted corsage,Placket.001,0,96,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Fitted corsage,Puff band,23,52,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Fitted corsage,Puff band.001,23,48,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Fitted corsage,Puff.L,156,146,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Fitted corsage,Puff.R,146,136,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Fitted corsage,Sash,78,0,terlerai,tembus,Kolar atau hujung bodis menembusi lapisan luar
+20,Fitted corsage,Throat fillet,166,54,kekal,jahitan,Lapik dan pangkal kolar
+20,Fitted corsage,Yoke • piping,328,328,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Fitted corsage,Yoke • piping.001,298,298,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+10,Flick,Fringe • arch,26,26,kekal,lapisan,Pertemuan berkas rambut
+10,Flick,Fringe • split tip,14,0,terlerai,lapisan,Pertemuan berkas rambut
+10,Flick,Temple cascade,20,0,terlerai,lapisan,Pertemuan berkas rambut
+10,Flick.001,Fringe • arch.001,28,28,kekal,lapisan,Pertemuan berkas rambut
+10,Flick.001,Fringe • split tip.001,16,0,terlerai,lapisan,Pertemuan berkas rambut
+10,Flick.001,Temple cascade.003,20,0,terlerai,lapisan,Pertemuan berkas rambut
+10,Flyaway,Nape feather.011,46,54,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway,Nape feather.023,38,46,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway,Temple cascade.001,66,63,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway,Temple • upsweep,28,7,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.001,Nape feather.010,70,108,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.001,Nape feather.011,79,86,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.001,Nape feather.022,86,58,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.001,Opaque underlayer,15,15,kekal,lapisan,Akar dalam lapik atau pusar
+10,Flyaway.001,Temple cascade.002,106,114,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.002,Nape feather.009,42,86,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.002,Nape feather.010,34,50,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.002,Nape feather.021,112,110,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.002,Nape feather.022,48,44,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.003,Nape feather,46,58,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.003,Nape feather.012,91,50,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.003,Temple cascade.004,70,73,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.003,Temple • upsweep.001,32,11,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.004,Nape feather,73,66,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.004,Nape feather.001,69,108,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.004,Nape feather.012,62,34,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.004,Nape feather.013,88,50,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.004,Opaque underlayer,13,15,kekal,lapisan,Akar dalam lapik atau pusar
+10,Flyaway.004,Temple cascade.005,100,116,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.005,Nape feather.001,36,46,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.005,Nape feather.002,50,76,kekal,lapisan,Pertemuan berkas rambut
+10,Flyaway.005,Nape feather.013,69,75,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch,Fringe • arch.001,43,38,kekal,lapisan,Tindihan helaian sebaris
+10,Fringe • arch,Fringe • centre sweep,102,98,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch,Fringe • inner,36,36,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch,Fringe • split,165,153,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch,Fringe • split tip,96,75,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch,Opaque underlayer,94,95,kekal,lapisan,Akar dalam lapik atau pusar
+10,Fringe • arch.001,Fringe • centre sweep,7,7,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch.001,Fringe • inner,74,60,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch.001,Fringe • split,16,18,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch.001,Fringe • split tip.001,104,81,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • arch.001,Opaque underlayer,117,119,kekal,lapisan,Akar dalam lapik atau pusar
+10,Fringe • centre sweep,Fringe • inner,129,123,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • centre sweep,Fringe • split,82,93,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • centre sweep,Fringe • split tip,14,30,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • centre sweep,Opaque underlayer,98,97,kekal,lapisan,Akar dalam lapik atau pusar
+10,Fringe • inner,Opaque underlayer,123,118,kekal,lapisan,Akar dalam lapik atau pusar
+10,Fringe • split tip,Opaque underlayer,98,86,kekal,lapisan,Akar dalam lapik atau pusar
+10,Fringe • split tip,Temple cascade,50,42,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • split tip.001,Opaque underlayer,96,90,kekal,lapisan,Akar dalam lapik atau pusar
+10,Fringe • split tip.001,Temple cascade.003,42,36,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • split,Fringe • split tip,60,57,kekal,lapisan,Pertemuan berkas rambut
+10,Fringe • split,Opaque underlayer,110,104,kekal,lapisan,Akar dalam lapik atau pusar
+20,Gather,Trousers.R,141,26,kekal,jahitan,Kemasan sendi dan lapik
+20,Gather.001,Trousers.L,139,24,kekal,jahitan,Kemasan sendi dan lapik
+20,Gilt ridge,Heart yoke,30,30,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge,Petal shoulder.R,88,88,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.001,Petal shoulder.R,90,90,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.001,Yoke • piping.001,82,82,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.002,Heart yoke,9,9,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.002,Petal shoulder.R,185,185,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.002,Shoulder finial,22,22,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.003,Heart yoke,34,34,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.003,Petal shoulder.L,89,89,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.004,Petal shoulder.L,88,88,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.004,Yoke • piping.001,64,64,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.005,Heart yoke,7,7,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.005,Petal shoulder.L,183,183,kekal,jahitan,Lapisan dan kemasan bahu
+20,Gilt ridge.005,Shoulder finial.001,22,22,kekal,jahitan,Lapisan dan kemasan bahu
+11,Hat bell,Hat keyhole,48,48,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell,Hat keyhole.001,48,48,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell,Hat slit,116,116,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell,Hat slit.001,110,110,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell,Hat stud,74,74,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell,Hook,66,66,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell.001,Hat keyhole.002,48,48,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell.001,Hat keyhole.003,48,48,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell.001,Hat slit.002,116,116,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell.001,Hat slit.003,110,110,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell.001,Hat stud.001,74,74,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat bell.001,Hook.001,66,66,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat keyhole,Hat slit,36,36,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat keyhole.001,Hat slit.001,36,36,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat keyhole.002,Hat slit.002,36,36,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat keyhole.003,Hat slit.003,36,36,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat stud,Hook,102,102,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hat stud.001,Hook.001,103,102,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Head pad,Horn • check L,256,279,kekal,jahitan,Tanduk ke kubah
+11,Head pad,Horn • solid R,260,283,kekal,jahitan,Tanduk ke kubah
+20,Heart yoke,Petal shoulder.L,47,47,kekal,jahitan,Lapisan dan kemasan bahu
+20,Heart yoke,Petal shoulder.R,49,49,kekal,jahitan,Lapisan dan kemasan bahu
+20,Heart yoke,Placket,5,5,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Heart yoke,Puff.L,21,20,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Heart yoke,Puff.R,26,26,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Heart yoke,Throat fillet,89,139,kekal,jahitan,Lapik dan pangkal kolar
+20,Heart yoke,Yoke • piping,173,173,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Hip bridge,Trousers.L,121,157,kekal,semak,Cantuman terlindung di bawah panel pinggul
+20,Hip bridge,Trousers.R,125,155,kekal,semak,Cantuman terlindung di bawah panel pinggul
+20,Hip skirt.L,Sash,7,24,kekal,jahitan,Pautan tali pinggang atau panel
+20,Hip skirt.L,Skirt border.002,69,71,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Hip skirt.L,Skirt border.003,69,71,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Hip skirt.L,Skirt hem.001,136,136,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Hip skirt.R,Sash,8,24,kekal,jahitan,Pautan tali pinggang atau panel
+20,Hip skirt.R,Skirt border,70,72,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Hip skirt.R,Skirt border.001,69,71,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Hip skirt.R,Skirt hem,136,136,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+11,Hook,Horn • solid R,24,24,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Hook.001,Horn • check L,24,24,kekal,cantuman,"Penutup, cangkuk atau pecahan loceng"
+11,Horn • check L,Horn • solid R,81,81,kekal,jahitan,Pertemuan tanduk di tengah
+11,Horn • check L,Quilted lining,238,274,kekal,semak,Pangkal tanduk tersembunyi di dalam lapik
+11,Horn • solid R,Quilted lining,240,276,kekal,semak,Pangkal tanduk tersembunyi di dalam lapik
+20,Mantle back,Petal shoulder.L,50,50,kekal,jahitan,Lapisan dan kemasan bahu
+20,Mantle back,Petal shoulder.R,46,46,kekal,jahitan,Lapisan dan kemasan bahu
+20,Mantle back,Puff.L,26,26,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Mantle back,Puff.R,16,16,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Mantle back,Throat fillet,72,101,kekal,jahitan,Lapik dan pangkal kolar
+20,Mantle back,Yoke • piping.001,170,170,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+10,Nape feather,Nape feather.001,77,72,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather,Nape feather.012,160,98,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather,Nape feather.013,78,46,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather,Opaque underlayer,81,72,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather,Temple cascade.004,159,100,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather,Temple cascade.005,84,72,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather,Temple • upsweep.001,76,68,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.001,Nape feather.002,65,70,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.001,Nape feather.012,72,66,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.001,Nape feather.013,112,98,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.001,Nape feather.014,74,36,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.001,Opaque underlayer,73,56,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.001,Temple cascade.005,172,152,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.002,Nape feather.003,76,74,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.002,Nape feather.013,70,64,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.002,Nape feather.014,122,96,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.002,Nape feather.015,76,44,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.002,Opaque underlayer,78,68,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.003,Nape feather.004,76,82,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.003,Nape feather.014,72,68,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.003,Nape feather.015,126,96,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.003,Nape feather.016,70,50,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.003,Opaque underlayer,82,80,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.004,Nape feather.005,69,74,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.004,Nape feather.015,70,62,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.004,Nape feather.016,122,88,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.004,Nape feather.017,58,44,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.004,Opaque underlayer,89,105,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.005,Nape feather.006,67,84,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.005,Nape feather.016,76,62,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.005,Nape feather.017,130,90,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.005,Nape feather.018,70,52,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.005,Opaque underlayer,94,86,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.006,Nape feather.007,75,70,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.006,Nape feather.017,84,68,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.006,Nape feather.018,130,88,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.006,Nape feather.019,42,14,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.006,Opaque underlayer,100,84,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.007,Nape feather.008,78,74,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.007,Nape feather.018,106,74,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.007,Nape feather.019,128,90,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.007,Nape feather.020,42,16,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.007,Opaque underlayer,95,105,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.008,Nape feather.009,78,78,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.008,Nape feather.019,116,82,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.008,Nape feather.020,134,92,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.008,Nape feather.021,42,36,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.008,Opaque underlayer,87,77,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.009,Nape feather.010,71,80,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.009,Nape feather.020,114,84,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.009,Nape feather.021,126,94,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.009,Nape feather.022,42,36,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.009,Opaque underlayer,78,66,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.010,Nape feather.011,76,80,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.010,Nape feather.021,108,80,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.010,Nape feather.022,130,94,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.010,Nape feather.023,40,32,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.010,Opaque underlayer,77,56,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.010,Temple cascade.002,164,158,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.011,Nape feather.022,112,76,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.011,Nape feather.023,136,94,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.011,Opaque underlayer,81,82,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.011,Temple cascade.001,142,114,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.011,Temple cascade.002,90,92,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.011,Temple • upsweep,74,64,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.012,Nape feather.013,60,54,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.012,Opaque underlayer,18,0,terlerai,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.012,Temple cascade.004,146,82,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.012,Temple cascade.005,58,36,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.012,Temple • upsweep.001,74,64,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.013,Nape feather.014,60,58,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.013,Temple cascade.005,138,118,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.014,Nape feather.015,67,68,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.015,Nape feather.016,62,64,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.015,Opaque underlayer,74,44,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.016,Nape feather.017,62,64,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.016,Opaque underlayer,88,64,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.017,Nape feather.018,74,72,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.017,Opaque underlayer,101,77,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.018,Nape feather.019,70,54,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.018,Opaque underlayer,96,78,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.019,Nape feather.020,68,68,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.019,Opaque underlayer,86,62,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.020,Nape feather.021,68,76,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.020,Opaque underlayer,34,28,kekal,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.021,Nape feather.022,68,66,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.021,Opaque underlayer,4,0,terlerai,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.021,Temple cascade.002,36,26,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.022,Nape feather.023,66,66,kekal,lapisan,Tindihan helaian sebaris
+10,Nape feather.022,Temple cascade.001,60,42,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.022,Temple cascade.002,132,86,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.023,Opaque underlayer,39,0,terlerai,lapisan,Akar dalam lapik atau pusar
+10,Nape feather.023,Temple cascade,58,68,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.023,Temple cascade.001,128,82,kekal,lapisan,Pertemuan berkas rambut
+10,Nape feather.023,Temple • upsweep,125,103,kekal,lapisan,Pertemuan berkas rambut
+10,Opaque underlayer,Temple cascade,62,64,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple cascade.001,80,80,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple cascade.002,86,80,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple cascade.003,56,56,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple cascade.004,69,68,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple cascade.005,74,72,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple • upsweep,70,64,kekal,lapisan,Akar dalam lapik atau pusar
+10,Opaque underlayer,Temple • upsweep.001,73,63,kekal,lapisan,Akar dalam lapik atau pusar
+20,Petal shoulder.L,Shoulder finial.001,31,31,kekal,jahitan,Lapisan dan kemasan bahu
+20,Petal shoulder.L,Yoke • piping.001,24,24,kekal,jahitan,Lapisan dan kemasan bahu
+20,Petal shoulder.R,Shoulder finial,31,31,kekal,jahitan,Lapisan dan kemasan bahu
+20,Petal shoulder.R,Yoke • piping.001,21,21,kekal,jahitan,Lapisan dan kemasan bahu
+20,Placket,Sash,0,10,baharu,jahitan,Pautan tali pinggang atau panel
+20,Placket,Yoke • piping,20,20,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Placket.001,Sash,0,8,baharu,jahitan,Pautan tali pinggang atau panel
+20,Placket.001,Yoke • piping.001,0,11,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Puff band,Puff welt,125,304,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Puff band,Puff.R,172,22,kekal,jahitan,Lengan terkumpul di manset
+20,Puff band.001,Puff welt.001,125,304,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Puff band.001,Puff.L,172,20,kekal,jahitan,Lengan terkumpul di manset
+20,Puff.L,Yoke • piping,26,28,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Puff.L,Yoke • piping.001,40,38,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Puff.R,Yoke • piping,30,30,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Puff.R,Yoke • piping.001,32,32,kekal,semak,"Pangkal lengan dan hiasan bahu, semak ketika deformasi"
+20,Sash,Skirt border,12,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Sash,Skirt border.001,10,11,kekal,jahitan,Pautan tali pinggang atau panel
+20,Sash,Skirt border.002,12,0,terlerai,jahitan,Pautan tali pinggang atau panel
+20,Sash,Skirt border.003,10,12,kekal,jahitan,Pautan tali pinggang atau panel
+20,Sash,Trousers.L,11,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Sash,Trousers.R,10,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Shoe bell,Shoe keyhole,48,48,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell,Shoe keyhole.001,48,50,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell,Shoe slit,117,117,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell,Shoe slit.001,111,111,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell,Shoe stud,72,75,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell,Toe scroll.001,46,46,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell.001,Shoe keyhole.002,48,48,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell.001,Shoe keyhole.003,48,50,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell.001,Shoe slit.002,116,116,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell.001,Shoe slit.003,110,111,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell.001,Shoe stud.001,72,75,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe bell.001,Toe scroll.002,46,46,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe keyhole,Shoe slit,37,37,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe keyhole.001,Shoe slit.001,37,37,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe keyhole.002,Shoe slit.002,36,36,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Shoe keyhole.003,Shoe slit.003,36,37,kekal,cantuman,"Sambungan kasut, kemasan atau loceng"
+20,Skirt border,Skirt hem,26,26,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Skirt border.001,Skirt hem,28,28,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Skirt border.002,Skirt hem.001,28,28,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Skirt border.003,Skirt hem.001,23,23,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Sleeve inset,Wrist ruffle,37,129,kekal,jahitan,Kemasan sendi dan lapik
+20,Sleeve inset.001,Wrist ruffle.001,37,130,kekal,jahitan,Kemasan sendi dan lapik
+20,Sole lily,Sole lily.001,34,34,kekal,cantuman,Relief tapak dan tiga cabang
+20,Sole lily,Sole lily.002,26,26,kekal,cantuman,Relief tapak dan tiga cabang
+20,Sole lily,Sole.R,0,70,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Sole lily.001,Sole lily.002,35,34,kekal,cantuman,Relief tapak dan tiga cabang
+20,Sole lily.001,Sole.R,0,71,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Sole lily.002,Sole.R,0,80,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Sole lily.003,Sole lily.004,37,34,kekal,cantuman,Relief tapak dan tiga cabang
+20,Sole lily.003,Sole lily.005,26,24,kekal,cantuman,Relief tapak dan tiga cabang
+20,Sole lily.003,Sole.L,0,80,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Sole lily.004,Sole lily.005,37,37,kekal,cantuman,Relief tapak dan tiga cabang
+20,Sole lily.004,Sole.L,0,71,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Sole lily.005,Sole.L,0,70,baharu,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard point,Tabard rail,28,27,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard point,Tabard rail.001,24,23,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard point,Tabard • front,116,120,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard point.001,Tabard rail.002,29,29,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard point.001,Tabard rail.003,28,29,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard point.001,Tabard • back,118,121,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard rail,Tabard • front,92,91,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard rail.001,Tabard • front,91,91,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard rail.002,Tabard • back,91,93,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+20,Tabard rail.003,Tabard • back,89,89,kekal,cantuman,"Panel, sulaman, hiasan atau jalur tepi"
+10,Temple cascade,Temple • upsweep,60,53,kekal,lapisan,Pertemuan berkas rambut
+10,Temple cascade.001,Temple • upsweep,56,42,kekal,lapisan,Pertemuan berkas rambut
+10,Temple cascade.003,Temple • upsweep.001,69,67,kekal,lapisan,Pertemuan berkas rambut
+10,Temple cascade.004,Temple • upsweep.001,56,48,kekal,lapisan,Pertemuan berkas rambut
+20,Trousers.L,Trousers.R,52,0,terlerai,risiko asal,"Tindihan tidak perlu di pinggang, kaki atau manset"
+20,Wrist guard,Wrist ruffle,83,16,kekal,jahitan,Kemasan sendi dan lapik
+20,Wrist guard.001,Wrist ruffle.001,81,16,kekal,jahitan,Kemasan sendi dan lapik

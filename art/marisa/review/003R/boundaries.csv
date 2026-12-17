@@ -1,0 +1,82 @@
+mesh,before,after,before_loops,after_loops,purpose
+Ankle welt,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Ankle welt.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Belt gold,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Belt gold.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Bishop sleeve.L,96,96,"[48, 48]","[48, 48]",Bukaan pasang pakaian dan sendi
+Bishop sleeve.R,96,96,"[48, 48]","[48, 48]",Bukaan pasang pakaian dan sendi
+Boot piping,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Boot piping.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Boot shaft,64,64,"[32, 32]","[32, 32]",Bukaan pasang pakaian dan sendi
+Boot shaft.001,64,64,"[32, 32]","[32, 32]",Bukaan pasang pakaian dan sendi
+Brow.L,78,78,[78],[78],Kontur dan lapisan mata
+Brow.R,78,78,[78],[78],Kontur dan lapisan mata
+Catchlight.L,44,44,[44],[44],Kontur dan lapisan mata
+Catchlight.R,44,44,[44],[44],Kontur dan lapisan mata
+Circlet underfelt,128,0,"[64, 64]",[],Pulangan tepi trim dengan Solidify
+Circlet • lower piping,128,0,"[64, 64]",[],Pulangan tepi trim dengan Solidify
+Circlet • satin gold,128,0,"[64, 64]",[],Pulangan tepi trim dengan Solidify
+Circlet • upper piping,128,0,"[64, 64]",[],Pulangan tepi trim dengan Solidify
+Collar inset,64,64,"[32, 32]","[32, 32]",Lapik atau ruf terbuka
+Cuff piping,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Cuff piping.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Cuff piping.002,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Cuff piping.003,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Diamond.L,72,72,[72],[72],Grafik pipi
+Double curl.R,90,90,[90],[90],Grafik pipi
+Double curl.R.001,90,90,[90],[90],Grafik pipi
+Fan pleats,192,192,"[96, 96]","[96, 96]",Lapik atau ruf terbuka
+Fitted corsage,96,96,"[48, 48]","[48, 48]",Bukaan pasang pakaian dan sendi
+Fold accent.L,78,78,[78],[78],Kontur dan lapisan mata
+Fold accent.R,78,78,[78],[78],Kontur dan lapisan mata
+Gather,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Gather.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Head pad,144,72,"[72, 72]",[72],"Kubah, kutub ditutup dan bukaan kepala dikekalkan"
+Heart yoke,96,96,[96],[96],Panel bebas dan kelim
+Hip bridge,64,64,"[32, 32]","[32, 32]",Bukaan pasang pakaian dan sendi
+Hip skirt.L,64,64,[64],[64],Panel bebas dan kelim
+Hip skirt.R,64,64,[64],[64],Panel bebas dan kelim
+Iris rim.L,92,92,[92],[92],Kontur dan lapisan mata
+Iris rim.R,92,92,[92],[92],Kontur dan lapisan mata
+Iris.L,92,92,[92],[92],Kontur dan lapisan mata
+Iris.R,92,92,[92],[92],Kontur dan lapisan mata
+Lash.L,36,36,[36],[36],Kontur dan lapisan mata
+Lash.L.001,36,36,[36],[36],Kontur dan lapisan mata
+Lash.R,36,36,[36],[36],Kontur dan lapisan mata
+Lash.R.001,36,36,[36],[36],Kontur dan lapisan mata
+Lower arc.L,92,92,[92],[92],Kontur dan lapisan mata
+Lower arc.R,92,92,[92],[92],Kontur dan lapisan mata
+Lower line.L,102,102,[102],[102],Kontur dan lapisan mata
+Lower line.R,102,102,[102],[102],Kontur dan lapisan mata
+Mantle back,96,96,[96],[96],Panel bebas dan kelim
+Marisa • continuous anatomy,256,256,"[66, 66, 124]","[66, 66, 124]",Mask leher dan dua pergelangan
+Opaque underlayer,96,48,"[48, 48]",[48],"Lapik rambut, kutub ditutup dan bawah dikekalkan"
+Outer flick.L,50,50,[50],[50],Kontur dan lapisan mata
+Outer flick.R,50,50,[50],[50],Kontur dan lapisan mata
+Petal shoulder.L,60,60,[60],[60],Panel bebas dan kelim
+Petal shoulder.R,60,60,[60],[60],Panel bebas dan kelim
+Pin light.L,44,44,[44],[44],Kontur dan lapisan mata
+Pin light.R,44,44,[44],[44],Kontur dan lapisan mata
+Puff band,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Puff band.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Puff welt,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Puff welt.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Puff.L,96,96,"[48, 48]","[48, 48]",Bukaan pasang pakaian dan sendi
+Puff.R,96,96,"[48, 48]","[48, 48]",Bukaan pasang pakaian dan sendi
+Pupil.L,44,44,[44],[44],Kontur dan lapisan mata
+Pupil.R,44,44,[44],[44],Kontur dan lapisan mata
+Quilted lining,144,72,"[72, 72]",[72],"Kubah, kutub ditutup dan bukaan kepala dikekalkan"
+Sash,96,96,"[48, 48]","[48, 48]",Bukaan pasang pakaian dan sendi
+Sleeve inset,64,64,"[32, 32]","[32, 32]",Lapik atau ruf terbuka
+Sleeve inset.001,64,64,"[32, 32]","[32, 32]",Lapik atau ruf terbuka
+Tabard • back,64,64,[64],[64],Panel bebas dan kelim
+Tabard • front,64,64,[64],[64],Panel bebas dan kelim
+Throat fillet,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Trousers.L,80,80,"[40, 40]","[40, 40]",Bukaan pasang pakaian dan sendi
+Trousers.R,80,80,"[40, 40]","[40, 40]",Bukaan pasang pakaian dan sendi
+Upper line.L,102,102,[102],[102],Kontur dan lapisan mata
+Upper line.R,102,102,[102],[102],Kontur dan lapisan mata
+Wrist guard,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Wrist guard.001,64,0,"[32, 32]",[],Pulangan tepi trim dengan Solidify
+Wrist ruffle,120,120,"[60, 60]","[60, 60]",Lapik atau ruf terbuka
+Wrist ruffle.001,120,120,"[60, 60]","[60, 60]",Lapik atau ruf terbuka

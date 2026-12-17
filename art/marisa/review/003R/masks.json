@@ -1,0 +1,105 @@
+{
+  "Back": {
+    "components": [
+      375340,
+      1,
+      1,
+      1
+    ],
+    "islands_over_16px": 0,
+    "margin_px": [
+      196,
+      71,
+      197,
+      69
+    ],
+    "enclosed_negative_space_over_16px": []
+  },
+  "Front": {
+    "components": [
+      375332,
+      1,
+      1,
+      1
+    ],
+    "islands_over_16px": 0,
+    "margin_px": [
+      196,
+      71,
+      197,
+      69
+    ],
+    "enclosed_negative_space_over_16px": []
+  },
+  "Left": {
+    "components": [
+      212352
+    ],
+    "islands_over_16px": 0,
+    "margin_px": [
+      293,
+      71,
+      299,
+      69
+    ],
+    "enclosed_negative_space_over_16px": [
+      66,
+      50,
+      32,
+      20,
+      17
+    ]
+  },
+  "Right": {
+    "components": [
+      212308
+    ],
+    "islands_over_16px": 0,
+    "margin_px": [
+      299,
+      71,
+      293,
+      69
+    ],
+    "enclosed_negative_space_over_16px": [
+      69,
+      50,
+      34,
+      20
+    ]
+  },
+  "ThreeQuarter": {
+    "components": [
+      354952,
+      1
+    ],
+    "islands_over_16px": 0,
+    "margin_px": [
+      243,
+      71,
+      231,
+      69
+    ],
+    "enclosed_negative_space_over_16px": [
+      1617,
+      1069
+    ]
+  },
+  "ThreeQuarterLeft": {
+    "components": [
+      355226,
+      1
+    ],
+    "islands_over_16px": 0,
+    "margin_px": [
+      231,
+      71,
+      243,
+      69
+    ],
+    "enclosed_negative_space_over_16px": [
+      1612,
+      1070
+    ]
+  }
+}

@@ -1,3 +1,43 @@
+# Pemulihan 003R · Semakan neutral
+
+Pada GitHub semak branch phase-004-marisa, commit penerbitan dan SHA-256 daripada laporan pengasas. Gunakan Blender 4.3.2. Pakej mengandungi model asal A02 hingga D03R, model baharu, dokumentasi, sumber dan bukti 003R. Arkib lama, folder ujian sementara, imej rujukan asal dan fail sejarah render sebelum 003R tidak diperlukan. Fail .git hanya ada dalam klon Git. Manifest dalaman merangkumi kandungan ZIP. Manifest akar repo turut merangkumi fail sejarah dan ZIP.
+
+Dalam direktori bersama Marisa_003R.zip dan Marisa_003R.zip.sha256 gunakan folder kosong yang baharu.
+
+```bash
+set -eu
+sha256sum --check Marisa_003R.zip.sha256
+R=$(mktemp -d "$PWD/check-003R.XXXXXXXX")
+python3 -m zipfile -e Marisa_003R.zip "$R"
+cd "$R/art/marisa"
+sha256sum --check --strict SHA256SUMS
+Q=$(mktemp -d "$PWD/verify-003R.XXXXXXXX")
+D=models/MARISA_001_D03R_clean.blend
+blender -b --factory-startup --disable-autoexec -t 4 "$D" --python-exit-code 1 -P src/003R/audit.py -- "$Q/read.json"
+cmp review/003R/after.json "$Q/read.json"
+blender -b --factory-startup --disable-autoexec -t 4 "$D" --python-exit-code 1 -P src/003R/review.py -- "$Q/images" 100 64 silhouette
+python3 tests/compare_003R.py "$Q"
+cmp review/003R/contacts.csv "$Q/contacts.csv"
+cmp review/003R/boundaries.csv "$Q/boundaries.csv"
+```
+
+Buka model secara interaktif dengan `blender --disable-autoexec models/MARISA_001_D03R_clean.blend`. Periksa topi, mata, kolar dan tali pinggang. Kekalkan Mask pada badan apabila pakaian dipaparkan. Hentikan jika mana-mana hash atau perbandingan gagal. Semak binaan Blender jika kiraan BVH berbeza. Gunakan fail asal dalam ZIP sebagai rujukan bait. Bukti R04 di luar ZIP.
+
+## Ulang binaan hanya jika diperlukan
+
+Dari art/marisa selepas menetapkan Q di atas, gunakan laluan output yang belum wujud. Binaan semula boleh berbeza hash kerana metadata. Jangan timpa model sedia ada.
+
+```bash
+blender -b --factory-startup --disable-autoexec -t 4 models/MARISA_001_D03R.blend --python-exit-code 1 -P src/003R/hair_hat.py -- "$Q/R01.blend"
+blender -b --factory-startup --disable-autoexec -t 4 "$Q/R01.blend" --python-exit-code 1 -P src/003R/costume.py -- "$Q/R02.blend"
+blender -b --factory-startup --disable-autoexec -t 4 "$Q/R02.blend" --python-exit-code 1 -P src/003R/finish.py -- "$Q/R03.blend"
+blender -b --factory-startup --disable-autoexec -t 4 "$Q/R03.blend" --python-exit-code 1 -P src/003R/review.py -- "$Q/renders" 100 64
+```
+
+Ujian imej luaran memerlukan NumPy, SciPy dan Pillow. Tiada pemasangan diperlukan untuk membuka model. Skrip audit menggunakan Python dan NumPy dalam Blender. Jangan teruskan ke D04.
+
+---
+
 # Pemulihan 002C · CFinal
 
 Gunakan ZIP serta fail .sha256 daripada sumber dipercayai dan direktori kosong. Jika menggunakan GitHub, sahkan cabang phase-004-marisa, git rev-parse HEAD dan git ls-remote origin refs/heads/phase-004-marisa dengan SHA pengasas. Jika cabang telah bergerak, ekstrak commit tepat melalui git archive ke direktori kosong. Jangan tukar cabang atau timpa aset.

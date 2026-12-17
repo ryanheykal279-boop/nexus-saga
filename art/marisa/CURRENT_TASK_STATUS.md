@@ -1,3 +1,9 @@
+# 003R · Henti untuk pengasas
+
+Model neutral, 11 render, audit dan sumber siap. Lihat [laporan](documentation/PHASE_003R_REPORT.md). Rujuk bukti pemulihan berasingan di recovery/ pada cabang penerbitan. Keputusan artistik masih terbuka. Tiada D04, rig, shape key, animasi atau LOD.
+
+---
+
 # 002C · CFinal · Menunggu pengasas
 
 Model v002C, lapan render dan PDF perbandingan siap. Ujian teknikal pose neutral lulus. Lihat [laporan](documentation/PHASE_002C_REPORT.md) dan [isu semasa](documentation/KNOWN_ISSUES.md). Semak status GitHub dengan SHA yang dilaporkan selepas penerbitan. Bahagian 002B dan A02 ialah rekod sejarah.

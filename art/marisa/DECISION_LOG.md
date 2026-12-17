@@ -32,3 +32,7 @@ A02 — Gunakan peragawati legap dan penanda berasingan untuk menguji identiti s
 ## 002C
 
 Pengasas membenarkan pemurnian wajah dan push 002C di phase-004-marisa. Kekalkan topologi, kamera, bahan dan penanda pipi 002B. R01 untuk tubuh, R02 untuk wajah, R05 hanya untuk mutu. Pelarasan geometri kelopak mengatasi pemampatan imej atau perubahan kamera. Rujuk review/002C/ITERATIONS.md. Tiada mandat seterusnya.
+
+## 003R · Geometri sahaja
+
+Kelulusan pengasas mengatasi sekatan pembangunan 002C hanya bagi kerja geometri, siluet, semakan dan penerbitan 003R. Asingkan 25 fail terdahulu yang belum diterbitkan. Kekalkan asas 002C dan bahan sementara D03R. Tolak pengisian automatik semua sempadan, lentikan yang menyebabkan lipatan kendiri serta manset yang bertembung setelah diberi ketebalan. Kekalkan gelung pemasangan, catat tujuan setiap sentuhan dan uji secara neutral. D04 belum bermula.

@@ -18,3 +18,11 @@
 - **B-I02** Bayang di atas tengkuk lebih sekata dan satah sisi hidung lebih lembut. Hujung hidung serta bawah dagu masih kelihatan sedikit bersudut dalam profil rapat. Kesan pada pencahayaan lain belum diuji.
 - **B-I03 hingga B-I07** Had terdahulu kekal bagi lapisan penanda statik, kelipan, bibir tertutup, deformasi dan prestasi. Topologi asal dipelihara. Penerimaan akhir seni, eksport permainan dan kesesuaian rig belum disahkan. Kuota tidak dipaparkan.
 - **Kawalan** Gunakan [pengukuran 002C](../review/002C/comparison.json) dan [pasangan render](../review/002C/MARISA_002C.pdf) sebelum memutuskan sama ada suntingan lain diperlukan. Tiada mandat penghasilan seterusnya.
+
+## 003R · Had semasa
+
+- D04 belum diluluskan. Kulit kelabu, bayang rahang, hujung rambut bersudut dan peralihan petak pada pangkal tanduk perlu disemak dalam pencahayaan seterusnya.
+- 20 pasangan sambungan perlu semakan ubah bentuk kelak. Sepuluh daripadanya kelihatan pada garis bahu dalam sekurang-kurangnya satu arah. Lihat [sampel](../review/003R/seams.csv).
+- Ketebalan trim menggunakan modifier. Menyahaktifkan Mask atau Solidify mengubah keputusan geometri. Audit semasa tidak meliputi kulit tersembunyi, kelonggaran dinamik atau eksport.
+- 172,294 segi tiga selepas modifier melebihi bajet mudah alih. Tiada optimasi akhir dilaksanakan.
+- Semakan pertama hash keseluruhan Head pad mengesan penambahan 72 muka. Ujian muka asal lulus selepas pengasingan bahagian penutup. Peringatan cache fon semasa membina helaian semakan tempatan tidak menjejaskan PNG Blender.

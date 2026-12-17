@@ -36,3 +36,7 @@ Pengasas membenarkan pemurnian wajah serta penerbitan khusus 002B di phase-004-m
 ## 002C · CFinal
 
 Pengasas membenarkan satu pusingan kecil dan push 002C sahaja. C00 6c7a601 mengesahkan A02 dan BFinal. C01 c661652 menyimpan model v002C sebelum render. CFinal merangkumi lapan PNG, PDF perbandingan, semakan mesh, sumber, manifest dan pemulihan. [Laporan](documentation/PHASE_002C_REPORT.md) · [Semakan pengasas](review/002C/MARISA_002C.pdf). Henti sehingga pengasas membuat keputusan.
+
+## 003R · Sedia untuk semakan pengasas
+
+Pengasas meluluskan pembersihan geometri dan penerbitan 003R sahaja daripada D03R di GitHub. R01 rambut dan topi, R02 kostum dan R03 siluet serta 11 render telah disimpan. Fail Blender baharu 5,288,650 bait, 236 mesh dan 172,294 segi tiga dinilai. 4,600 tepi sempadan dan 515 pasangan sekeluarga. Lihat [laporan](documentation/PHASE_003R_REPORT.md) dan [sejarah](review/003R/STAGES.md). Jangan bergerak ke D04 tanpa arahan baharu.

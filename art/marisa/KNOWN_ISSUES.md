@@ -31,3 +31,7 @@ Sila guna [senarai semasa](documentation/KNOWN_ISSUES.md). Pertindihan kepala da
 ## 002C
 
 Baca [had terkini](documentation/KNOWN_ISSUES.md) dan [log calon](review/002C/ITERATIONS.md). Semakan seni pengasas masih diperlukan.
+
+## 003R
+
+Lihat [had semasa](documentation/KNOWN_ISSUES.md) untuk risiko garis bahu, petak pada permukaan melengkung, batas Mask dan kiraan segi tiga model boleh sunting.

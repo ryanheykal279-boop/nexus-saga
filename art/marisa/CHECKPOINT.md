@@ -1,3 +1,11 @@
+# 003R · Geometri bersih
+
+Cabang phase-004-marisa. Asas GitHub 6dcf4e9828f03a6a50d95cbe3a92dfdeedde3888. Blender 4.3.2 CPU. Model models/MARISA_001_D03R_clean.blend SHA-256 8a393322525b01a03def944cf4cf35caa8234aec0f5d16bb1eb8dcb0362980ed. Semua 11 PNG, ujian neutral dan daftar sentuhan berada di review/003R. Skrip src/003R dan tests/*003R.py. R01–R03 direkod di review/003R/STAGES.md. Bukti R04 dan hash arkib disimpan bersebelahan ZIP di recovery/ untuk mengelakkan rujukan hash kepada diri sendiri.
+
+236 mesh. Tiada isu topologi dalaman dikesan. Sambungan bahu perlu semakan deformasi. Untuk pulih ikut RECOVERY_INSTRUCTIONS.md. Tunggu pengasas. Semak commit penerbitan dengan git log -1 --format=%H -- art/marisa/models/MARISA_001_D03R_clean.blend dari akar repo.
+
+---
+
 # CFinal · Fasa 002C · Tatapan dan kontur
 
 - Cabang phase-004-marisa. Asas abfedd298b8147c418e751c6575d39b7c094179c. C00 6c7a601 sebelum suntingan, C01 c661652 model disahkan. Dapatkan commit akhir melalui git log -1 --format=%H --grep='Marisa 002C CFinal' dan sahkan dengan laporan penerbitan.
