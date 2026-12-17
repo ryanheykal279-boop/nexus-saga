@@ -1,3 +1,9 @@
+# E08 · Menunggu semakan pengasas
+
+Prototaip kemahiran, VFX, SFX dan acara suara kosong lulus ujian teknikal. [Semak keputusan](documentation/PHASE_E08_REPORT.md). Lokasi kerja ialah godot/E08. Tiada perubahan pada E07, gameplay utama atau Hana.
+
+---
+
 # E07 · Menunggu semakan pengasas
 
 Prototaip terasing, tujuh animasi, kawalan lapan arah, tiga sudut kamera dan sepuluh tangkapan lulus semakan teknikal. Pemulihan daripada ZIP lulus. [Laporan dan pautan](documentation/PHASE_E07_REPORT.md). Tiada perubahan pada scene utama atau Hana.

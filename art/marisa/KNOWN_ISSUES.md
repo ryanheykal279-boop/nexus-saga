@@ -1,3 +1,9 @@
+# E08 · Had ujian
+
+[Baca isu E08](documentation/KNOWN_ISSUES_E08.md). Nilai imbangan sementara, animasi digunakan semula, kesan terunjur serta batas peranti dan audio dinyatakan untuk semakan.
+
+---
+
 # E07 · Had prototaip
 
 [Senarai lengkap](documentation/KNOWN_ISSUES_E07.md). Pencahayaan prosedur Godot menghampiri Blender. Kaki boleh menggelincir secara mendatar dan butiran wajah memerlukan kamera dekat. Prestasi peranti mudah alih belum diukur.

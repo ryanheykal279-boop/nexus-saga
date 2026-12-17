@@ -1,3 +1,9 @@
+# E08 · Kemahiran Marisa
+
+Pasif, Q, E, Shift dan R dalam arena latihan terasing. 40 kes peraturan, 120 kes integrasi, 15 SFX, 11 slot suara kosong dan 17 imej. [Laporan](documentation/PHASE_E08_REPORT.md) · [Bukti pemulihan](recovery/E08_RESTORE.md).
+
+---
+
 # E07 · GLB dan arena latihan
 
 236 mesh, 53 tulang, 28 bahan, 119 sasaran bentuk. 183 sampel animasi disemak terhadap GLB. Ujian lapan arah dan lintasan lambang lulus. [Bukti](review/E07/godot_validation.json) · [Pemulihan](recovery/E07_RESTORE.md).

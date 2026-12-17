@@ -1,3 +1,9 @@
+# E08 · Mandat dan sempadan
+
+Pengasas meluluskan latihan kemahiran Marisa, kesan sementara, rangka suara kosong, pemulihan dan penerbitan selepas ujian. Rujukan tunggal MARISA_E08_REFERENCE_PACK.png digunakan secara persendirian. E07 kekal sebagai checkpoint. [Peraturan](documentation/MARISA_SKILL_SYSTEM.md) menyenaraikan andaian angka termasuk E. Tiada sistem global, suara sebenar atau multiplayer.
+
+---
+
 # E07 · Arahan baharu pengasas
 
 Pengasas meluluskan eksport daripada E06, prototaip Godot, ujian serta push bersyarat ke phase-004-marisa. Gunakan projek terasing [godot/E07](godot/E07) kerana art/.gdignore. Kekalkan bahan melalui parameter D04 dan shader Godot. Kunci semua sampel melalui .import. Gunakan arena dan kamera permainan sebagai ukuran. Pengawal memaparkan animasi sahaja. Rekod teknikal di [GODOT_IMPORT_NOTES](documentation/GODOT_IMPORT_NOTES.md).

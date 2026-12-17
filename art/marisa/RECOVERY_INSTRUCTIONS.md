@@ -1,3 +1,9 @@
+# Pulih E08 · Godot 4.7.2
+
+[ZIP, checksum dan bukti](recovery/E08_RESTORE.md). Ekstrak ke direktori kosong. Dari art/marisa jalankan `sha256sum --strict --check SHA256SUMS` dan buka `godot/E08/project.godot` di Godot. Tekan F5. [Kawalan](documentation/MARISA_SKILL_SYSTEM.md).
+
+---
+
 # Pulih E07 · Godot 4.7.2
 
 Semak [SHA-256, cara ekstrak dan bukti pemulihan](recovery/E07_RESTORE.md). Ekstrak ZIP E07 ke direktori kosong. Dari `art/marisa` jalankan `sha256sum --check --strict SHA256SUMS` sebelum membuka `godot/E07/project.godot`. Tekan F5. [Kawalan](documentation/ANIMATION_MAPPING.md) · [Bina semula](documentation/GODOT_IMPORT_NOTES.md).

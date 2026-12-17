@@ -1,0 +1,8 @@
+# Marisa E08 · Had prototaip
+
+- **Imbangan.** Nilai E, ATK, HP, sumber mana, jarak tertentu dan tingkah laku sasaran latihan ialah andaian yang disenaraikan dalam [peraturan](MARISA_SKILL_SYSTEM.md). Belum ada pengiraan pertahanan, regenerasi mana atau item. Tekan G untuk percubaan baharu.
+- **Kawalan.** Dash dihadkan oleh sempadan arena. Marisa boleh melintasi dummy semasa dash. Dummy memilih ruang berhampiran untuk mengejar, tanpa navigasi penuh. Sasaran di belakang rakan boleh tersekat. Had lapan dummy termasuk yang tumbang sehingga G ditekan.
+- **Paparan.** Kamera dekat memfokuskan Marisa. Sasaran jauh dan tepi zon 5.5 unit boleh berada di luar bingkai. Gunakan kamera 1 untuk semakan keluasan. Apabila ramai sasaran bertindih dalam unjuran, teks dipendekkan dan label boleh tersusun tinggi atau keluar skrin. Bar HP, nombor dan cincin ialah paparan latihan.
+- **Animasi.** Q, E dan R menggunakan semula SkillCast1 E07. Hon dan kad menggunakan unjuran skrin. Tiada ikatan jari khas. Gelinciran mendatar kecil dari klip asal dan perbezaan aras lambang arena masih boleh berlaku. Tiada T-pose atau clipping kritikal dikenal pasti pada paparan yang diperiksa.
+- **Audio.** Ujian memeriksa pencetus, urutan, bentuk gelombang dan sumber WAV melalui pemacu Dummy. Kelantangan pada pembesar suara, latensi peranti dan campuran akhir belum dinilai. Sebelas slot kekal kosong untuk rakaman pemilik.
+- **Peranti.** Semakan menggunakan Godot 4.7.2 Compatibility pada Linux. Skrin maya Mesa tidak membenarkan perubahan V-Sync. Tiada pengukuran prestasi telefon, eksport APK, rangkaian, multiplayer atau sistem global. Klon menggunakan salinan rig penuh untuk kesetiaan visual.

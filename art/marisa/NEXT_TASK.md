@@ -1,3 +1,9 @@
+# Selepas E08
+
+Berhenti untuk semakan pengasas. Semak [angka imbangan](documentation/MARISA_SKILL_SYSTEM.md), [tangkapan](review/E08) dan [draf skrip suara](documentation/MARISA_VOICE_FRAMEWORK.md). Tiada kelulusan E09 atau rakaman suara dalam mandat ini.
+
+---
+
 # Selepas E07
 
 Berhenti untuk semakan pengasas. Semak [kamera MOBA](review/E07/top_down_gameplay.png), [pose lari](review/E07/move_run.png) dan [wajah](review/E07/close_up.png). Tiada mandat untuk fasa seterusnya, sistem skill, VFX akhir atau integrasi hero penuh.

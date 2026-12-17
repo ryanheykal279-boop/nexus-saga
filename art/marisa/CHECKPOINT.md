@@ -1,3 +1,9 @@
+# E08 · Marisa dan arena kemahiran
+
+Cabang `phase-004-marisa`, asas E07 `476cdb30c7f1684fdf29a4df05cdf60653e6040f`. [Projek Godot](godot/E08/project.godot) · [Laporan](documentation/PHASE_E08_REPORT.md) · [Pemulihan](recovery/E08_RESTORE.md). Hash commit penerbitan dari akar klon boleh disemak melalui `git log -1 --format=%H -- art/marisa/godot/E08/project.godot`. Rekod terdahulu dikekalkan di bawah.
+
+---
+
 # E07 · Prototaip Marisa dalam Godot
 
 Cabang `phase-004-marisa`, asas E06 `59fbc3ae1ea1c24975e221b9ae58c5d2bd1691f1`. [Projek E07](godot/E07/project.godot) · [Laporan](documentation/PHASE_E07_REPORT.md) · [ZIP dan checksum](recovery/E07_RESTORE.md). Hash commit penerbitan boleh dibaca dari akar klon dengan `git log -1 --format=%H -- art/marisa/godot/E07/project.godot`. Rekod di bawah ialah sejarah.

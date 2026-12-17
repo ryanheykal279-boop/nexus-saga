@@ -1,0 +1,22 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+arena (1280, 720) tick=0 fx=0 log=00.00   Arena dipulihkan
+basic (1280, 720) tick=13 fx=1 log=00.00   Basic Attack
+debug (1280, 720) tick=103 fx=3 log=01.22   M2   Deception ×1
+trap_hidden (1280, 720) tick=84 fx=0 log=00.00   Hidden Trap
+trap_active (1280, 720) tick=34 fx=4 log=00.30   Q   Perangkap aktif
+cards (1280, 720) tick=19 fx=1 log=00.00   Splitting Dynamite
+burst (1280, 720) tick=49 fx=7 log=00.60   M2   Deception ×1
+dash (1280, 720) tick=10 fx=1 log=00.00   Mirror Feint
+mirror (1280, 720) tick=83 fx=0 log=00.00   Mirror Feint
+horn (1280, 720) tick=30 fx=1 log=00.00   Horn of Catastrophe
+impact (1280, 720) tick=65 fx=10 log=00.90   M3   Deception ×2
+carnival (1280, 720) tick=233 fx=0 log=02.10   M1   Deception ×3
+mark_1 (1280, 720) tick=92 fx=0 log=00.30   Q   Perangkap aktif
+mark_2 (1280, 720) tick=149 fx=0 log=00.90   M1   Deception ×2
+mark_3 (1280, 720) tick=219 fx=0 log=02.05   M1   Deception ×3
+clone_root (1280, 720) tick=253 fx=4 log=04.00   M1   Deception ×3
+close_up (1280, 720) tick=0 fx=0 log=00.00   Arena dipulihkan

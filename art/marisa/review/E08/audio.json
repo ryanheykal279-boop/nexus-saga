@@ -1,0 +1,92 @@
+{
+  "basic": {
+    "duration": 0.31,
+    "peak": 24500,
+    "rms": 5468.49,
+    "sha256": "fd05d87b3086e5a86a7e1249f932b3c75efdcdb0c3c066d30469b6a10b5f49b7"
+  },
+  "card_cast": {
+    "duration": 0.57,
+    "peak": 24500,
+    "rms": 5876.37,
+    "sha256": "76ba07833de2786756c177202f8c6f44812e83ac7ebf72af9559c54adde755a1"
+  },
+  "clone_burst": {
+    "duration": 0.88,
+    "peak": 24500,
+    "rms": 4331.29,
+    "sha256": "5ca0515ba1bd3acca4832bf92d0bc7cc52e2cced9a51c5b8d13e15ac529aec2a"
+  },
+  "dash": {
+    "duration": 0.38,
+    "peak": 24500,
+    "rms": 5717.99,
+    "sha256": "e4686b4c9c72b45b49f76d6b9a38706c6f44305c8d278578fe95149051f943bc"
+  },
+  "death": {
+    "duration": 1.45,
+    "peak": 24500,
+    "rms": 5821.06,
+    "sha256": "3c8c00ae5ea8d507cc5d6079e7d6ea53f509c44daa74fe639b710713d6cf214b"
+  },
+  "dynamite": {
+    "duration": 0.84,
+    "peak": 24500,
+    "rms": 4397.73,
+    "sha256": "71de7ca6e7359df543c716c23816c80690a52a09199200241f99f2ef9f676d85"
+  },
+  "hit": {
+    "duration": 0.3,
+    "peak": 24500,
+    "rms": 4787.58,
+    "sha256": "0b3f6f6c1ed85dd9e0ef182ff17b36a9d8c4154be33803959b05d1c9e1dca4de"
+  },
+  "horn": {
+    "duration": 0.9,
+    "peak": 24500,
+    "rms": 7328.64,
+    "sha256": "a4e20a0f29a2cf3a6f31dbeb4dc0405ac171fd3cd3607e0ca69c5f2c4281792f"
+  },
+  "impact": {
+    "duration": 1.26,
+    "peak": 24500,
+    "rms": 4168.09,
+    "sha256": "fac0b1bceae7fa8a7a12b97e9368db4cdd10b18d0b0314efc92e35788a0e275a"
+  },
+  "mark": {
+    "duration": 0.46,
+    "peak": 24500,
+    "rms": 4831.81,
+    "sha256": "c4e0df3983c7acc3d1085183fa3f389df9ea2018cb669b92dfdbb94d2744864a"
+  },
+  "slow": {
+    "duration": 0.64,
+    "peak": 24500,
+    "rms": 6929.02,
+    "sha256": "50e711d3b86e3856f44493cd8367e3f8218c239e245a041f476d875a679fe151"
+  },
+  "stun": {
+    "duration": 0.58,
+    "peak": 24500,
+    "rms": 4785.24,
+    "sha256": "176f8ca6d583080ed87e5af2ac89f1f2e85da6bffe7fa9a6712d49a4cc85dcd8"
+  },
+  "trap": {
+    "duration": 0.76,
+    "peak": 24500,
+    "rms": 3474.37,
+    "sha256": "89f2c8f199389db04c4ae2abcff99c08cee935e839d697b6be516ac64fe50745"
+  },
+  "trap_cast": {
+    "duration": 0.46,
+    "peak": 24500,
+    "rms": 5922.42,
+    "sha256": "5977c7c0a5e0eb6772dc02359066d093d599613d3495ff1b252cd698753320f3"
+  },
+  "zone": {
+    "duration": 4.0,
+    "peak": 24500,
+    "rms": 5560.08,
+    "sha256": "4399b3286a462ee29d39a835eac0a63cc9b34cff56f79c814d17bb00720f1103"
+  }
+}
