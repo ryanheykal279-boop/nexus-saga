@@ -1,6 +1,8 @@
-# Nexus Saga · Mobile UX
+# Nexus Saga E10 · Mobile UX
 
-**Hana dan Marisa** berkongsi arena latihan E09. [Panduan bermain dan kawalan sentuh](MOBILE_UX.md) · [ZIP projek Godot 4.7.2](release/NEXUS_SAGA_MOBILE_UX.zip)
+[Cara import E10 di Godot 4.7.2](BUKA_E10.md) · [SHA-256 ZIP](release/NEXUS_SAGA_E10_MOBILE_UX_FIXED.zip.sha256)
+
+**Hana dan Marisa** berkongsi arena latihan E09. [Panduan bermain dan kawalan sentuh](MOBILE_UX.md) · [ZIP projek Godot 4.7.2](release/NEXUS_SAGA_E10_MOBILE_UX_FIXED.zip)
 
 Buka `project.godot` dan tekan **F5**. Branch ini menyediakan projek sumber untuk ujian kawalan, kamera dan bidikan. Tiada APK disertakan.
 

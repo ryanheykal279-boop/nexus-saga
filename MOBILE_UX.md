@@ -1,6 +1,6 @@
 # Nexus Saga · Kawalan mudah alih
 
-Buka `project.godot` dengan **Godot 4.7.2 Standard** dan tekan **F5**. Jika menggunakan `NEXUS_SAGA_MOBILE_UX.zip`, ekstrak keseluruhan ZIP ke folder kosong dahulu. Tunggu sehingga Godot selesai mengimport aset. Pilih kad **Hana** atau **Marisa** dan tekan **Main**. Musnahkan kristal merah sambil mempertahankan kristal biru.
+Buka `project.godot` dengan **Godot 4.7.2 Standard** dan tekan **F5**. Jika menggunakan `NEXUS_SAGA_E10_MOBILE_UX_FIXED.zip`, ekstrak keseluruhan ZIP ke folder kosong dahulu. Tunggu sehingga Godot selesai mengimport aset. Pilih kad **Hana** atau **Marisa** dan tekan **Main**. Musnahkan kristal merah sambil mempertahankan kristal biru.
 
 ![Marisa membidik Splitting Dynamite dalam arena latihan](review/MobileUX/aim.png)
 
