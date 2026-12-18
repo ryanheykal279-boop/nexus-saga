@@ -2,7 +2,18 @@
 
 [![Peta penuh dengan kedudukan kedua-dua pasukan, menara dan kem](visual/map.png)](visual/map.png)
 
-Godot 4.7.2 merakam 25 imej PNG terus daripada paparan permainan. Buka [peta penuh](visual/map.png) pada 1920 × 1200 untuk meneliti ketiga-tiga lorong. Imej lain berukuran 1280 × 720. Semua imej dikekalkan tanpa suntingan.
+Godot 4.7.2 merakam [25 imej asal](visual/) sebelum pengoptimuman Mirror Feint, pada peringkat `bc2bbb0`. Buka [peta penuh](visual/map.png) pada 1920 × 1200 untuk meneliti ketiga-tiga lorong. Baki 24 imej asal berukuran 1280 × 720. Semua imej dikekalkan tanpa suntingan.
+
+**Klon terkini** boleh diperiksa dalam tangkapan berasingan [sebelum](mirror/before/clone.png) dan [selepas](mirror/after/clone.png) perubahan `556f9a9`. [Laporan Mirror Feint](../../MIRROR_FEINT_E12.md) membandingkan beban grafik pada kedudukan kamera dan hero yang sama.
+
+## Paparan tambahan untuk skrin kecil dan lebar
+
+[26 imej tambahan](ui/) merangkumi dua set 13 tangkapan tetingkap desktop di Cloud. Setiap set menunjukkan pilihan hero, panduan BM, Inggeris dan Jepun, kemunculan, bidikan, pembatalan serta keputusan. Telefon fizikal belum diuji.
+
+| Paparan | Contoh |
+|---|---|
+| [960 × 540](ui/small.log) | [Bidikan BM](ui/small_aim0.png) · [Batal](ui/small_cancel.png) · [Keputusan Jepun](ui/small_result2.png) |
+| [1600 × 720](ui/wide.log) | [Bidikan Inggeris](ui/wide_aim1.png) · [Kawalan BM](ui/wide_controls_ms.png) · [Keputusan BM](ui/wide_result0.png) |
 
 ## Arena dan antara muka
 
@@ -45,7 +56,7 @@ godot --resolution 1280x720 --audio-driver Dummy --fixed-fps 60 \
 
 Untuk memilih imej tertentu, tambahkan nama seperti `horn horn_detail mirror` selepas direktori keluaran. Tiga paparan menu dirakam berasingan daripada adegan pemilihan hero.
 
-## Beban pemaparan
+## Beban pemaparan sebelum pengoptimuman klon
 
 [Petikan log Godot](visual.log) bagi empat bingkai dengan HUD aktif menggunakan OpenGL Compatibility, Mesa llvmpipe dan Xvfb pada Linux.
 
@@ -56,4 +67,4 @@ Untuk memilih imej tertentu, tambahkan nama seperti `horn horn_detail mirror` se
 | Horn | 796 | 336 817 |
 | Mirror Feint | 985 | 434 687 |
 
-Mirror Feint mencatat bilangan panggilan lukisan tertinggi dalam sampel ini ketika hero dan bayangannya dipaparkan serentak. Pengiraan meliputi keseluruhan bingkai yang dilaporkan oleh Godot. Kadar bingkai, penggunaan memori dan prestasi peranti Android memerlukan ujian berasingan.
+Angka 985 ialah bacaan asal bagi keseluruhan bingkai. [Perbandingan terkawal](../../MIRROR_FEINT_E12.md) selepas itu merekodkan 985 panggilan sebelum perubahan dan 769 selepasnya dengan klon aktif. Masa bingkai meningkat pada pemapar perisian. Kadar bingkai, penggunaan memori dan prestasi Android memerlukan ujian pada peranti.

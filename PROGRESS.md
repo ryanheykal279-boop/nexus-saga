@@ -1,4 +1,29 @@
-# Nexus Saga • E11
+# Nexus Saga • E12
+
+**Prototaip solo untuk semakan founder.** Godot 4.7.2 membuka [Pilih Hero](e12/select.tscn). Pemasangan, pelancaran dan prestasi Android masih perlu diuji pada peranti fizikal.
+
+[APK ARM64](release/E12/NEXUS-SAGA-E12-arm64-debug.apk) · [Panduan](RUN_E12.md) · [Semakan APK](APK_E12_REPORT.md) · [Laporan E12](PHASE_E12_REPORT.md) · [Galeri](review/E12/README.md) · [Isu terbuka](KNOWN_ISSUES_E12.md)
+
+Cabang kerja ialah `phase-012-premium-moba-visual-upgrade`. Titik kembali E11 ialah `b8fb2cdf8e30c8533641a243b15fef975a8e283a` pada `phase-011-e11-moba-experience`. [Rekod GitHub](review/E12/protected-refs.txt) menyenaraikan SHA bagi main, Hana, Marisa, E09, E10 dan E11. [Semakan integriti](review/E12/integrity.txt) merekodkan fail asal yang dibandingkan.
+
+| Commit | Hasil |
+|---|---|
+| `0139175` | Permukaan arena 92 × 62 m, tiga lorong berturap, jambatan dan sungai |
+| `16a3388` | Tumbuhan, sempadan, semak dan kem hutan |
+| `9367ede` | Menara, kristal, minion dan raksasa dengan komponen yang boleh diganti |
+| `1177141` | Kesan kemahiran Marisa, tanda topeng, bidikan dan simulasi pertempuran |
+| `3ca8f19` | Ketibaan kedua-dua hero, kamera, kemusnahan teras dan keputusan |
+| `bc2bbb0` | Pilih Hero, HUD, tiga bahasa, ujian dan 25 tangkapan Godot sebelum pengoptimuman klon |
+| `556f9a9` | Penggabungan permukaan klon Mirror Feint, perbandingan sebelum dan selepas, serta ujian akhir terpilih |
+
+### Pengesahan di Cloud
+
+- Sebelum pengoptimuman klon, 189/189 semakan sumber E12 lulus. Lihat [pertempuran](review/E12/combat.log), [adegan](review/E12/verify.log) dan [penggantian aset](review/E12/replacements.log).
+- Selepas perubahan [Mirror Feint](MIRROR_FEINT_E12.md), jumlah panggilan lukisan bagi bingkai dengan klon turun daripada 985 kepada 769. Masa bingkai pada pemapar perisian meningkat. [Ujian akhir terpilih](review/E12/final_smoke.log) lulus 21/21 daripada sumber. Set 189 semakan terdahulu tidak diulang sepenuhnya.
+- [Tandatangan APK v2 dan v3](release/E12/verification.txt) sah. [Data APK pada Godot desktop](review/E12/packed.log) lulus 21/21 semakan yang sama. [26 tangkapan tambahan](review/E12/ui/) menunjukkan susun atur dua saiz tetingkap.
+- [Ujian Android](KNOWN_ISSUES_E12.md) masih terbuka. Model persekitaran dan kesan bunyi sementara boleh diganti apabila founder menyediakan [aset studio](ASSET_REPLACEMENT_E12.md) serta rakaman suara.
+
+## Arkib E11
 
 **Sedia untuk semakan founder dan ujian Android fizikal.** Prototaip solo Godot 4.7.2 bermula di Pilih Hero. [APK ARM64](release/E11/NEXUS-SAGA-E11-arm64-debug.apk) · [Panduan](RUN_E11.md) · [Bukti ujian](PHASE_E11_REPORT.md) · [Isu terbuka](KNOWN_ISSUES_E11.md)
 

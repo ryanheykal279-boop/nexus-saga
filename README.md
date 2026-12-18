@@ -1,5 +1,31 @@
 # Nexus Saga
 
+**NEOFRAME STUDIO · E12 · Godot 4.7.2 · Android ARM64**
+
+Pilih Hana atau Marisa, mara bersama minion melalui tiga lorong dan musnahkan kristal merah sambil mempertahankan kristal biru. E12 ialah prototaip solo luar talian.
+
+[Muat turun APK debug ARM64](release/E12/NEXUS-SAGA-E12-arm64-debug.apk) · [SHA-256](release/E12/SHA256SUMS) · [Pemasangan dan kawalan](RUN_E12.md) · [Semakan APK](APK_E12_REPORT.md)
+
+**Ujian setakat ini dijalankan di Cloud sahaja.** [Ujian akhir](review/E12/final_smoke.log) di Godot desktop meliputi kedua-dua hero, kemahiran Marisa, kemusnahan teras dan ulang main. Pemasangan, sentuhan sebenar, bunyi dan prestasi pada telefon Android belum diuji.
+
+[Laporan E12](PHASE_E12_REPORT.md) · [Galeri Godot](review/E12/README.md) · [Mirror Feint sebelum dan selepas](MIRROR_FEINT_E12.md) · [Risiko dan ujian telefon](KNOWN_ISSUES_E12.md) · [Ganti aset](ASSET_REPLACEMENT_E12.md) · [Kemajuan](PROGRESS.md)
+
+![Marisa membidik Splitting Dynamite di sungai](review/E12/visual/drag.png)
+
+## Mula di desktop
+
+Buka `project.godot` dalam Godot 4.7.2 dan tekan **F5**. Pilih **1** untuk Hana atau **2** untuk Marisa, kemudian tekan **Enter**. **H** membuka panduan kawalan. **L** menukar BM, Inggeris dan Jepun.
+
+Gunakan **WASD** untuk bergerak dan tahan **Space** untuk menyerang. Tahan **Q**, **E** atau **F**, gerakkan kursor untuk membidik dan lepaskan untuk menggunakan kemahiran. Marisa juga mempunyai **R**. Tekan **Esc** untuk batal, **T** untuk bertukar antara AUTO dan MANUAL atau **Tab** untuk kembali ke Pilih Hero.
+
+## Mula di Android
+
+Semak [SHA-256 APK](release/E12/SHA256SUMS) dan ikuti [panduan pemasangan](RUN_E12.md). Dalam mod landskap, ketik kad hero dan butang emas. Seret kayu ria kiri untuk bergerak. Tahan butang **Serang** atau seret ikon kemahiran dan lepas untuk menggunakannya. Untuk batal, lepaskan di luar bulatan merah.
+
+## Arkib E11
+
+Pautan di bawah merujuk kepada binaan terdahulu. Gunakan [arahan E12](RUN_E12.md) untuk cabang semasa.
+
 **NEOFRAME STUDIO · E11 · Godot 4.7.2 · Android ARM64**
 
 Pilih Hana atau Marisa dan serang base Crimson dalam prototaip solo tiga lane.

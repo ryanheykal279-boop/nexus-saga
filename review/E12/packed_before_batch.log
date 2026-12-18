@@ -1,0 +1,225 @@
+OK CRC, ARM64, Godot runtime, manifest, DEX, test and signing file exclusions
+OK E12 scenes, scripts, UI, Marisa rig and SFX resource links
+OK exact bytes art/hana/experiments/0035/mobile/face.png
+OK exact bytes art/hana/experiments/0035/mobile/cloth.png
+OK exact bytes art/hana/experiments/0035/mobile/models/masked_low.glb
+OK exact bytes art/hana/experiments/0035/mobile/models/masked_medium.glb
+OK exact bytes art/hana/experiments/0035/mobile/models/masked_high.glb
+OK exact bytes roster/hana/lod.cfg
+OK exact bytes assets/fonts/OFL.txt
+OK exact bytes e12/ui/OFL.txt
+OK exact bytes e12/actors/enamel.gdshader
+OK exact bytes e12/actors/mist.gdshader
+OK exact bytes e12/cinema/mandala.gdshader
+OK exact bytes e12/fx/echo.gdshader
+OK exact bytes e12/fx/pieces.gdshader
+OK exact bytes e12/fx/props.gdshader
+OK exact bytes e12/fx/seal.gdshader
+OK exact bytes e12/fx/shine.gdshader
+OK exact bytes e12/land/earth.gdshader
+OK exact bytes e12/land/stone.gdshader
+OK exact bytes e12/land/stream.gdshader
+OK exact bytes e12/ui/vault.gdshader
+OK exact bytes e12/wild/motes.gdshader
+OK exact bytes e12/wild/sway.gdshader
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS no default trap or auto cast without target
+PASS outside joystick cancels at zero cost
+PASS manual requires a direction
+PASS insufficient mana blocked
+PASS untargeted projectile on manual vector
+PASS predicted landing matches aim
+PASS dynamite follows trajectory
+PASS explosion at selected impact
+PASS cooldown blocks repeated cast
+PASS auto Horn prefers lock
+PASS Horn radius and delay
+PASS manual Horn direction
+PASS trap rejected in wall
+PASS dash starts
+PASS dash stops before wall at preview
+PASS dash toward tower
+PASS tower blocks dash
+PASS trap auto-target
+PASS trap triggered and immobilised enemy
+PASS diagonal stick overrides lock near the map edge
+PASS full-range dynamite still in flight on frame 29
+PASS diagonal dynamite lands on frame 30 and applies one mask
+PASS another pointer cannot release a keyboard cast
+PASS keyboard crown lands at the ground cursor
+PASS tower warns before first shot and tracks soldier
+PASS tower half charged, no early hit
+PASS tower fires at 180 ms and starts full cooldown
+PASS tower warning and minion priority
+PASS tower cooldown
+PASS next tower shot charges during cooldown
+PASS tower attacks hero
+PASS destroyed tower removed and passable
+PASS configured wave, six distinct formations
+PASS three minion classes
+PASS top mid bottom paths
+PASS retaliation warns before first hit
+PASS minion retaliates
+PASS siege anticipates projectile
+PASS siege retains structure bonus and interval
+PASS siege damages opposing tower
+PASS melee anticipates strike
+PASS minion attacks minion
+PASS dead minion removed
+PASS second natural wave
+PASS lane units remain on traversable ground
+PASS spawn warning before camp
+PASS telegraph before damage
+PASS escape avoids damage
+PASS wild damage and mana loss
+PASS leash reset and heal
+PASS dead camp timer
+PASS camp respawn
+PASS guardian grants temporary buff
+PASS buff expiry
+PASS both armies pass friendly towers on all three lanes
+PASS spawn to victory via steering and legal attacks (34.70s)
+PASS dead hero locked
+PASS respawn protected at home
+PASS control restored after respawn
+PASS bush hides idle hero from retaliation
+PASS casting breaks concealment
+PASS first mask has no slow or reveal
+PASS second mask refreshes stack duration and slows by 15%
+PASS partial slow expires after two seconds
+PASS three-mask cap and 30% slow
+PASS true sight unlocks hidden target
+PASS basic damage 90 to 104 with full mask bonus
+PASS true sight and slow expire at 120 frames
+PASS 15% damage bonus persists after sight expires
+PASS masks active through frame 239
+PASS mask bonus expires at four seconds
+PASS place hidden crown without a lock
+PASS crown detects hidden unit and applies stun, slow and mask
+PASS trap triggers once and keeps E11 damage
+PASS trap stun ends after 72 frames
+PASS trap slow ends after 120 frames
+PASS two crown limit evicts oldest
+PASS untriggered crowns stay armed through 9.99 seconds
+PASS crowns expire at ten seconds
+PASS clone remains at source with 25% health
+PASS full dash and clone lure
+PASS clone draws a soldier attack with no hero damage
+PASS destroyed clone bursts, no root below two marks
+PASS one burst and heavy slow
+PASS clone survives until expiry
+PASS expired clone bursts once and binds a marked enemy
+PASS root holds movement without stunning
+PASS root expires after 36 frames
+PASS clone slow expires after 120 frames
+PASS Horn consumes 150 mana once and sets cooldown
+PASS Horn telegraphs for 0.55 seconds
+PASS Fat Clown impacts through radius 5.5 only
+PASS Horn applies airborne, stun, two masks and Carnival slow
+PASS Carnival decreases attack speed by 30% only within zone
+PASS zone reentry slows without extra impact and exit retains only passive
+PASS airborne and stun held through 89 frames
+PASS airborne and stun expire together after 90 frames
+PASS zone and masks persist for 239 frames
+PASS zone ends after four seconds and never repeats damage
+PASS cancel feedback once without cost
+PASS wall rejection gives blocked feedback without cooldown
+PASS unoccupied ground completes trajectory with miss feedback
+PASS spent transient events removed
+PASS expired event reused with updated fields
+PASS hit confirmation and hit reaction
+PASS coincident soldiers separate
+PASS spatial buckets reused across frames
+PASS expanded field matches 92 by 62 metres
+E12 checks=108 failures=[]
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Hero Select has both previews
+PASS BM default
+PASS touch switches to EN
+PASS touch switches to JA
+PASS Japanese controls open
+PASS touch selects Marisa
+PASS Marisa rig loaded
+PASS JA retained in match
+PASS in-match language wraps back to BM
+PASS hero-specific arrival and particle layers for marisa
+PASS spawn protects HP, motion and skill input
+PASS hero descends and scales into view
+PASS arrival clears and hero is grounded
+PASS joystick moves while second finger holds trap preview
+PASS releasing joystick preserves aim
+PASS release places one crown at preview
+PASS cooldown blocks repeated cast
+PASS swipe outside cancel radius
+PASS OS cancelled touch costs nothing
+PASS escape cancels held cast
+PASS trap hit reaches HUD and removes crown
+PASS tap locks enemy and attack tracks target
+PASS held attack repeats after cooldown
+PASS tap empty ground unlocks
+PASS desktop mouse launches dynamite
+PASS empty impact reports a miss
+PASS dead actor deactivated
+PASS next siege reuses pooled actor with full life
+PASS touch zoom out
+PASS touch zoom in
+PASS zoom clamped to 29.0
+PASS zoom clamped to 14.0
+PASS hero and structure heights in frustum at both zoom limits
+Maximum sampled terrain round-trip error (m) 0.00024795532227
+PASS ground cursor matches river, banks, lanes and bases within 1 cm
+PASS manual keyboard cursor previews clipped dash and camera widens
+PASS dash stops at preview without wall clipping
+PASS first wave populates all six lane formations
+PASS melee, ranged and siege have distinct meshes
+PASS wisp, elite and guardian have distinct meshes
+PASS living units have visible actors, overhead anchors and projectile origins
+PASS enemy tower threat and charging crystal
+PASS tower hit follows charge
+PASS damaged tower shows fractures
+PASS destroyed tower hidden and passable
+PASS guardian telegraph is active before attack
+PASS guardian strike costs health and mana
+PASS Horn camera leads toward delayed landing
+PASS Horn hit applies hitstop, recoil, airborne and HUD confirmation
+PASS simulation pauses during hitstop
+PASS airborne guardian above Carnival zone
+PASS fallen hero hidden until respawn
+PASS respawn replays arrival with camera reset
+PASS minions, trap, projectile, dash and mirror live before base destruction
+PASS one victory freezes simulation and clears combat effects
+PASS fracture anticipation locks keyboard and touch navigation
+PASS Crimson core replaced by 42 instanced shards in camera focus
+PASS victory panel outlasts shatter effect
+PASS restart resets Marisa match state
+PASS defeat shatters the Azure base even during spawn
+PASS defeat panel returns to Hero Select
+PASS Hana mesh loads with original three-skill kit
+PASS hero-specific arrival and particle layers for hana
+PASS spawn protects HP, motion and skill input
+PASS hero descends and scales into view
+PASS arrival clears and hero is grounded
+PASS Hana Restore touch
+PASS Hana Pulse projectile
+PASS Hana Step lands without mirror
+PASS match menu returns Hana to selection
+E12 scene checks=69 failures=[]
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS tower parts replace generated meshes
+PASS crystal and emitter share their tower pivot
+PASS HP marker offset reaches HUD position
+PASS projectile marker offset is independent of emitter
+PASS destruction anchor
+PASS team material affects only requested team
+PASS whole monster scene
+PASS whole scene marker takes precedence over part slot
+PASS missing marker falls back to generated anchor
+PASS minion weapon and one boot replace independently
+PASS removed unit returns to pool
+PASS replacement survives reuse with fresh simulation state
+E12 replacement checks=12 failures=[]
