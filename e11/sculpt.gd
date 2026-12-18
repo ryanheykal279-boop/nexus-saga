@@ -18,7 +18,7 @@ func finish() -> void:
 	surface.clear()
 
 func tri(a: Vector3,b: Vector3,c: Vector3,tint: Color) -> void:
-	surface.set_color(tint.srgb_to_linear())
+	surface.set_color(tint)
 	surface.add_vertex(a)
 	surface.add_vertex(b)
 	surface.add_vertex(c)

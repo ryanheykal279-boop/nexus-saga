@@ -45,6 +45,7 @@ func handle(e: InputEvent, scene) -> void:
 			if i == 0:
 				basic_held = true
 				basic_id = pointer
+				w.basic()
 			elif w.can_act():
 				last = scene.get_viewport().get_mouse_position()
 				if not aim.begin(w,i,pointer,scene.ground(last),true):
@@ -89,6 +90,7 @@ func handle(e: InputEvent, scene) -> void:
 					if i == 0:
 						basic_held = true
 						basic_id = pointer
+						w.basic()
 					else:
 						if aim.begin(w,i,pointer,at):
 							last = at

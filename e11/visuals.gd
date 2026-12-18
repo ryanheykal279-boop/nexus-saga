@@ -8,7 +8,7 @@ var library := {}
 var marisa
 var hana
 var model := Node3D.new()
-var prior_motion := false
+
 
 func setup(jester: bool) -> void:
 	add_child(model)
@@ -75,7 +75,7 @@ func sync(w,cam: Camera3D,dt: float) -> void:
 	var t := clampf(1.0-w.spawn_left/w.rules.spawn_seconds,0,1)
 	model.position = Vector3(w.hero.p.x,0.09+pow(1.0-t,3)*3.0,w.hero.p.y)
 	model.visible = w.hero.hp>0 or w.respawn>w.rules.respawn_seconds-1.0
-	model.scale = Vector3.ONE*maxf(0.05,smoothstep(0,0.6,t))
+	model.scale = Vector3.ONE*1.18*maxf(0.05,smoothstep(0,0.6,t))
 	var body: Node3D = marisa.actor if marisa else hana.actor
 	body.rotation.y = lerp_angle(body.rotation.y,atan2(w.heading.x,w.heading.y),1-exp(-18*dt))
 	if hana:

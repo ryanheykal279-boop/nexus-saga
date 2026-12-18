@@ -1,7 +1,7 @@
 extends Camera3D
 const MIN_SIZE = 14.0
 const MAX_SIZE = 29.0
-var preferred := 20.0
+var preferred := 18.0
 var focus := Vector2.ZERO
 
 func _ready() -> void:
