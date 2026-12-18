@@ -26,7 +26,7 @@ func fire(w, spec: Dictionary, goal: Vector2, lock: Dictionary) -> void:
 			if spec.code == "F":
 				if not echo.is_empty():
 					w.blast(echo.p,3.0,300,0.5)
-				echo = {p=p, time=3.0}
+				echo = {p=p, time=4.0}
 		"R":
 			zones.append({p=goal, time=4.0, delay=0.55, radius=spec.size})
 		"H":
@@ -52,7 +52,7 @@ func step(w, dt: float) -> void:
 		if s.p == s.goal:
 			shots.erase(s)
 			if s.code == "A":
-				w.hurt(s.lock,120,w.hero)
+				w.hurt(s.lock,90 if w.jester else 120,w.hero)
 				w.flash(s.p,0.75,"hit")
 			else:
 				w.blast(s.p,2.5 if s.code=="E" else 2.8,400,0.0)

@@ -1,0 +1,71 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS no default trap or auto cast without target
+PASS outside joystick cancels at zero cost
+PASS manual requires a direction
+PASS insufficient mana blocked
+PASS untargeted projectile on manual vector
+PASS predicted landing matches aim
+PASS dynamite follows trajectory
+PASS explosion at selected impact
+PASS cooldown blocks repeated cast
+PASS auto Horn prefers lock
+PASS Horn radius and delay
+PASS manual Horn direction
+PASS trap rejected in wall
+PASS dash starts
+PASS dash stops before wall at preview
+PASS dash toward tower
+PASS tower blocks dash
+PASS trap auto-target
+PASS trap triggered and immobilised enemy
+PASS tower warning and minion priority
+PASS tower cooldown
+PASS tower attacks hero
+PASS destroyed tower removed and passable
+PASS configured wave, six distinct formations
+PASS three minion classes
+PASS top mid bottom paths
+PASS minion retaliates
+PASS siege damages opposing tower
+PASS minion attacks minion
+PASS dead minion removed
+PASS second natural wave
+PASS lane units remain on traversable ground
+PASS spawn warning before camp
+PASS telegraph before damage
+PASS escape avoids damage
+PASS wild damage and mana loss
+PASS leash reset and heal
+PASS dead camp timer
+PASS camp respawn
+PASS guardian grants temporary buff
+PASS buff expiry
+PASS both armies pass friendly towers on all three lanes
+PASS spawn to victory via steering and legal attacks (34.70s)
+PASS dead hero locked
+PASS respawn protected at home
+PASS control restored after respawn
+PASS bush hides idle hero from retaliation
+PASS casting breaks concealment
+selection viewport (1280.0, 720.0)
+PASS touch select Marisa and rig loaded
+PASS protected spawn locks move and cast
+PASS multitouch hold preview while moving
+PASS release trap at chosen point
+PASS swipe out cancels
+PASS escape cancels
+PASS desktop mouse cast
+PASS keyboard movement
+PASS keyboard and cursor manual dash
+PASS maximum zoom
+PASS minimum zoom
+PASS victory once amid wave, dash and projectile
+PASS cinematic locks input
+PASS restart clean match
+PASS defeat
+PASS Hero Select return
+PASS Hana admitted with original shader
+PASS Hana Restore
+PASS Hana to selection without crash
+E11 checks=67 failures=[]

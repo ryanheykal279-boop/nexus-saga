@@ -69,4 +69,12 @@ func route(team: int, index: int, file: float) -> PackedVector2Array:
 	for i in path.size():
 		var tangent := (path[mini(i+1,path.size()-1)] - path[maxi(0,i-1)]).normalized()
 		path[i] += tangent.orthogonal()*file
+	# Approach our own tower on one of two shoulders. The painted centre
+	# line passes through solid geometry, including on the two side lanes.
+	var x := 18.0 if index==1 else 21.0
+	var side := -1.0 if team==0 else 1.0
+	var z := 22.0*(index-1) + signf(file)*1.92
+	var insert := 1 if index==1 else 3
+	path.insert(insert,Vector2(side*(x+2.6),z))
+	path.insert(insert+1,Vector2(side*(x-2.6),z))
 	return path

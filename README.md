@@ -1,5 +1,17 @@
 # Nexus Saga
 
+**NEOFRAME STUDIO · E11 · Godot 4.7.2 · Android ARM64**
+
+Pilih Hana atau Marisa dan serang base Crimson dalam prototaip solo tiga lane.
+
+[APK Android debug](release/E11/NEXUS-SAGA-E11-arm64-debug.apk) · [Pemasangan dan kawalan](RUN_E11.md) · [Laporan E11](PHASE_E11_REPORT.md) · [Batasan](KNOWN_ISSUES_E11.md)
+
+![Marisa membidik Splitting Dynamite](review/E11/marisa.png)
+
+## Arkib Fasa 002.3
+
+Arahan lama di bawah menerangkan arena latihan. F5 pada branch E11 membuka Pilih Hero.
+
 **NEOFRAME STUDIO · Fasa 002.3 · Godot 4.7.2 · Android ARM64**
 
 Versi 0.2.3 ialah binaan baharu berdasarkan spesifikasi founder. Kod dan aset latihan dihasilkan dalam fasa ini. Fail asal dan laporan penuh Fasa 002 tidak tersedia dalam workspace semasa.

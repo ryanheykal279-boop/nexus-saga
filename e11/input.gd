@@ -46,7 +46,7 @@ func handle(e: InputEvent, scene) -> void:
 				basic_held = true
 				basic_id = pointer
 				w.basic()
-			elif w.can_act():
+			elif w.can_act() and aim.slot == -1:
 				last = scene.get_viewport().get_mouse_position()
 				if not aim.begin(w,i,pointer,scene.ground(last),true):
 					scene.notice(aim.reason)

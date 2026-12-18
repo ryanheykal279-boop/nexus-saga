@@ -135,9 +135,9 @@ func field_overlay() -> void:
 		diamond(a,10,GOLD if s.code=="E" else WHITE)
 	for e in w.fx:
 		var life: float = e.time/0.36
-		if e.kind in ["beam","bolt"]:
-			var tint := RED if e.kind=="beam" else BLUE
-			var a := project(e.source,2.8 if e.source.distance_to(e.p)>6 else 1.0)
+		if e.kind in ["beam","bolt","turret"]:
+			var tint := RED if e.kind!="bolt" else BLUE
+			var a := project(e.source,2.8 if e.kind=="turret" else 1.0)
 			var b := project(e.p,0.72)
 			draw_line(a,b,Color(tint,life*0.45),7,true)
 			draw_line(a,b,Color(WHITE,life),2,true)
@@ -166,7 +166,11 @@ func units() -> void:
 			bar(p+Vector2(0,10),103,4,w.mana/500,BLUE)
 		else:
 			bar(p,94 if u.structure else (53 if u.team==2 else 29),7 if u.structure else 4,u.hp/u.max_hp,color)
-			if u.stun>0:
+			for k in u.marks:
+				diamond(p+Vector2(7*k-7,9),4,PLUM)
+			if u.kind=="guardian":
+				label("PENJAGA RELIK",p-Vector2(0,20),15,GOLD)
+			elif u.stun>0:
 				label("✦",p-Vector2(0,16),18,GOLD)
 
 func map_point(p: Vector2) -> Vector2:
@@ -189,6 +193,8 @@ func minimap() -> void:
 			diamond(p,10 if u.kind=="base" else 7,c)
 		else:
 			draw_circle(p,2 if u.minion else 4,c)
+		if u.kind=="guardian":
+			diamond(p,8,PLUM)
 	var h := map_point(w.hero.p)
 	draw_circle(h,8,INK)
 	draw_circle(h,6,GREEN)
@@ -203,6 +209,8 @@ func status() -> void:
 	bar(left+Vector2(138,42),246,12,w.hero.hp/w.hero.max_hp,GREEN)
 	bar(left+Vector2(138,60),246,7,w.mana/500,BLUE)
 	var p := Vector2(size.x*0.5+62,37+inset.y)
+	if size.x-2*inset.x < 1200:
+		p = Vector2(size.x*0.5,140+inset.y)
 	panel(Rect2(p-Vector2(149,22),Vector2(298,73)),INK,Color("526d88"))
 	for i in 2:
 		var q := p+Vector2(-98 if i==0 else 98,0)
@@ -221,7 +229,7 @@ func status() -> void:
 	elif w.concealed and w.exposed<=0:
 		alert = "Terlindung dalam semak"
 	if alert:
-		label(alert,Vector2(size.x*0.5,123+inset.y),21,RED if alert.begins_with("⚠") else GREEN)
+		label(alert,Vector2(size.x*0.5,(210 if size.x-2*inset.x<1200 else 123)+inset.y),21,RED if alert.begins_with("⚠") else GREEN)
 	if w.buff>0:
 		label("Relik  +35%%   %ds"%ceili(w.buff),inset+Vector2(128,204),18,GOLD)
 	if scene.message_left>0:

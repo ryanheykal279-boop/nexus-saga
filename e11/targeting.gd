@@ -102,7 +102,7 @@ func update(w, pointer: int, at: Vector2, inside := true) -> void:
 		if directional and (not auto_target or dragged):
 			reason = "Seret untuk membidik"
 			return
-		target = w.pick_target(data.reach)
+		target = w.pick_target(data.reach,data.code!="Q")
 		if target.is_empty():
 			reason = "Tiada sasaran"
 			return

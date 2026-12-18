@@ -26,7 +26,9 @@ var field = Field.new()
 var aim
 var arsenal := Arsenal.new()
 var units := []
+var structures := []
 var cores := []
+var jester := false
 var towers := []
 var camps := []
 var fx := []
@@ -55,13 +57,16 @@ func add_unit(kind: String, team: int, p: Vector2) -> Dictionary:
 	var s: Array = STATS[kind]
 	var u := {id=sequence, kind=kind, team=team, p=p, hp=float(s[0]), max_hp=float(s[0]),
 		damage=s[1], reach=float(s[2]), rate=s[3], speed=s[4], radius=s[5],
-		cd=0.0, stun=0.0, slow=0.0, aggro=0.0, face=Vector2.RIGHT if team==0 else Vector2.LEFT,
+		cd=0.0, stun=0.0, slow=0.0, aggro=0.0, marks=0, mark_time=0.0, face=Vector2.RIGHT if team==0 else Vector2.LEFT,
 		structure=kind in ["tower","base"], minion=kind in ["melee","ranged","siege"]}
 	units.append(u)
+	if u.structure:
+		structures.append(u)
 	created.emit(u)
 	return u
 
 func start(marisa: bool) -> void:
+	jester = marisa
 	aim = Aim.new(marisa)
 	wave_in = rules.first_wave
 	for team in 2:
@@ -89,10 +94,10 @@ func begin_spawn() -> void:
 func can_act() -> bool:
 	return not ended and spawn_left <= 0 and hero.hp>0 and arsenal.dash.is_empty()
 
-func pick_target(reach: float) -> Dictionary:
-	if not locked.is_empty() and locked.hp>0 and locked.p.distance_to(hero.p)<=reach:
+func pick_target(reach: float, structures := true) -> Dictionary:
+	if not locked.is_empty() and locked.hp>0 and locked.p.distance_to(hero.p)<=reach and (structures or not locked.structure):
 		return locked
-	return nearest_enemy(hero.p,reach,true)
+	return nearest_enemy(hero.p,reach,structures)
 
 func nearest_enemy(p: Vector2, reach: float, structures: bool) -> Dictionary:
 	var choice := {}
@@ -123,6 +128,14 @@ func basic() -> bool:
 func flash(p: Vector2, radius: float, kind: String, source := Vector2.ZERO) -> void:
 	fx.append({p=p,r=radius,kind=kind,source=source,time=0.36})
 
+func mark(u: Dictionary, count: int) -> void:
+	if not jester or u.hp<=0:
+		return
+	u.marks = mini(3,u.marks+count)
+	u.mark_time = 4.0
+	if u.marks>=2 and not u.structure:
+		u.slow = 2.0
+
 func blast(p: Vector2,r: float,damage: int,stun: float) -> void:
 	flash(p,r,"burst")
 	action.emit("impact")
@@ -131,6 +144,7 @@ func blast(p: Vector2,r: float,damage: int,stun: float) -> void:
 			if not u.structure:
 				u.stun = maxf(u.stun,stun)
 			hurt(u,damage,hero)
+			mark(u,2 if damage==900 else 1)
 
 func hurt(u: Dictionary, value: float, source: Dictionary) -> void:
 	if ended or u.hp<=0 or value<=0:
@@ -138,6 +152,8 @@ func hurt(u: Dictionary, value: float, source: Dictionary) -> void:
 	if u.kind=="hero" and spawn_left>0:
 		return
 	if source.kind=="hero":
+		if jester and u.marks==3 and u.mark_time>0:
+			value = roundf(value*1.15)
 		if buff>0:
 			value *= 1.35
 		u.aggro = 3.0
@@ -186,7 +202,7 @@ func attack(u: Dictionary, victim: Dictionary) -> void:
 		return
 	u.cd = u.rate
 	var heavy: bool = u.kind=="siege" and victim.structure
-	flash(victim.p,0.4,"beam" if u.team==1 else "bolt",u.p)
+	flash(victim.p,0.4,("turret" if u.kind=="tower" else "beam") if u.team==1 else "bolt",u.p)
 	hurt(victim,u.damage*(1.65 if heavy else 1.0),u)
 
 func tower_step(tower: Dictionary) -> void:
@@ -209,11 +225,34 @@ func tower_step(tower: Dictionary) -> void:
 	if not chosen.is_empty():
 		attack(tower,chosen)
 
-func soldier(u: Dictionary,dt: float) -> void:
+# One list per occupied cell. No pair of units farther than one cell
+# apart can engage in a soldier attack (including its retaliation radius).
+func cell(p: Vector2) -> int:
+	return floori(p.x/8.0)+floori(p.y/8.0)*32
+
+func neighbours() -> Dictionary:
+	var groups := {}
+	for unit in units:
+		if unit.team==2 or unit.hp<=0:
+			continue
+		var index := cell(unit.p)
+		if not groups.has(index):
+			groups[index] = []
+		groups[index].append(unit)
+	var result := {}
+	for index in groups:
+		var nearby := []
+		for offset in [-33,-32,-31,-1,0,1,31,32,33]:
+			if groups.has(index+offset):
+				nearby.append_array(groups[index+offset])
+		result[index] = nearby
+	return result
+
+func soldier(u: Dictionary,dt: float, nearby := units) -> void:
 	var chosen := {}
 	var best := INF
 	var spacing := Vector2.ZERO
-	for v in units:
+	for v in nearby:
 		if v.hp<=0 or v.team==2 or u.id==v.id:
 			continue
 		var d: float = u.p.distance_to(v.p)
@@ -247,7 +286,7 @@ func soldier(u: Dictionary,dt: float) -> void:
 		u.face = drift
 	var speed: float = u.speed*(0.45 if u.slow>0 else 1.0)
 	var next: Vector2 = u.p + (drift*speed+spacing.limit_length(2))*dt
-	if not field.blocked(next,units,u.radius):
+	if not field.blocked(next,structures,u.radius):
 		u.p = next
 
 func jungle(c: Dictionary,dt: float) -> void:
@@ -289,7 +328,7 @@ func jungle(c: Dictionary,dt: float) -> void:
 			c.wind = 0.62
 	else:
 		var step: Vector2 = mob.face*mob.speed*dt*(0.45 if mob.slow>0 else 1.0)
-		mob.p = field.trace(mob.p,step,units,mob.radius*0.65)
+		mob.p = field.trace(mob.p,step,structures,mob.radius*0.65)
 
 func step(dt: float,axis: Vector2) -> void:
 	if ended:
@@ -320,18 +359,23 @@ func step(dt: float,axis: Vector2) -> void:
 		if moving:
 			heading = axis.normalized()
 			var delta: Vector2 = axis.limit_length()*hero.speed*dt
-			hero.p = field.trace(hero.p,Vector2(delta.x,0),units,hero.radius)
-			hero.p = field.trace(hero.p,Vector2(0,delta.y),units,hero.radius)
+			hero.p = field.trace(hero.p,Vector2(delta.x,0),structures,hero.radius)
+			hero.p = field.trace(hero.p,Vector2(0,delta.y),structures,hero.radius)
 	concealed = field.brush(hero.p)
 	arsenal.step(self,dt)
 	if ended:
 		return
 	for c in camps:
 		jungle(c,dt)
+	var groups := neighbours()
 	for u in units:
 		if u.hp<=0:
 			continue
 		u.cd = maxf(0,u.cd-dt)
+		if u.marks>0:
+			u.mark_time -= dt
+			if u.mark_time<=0:
+				u.marks = 0
 		u.aggro = maxf(0,u.aggro-dt)
 		u.stun = maxf(0,u.stun-dt)
 		u.slow = maxf(0,u.slow-dt)
@@ -340,7 +384,7 @@ func step(dt: float,axis: Vector2) -> void:
 		if u.kind=="tower":
 			tower_step(u)
 		elif u.minion:
-			soldier(u,dt)
+			soldier(u,dt,groups[cell(u.p)])
 		if ended:
 			return
 	for i in range(units.size()-1,-1,-1):
