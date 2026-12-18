@@ -2,7 +2,7 @@ extends RefCounted
 const LIMIT = Vector2(42,28)
 const SUN = Vector2(-35,0)
 const MOON = Vector2(35,0)
-const SPAWN = Vector2(-38,0)
+const SPAWN = Vector2(-32,0)
 const BRUSH_RADIUS = 2.1
 var walls: Array[Rect2] = []
 var bushes: Array[Vector2] = []
