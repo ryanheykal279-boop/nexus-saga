@@ -32,7 +32,8 @@ static func height(p: Vector2) -> float:
 	if home < 6.58:
 		return 0.38
 	var lane := lane_distance(p)
-	var h := 0.08+0.3*(1.0-smoothstep(6.58,9.5,home))
+	var approach := maxf(absf(q.x-35.0),q.y)
+	var h := 0.08+0.3*(1.0-smoothstep(6.58,9.5,approach))
 	if q.x < 5.4:
 		h += 0.53*(1.0-smoothstep(0,5.4,q.x))
 	if lane<=LANE:
