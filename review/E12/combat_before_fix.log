@@ -1,0 +1,111 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS no default trap or auto cast without target
+PASS outside joystick cancels at zero cost
+PASS manual requires a direction
+PASS insufficient mana blocked
+PASS untargeted projectile on manual vector
+PASS predicted landing matches aim
+PASS dynamite follows trajectory
+PASS explosion at selected impact
+PASS cooldown blocks repeated cast
+PASS auto Horn prefers lock
+PASS Horn radius and delay
+PASS manual Horn direction
+PASS trap rejected in wall
+PASS dash starts
+PASS dash stops before wall at preview
+PASS dash toward tower
+PASS tower blocks dash
+PASS trap auto-target
+PASS trap triggered and immobilised enemy
+PASS tower warns before first shot and tracks soldier
+PASS tower half charged, no early hit
+PASS tower fires at 180 ms and starts full cooldown
+PASS tower warning and minion priority
+PASS tower cooldown
+PASS next tower shot charges during cooldown
+PASS tower attacks hero
+PASS destroyed tower removed and passable
+PASS configured wave, six distinct formations
+PASS three minion classes
+PASS top mid bottom paths
+PASS retaliation warns before first hit
+PASS minion retaliates
+PASS siege anticipates projectile
+PASS siege retains structure bonus and interval
+PASS siege damages opposing tower
+PASS melee anticipates strike
+PASS minion attacks minion
+PASS dead minion removed
+PASS second natural wave
+PASS lane units remain on traversable ground
+PASS spawn warning before camp
+PASS telegraph before damage
+PASS escape avoids damage
+PASS wild damage and mana loss
+PASS leash reset and heal
+PASS dead camp timer
+PASS camp respawn
+PASS guardian grants temporary buff
+PASS buff expiry
+PASS both armies pass friendly towers on all three lanes
+PASS spawn to victory via steering and legal attacks (34.70s)
+PASS dead hero locked
+PASS respawn protected at home
+PASS control restored after respawn
+PASS bush hides idle hero from retaliation
+PASS casting breaks concealment
+PASS first mask has no slow or reveal
+PASS second mask refreshes stack duration and slows by 15%
+PASS partial slow expires after two seconds
+PASS three-mask cap and 30% slow
+PASS true sight unlocks hidden target
+FAIL basic damage 90 to 104 with full mask bonus
+PASS true sight and slow expire at 120 frames
+FAIL 15% damage bonus persists after sight expires
+PASS masks active through frame 239
+FAIL mask bonus expires at four seconds
+PASS place hidden crown without a lock
+PASS crown detects hidden unit and applies stun, slow and mask
+PASS trap triggers once and keeps E11 damage
+PASS trap stun ends after 72 frames
+PASS trap slow ends after 120 frames
+PASS two crown limit evicts oldest
+PASS untriggered crowns stay armed through 9.99 seconds
+PASS crowns expire at ten seconds
+PASS clone remains at source with 25% health
+PASS full dash and clone lure
+PASS clone draws a soldier attack with no hero damage
+PASS destroyed clone bursts, no root below two marks
+PASS one burst and heavy slow
+PASS clone survives until expiry
+PASS expired clone bursts once and binds a marked enemy
+PASS root holds movement without stunning
+PASS root expires after 36 frames
+PASS clone slow expires after 120 frames
+PASS Horn consumes 150 mana once and sets cooldown
+PASS Horn telegraphs for 0.55 seconds
+PASS Fat Clown impacts through radius 5.5 only
+PASS Horn applies airborne, stun, two masks and Carnival slow
+PASS Carnival decreases attack speed by 30% only within zone
+PASS zone reentry slows without extra impact and exit retains only passive
+PASS airborne and stun held through 89 frames
+PASS airborne and stun expire together after 90 frames
+PASS zone and masks persist for 239 frames
+PASS zone ends after four seconds and never repeats damage
+PASS cancel feedback once without cost
+PASS wall rejection gives blocked feedback without cooldown
+FAIL unoccupied ground completes trajectory with miss feedback
+ERROR: Can't take value from empty array.
+   at: back (core/variant/array.cpp:360)
+   GDScript backtrace (most recent call first):
+       [0] test_feedback (res://tests/e12/combat.gd:356)
+       [1] run (res://tests/e12/combat.gd:382)
+PASS spent transient events removed
+FAIL expired event reused with updated fields
+PASS hit confirmation and hit reaction
+PASS coincident soldiers separate
+PASS spatial buckets reused across frames
+PASS expanded field matches 92 by 62 metres
+E12 checks=103 failures=["basic damage 90 to 104 with full mask bonus", "15% damage bonus persists after sight expires", "mask bonus expires at four seconds", "unoccupied ground completes trajectory with miss feedback", "expired event reused with updated fields"]

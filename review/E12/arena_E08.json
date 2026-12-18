@@ -1,0 +1,47 @@
+{
+  "cases": 120,
+  "checks": 14607,
+  "clips": [
+    "Idle",
+    "Run",
+    "BasicAttack",
+    "SkillCast1",
+    "Walk",
+    "HitReaction",
+    "DeathFall"
+  ],
+  "errors": [],
+  "godot": "4.7.2-stable (official)",
+  "meshes": 236,
+  "sfx": [
+    "basic",
+    "trap_cast",
+    "mark",
+    "trap",
+    "stun",
+    "slow",
+    "card_cast",
+    "dynamite",
+    "dash",
+    "clone_burst",
+    "horn",
+    "impact",
+    "zone",
+    "hit",
+    "death"
+  ],
+  "shapes": 119,
+  "voice_ids": [
+    "MARISA_ATTACK",
+    "MARISA_RESPAWN",
+    "MARISA_TRAP",
+    "MARISA_CAUGHT",
+    "MARISA_DYNAMITE",
+    "MARISA_FEINT",
+    "MARISA_ULTIMATE",
+    "MARISA_IDLE",
+    "MARISA_HIT",
+    "MARISA_LOW",
+    "MARISA_FALL"
+  ]
+}

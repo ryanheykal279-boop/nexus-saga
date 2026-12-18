@@ -1,0 +1,51 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS no default trap or auto cast without target
+PASS outside joystick cancels at zero cost
+PASS manual requires a direction
+PASS insufficient mana blocked
+PASS untargeted projectile on manual vector
+PASS predicted landing matches aim
+PASS dynamite follows trajectory
+PASS explosion at selected impact
+PASS cooldown blocks repeated cast
+PASS auto Horn prefers lock
+PASS Horn radius and delay
+PASS manual Horn direction
+PASS trap rejected in wall
+PASS dash starts
+PASS dash stops before wall at preview
+PASS dash toward tower
+PASS tower blocks dash
+PASS trap auto-target
+PASS trap triggered and immobilised enemy
+FAIL tower warning and minion priority
+FAIL tower cooldown
+PASS tower attacks hero
+PASS destroyed tower removed and passable
+PASS configured wave, six distinct formations
+PASS three minion classes
+PASS top mid bottom paths
+FAIL minion retaliates
+FAIL siege damages opposing tower
+FAIL minion attacks minion
+PASS dead minion removed
+PASS second natural wave
+PASS lane units remain on traversable ground
+PASS spawn warning before camp
+PASS telegraph before damage
+PASS escape avoids damage
+PASS wild damage and mana loss
+PASS leash reset and heal
+PASS dead camp timer
+PASS camp respawn
+PASS guardian grants temporary buff
+PASS buff expiry
+PASS both armies pass friendly towers on all three lanes
+PASS spawn to victory via steering and legal attacks (34.70s)
+PASS dead hero locked
+PASS respawn protected at home
+PASS control restored after respawn
+PASS bush hides idle hero from retaliation
+PASS casting breaks concealment
+E12 checks=48 failures=["tower warning and minion priority", "tower cooldown", "minion retaliates", "siege damages opposing tower", "minion attacks minion"]

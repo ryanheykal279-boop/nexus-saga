@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="-64 -64 128 128">
+<defs>
+ <linearGradient id="gold" x1="0" x2="0.35" y1="0" y2="1">
+  <stop offset="0%" stop-color="#fffef4"/><stop offset="50%" stop-color="#ffe4a0"/><stop offset="100%" stop-color="#de8f3c"/>
+ </linearGradient>
+</defs>
+<g fill="url(#gold)" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-22)">
+<path d="M-45 -14 L-7 -14 Q19 -16 29 -36 L29 30 Q15 13 1 11 C11 48 -51 53 -35 8 L-45 8Z" fill-rule="evenodd"/>
+<path d="M-26 9 L-9 9 Q-14 35 -26 9" fill="#611939"/>
+<path d="M34 -38 C45 -41 47 35 34 32Z M-51 -16 L-47 -16 L-47 11 L-51 11Z"/>
+<path d="M-25 -14 V8 M-15 -14 V8" stroke="#9b473c" stroke-width="4"/>
+</g>
+<path d="M-33 -22 L-36 -44 L-24 -26Z M-19 -32 L-14 -52 L-10 -32Z M44 -12 L61 -13 L51 -25Z"/>
+</g>
+</svg>

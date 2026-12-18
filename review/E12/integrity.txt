@@ -1,0 +1,39 @@
+E12 | Semakan integriti fail asal
+
+Rujukan Git setempat melalui git rev-parse (tiada capaian rangkaian)
+E09  origin/phase-005-nexus-roster-integration  7975707201998b735447cb27e3ae8e5eabeae171
+E10  origin/phase-006-mobile-ux                 63f0b9c8d969f0f91da770b7c412599d5da71419
+E11  phase-011-e11-moba-experience             b8fb2cdf8e30c8533641a243b15fef975a8e283a
+E12  Asas semakan e12/actors                   9367ede703ed1298645b57a347ecf2788e872822
+
+Keempat-empat arahan berikut tamat dengan kod 0 tanpa perbezaan.
+git diff --exit-code 7975707 -- art assets game actors roster prototype review/E09
+git diff --exit-code 63f0b9c -- art assets actors prototype review/E09
+git diff --exit-code b8fb2cd -- art assets game actors roster prototype e11 tests/e11 review/E09
+git diff --exit-code 9367ede -- e12/actors
+git merge-base 63f0b9c b8fb2cd menghasilkan 7975707. E10 ialah cabang berasingan.
+git diff --name-only 7975707 63f0b9c -- game roster menyenaraikan 9 fail antara muka E10.
+Fail game dan roster dalam E12 sepadan dengan E09 dan E11. Tiada direktori actors di akar.
+
+Sebanyak 673/673 fail sepadan bait demi bait dengan objek Git asal (git cat-file --batch).
+SHA-256 bagi senarai fail setiap direktori d, termasuk nama laluan
+git ls-files -z -- "$d" | LC_ALL=C sort -z | xargs -0 sha256sum | sha256sum
+art         503  f45b519f5a4a3685005c19d26c43214350ce78a5438f9890e8fed8c9773e0bd4
+assets       15  e0189fc12be632a9aa594df8a76f5949d930dd49b797373913fb9ad0e120486c
+game         22  0ce15d3b13541b81a9d9f19dbc36f7cd004483bd2501d75d41254bea806e1d44
+roster       26  f4f7d26c462dce19c5074f16aa762d52223f0a1a3e278b68838f78c0a7cb2bb3
+prototype    58  823f5655466f6d0f7b432195f12ed38dafede9f0ad41b6f7d2326db2767ff216
+e11          35  f4f8fc6671197215e413ecb511d330747c70325d53bf65a638b05560f010adef
+e12/actors   14  26a75767d66de3161a6f736c5e3a3cc6048702e7f6dddf2b91b4948212d7fd59
+
+Manifes asal E09 dan SHA-256 setiap manifes
+git show 7975707:review/E09/HANA_500.sha256 | sha256sum -c -
+500/500 lulus  c6e58e1fb303c3e772bec9656cefb0eec0c8bcb7253ba5b0f0bc5a4a06dd2db9
+git show 7975707:review/E09/BASE_41.sha256 | sha256sum -c -
+41/41 lulus    0d9056648de50b3dfabda480cd36b83e95330cd3c281b7b5977094ee4c23a8df
+
+Marisa E08 dalam prototype/marisa, 3/3 lulus
+grep -E '\.glb$|/kit\.gd$|/voice\.json$' review/E09/E08_SOURCE.sha256 | sha256sum -c -
+821edaf38cdbea2c4724ff622f745e20534a1ad8b3cb23c0bab3f7b3ec4e84f0  MARISA_001_E07_godot_v001.glb
+26106e045f9c4c560d88fdd79745fdda394c4a129a0cc1018a8cc7a4b2844070  kit.gd
+62ee9afc0eb91a02b88ea6b26bf13712b0a7ba4a76db4cf78e1158984989059b  voice.json

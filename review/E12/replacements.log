@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS tower parts replace generated meshes
+PASS crystal and emitter share their tower pivot
+PASS HP marker offset reaches HUD position
+PASS projectile marker offset is independent of emitter
+PASS destruction anchor
+PASS team material affects only requested team
+PASS whole monster scene
+PASS whole scene marker takes precedence over part slot
+PASS missing marker falls back to generated anchor
+PASS minion weapon and one boot replace independently
+PASS removed unit returns to pool
+PASS replacement survives reuse with fresh simulation state
+E12 replacement checks=12 failures=[]
