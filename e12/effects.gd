@@ -4,6 +4,7 @@ const GROUND := preload("res://e12/terrain.gd")
 const BATCH := preload("res://e12/fx/batch.gd")
 const PROPS := preload("res://e12/fx/regalia.gd")
 const ECHO := preload("res://prototype/marisa/MarisaHero_E08.tscn")
+const ECHO_MESH := preload("res://e12/fx/echo_mesh.gd")
 const GOLD := Color("ffce4f")
 const CREAM := Color("fff3cd")
 const LILAC := Color("e5b5ff")
@@ -64,9 +65,7 @@ func setup(scene) -> void:
 	echo.hide()
 	echo.scale = Vector3.ONE*1.18
 	glass.shader = preload("fx/echo.gdshader")
-	for mesh in echo.actor.find_children("*","MeshInstance3D",true,false):
-		mesh.material_override = glass
-		mesh.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	ECHO_MESH.prepare(echo,glass)
 	var italic := FontVariation.new()
 	italic.base_font = ThemeDB.fallback_font
 	italic.variation_embolden = 1.3

@@ -1,0 +1,36 @@
+E12 | Mirror Feint | Semakan geometri dan animasi
+
+Godot 4.7.2.stable.official.ed1daf0bf, mod --headless pada hos Cloud.
+Ujian sementara memuatkan MarisaHero_E08.tscn sebagai rujukan dan menyediakan
+dua klon secara berturutan dengan e12/fx/echo_mesh.gd dalam proses yang sama.
+Setiap klon menggunakan rangka sendiri dan sumber Skin yang sama dengan rujukan.
+
+Inventori model E08
+236 nod MeshInstance3D, 245 permukaan, 99,810 bucu, 172,294 segi tiga.
+Semua nod ialah anak Skeleton3D dengan transformasi identiti dan Skin yang sama.
+209 nod dengan 217 permukaan serasi digabungkan menjadi satu permukaan.
+27 nod dengan 28 permukaan mengekalkan blend shape dan trek animasi masing-masing.
+
+Semakan pada kedua-dua klon lulus
+- Semua 73,542 kedudukan bucu, indeks tulang dan pemberat sepadan tepat.
+- Kesemua 365,796 indeks segi tiga sepadan selepas pelarasan ofset bucu.
+- Perbezaan maksimum panjang vektor beza normal selepas pengekodan semula
+  ArrayMesh ialah 0.0001293343521.
+- Nilai setiap blend shape sepadan dengan rujukan pada lima langkah Idle
+  berturutan, 0.1 saat setiap langkah. Semua mesh dengan blend shape kekal
+  menggunakan sumber mesh asal.
+- Semua mesh klon menggunakan bahan kaca tanpa bayang. Model rujukan masih
+  mempunyai 236 nod mesh dan material_override setiap nod kekal kosong.
+
+Keluaran pemeriksaan geometri
+prepare #0 time 75.625 ms
+nodes=28 vertices=99810 tris=172294 surfaces=29
+Inspected 73542 vertices, 365796 indices. Max normal delta 0.0001293343521 max weight delta 0.0
+prepare #1 time 1.621 ms
+nodes=28 vertices=99810 tris=172294 surfaces=29
+Inspected 73542 vertices, 365796 indices. Max normal delta 0.0001293343521 max weight delta 0.0
+
+Time.get_ticks_usec() mengukur panggilan prepare sahaja selepas klon dimuatkan.
+Panggilan pertama membina mesh. Panggilan kedua menggunakan semula mesh dalam
+cache. Kedua-dua angka ini ialah sampel tunggal pada hos Cloud. Masa bingkai,
+penggunaan memori grafik dan prestasi Android memerlukan pengukuran berasingan.
