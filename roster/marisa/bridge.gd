@@ -2,6 +2,9 @@ extends "res://prototype/marisa/arena.gd"
 ## Attach the E08 controller to the camera, floor and fighters already in Training.
 const MatchKit := preload("res://roster/marisa/targets.gd")
 var host: Node
+var locked := {}
+var look_ahead := 0.0
+var aim_offset := Vector3.ZERO
 
 class TargetAnchor extends Node3D:
 	func pose(d: Dictionary, rules) -> void:
@@ -59,5 +62,64 @@ func command(code: String) -> void:
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_APPLICATION_FOCUS_OUT and is_node_ready():
-		hero.stick = Vector2.ZERO
-		$HUD.pointer = -2
+		$HUD.release_all()
+
+# Selection is presentation state. Keep E08's actual attack range, fallback
+# target, ability costs and collision rules in MatchKit.
+func unlock() -> void:
+	locked = {}
+	pinned = false
+
+func pick_target(pixel: Vector2) -> void:
+	var best := {}
+	var distance := 41.0
+	for d in game.enemies:
+		if not game.visible_enemy(d):
+			continue
+		var feet := camera.unproject_position(Vector3(d.p.x,0.06,d.p.y))
+		var height := 3.7 if d.has("unit") and d.unit.is_base else 1.7
+		var head := camera.unproject_position(Vector3(d.p.x,height,d.p.y))
+		var gap := pixel.distance_to(Geometry2D.get_closest_point_to_segment(pixel,feet,head))
+		if gap < distance:
+			distance = gap
+			best = d
+	if best.is_empty():
+		locked = {}
+		select_ground(pixel)
+	elif pinned and is_same(best,locked):
+		unlock()
+	else:
+		lock_target(best)
+
+func lock_target(enemy: Dictionary) -> void:
+	locked = enemy
+	point = enemy.p
+	pinned = true
+
+func goal() -> Vector2:
+	if pinned and not locked.is_empty():
+		if game.visible_enemy(locked):
+			point = locked.p
+		else:
+			unlock()
+	return super()
+
+func follow(weight: float) -> void:
+	super(weight)
+	var ui = $HUD
+	var aiming: bool = ui.dragging() and not ui.canceling and game.hp > 0
+	look_ahead = lerpf(look_ahead,1.0 if aiming else 0.0,weight)
+	if look_ahead < 0.001:
+		aim_offset = Vector3.ZERO
+		return
+	# Keep the original follow target independent of the offset so the
+	# camera cannot drift while a thumb is held still.
+	if aiming:
+		var end: Vector2 = ui.destination()
+		aim_offset = aim_offset.lerp((hero.position+Vector3(end.x,0,end.y))*0.5-target,weight)
+	var focus := target + aim_offset * look_ahead
+	var offset: Vector3 = OFFSETS[view].lerp(OFFSETS[0],look_ahead)
+	camera.size = lerpf(camera.size,16.4,look_ahead)
+	camera.near = lerpf(camera.near,0.1,look_ahead)
+	camera.position = focus + offset
+	camera.look_at(focus)

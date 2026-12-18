@@ -20,6 +20,7 @@ var copy := ArenaText.new()
 var numbers: Array[Dictionary] = []
 var notice := ""
 var timeout := 0.0
+var roster_controls := false
 
 func _ready() -> void:
 	controls.viewport = size
@@ -40,18 +41,18 @@ func _notification(what: int) -> void:
 func _input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
 		if event.pressed and not event.canceled:
-			_press(event.index, event.position)
+			_press(event.index, event.position - position)
 		else:
 			controls.release(event.index)
 	elif event is InputEventScreenDrag:
-		controls.drag(event.index, event.position)
+		controls.drag(event.index, event.position - position)
 	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
 		if event.pressed:
-			_press(MOUSE, event.position)
+			_press(MOUSE, event.position - position)
 		else:
 			controls.release(MOUSE)
 	elif event is InputEventMouseMotion:
-		controls.drag(MOUSE, event.position)
+		controls.drag(MOUSE, event.position - position)
 	elif event is InputEventKey and event.pressed and not event.echo:
 		match event.keycode:
 			KEY_ESCAPE, KEY_P: toggle_pause.emit()
@@ -127,12 +128,13 @@ func _draw() -> void:
 	if not is_instance_valid(match_state):
 		return
 	var center := size * 0.5
+	_draw_target()
 	_draw_headers()
 	for unit in match_state.units:
 		if unit.health > 0:
 			_health(unit)
 	for item in numbers:
-		var p: Vector2 = match_state.camera.unproject_position(item.point + Vector3.UP * 2.3)
+		var p: Vector2 = match_state.camera.unproject_position(item.point + Vector3.UP * 2.3) - position
 		p += Vector2(54, -item.age * 86.0)
 		_label(p, "%+d" % item.amount, 24, Color("94ffc3") if item.amount > 0 else Color("ffedc1"), true)
 	_draw_controls()
@@ -145,30 +147,50 @@ func _draw() -> void:
 	elif timeout > 0:
 		_label(center + Vector2(0, 110), copy.label(notice), 22, Color.WHITE, true)
 
+func _draw_target() -> void:
+	var hero: Fighter = match_state.hero
+	if hero.health <= 0 or match_state.paused or match_state.winner != -1:
+		return
+	var reach: float = hero.slots[0].reach
+	var camera: Camera3D = match_state.camera
+	if controls.attacking():
+		var edge := PackedVector2Array()
+		for i in 81:
+			var spoke := Vector2.from_angle(TAU*i/80)*reach
+			edge.append(camera.unproject_position(hero.position+Vector3(spoke.x,0.12,spoke.y))-position)
+		draw_polyline(edge,Color(INK,0.5),5,true)
+		draw_polyline(edge,Color(ICE,0.85),2.5,true)
+	# The same sort and range test used by Fighter.activate for Strike.
+	var candidates := hero.enemies_in_range(match_state.units,reach)
+	if candidates.is_empty():
+		return
+	var center := camera.unproject_position(candidates[0].position+Vector3.UP*0.12)-position
+	for i in 4:
+		var angle := i*PI/2
+		draw_arc(center,35,angle-0.34,angle+0.34,12,INK,5,true)
+		draw_arc(center,35,angle-0.34,angle+0.34,12,GOLD if controls.attacking() else CORAL,3,true)
+
 func _draw_headers() -> void:
 	_panel(Vector2(160,52), 270, 68)
 	_diamond(Vector2(62,52), 20, 27, GOLD)
 	_diamond(Vector2(62,52), 16, 22, INK)
 	_diamond(Vector2(62,52), 8, 14, AZURE)
 	_label(Vector2(185,39), "NEXUS SAGA", 22, GOLD)
-	_label(Vector2(185,65), copy.label("arena"), 16, ICE)
-	var mid := Vector2(size.x/2, 45)
-	_panel(mid, 490, 50, PANEL, Color("83989e"))
+	_label(Vector2(185,65), ("Hana   /   " if roster_controls else "") + copy.label("arena"), 15, ICE)
+	var mid := Vector2(size.x/2, 83 if roster_controls else 45)
+	_panel(mid, 320, 32)
 	for side in [-1,1]:
 		var tint := AZURE if side == -1 else CORAL
 		var unit: Fighter = match_state.home if side == -1 else match_state.enemy_base
 		var ratio := float(unit.health) / unit.max_health
-		var tip := mid + Vector2(side*216, 0)
-		_diamond(tip, 10, 16, tint)
-		_diamond(tip, 4, 9, INK)
-		var initial := mid + Vector2(65*side,0)
-		_line(initial, initial + Vector2(side*126, 0), Color("38435c"), 12)
+		var initial := mid + Vector2(40*side,0)
+		_line(initial, initial + Vector2(side*108,0), Color("38435c"), 8)
 		if ratio > 0:
-			_line(initial, initial + Vector2(side*126*ratio, 0), tint, 12)
-	_panel(mid, 108, 64)
+			_line(initial, initial + Vector2(side*108*ratio,0), tint, 8)
 	var seconds := int(match_state.clock)
-	_label(mid, "%02d:%02d" % [seconds/60, seconds%60], 25)
-	_label(mid+Vector2(0,56), copy.label("objective"), 18, Color.WHITE, true)
+	_label(mid, "%02d:%02d" % [seconds/60, seconds%60], 16, GOLD)
+	if match_state.clock < 6 and not controls.attacking():
+		_label(mid+Vector2(0,36), copy.label("objective"), 17, Color.WHITE, true)
 	var language := Vector2(size.x-132,52)
 	_panel(language, 80, 56)
 	_label(language, copy.LANGUAGES[copy.language], 18, GOLD)
@@ -178,7 +200,7 @@ func _draw_headers() -> void:
 		_line(pause+Vector2(offset,-10), pause+Vector2(offset,10), GOLD, 5)
 
 func _health(unit: Fighter) -> void:
-	var pos: Vector2 = match_state.camera.unproject_position(unit.position + Vector3.UP * (4.3 if unit.is_base else 2.8))
+	var pos: Vector2 = match_state.camera.unproject_position(unit.position + Vector3.UP * (4.3 if unit.is_base else 2.8)) - position
 	if pos.x < 68 or pos.x > size.x - 68 or pos.y < 114:
 		return
 	var ally := unit.team == Fighter.Team.AZURE
@@ -221,11 +243,12 @@ func _draw_controls() -> void:
 			var fraction: float = cooldown / match_state.hero.slots[index].cooldown
 			draw_arc(pos, radius-5, -PI/2, TAU*fraction-PI/2, 64, tint, 5, true)
 			_label(pos, "%.1f" % cooldown, 22)
+		var tag := pos + Vector2(0,radius-3)
+		var title: String = copy.label("skills").split("/")[index].strip_edges()
 		if index > 0:
-			var tag := pos + Vector2(0, radius-5)
-			_diamond(tag, 17, 16, tint)
-			_diamond(tag, 15, 14, INK)
-			_label(tag, str(index), 14)
+			title = ["","Q","E","F"][index]+"  "+title
+		_panel(tag,105,28,INK,tint)
+		_label(tag,title,15,tint)
 	var hero: Fighter = match_state.hero
 	var mid := Vector2(size.x*0.5, size.y-50)
 	_panel(mid, 340, 44)

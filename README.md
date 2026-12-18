@@ -1,3 +1,14 @@
+# Nexus Saga · Mobile UX
+
+**Hana dan Marisa** berkongsi arena latihan E09. [Panduan bermain dan kawalan sentuh](MOBILE_UX.md) · [ZIP projek Godot 4.7.2](release/NEXUS_SAGA_MOBILE_UX.zip)
+
+Buka `project.godot` dan tekan **F5**. Branch ini menyediakan projek sumber untuk ujian kawalan, kamera dan bidikan. Tiada APK disertakan.
+
+![Pratonton bidikan Marisa](review/MobileUX/aim.png)
+
+<details>
+<summary>Rekod asal Fasa 002.3</summary>
+
 # Nexus Saga
 
 **NEOFRAME STUDIO · Fasa 002.3 · Godot 4.7.2 · Android ARM64**
@@ -36,3 +47,5 @@ godot --headless --script tests/arena.gd
 [Dokumentasi teknikal Fasa 002.3](docs/fasa-0023.md) menerangkan sumber Blender, kontrak Fusion Fortitude, ujian dan binaan Android. [Panduan migrasi](docs/migrasi-github.md) ialah rekod Fasa 002.1.
 
 ![Arena latihan dalam Godot 4.7.2](docs/arena-bm.png)
+
+</details>

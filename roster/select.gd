@@ -1,5 +1,6 @@
 extends Control
 ## Two isolated transparent 3D previews. No arena controller reads menu input.
+const Fit := preload("res://roster/safe_area.gd")
 const Display := preload("res://roster/hana/display.gd")
 const MODEL := preload("res://prototype/marisa/MarisaHero_E08.tscn")
 const NAMES := ["Hana", "Marisa"]
@@ -21,6 +22,7 @@ var regular := ThemeDB.fallback_font
 var marisa
 
 func _ready() -> void:
+	Fit.fit(get_window())
 	strong.base_font = regular
 	strong.variation_embolden = 0.78
 	var background := ColorRect.new()
@@ -58,6 +60,9 @@ func _ready() -> void:
 	resized.connect(queue_redraw)
 	queue_redraw()
 
+func _origin() -> Vector2:
+	return (Fit.visible(get_window()).get_center() - R.size * 0.5).round()
+
 func card(i: int) -> Rect2:
 	return Rect2(206+448*i,126,420,432)
 
@@ -76,7 +81,7 @@ func _input(event: InputEvent) -> void:
 			KEY_ENTER, KEY_KP_ENTER, KEY_SPACE: activate()
 			_: return
 	elif event is InputEventMouseMotion or event is InputEventScreenTouch or event is InputEventMouseButton:
-		var p: Vector2 = event.position - (size-R.size)*0.5
+		var p: Vector2 = event.position - _origin()
 		hover = -1
 		for i in 2:
 			if card(i).has_point(p):
@@ -138,11 +143,11 @@ func panel(i: int) -> void:
 	for j in 2:
 		var a := 0.5*PI*j+0.25*PI
 		draw_line(center+Vector2.from_angle(a)*156,center-Vector2.from_angle(a)*156,Color(accent,0.21),1.2,true)
-	draw_set_transform((size-R.size)/2+Vector2(x,454),0,Vector2(1,0.15))
+	draw_set_transform(_origin()+Vector2(x,454),0,Vector2(1,0.15))
 	draw_circle(Vector2.ZERO,142,Color("091026aa"))
 	for rad in [112,141]:
 		draw_arc(Vector2.ZERO,rad,0,TAU,100,Color(accent,0.6),5,true)
-	draw_set_transform((size-R.size)/2,0,Vector2.ONE)
+	draw_set_transform(_origin(),0,Vector2.ONE)
 	for pos in [Vector2(-160,77),Vector2(127,-86),Vector2(-119,-105),Vector2(169,31)]:
 		star(center+pos,6.8,Color(accent,0.9))
 	draw_texture_rect(previews[i],Rect2(center-Vector2(200,172.5),Vector2(400,345)),false)
@@ -157,7 +162,7 @@ func panel(i: int) -> void:
 	text_at(SUBTITLES[i],Vector2(x,536),16,accent)
 
 func _draw() -> void:
-	draw_set_transform((size-R.size)/2,0,Vector2.ONE)
+	draw_set_transform(_origin(),0,Vector2.ONE)
 	var rand := RandomNumberGenerator.new()
 	rand.seed = 1905
 	for i in 156:
@@ -176,4 +181,4 @@ func _draw() -> void:
 	shape(START,12,Color("fff1b5") if hover==2 else GOLD,Color("ffeecb"),2)
 	text_at("Main sebagai "+NAMES[picked],Vector2(626,615),21,INK,true)
 	draw_polyline([Vector2(784,608),Vector2(792,616),Vector2(784,624)],INK,2.7,true)
-	text_at("1  /  2    Pilih hero          Enter    Main          Tab    Kembali ke pilihan hero",Vector2(640,684),15,ICE)
+	text_at("Ketik kad hero dan tekan Main      •      1 / 2   Pilih      Enter   Main      Tab   Kembali",Vector2(640,684),15,ICE)
