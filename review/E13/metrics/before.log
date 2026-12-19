@@ -1,0 +1,31 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+Godot 4.7.2-stable (official) · llvmpipe (LLVM 19.1.7, 256 bits)
+splash (1280, 720) draws=2429 primitives=91421 static=44795116 video=37575280
+logo (1280, 720) draws=2494 primitives=94153 static=47434930 video=41137580
+loading (1280, 720) draws=2773 primitives=142052 static=53968968 video=55276382
+main (1280, 720) draws=2856 primitives=143981 static=56653982 video=58647060
+marisa_main (1280, 720) draws=3100 primitives=282158 static=58554498 video=59017080
+select (1280, 720) draws=3259 primitives=287701 static=60322228 video=60627502
+lobby (1280, 720) draws=3255 primitives=287842 static=60338606 video=60409662
+detail (1280, 720) draws=3196 primitives=286193 static=60376926 video=60366266
+skills (1280, 720) draws=3151 primitives=286423 static=60547718 video=60545428
+skins (1280, 720) draws=3154 primitives=283933 static=60836122 video=60842856
+mode (1280, 720) draws=2649 primitives=97487 static=60185947 video=57048416
+prep (1280, 720) draws=2648 primitives=97630 static=60322681 video=57228926
+profile (1280, 720) draws=3048 primitives=280411 static=61614316 video=61506910
+settings (1280, 720) draws=2543 primitives=100779 static=60581429 video=57184470
+language (1280, 720) draws=2529 primitives=100735 static=60725901 video=57313718
+graphics (1280, 720) draws=2538 primitives=99021 static=60747669 video=57268694
+audio (1280, 720) draws=2522 primitives=98696 static=60879185 video=57394714
+tablet_ja (1024, 768) draws=3259 primitives=287517 static=84763342 video=63085102
+small_en (800, 450) draws=3001 primitives=148955 static=83335931 video=58458496
+wide_en (1440, 720) draws=2856 primitives=143979 static=81285863 video=61797008
+hud (1280, 720) draws=854 primitives=328546 static=93483535 video=83803551
+pause (1280, 720) draws=449 primitives=312833 static=94643075 video=84789365
+victory (1280, 720) draws=260 primitives=77058 static=96152412 video=86520971
+hana_hud (1280, 720) draws=433 primitives=120718 static=94463185 video=80952381
+defeat (1280, 720) draws=245 primitives=63402 static=94472008 video=80570471

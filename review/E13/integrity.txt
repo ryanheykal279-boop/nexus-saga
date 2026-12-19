@@ -1,0 +1,15 @@
+HANA_500 500 SHA-256 OK
+BASE_41 41 SHA-256 OK
+prototype/marisa/effects.gd: FAILED
+prototype/marisa/hud.gd: FAILED
+E08_SOURCE.sha256 compares to pre-integration Marisa E08. 56/58 match. Both differences are recorded in MARISA_INTEGRATION_REPORT.md at E09.
+7975707 prototype/marisa/hud.gd byte comparison OK
+6f866ac prototype/marisa/hud.gd byte comparison OK
+19c9ea8 prototype/marisa/hud.gd byte comparison OK
+1772389c011f4ad1a407e4e7f8ad8a9c9c6810e837fd922fcd6579b73b12da42  prototype/marisa/hud.gd
+7975707 prototype/marisa/effects.gd byte comparison OK
+6f866ac prototype/marisa/effects.gd byte comparison OK
+19c9ea8 prototype/marisa/effects.gd byte comparison OK
+951970117ff863c0ceec58ab808fdd89cfa0cf9d16d4e50a043e23c1a6ddb187  prototype/marisa/effects.gd
+E09 git diff --exit-code art assets game actors roster prototype review/E09 OK
+E12 6f866ac0436cc118de12908e6f19d5ab4bdf21ad -> 19c9ea8e5e2303bd08bfebb62aff1ebf2778927f   git diff --exit-code   art assets roster game prototype e11 e12 tests/e12 release/E12 review/E12 .github   OK

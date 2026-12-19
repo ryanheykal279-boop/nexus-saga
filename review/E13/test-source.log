@@ -1,0 +1,211 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+Input, layout and game-state checks only. Cutouts are synthetic.
+PASS Window (1280, 720) viewport (1280.0, 720.0) insets (0.0, 0.0, 0.0, 0.0)
+PASS Window (1440, 720) viewport (1440.0, 720.0) insets (84.0, 12.0, 16.0, 24.0)
+PASS Window (800, 450) viewport (1280.0, 720.0) insets (44.0, 8.0, 8.0, 26.0)
+PASS Window (1024, 768) viewport (1280.0, 960.0) insets (16.0, 30.0, 60.0, 20.0)
+PASS Project entry is E13
+PASS Entry scene loads
+PASS splash route (observed splash)
+PASS splash controls inside 16:9, 18:9, tablet and small safe areas
+PASS logo route (observed logo)
+PASS logo controls inside 16:9, 18:9, tablet and small safe areas
+PASS loading route (observed loading)
+PASS loading controls inside 16:9, 18:9, tablet and small safe areas
+PASS main route (observed main)
+PASS main controls inside 16:9, 18:9, tablet and small safe areas
+PASS Entry waits for the game and hero preview
+PASS Fresh profile starts with Hana and Bahasa Melayu
+PASS Cancelled touch does not open a page
+PASS profile route (observed profile)
+PASS profile controls inside 16:9, 18:9, tablet and small safe areas
+PASS Profile updates the preferred hero
+PASS main route (observed main)
+PASS language route (observed language)
+PASS language controls inside 16:9, 18:9, tablet and small safe areas
+PASS Japanese strings
+PASS Malay strings
+PASS English strings
+PASS main route (observed main)
+PASS settings route (observed settings)
+PASS settings controls inside 16:9, 18:9, tablet and small safe areas
+PASS graphics route (observed graphics)
+PASS graphics controls inside 16:9, 18:9, tablet and small safe areas
+PASS Disabled MSAA, 30 FPS limit and reduced motion applied
+PASS settings route (observed settings)
+PASS audio route (observed audio)
+PASS audio controls inside 16:9, 18:9, tablet and small safe areas
+PASS Volume changes the Master bus gain
+PASS Mute changes the Master bus
+PASS Settings written to user storage
+PASS Settings and language restored from disk
+PASS Master audio restored
+PASS Test sound loads a stream
+PASS settings route (observed settings)
+PASS graphics route (observed graphics)
+PASS 2x MSAA, 60 FPS limit and full motion restored
+PASS settings route (observed settings)
+PASS main route (observed main)
+PASS lobby route (observed lobby)
+PASS lobby controls inside 16:9, 18:9, tablet and small safe areas
+PASS select route (observed select)
+PASS select controls inside 16:9, 18:9, tablet and small safe areas
+PASS Hana and Marisa available
+PASS Touch focuses Search and keyboard input finds Marisa
+PASS No search matches disables Ready
+PASS Clear restores both portraits
+PASS Fighter filter selects Hana
+PASS Mage filter selects Marisa
+PASS Incompatible world and role yield no results
+PASS Alterra Saga filter selects Hana
+PASS Unassigned world filter selects Marisa
+PASS Empty world yields no invented heroes
+PASS Keyboard selects Hana
+PASS Keyboard selects Marisa
+PASS Marisa preview actor and live camera
+PASS Drag rotates the preview
+PASS Two-finger pinch magnifies without rotating
+PASS Reset restores preview framing
+PASS Mouse wheel magnifies preview
+PASS Touch zoom out
+PASS Touch zoom in
+PASS lobby route (observed lobby)
+PASS Ready confirms hero in the lobby
+PASS detail route (observed detail)
+PASS detail controls inside 16:9, 18:9, tablet and small safe areas
+PASS skills route (observed skills)
+PASS skills controls inside 16:9, 18:9, tablet and small safe areas
+PASS Skill slot 0 opens
+PASS Skill slot 1 opens
+PASS Skill slot 2 opens
+PASS Skill slot 3 opens
+PASS Skill slot 4 opens
+PASS Keyboard skill navigation wraps
+PASS detail route (observed detail)
+PASS skins route (observed skins)
+PASS skins controls inside 16:9, 18:9, tablet and small safe areas
+PASS Skin showcase retains the selected hero
+PASS detail route (observed detail)
+PASS lobby route (observed lobby)
+PASS mode route (observed mode)
+PASS mode controls inside 16:9, 18:9, tablet and small safe areas
+PASS Starting aim selected
+PASS prep route (observed prep)
+PASS prep controls inside 16:9, 18:9, tablet and small safe areas
+PASS Preparation starts the selected match scene
+PASS Selected hero arrives in the arena
+PASS Starting aim applied to the match
+PASS match controls inside 16:9, 18:9, tablet and small safe areas
+PASS Touch pause freezes simulation
+PASS pause controls inside 16:9, 18:9, tablet and small safe areas
+PASS Pause opens settings over the match
+PASS settings route (observed settings)
+PASS language route (observed language)
+PASS settings route (observed settings)
+PASS Settings return to paused match in Japanese
+PASS Resume continues the same match
+PASS In-match language shortcut cycles to English
+PASS Keyboard pause
+PASS Escape resumes
+PASS HUD settings shortcut
+PASS Escape closes only the settings overlay
+PASS Keyboard resume
+PASS Joystick moves hero after arrival and releases
+PASS Zoom out
+PASS Zoom in and switch to manual aim
+PASS Keyboard restores auto targeting
+PASS Marisa rig and ability order
+PASS E aims before release
+PASS Release beyond ring cancels aim
+PASS Escape cancels held aim before pausing
+PASS All three cancellations leave mana, projectiles and cooldown untouched
+PASS Q places Hidden Trap
+PASS Trap stuns and marks
+PASS E launches Splitting Dynamite
+PASS Dynamite adds a second mark
+PASS F dashes and leaves an independently animated 25% HP Mirror Feint clone
+PASS Mirror bursts, roots, slows and marks
+PASS R summons the horn and giant before impact
+PASS Horn of Catastrophe launches target and activates Carnival
+PASS Destroying one enemy tower scores for Azure
+PASS victory starts at the destroyed core
+PASS Result navigation locked during shatter
+PASS victory recorded exactly once
+PASS victory controls inside 16:9, 18:9, tablet and small safe areas
+PASS Replay resets the same hero, core, mana, score and clone state
+PASS defeat starts at the destroyed core
+PASS Result navigation locked during shatter
+PASS defeat recorded exactly once
+PASS defeat controls inside 16:9, 18:9, tablet and small safe areas
+PASS select route (observed select)
+PASS Return retains the selected hero
+PASS Hana preview actor and live camera
+PASS Drag rotates the preview
+PASS Two-finger pinch magnifies without rotating
+PASS Reset restores preview framing
+PASS Mouse wheel magnifies preview
+PASS Touch zoom out
+PASS Touch zoom in
+PASS lobby route (observed lobby)
+PASS Ready confirms hero in the lobby
+PASS detail route (observed detail)
+PASS skills route (observed skills)
+PASS Skill slot 0 opens
+PASS Skill slot 1 opens
+PASS Skill slot 2 opens
+PASS Skill slot 3 opens
+PASS Keyboard skill navigation wraps
+PASS detail route (observed detail)
+PASS skins route (observed skins)
+PASS Skin showcase retains the selected hero
+PASS detail route (observed detail)
+PASS lobby route (observed lobby)
+PASS mode route (observed mode)
+PASS Starting aim selected
+PASS prep route (observed prep)
+PASS Preparation starts the selected match scene
+PASS Selected hero arrives in the arena
+PASS Starting aim applied to the match
+PASS match controls inside 16:9, 18:9, tablet and small safe areas
+PASS Touch pause freezes simulation
+PASS pause controls inside 16:9, 18:9, tablet and small safe areas
+PASS Pause opens settings over the match
+PASS settings route (observed settings)
+PASS language route (observed language)
+PASS settings route (observed settings)
+PASS Settings return to paused match in Japanese
+PASS Resume continues the same match
+PASS In-match language shortcut cycles to English
+PASS Keyboard pause
+PASS Escape resumes
+PASS HUD settings shortcut
+PASS Escape closes only the settings overlay
+PASS Keyboard resume
+PASS Joystick moves hero after arrival and releases
+PASS Zoom out
+PASS Zoom in and switch to manual aim
+PASS Keyboard restores auto targeting
+PASS Hana mesh and original kit without a mirror
+PASS Restore heals 310 HP
+PASS Pulse projectile
+PASS Step lands without a clone
+PASS Hana Strike tracks the selected target
+PASS Destroying one enemy tower scores for Azure
+PASS victory starts at the destroyed core
+PASS Result navigation locked during shatter
+PASS victory recorded exactly once
+PASS victory controls inside 16:9, 18:9, tablet and small safe areas
+PASS Replay resets the same hero, core, mana, score and clone state
+PASS defeat starts at the destroyed core
+PASS Result navigation locked during shatter
+PASS defeat recorded exactly once
+PASS defeat controls inside 16:9, 18:9, tablet and small safe areas
+PASS main route (observed main)
+PASS Return retains the selected hero
+PASS profile route (observed profile)
+PASS Profile persists two matches per hero and two victories
+PASS 20 screens reached through navigation and match events
+Screens ["splash", "logo", "loading", "main", "profile", "language", "settings", "graphics", "audio", "lobby", "select", "detail", "skills", "skins", "mode", "prep", "match", "pause", "victory", "defeat"]
+E13 checks=205 elapsed_ms=5327
+E13 FLOW PASS

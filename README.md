@@ -1,5 +1,19 @@
 # Nexus Saga
 
+**NEOFRAME STUDIO · E13 · Godot 4.7.2 · Android ARM64**
+
+Pilih Hana atau Marisa dan pertahankan kristal Azure dalam perlawanan solo tiga lorong. Buka `project.godot` dan tekan **F5** untuk bermula di skrin NeoFrame.
+
+[Muat turun APK debug](release/E13/NEXUS-SAGA-E13-arm64-debug.apk) · [Pemasangan dan kawalan](RUN_E13.md) · [20 skrin Godot](UI_SCREEN_INDEX.md) · [Laporan E13](PHASE_E13_UI_REPORT.md) · [Batasan](KNOWN_ISSUES_E13.md)
+
+[![Menu Marisa dalam Godot](review/E13/visual/marisa_main.png)](UI_SCREEN_INDEX.md)
+
+Binaan untuk semakan founder. Ujian dijalankan dalam Cloud. Pemasangan dan prestasi telefon masih belum diuji. Fail Figma rasmi belum disunting. [Pemalam pembangunan](design/E13/README.md) dan [pemetaan UI](FIGMA_TO_GODOT_MAPPING.md) tersedia untuk semakan.
+
+## Arkib E12
+
+Arahan di bahagian ini untuk checkpoint E12. Gunakan [panduan E13](RUN_E13.md) bagi cabang semasa.
+
 **NEOFRAME STUDIO · E12 · Godot 4.7.2 · Android ARM64**
 
 Pilih Hana atau Marisa, mara bersama minion melalui tiga lorong dan musnahkan kristal merah sambil mempertahankan kristal biru. E12 ialah prototaip solo luar talian.
@@ -24,7 +38,7 @@ Semak [SHA-256 APK](release/E12/SHA256SUMS) dan ikuti [panduan pemasangan](RUN_E
 
 ## Arkib E11
 
-Pautan di bawah merujuk kepada binaan terdahulu. Gunakan [arahan E12](RUN_E12.md) untuk cabang semasa.
+Pautan di bawah merujuk kepada binaan terdahulu. Gunakan [arahan E13](RUN_E13.md) untuk cabang semasa.
 
 **NEOFRAME STUDIO · E11 · Godot 4.7.2 · Android ARM64**
 

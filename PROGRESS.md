@@ -1,3 +1,26 @@
+# Nexus Saga · E13 · NeoFrame
+
+**Semakan founder.** Cabang `phase-013-neoframe-ui-system` berasaskan E12 `6f866ac0436cc118de12908e6f19d5ab4bdf21ad`. [Rujukan dilindungi](review/E13/protected-refs.txt) kekal. E14 belum dimulakan.
+
+| Checkpoint | Hasil |
+|---|---|
+| `33a812f` | [Audit](design/E13/AUDIT.md), token, fon dan komponen asas |
+| `ff082da` | Studio, logo, pemuatan, pentas 3D dan potret |
+| `32de655` | Menu, lobi, mod dan persediaan |
+| `bd4db57` | Pilihan hero, butiran, pasif, kemahiran dan kostum |
+| `66dacdd` | HUD, jeda, keputusan dan navigasi kedua-dua arena |
+| `ae9f013` | Profil, bahasa, grafik, audio dan simpanan setempat |
+| `19c9ea8` | Ruang selamat, latar prarender, peralihan dan konfigurasi Android |
+| Commit yang menambah [laporan E13](PHASE_E13_UI_REPORT.md) | Ujian, APK, 25 tangkapan, pemalam Figma setempat dan dokumentasi |
+
+Godot 4.7.2 lulus 205 semakan daripada sumber dan 205 lagi daripada data APK menggunakan desktop. Combat 46/46, Arena 21/21 dan regresi E12 21/21. [APK debug](release/E13/NEXUS-SAGA-E13-arm64-debug.apk) bertandatangan ARM64, 42,425,348 bait. [SHA-256](release/E13/SHA256SUMS) · [Panduan](RUN_E13.md) · [Galeri](UI_SCREEN_INDEX.md) · [Isu terbuka](KNOWN_ISSUES_E13.md).
+
+Akses Figma masih disekat oleh proksi. Tiada penulisan pada canvas. [Pemalam](design/E13/README.md) lulus simulasi tempatan sahaja. Emblem studio rasmi, padanan pemuatan dengan fail Education dan ujian Android fizikal belum disahkan.
+
+---
+
+## Arkib kemajuan
+
 # Nexus Saga • E12
 
 **Prototaip solo untuk semakan founder.** Godot 4.7.2 membuka [Pilih Hero](e12/select.tscn). Pemasangan, pelancaran dan prestasi Android masih perlu diuji pada peranti fizikal.

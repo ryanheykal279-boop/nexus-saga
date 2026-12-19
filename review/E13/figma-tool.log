@@ -1,0 +1,27 @@
+E13 / Figma Desktop development plugin. Offline simulation only. No live file was opened or edited.
+Node v24.22.3
+Local Figma plugin ready in /workspace/nexus-saga/design/E13/dist
+OK • blocked before mutation • wrong file key with matching title
+OK • blocked before mutation • wrong name
+OK • blocked before mutation • wrong Share URL key
+OK • blocked before mutation • wrong Share host
+OK • blocked before mutation • cancelled
+OK • blocked before mutation • existing page
+OK • blocked before mutation • existing styles
+OK • 30 screens • 90 interactions • 31 components • 26 styles • unrelated selection • second run preserved layers
+OK • 30 screens • 90 interactions • 31 components • 26 styles • selected mark + fallback font • second run preserved layers
+OK • syntax of bundled code.js
+Version 7.1.2
+Checking JS against @figma/plugin-typings 1.143.0 in non-strict mode
+OK • Figma API type check
+  adding: manifest.json (deflated 23%)
+  adding: code.js (deflated 25%)
+  adding: tokens.json (deflated 58%)
+  adding: README.md (deflated 53%)
+Archive:  release/E13/NEXUS-SAGA-E13-Figma.zip
+    testing: manifest.json            OK
+    testing: code.js                  OK
+    testing: tokens.json              OK
+    testing: README.md                OK
+No errors detected in compressed data of release/E13/NEXUS-SAGA-E13-Figma.zip.
+51da950763ec0e06c3b2936140aa97e40d3a9d8f6ef2a68e48c52d41261e5e16  release/E13/NEXUS-SAGA-E13-Figma.zip
