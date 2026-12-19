@@ -18,6 +18,7 @@ const ROUTES := {
 	"lobby":Heroes,"select":Heroes,"detail":Heroes,"skills":Heroes,"skins":Heroes,
 	"profile":Settings,"settings":Settings,"language":Settings,"graphics":Settings,"audio":Settings
 }
+@export var studio_lockup: Texture2D
 var overlay_mode := false
 var hero := 0
 var page
@@ -124,6 +125,7 @@ func _show(next:String) -> void:
 	age=0
 	if next=="loading" and not arena: _request()
 	if stage:
+		stage.visible = next!="splash"
 		if next in ["splash","logo","graphics","language","settings","audio","mode","prep"]:
 			stage.present(-1,Vector2.ZERO,0)
 		else:
@@ -131,6 +133,8 @@ func _show(next:String) -> void:
 	page=ROUTES[next].new()
 	page.name=next.capitalize().replace(" ","")
 	page.app=self
+	page.texture_filter=CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+	if next=="splash": page.studio_lockup=studio_lockup
 	page.size=_area.size
 	_area.add_child(page)
 	page.entered()

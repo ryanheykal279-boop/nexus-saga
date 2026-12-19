@@ -3,7 +3,8 @@ extends Control
 ## light live behind the E12 actors, whose own shaders are unshaded.
 const Prefs := preload("res://e13/prefs.gd")
 const Display := preload("res://roster/hana/display.gd")
-const Horizon := preload("res://e13/stage/horizon.gd")
+const SKYLINE := preload("res://e13/stage/skyline.png")
+var ridge := TextureRect.new()
 const AURA := preload("res://e12/ui/aura.tres")
 const GOLD := Color("f1ca83")
 const SKY := Color("63e7f5")
@@ -40,7 +41,13 @@ func _ready() -> void:
 	sky.set_shader_parameter("mist",texture)
 	var sky_rect := ColorRect.new()
 	sky_rect.material = sky
-	for item: Control in [sky_rect,Horizon.new()]:
+	# The transparent bake is a premultiplied Godot SubViewport capture.
+	ridge.texture = SKYLINE
+	ridge.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	var mix := CanvasItemMaterial.new()
+	mix.blend_mode = CanvasItemMaterial.BLEND_MODE_PREMULT_ALPHA
+	ridge.material = mix
+	for item: Control in [sky_rect,ridge]:
 		item.mouse_filter = MOUSE_FILTER_IGNORE
 		item.show_behind_parent = true
 		add_child(item)
@@ -60,6 +67,8 @@ func _ready() -> void:
 
 func _resize_sky() -> void:
 	sky.set_shader_parameter("span",size)
+	var fill := size.x > SKYLINE.get_width() or size.y > SKYLINE.get_height()
+	ridge.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED if fill else TextureRect.STRETCH_KEEP_CENTERED
 
 func present(index: int, at: Vector2, h: float, zoom := 1.0) -> void:
 	center = at
@@ -111,7 +120,7 @@ func reset_view() -> void:
 	zoom_factor = 1
 
 func _process(delta: float) -> void:
-	if not is_visible_in_tree():
+	if not is_visible_in_tree() or (Prefs.reduced and not ready_for_hero()):
 		return
 	if not Prefs.reduced:
 		_time += delta
@@ -157,6 +166,7 @@ func _orrery(p: Vector2, s: float, tint: Color) -> void:
 	_aura(Vector2(0,-56),Vector2(150,221),Color(PEARL,0.24))
 	for r in [169,192,215,221]:
 		draw_arc(ZERO,r,0,TAU,144,Color(tint,0.46 if r == 215 else 0.21),1.2,true)
+	var ticks := PackedVector2Array()
 	for i in 12:
 		var a := i*TAU/12+_time*0.048
 		var d := Vector2.from_angle(a)
@@ -169,7 +179,9 @@ func _orrery(p: Vector2, s: float, tint: Color) -> void:
 		_flare(axis,5,PEARL)
 		for j in range(1,8):
 			var spoke := d.rotated(j*TAU/96)
-			draw_line(spoke*216,spoke*(225 if j==4 else 219),Color(tint,0.7),1.0,true)
+			ticks.append(spoke*216)
+			ticks.append(spoke*(225 if j==4 else 219))
+	draw_multiline(ticks,Color(tint,0.7),1.0,true)
 	for i in 3:
 		var a := 0.44+i*TAU/3-_time*0.12
 		var q := Vector2.from_angle(a)*192
