@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://e13/match.gd" id="1"]
+[ext_resource type="Script" path="res://e12/visuals.gd" id="2"]
+
+[node name="Confluence" type="Node3D"]
+script = ExtResource("1")
+jester = true
+
+[node name="Actors" type="Node3D" parent="."]
+script = ExtResource("2")
