@@ -4,7 +4,7 @@ config_version=5
 [application]
 
 config/name="Nexus Saga"
-config/version="0.13.0"
+config/version="0.14.0"
 run/main_scene="res://e13/main.tscn"
 config/quit_on_go_back=false
 boot_splash/show_image=false
@@ -35,3 +35,7 @@ environment/defaults/default_clear_color=Color(0.17, 0.43, 0.54, 1)
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/e11_raw/plugin.cfg")
+
+[autoload]
+
+E14Monitor="*res://e14/monitor.gd"

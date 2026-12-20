@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Off by default
+PASS Toggling on renders a noninteractive layer
+PASS Unequal time buckets use total frames / total wall time
+PASS Outdated buckets expire
+PASS Preset follows settings
+PASS Override indicated
+PASS Counter unavailable has distinct display
+PASS Card fits between vitals and joystick in small safe area
+PASS Safe ribbon while settings cover match
+PASS Pause accepts off and retires clock
+PASS Re-enable resets history during pause
+PASS No dangling scene dependency
+E14 MONITOR PASS

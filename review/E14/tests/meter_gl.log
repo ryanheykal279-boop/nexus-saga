@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS Off by default
+PASS Toggling on renders a noninteractive layer
+PASS Unequal time buckets use total frames / total wall time
+PASS Outdated buckets expire
+PASS Preset follows settings
+PASS Override indicated
+RENDER cube triangles=12 draws=3 heap_bytes=36557494
+PASS 3D triangle-list calibration excludes canvas
+PASS Card fits between vitals and joystick in small safe area
+PASS Safe ribbon while settings cover match
+PASS Pause accepts off and retires clock
+PASS Re-enable resets history during pause
+PASS No dangling scene dependency
+E14 MONITOR PASS
