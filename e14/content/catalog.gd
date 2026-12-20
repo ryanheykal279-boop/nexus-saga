@@ -156,5 +156,15 @@ func get_texture(category: String,id: String,fallback: Texture2D) -> Texture2D:
 	if not _png_in_bounds(data) or image.load_png_from_buffer(data)!=OK:
 		states[key] = "invalid_image"
 		return fallback
-	image.generate_mipmaps()
-	return ImageTexture.create_from_image(image)
+	# Match E13's .import settings. Its premultiplied skyline uses neither
+	# border repair nor mipmaps. Sprite portraits use both, in this order.
+	if category=="heroes":
+		image.fix_alpha_edges()
+		if image.generate_mipmaps()!=OK:
+			states[key] = "invalid_image"
+			return fallback
+	var result := ImageTexture.create_from_image(image)
+	if not result:
+		states[key] = "invalid_image"
+		return fallback
+	return result

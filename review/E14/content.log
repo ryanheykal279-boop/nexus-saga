@@ -12,6 +12,12 @@ PASS voice/slots ZIP, ABI and payload SHA-256
 PASS hd_textures/skyline ZIP, ABI and payload SHA-256
 PASS cinematics/chapters ZIP, ABI and payload SHA-256
 PASS PNG decoded into a real Godot Texture2D
+PASS hana optional texture matches imported pixels and mip levels
+PASS hana boot uses verified user:// archive
+PASS marisa optional texture matches imported pixels and mip levels
+PASS marisa boot uses verified user:// archive
+PASS skyline optional texture matches imported pixels and mip levels
+PASS skyline boot uses verified user:// archive
 PASS E13 portrait dimensions fit
 PASS oversized PNG rejected before decoding
 PASS non-image cannot be read as image
@@ -32,4 +38,4 @@ PASS trusted metadata mismatch rejected
 PASS one broken shard cannot disable another
 PASS rescan recovers clean content
 PASS 40 virtual shards total 1,280 MiB in index only, no data allocation
-E14 CONTENT PASS checks=32
+E14 CONTENT PASS checks=38

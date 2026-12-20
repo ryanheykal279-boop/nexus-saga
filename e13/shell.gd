@@ -39,6 +39,7 @@ var failed := false
 func _ready() -> void:
 	var start := "settings"
 	if not overlay_mode:
+		preload("res://e14/content/catalog.gd").boot()
 		prefs.load_settings()
 		prefs.apply(get_viewport())
 		start = prefs.entry

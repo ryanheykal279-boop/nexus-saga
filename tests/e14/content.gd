@@ -41,6 +41,22 @@ func run() -> void:
 		check(data.size()==row.meta.bytes and lib.states[key]=="verified",key+" ZIP, ABI and payload SHA-256")
 	var texture = lib.get_texture("heroes","hana",null)
 	check(texture!=null and texture.get_size()==Vector2(384,384),"PNG decoded into a real Godot Texture2D")
+	# Include every mip level. Unprocessed transparent edge RGB can otherwise
+	# introduce a fringe visible only when sampling smaller portrait cards.
+	for id: String in ["hana","marisa","skyline"]:
+		var portrait := id!="skyline"
+		var category := "heroes" if portrait else "hd_textures"
+		var dir := "portraits" if portrait else "stage"
+		var builtin := load("res://e13/%s/%s.png"%[dir,id]) as Texture2D
+		var packed: Texture2D = lib.get_texture(category,id,builtin)
+		check(packed!=null and packed!=builtin and packed.get_image()!=null
+				and builtin.get_image()!=null and packed.get_image().get_data()==builtin.get_image().get_data(),
+				id+" optional texture matches imported pixels and mip levels")
+		if OS.get_cmdline_user_args().has("--installed"):
+			var active := Packs.texture(category,id,builtin)
+			check(active!=null and active!=builtin and Packs.status(category)[id]=="verified"
+					and active.get_image().get_data()==builtin.get_image().get_data(),
+					id+" boot uses verified user:// archive")
 	var header := FileAccess.get_file_as_bytes("res://e13/portraits/hana.png").slice(0,33)
 	check(Packs._png_in_bounds(header),"E13 portrait dimensions fit")
 	header[16] = 1

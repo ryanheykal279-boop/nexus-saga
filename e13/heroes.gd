@@ -83,7 +83,8 @@ var _accent: Color
 
 func entered() -> void:
 	for hero in PROFILES:
-		portraits.append(load("res://e13/portraits/%s.png" % hero.name_key))
+		var fallback = load("res://e13/portraits/%s.png" % hero.name_key)
+		portraits.append(preload("res://e14/content/catalog.gd").texture("heroes",hero.name_key,fallback))
 	if app.route == "select":
 		_search_box()
 	elif app.route == "skills":

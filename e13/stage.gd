@@ -42,7 +42,7 @@ func _ready() -> void:
 	var sky_rect := ColorRect.new()
 	sky_rect.material = sky
 	# The transparent bake is a premultiplied Godot SubViewport capture.
-	ridge.texture = SKYLINE
+	ridge.texture = preload("res://e14/content/catalog.gd").texture("hd_textures","skyline",SKYLINE)
 	ridge.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	var mix := CanvasItemMaterial.new()
 	mix.blend_mode = CanvasItemMaterial.BLEND_MODE_PREMULT_ALPHA
