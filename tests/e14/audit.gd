@@ -43,6 +43,7 @@ func run() -> void:
 	describe("hero",scene.actors.model)
 	describe("echo",scene.effects.echo)
 	describe("wild",scene.get_node("MoonOrchard"))
+	frame_at(Vector2(-4.8,2.3),14)
 	await sample("wave",true)
 	follow(Vector2(-3.4,21.1),14)
 	drag(1,Vector2(4.2,1.2))
@@ -59,6 +60,7 @@ func run() -> void:
 	fx.echo.player.callback_mode_process = AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_MANUAL
 	fx.echo.player.seek(0,true)
 	sim.arsenal.echo={}
+	frame_at(Vector2(-1.0,21.1),14)
 	await sample("hero")
 	sim.arsenal.echo=clone
 	await sample("clone",true)
@@ -69,7 +71,7 @@ func run() -> void:
 	if tier<0:
 		for node in [scene.ui,scene.effects,scene.actors.model,scene.get_node("MoonOrchard")]:
 			node.hide()
-			await sample("without_"+node.get_script().resource_path.get_file(),false,3)
+			await sample("without_"+(node.get_script().resource_path.get_file() if node.get_script() else "hero"),false,3)
 			node.show()
 		var start:=Time.get_ticks_usec()
 		for i in 90: advance(1)
@@ -78,6 +80,7 @@ func run() -> void:
 	advance(136)
 	follow(Vector2(-5,0),16)
 	advance(8)
+	frame_at(Vector2(-5,0),16)
 	await sample("hana",true)
 	unload_current_scene()
 	for i in 4: await process_frame
@@ -113,6 +116,12 @@ func describe(key:String, node:Node) -> void:
 				tris+=maxi(mesh.surface_get_array_index_len(i),mesh.surface_get_array_len(i))*replicas/3
 	record({inventory=key,geometry=n,materials=mats.size(),surfaces=surfaces,arraymesh_triangle_estimate=tris,instances=count,multimesh=mmi})
 
+func frame_at(point: Vector2, extent:float) -> void:
+	# Pin the comparison camera, independent of follow damping and aim grace.
+	cam.size = extent
+	cam.position = Vector3(point.x, preload("res://e12/terrain.gd").height(point)+1,point.y)+cam.basis.z*38
+	scene.actors.sync(sim,cam,0)
+
 func sample(label:String,snap:=false,n:=12) -> void:
 	var fx=scene.effects
 	fx.update(0)
@@ -130,7 +139,7 @@ func sample(label:String,snap:=false,n:=12) -> void:
 		draws+=Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME)
 		primitives+=Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME)
 	var ms:=(Time.get_ticks_usec()-start)/1000.0/n
-	var row={state=label,frames=n,ms=ms,fps=1000/ms,draws=draws/n,primitives=primitives/n,cpu_submit_ms=cpu/n,gpu_report_ms=gpu/n,static_bytes=Performance.get_monitor(Performance.MEMORY_STATIC),video_bytes=Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),texture_bytes=Performance.get_monitor(Performance.RENDER_TEXTURE_MEM_USED)}
+	var row={state=label,cam=str(cam.transform),extent=cam.size,hero=str(sim.hero.p),frames=n,ms=ms,fps=1000/ms,draws=draws/n,primitives=primitives/n,cpu_submit_ms=cpu/n,gpu_report_ms=gpu/n,static_bytes=Performance.get_monitor(Performance.MEMORY_STATIC),video_bytes=Performance.get_monitor(Performance.RENDER_VIDEO_MEM_USED),texture_bytes=Performance.get_monitor(Performance.RENDER_TEXTURE_MEM_USED)}
 	if fx.cut is Counter:
 		row.quads=fx.cut.active+fx.glow.active
 		row.seals=fx.seal_count

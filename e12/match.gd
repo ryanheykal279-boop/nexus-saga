@@ -75,7 +75,6 @@ func cue(recording: AudioStream, placeholder: String) -> void:
 		sound.channels[placeholder].play()
 
 func arrive() -> void:
-	drive = Vector2.ZERO
 	pad.clear(sim.aim)
 	camera.arrive(sim.hero.p)
 	cue(spawn_voice,"mark" if jester else "zone")
