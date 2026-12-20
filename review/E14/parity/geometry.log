@@ -1,0 +1,28 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Original GLB matches build input
+D04 • Gold trim and bells parts=80 vertices=26252
+D04 • Violet cloth parts=14 vertices=6610
+D04 • Ivory cloth parts=8 vertices=4107
+D04 • Polished aubergine leather parts=4 vertices=2312
+D04 • Hair / Lilac parts=20 vertices=3944
+D04 • Hair / Silk parts=26 vertices=5198
+D04 • Hair / Light parts=10 vertices=1994
+D04 • Curl / wearer right parts=2 vertices=344
+D04 • Peach skin parts=2 vertices=2452
+D04 • Sclera parts=2 vertices=1412
+D04 • Bell aperture parts=16 vertices=2248
+D04 • Berry cloth parts=2 vertices=574
+D04 • Hair / Shade parts=9 vertices=2539
+D04 • Dark sole parts=2 vertices=650
+max delta normal=0.0001293343521 tangent=0.00009281048551 weight=0.0
+PASS All positions, UV0/UV1, bone indices and rebased triangle indices identical
+PASS Exact weights and bounded normal/tangent packing
+PASS Applied only on live instance
+surfaces, vertices, indices (245, 99810, 516882) -> (62, 99810, 516882) shapes=119
+PASS Surface reduction without geometry loss
+PASS Original morph meshes and names
+PASS Original rig and Skin
+PASS Exact per-instance material objects
+PASS All seven animation midpoints have finite bone poses
+COSTUME failures=0

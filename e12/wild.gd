@@ -19,6 +19,8 @@ var _projection := Basis.IDENTITY
 var _footprint := Rect2()
 var _ready_bounds := false
 var _all := false
+var _detail := 3
+var _shadow_level := 3
 
 func build(field,noise_atlas: Texture2D = null) -> void:
 	name = "MoonOrchard"
@@ -46,12 +48,18 @@ func build(field,noise_atlas: Texture2D = null) -> void:
 	cull_for(get_viewport().get_camera_3d())
 
 func apply_quality(detail: int, shadow_level: int, _textures: int) -> void:
-	for group in stands:
-		group.level = clampi(detail,0,3)
-	for shade in masks:
-		shade.visible = int(shade.get_meta("tier"))<=shadow_level
-	_footprint = Rect2()
-	_all = false
+	detail = clampi(detail,0,3)
+	shadow_level = clampi(shadow_level,0,3)
+	if _shadow_level!=shadow_level:
+		_shadow_level = shadow_level
+		for shade in masks:
+			shade.visible = int(shade.get_meta("tier"))<=shadow_level
+	if _detail!=detail:
+		_detail = detail
+		for group in stands:
+			group.level = detail
+		_footprint = Rect2()
+		_all = false
 	cull_for(get_viewport().get_camera_3d())
 
 func _process(_delta: float) -> void:

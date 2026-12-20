@@ -108,6 +108,11 @@ func deactivate() -> void:
 		whole.deactivate()
 	process_mode = Node.PROCESS_MODE_DISABLED
 	visible = false
+	# Pool entries may next appear off camera or in a hit flash. Return
+	# their individual meshes before the next frame rebuilds the streams.
+	if _instanced:
+		_instance_parts(false)
+	strike_point = Vector3.ZERO
 	flash(null)
 
 func flash(mat: Material) -> void:
@@ -145,6 +150,10 @@ func present(u: Dictionary, floor_y: float, age: float, dt: float, fx) -> void:
 	if whole and whole.has_method("present"):
 		whole.present(u,age,dt)
 	if not fx.in_view(u.p):
+		# The game may cut directly from a distant hit to the finale.
+		# Don't freeze a bright overlay for the entire camera flight.
+		if current_hit:
+			flash(null)
 		# Let the renderer handle distant meshes individually. They will
 		# still be present if the camera cuts to the core during a finale.
 		if _instanced:

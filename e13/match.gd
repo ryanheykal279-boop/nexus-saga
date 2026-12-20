@@ -16,6 +16,8 @@ func _ready() -> void:
 	camera = preload("res://e13/combat/camera.gd").new()
 	super()
 	sim.aim.auto_target = Prefs.auto_aim
+	if jester:
+		preload("res://e14/render/costume.gd").apply(actors.marisa)
 
 func motion_axis(dt: float) -> Vector2:
 	# Physics-time ramp. No inertia across a dash, interruption or spawn.

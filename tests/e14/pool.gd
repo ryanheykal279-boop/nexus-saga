@@ -63,12 +63,30 @@ func squads(world,actors,cam) -> void:
 	check(unit.meshes[0].visible and unit.meshes[0].material_overlay==fx.flash,
 		"Hit switches to the original overlay path")
 	var recycled = actors.actors[lineup[1].id]
+	recycled.strike_point = Vector3.ONE
 	for u in lineup: actors.erase(u.id)
+	check(not recycled._instanced and recycled.meshes[0].visible and not recycled.visible
+		and recycled.strike_point==Vector3.ZERO and not unit.current_hit,
+		"Pool entries restore mesh visibility and forget the last target and hit state")
 	for u in lineup: world.units.erase(u)
 	actors.sync(world,cam,0.01)
 	check(fx.groups.all(func(group): return group.multimesh.visible_instance_count==0),
 		"Unused streams have zero visible instances")
 	var next = world.add_unit("melee",1,Vector2.ONE)
+	var reused = actors.actors[next.id]
+	next.hidden = true
+	actors.sync(world,cam,0.01)
+	check(not reused.visible and fx.groups.all(func(group): return group.used==0),
+		"Hidden minion doesn't submit geometry from an earlier lifetime")
+	next.hidden = false
+	next.hit = 1.0
+	actors.sync(world,cam,0.01)
+	cam.arrive(Vector2(-35,0))
+	actors.sync(world,cam,0.01)
+	check(not reused.current_hit and not reused._instanced and reused.meshes[0].visible,
+		"Off-screen fallback discards the hit overlay and keeps ordinary meshes")
+	cam.arrive(Vector2.ZERO)
+	next.hit = 0.0
 	actors.sync(world,cam,0.01)
 	check(actors.reserve[recycled.key].size()==35 and actors.actors[next.id]._instanced,
 		"Minion presenter returned to a clean batch after pool reuse")
@@ -98,6 +116,7 @@ func particles(world,fx) -> void:
 	world.arsenal.zones[0].time = 3.0
 	world.fx.back().time=0.18
 	var counts := []
+	var prior: Mesh
 	for tier in 4:
 		fx.apply_quality(tier)
 		fx.update(0.01)
@@ -105,6 +124,11 @@ func particles(world,fx) -> void:
 		check(fx.seal_count==3 and fx.crowns[0].visible and not fx.horn.visible,
 			"Tier %d keeps trap, carnival and burst projections"%tier)
 		var grid = fx.seals[1].mesh
+		if prior:
+			check(grid.surface_get_array_index_len(0)>prior.surface_get_array_index_len(0),
+				"Changing to tier %d refreshes an already active projection"%tier)
+		prior = grid
+		fx.apply_quality(tier)
 		fx.update(0.01)
 		check(fx.seals[1].mesh==grid,"Tier %d reuses unchanged terrain projection"%tier)
 	print("Submitted quads per tier ",counts)
