@@ -99,6 +99,7 @@ func present(index: int, at: Vector2, h: float, zoom := 1.0) -> void:
 		actor.get_node("Selection").hide()
 		preload("res://e14/render/costume.gd").apply(actor)
 	if ready_for_hero():
+		viewport.scaling_3d_scale = Prefs.resolution
 		viewport.msaa_3d = Prefs.msaa
 		viewport.render_target_update_mode = SubViewport.UPDATE_ONCE if Prefs.reduced else SubViewport.UPDATE_ALWAYS
 		if Prefs.reduced:

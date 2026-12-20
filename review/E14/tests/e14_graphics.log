@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS E13 local settings retained
+PASS Reject invalid save values
+PASS Invalid presets have no side effects
+PASS graphics route (observed graphics)
+PASS graphics controls inside 16:9, 18:9, tablet and small safe areas
+PASS Graphics actions inside 4 safe areas for locale 0
+PASS Graphics actions inside 4 safe areas for locale 1
+PASS Graphics actions inside 4 safe areas for locale 2
+PASS Touch preset 0 applies scaling, AA, FPS and quality independently of motion and diagnostics
+PASS Restore preset 0
+PASS Touch preset 1 applies scaling, AA, FPS and quality independently of motion and diagnostics
+PASS Restore preset 1
+PASS Touch preset 2 applies scaling, AA, FPS and quality independently of motion and diagnostics
+PASS Restore preset 2
+PASS Touch preset 3 applies scaling, AA, FPS and quality independently of motion and diagnostics
+PASS Restore preset 3
+PASS Restore manual overrides and diagnostics
+PASS Restore all individual fields
+PASS Level steppers stop at boundaries
+PASS Turn off overlay and restore Ultra defaults
+E14 GRAPHICS PASS checks=20

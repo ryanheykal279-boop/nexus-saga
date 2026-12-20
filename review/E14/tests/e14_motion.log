@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Center jitter stays still
+PASS Slow walk just beyond dead zone
+PASS Acceleration starts on first physics step
+PASS Full throw reaches maximum speed within four steps
+PASS Reversal cancels old momentum immediately
+PASS Lift releases joystick and brakes
+PASS Rest within three steps
+PASS Mouse wheel during stick drag cannot change axis
+PASS Move, aim and attack have independent owners
+PASS Duplicate and spare fingers cannot steal controls
+PASS System attack cancellation leaves aim and movement
+PASS Exiting the ring clears stale preview
+PASS Returning to ring restores bounded range
+PASS OS cancel consumes no mana and preserves move
+PASS Escape releases only aim
+PASS Pause clears capture and braking inertia
+PASS Stale release after pause cannot cast
+PASS Health bar can lock the nearest enemy
+PASS Near-tie keeps the existing lock
+PASS A hidden target cannot keep priority
+PASS No early impact pulse on attack input
+PASS Basic attack pulse begins at confirmed contact
+PASS Impact pulse expires
+PASS Dash catch-up stays smooth and widens the view
+PASS Aim release briefly holds framing
+PASS Framing settles to manual zoom
+PASS Reduced motion suppresses automatic zoom, shake and horn lead
+E14 motion checks=27 failures=0

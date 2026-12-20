@@ -21,6 +21,7 @@ func run() -> void:
 	Prefs.set_preset(-1)
 	Prefs.set_preset(4)
 	check(Prefs.preset == 2, "Invalid presets have no side effects")
+	await resize_to(Vector2i(1280,720))
 	change_scene_to_file("res://e13/main.tscn")
 	await scene_changed
 	var app = current_scene

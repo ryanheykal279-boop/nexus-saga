@@ -15,7 +15,7 @@ def ui_codepoints():
     # Include E12 battle labels, runtime punctuation and printable ASCII.
     chars = set(range(32, 127))
     chars.update(map(ord, "✓←→◆×◇•●–—−▼▶△○★☆♫·…"))
-    for path in [PROJECT / "e12/ui/locale.gd", *E13.rglob("*")]:
+    for path in [PROJECT / "e12/ui/locale.gd", PROJECT / "e14/monitor.gd", *E13.rglob("*")]:
         if path.suffix in {".gd", ".tscn", ".json", ".csv"}:
             chars.update(ord(c) for c in path.read_text("utf-8") if c.isprintable() or c == "　")
     return chars

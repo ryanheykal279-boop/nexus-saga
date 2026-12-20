@@ -16,6 +16,7 @@ func _ready() -> void:
 	camera = preload("res://e13/combat/camera.gd").new()
 	super()
 	sim.aim.auto_target = Prefs.auto_aim
+	apply_graphics()
 	if jester:
 		preload("res://e14/render/costume.gd").apply(actors.marisa)
 
@@ -83,7 +84,15 @@ func settings() -> void:
 	overlay.closed.connect(close_settings)
 	ui.get_parent().add_child(overlay)
 
+func apply_graphics() -> void:
+	Prefs.apply(get_viewport())
+	map.apply_quality(Prefs.detail,Prefs.shadows,Prefs.textures)
+	wild.apply_quality(Prefs.detail,Prefs.shadows,Prefs.textures)
+	effects.apply_quality(Prefs.vfx)
+
 func close_settings() -> void:
+	# Apply expensive geometry/atlas changes once per visit, while paused.
+	apply_graphics()
 	overlay.queue_free()
 	overlay = null
 	ui.queue_redraw()
