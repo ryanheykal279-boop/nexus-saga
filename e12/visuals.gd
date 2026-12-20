@@ -20,6 +20,8 @@ var reserve := {}
 var effects := Effects.new()
 var library := {}
 var marisa
+var stride := 1.0
+var lift: Tween
 var hana
 var model := Node3D.new()
 
@@ -98,9 +100,10 @@ func animate(code: String, dir: Vector2) -> void:
 		var clip := &"DeathFall" if code=="death" else (&"BasicAttack" if code=="A" else &"SkillCast1")
 		marisa.perform(clip,dir)
 	elif hana and code not in ["death","impact"]:
-		var tween := create_tween()
-		tween.tween_property(hana.actor,"position:y",0.15,0.07)
-		tween.tween_property(hana.actor,"position:y",0.0,0.15)
+		if lift and lift.is_valid(): lift.kill()
+		lift = create_tween()
+		lift.tween_property(hana.actor,"position:y",0.15,0.07)
+		lift.tween_property(hana.actor,"position:y",0.0,0.15)
 
 func sync(w,cam: Camera3D,dt: float) -> void:
 	effects.begin(cam,dt)
@@ -117,10 +120,21 @@ func sync(w,cam: Camera3D,dt: float) -> void:
 	model.visible = w.hero.hp>0 or w.respawn>w.rules.respawn_seconds-1.0
 	model.scale = Vector3.ONE*1.18*maxf(0.05,smoothstep(0,0.6,t))
 	var body: Node3D = marisa.actor if marisa else hana.actor
-	body.rotation.y = lerp_angle(body.rotation.y,atan2(w.heading.x,w.heading.y),1-exp(-18*dt))
+	var facing := atan2(w.heading.x,w.heading.y)
+	var turn := lerpf(14.0,25.0,smoothstep(0.3,1.8,absf(angle_difference(body.rotation.y,facing))))
+	body.rotation.y = lerp_angle(body.rotation.y,facing,1-exp(-turn*dt))
 	if hana:
 		hana.control.automatic(cam)
 	elif marisa.state in marisa.LOOPS:
-		var clip := &"Run" if w.moving else &"Idle"
+		# Hysteresis avoids cycling near the jog threshold. Preserve the
+		# normalized stride when changing between authored movement loops.
+		var run := stride > (0.47 if marisa.state==&"Run" else 0.60)
+		var clip := (&"Run" if run else &"Walk") if w.moving else &"Idle"
 		if marisa.state!=clip:
-			marisa._start(clip,0.1)
+			var locomotion: bool = marisa.state!=&"Idle" and clip!=&"Idle"
+			var phase := 0.0
+			if locomotion:
+				phase = marisa.player.current_animation_position / maxf(0.001,marisa.player.current_animation_length)
+			marisa._start(clip,0.115)
+			if locomotion:
+				marisa.player.seek(phase*marisa.player.current_animation_length)

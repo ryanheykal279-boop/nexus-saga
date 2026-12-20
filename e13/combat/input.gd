@@ -38,15 +38,18 @@ func handle(e: InputEvent, scene) -> void:
 	elif e is InputEventKey and e.keycode == KEY_SPACE and e.pressed and basic_held:
 		return
 	super(e,scene)
-	if (e is InputEventScreenTouch or e is InputEventScreenDrag or e is InputEventMouse) and not stick.is_zero_approx():
-		var owner: int = 900 if e is InputEventMouse else e.index
-		if owner == move_id:
-			# Rescale once on the owner's event. A second finger must not
-			# progressively attenuate the joystick.
-			var radius := stick.length()
-			if radius <= DEAD_RADIUS:
-				stick = Vector2.ZERO
-			else:
-				var fraction := (radius-DEAD_RADIUS)/(1.0-DEAD_RADIUS)
-				# Battle.step ignores speeds at or below 0.1.
-				stick *= (0.11 + fraction*0.89)/radius
+	# Rescale only events that supplied a fresh axis. Wheel zoom, right-click
+	# cancellation and keyboard-driven aiming can share pointer 900.
+	if move_id == 900:
+		if not ((e is InputEventMouseMotion and not aim.world_cursor) or
+				(e is InputEventMouseButton and e.button_index == MOUSE_BUTTON_LEFT)):
+			return
+	elif not (e is InputEventScreenTouch or e is InputEventScreenDrag) or e.index != move_id:
+		return
+	var radius := stick.length()
+	if radius <= DEAD_RADIUS:
+		stick = Vector2.ZERO
+	else:
+		var fraction := (radius-DEAD_RADIUS)/(1.0-DEAD_RADIUS)
+		# Battle.step ignores speeds at or below 0.1.
+		stick *= (0.11 + fraction*0.89)/radius

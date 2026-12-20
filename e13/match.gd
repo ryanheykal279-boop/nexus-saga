@@ -31,6 +31,7 @@ func motion_axis(dt: float) -> Vector2:
 			drive = Vector2.ZERO
 		var rate := 24.0 if drive.length_squared()>input.length_squared() else 16.0
 		drive = drive.move_toward(input,rate*dt)
+	actors.stride = drive.length()
 	return drive
 
 func arrive() -> void:
