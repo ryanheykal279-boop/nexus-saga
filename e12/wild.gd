@@ -12,6 +12,13 @@ var batches := {}
 var shadows := {}
 var penumbra: SurfaceTool
 var paint := ShaderMaterial.new()
+const InstancePool = preload("res://e12/wild/instance_pool.gd")
+var stands: Array[InstancePool] = []
+var masks: Array[MeshInstance3D] = []
+var _projection := Basis.IDENTITY
+var _footprint := Rect2()
+var _ready_bounds := false
+var _all := false
 
 func build(field,noise_atlas: Texture2D = null) -> void:
 	name = "MoonOrchard"
@@ -34,6 +41,49 @@ func build(field,noise_atlas: Texture2D = null) -> void:
 	woodland(field)
 	fringe(field.LIMIT)
 	flush()
+	# Camera follow runs on the match node first.
+	process_priority = 20
+	cull_for(get_viewport().get_camera_3d())
+
+func apply_quality(detail: int, shadow_level: int, _textures: int) -> void:
+	for group in stands:
+		group.level = clampi(detail,0,3)
+	for shade in masks:
+		shade.visible = int(shade.get_meta("tier"))<=shadow_level
+	_footprint = Rect2()
+	_all = false
+	cull_for(get_viewport().get_camera_3d())
+
+func _process(_delta: float) -> void:
+	cull_for(get_viewport().get_camera_3d())
+
+func cull_for(cam: Camera3D) -> void:
+	# The MOBA camera is orthographic. Fall back to native culling for
+	# non-standard cameras, e.g. a replacement scene viewed in perspective.
+	if not cam or cam.projection!=Camera3D.PROJECTION_ORTHOGONAL:
+		if not _all:
+			for group in stands:
+				group.select(Rect2(),true)
+			_all = true
+		return
+	var axes := cam.get_camera_transform().affine_inverse()*global_transform
+	if not _ready_bounds or not axes.basis.is_equal_approx(_projection):
+		_projection = axes.basis
+		for group in stands:
+			group.project(_projection)
+		_ready_bounds = true
+		_footprint = Rect2()
+	var viewport_size := cam.get_viewport().get_visible_rect().size
+	var dim := viewport_size*(cam.size/maxf(1.0,viewport_size.y if cam.keep_aspect==Camera3D.KEEP_HEIGHT else viewport_size.x))
+	var area := Rect2(-Vector2(axes.origin.x,axes.origin.y)-dim*0.5,dim)
+	if not _all and _footprint.encloses(area) and _footprint.size.x<=dim.x+5 and _footprint.size.y<=dim.y+5:
+		return
+	# A one-metre guard band absorbs jitter and amortises the visibility
+	# scan during camera follow. Large zoom-outs and teleports recull now.
+	_all = false
+	_footprint = area.grow(1.0)
+	for group in stands:
+		group.select(_footprint)
 
 func light() -> void:
 	var sun := DirectionalLight3D.new()
@@ -86,35 +136,18 @@ func at(p: Vector2,y := 0.0) -> Vector3:
 
 func add_shape(key: String,pos: Vector3,scale3: Vector3,yaw := 0.0,tint := WHITE) -> void:
 	var basis3 := Basis(Vector3.UP,yaw)*Basis.from_scale(scale3)
-	var cell := Vector2i(roundi(pos.x/23.0),roundi(pos.z/20.0))
-	if not batches.has(cell):
-		batches[cell] = {}
-	var group: Dictionary = batches[cell]
-	if not group.has(key):
-		group[key] = []
-	group[key].append([Transform3D(basis3,pos),tint])
+	if not batches.has(key):
+		batches[key] = []
+	batches[key].append([Transform3D(basis3,pos),tint])
 
 func flush() -> void:
 	var pollen := ShaderMaterial.new()
 	pollen.shader = preload("res://e12/wild/motes.gdshader")
-	for cell in batches:
-		for key in batches[cell]:
-			var copies: Array = batches[cell][key]
-			var mesh := MultiMesh.new()
-			mesh.transform_format = MultiMesh.TRANSFORM_3D
-			mesh.use_colors = true
-			mesh.mesh = shapes[key]
-			mesh.instance_count = copies.size()
-			for i in copies.size():
-				mesh.set_instance_transform(i,copies[i][0])
-				mesh.set_instance_color(i,copies[i][1])
-			var crown := MultiMeshInstance3D.new()
-			crown.multimesh = mesh
-			crown.material_override = pollen if key=="sparks" else paint
-			if key=="sparks":
-				crown.extra_cull_margin = 0.62
-			crown.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-			add_child(crown)
+	for key in batches:
+		var stand := InstancePool.new()
+		stand.build(key,shapes[key],pollen if key=="sparks" else paint,batches[key])
+		add_child(stand)
+		stands.append(stand)
 	batches.clear()
 	shapes.clear()
 	var shadow := StandardMaterial3D.new()
@@ -123,11 +156,15 @@ func flush() -> void:
 	shadow.vertex_color_use_as_albedo = true
 	shadow.cull_mode = BaseMaterial3D.CULL_DISABLED
 	shadow.render_priority = -4
-	for tool: SurfaceTool in shadows.values():
+	for cell in shadows:
+		var tool: SurfaceTool = shadows[cell]
 		var shade := MeshInstance3D.new()
 		shade.material_override = shadow
 		shade.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		tool.index()
 		shade.mesh = tool.commit()
+		shade.set_meta("tier",cell.z)
+		masks.append(shade)
 		tool.clear()
 		add_child(shade)
 	shadows.clear()
@@ -138,7 +175,10 @@ func shadow_vertex(p: Vector2,alpha: float) -> void:
 
 # Feathered contact and cast shapes are conformed to the terrain at bake time.
 func occlusion(p: Vector2,size2: Vector2,density: float,core := 0.59) -> void:
-	var cell := Vector2i(roundi(p.x/13.0),roundi(p.y/11.0))
+	# Preserve major contact shadows at every tier. Small baked penumbrae
+	# are grouped by footprint so shadow quality changes need no rebuild.
+	var tier := 3 if size2.x<0.38 else (2 if size2.x<0.60 else (1 if size2.x<0.88 else 0))
+	var cell := Vector3i(roundi(p.x/23.0),roundi(p.y/20.0),tier)
 	if not shadows.has(cell):
 		var tool := SurfaceTool.new()
 		tool.begin(Mesh.PRIMITIVE_TRIANGLES)

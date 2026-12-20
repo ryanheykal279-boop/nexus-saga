@@ -9,6 +9,7 @@ var _height := 0.0
 var _punch := 0.0
 var _target := Vector2.ZERO
 var _horn := 0.0
+var _aim_grace := 0.0
 
 func _ready() -> void:
 	projection = PROJECTION_ORTHOGONAL
@@ -28,11 +29,13 @@ func impact(strength: float) -> void:
 func finish() -> void:
 	# Hand control to the destroyed core even during an ultimate.
 	_horn = 0
+	_aim_grace = 0
 	_punch = 0
 	preferred = 15.0
 
 func arrive(p: Vector2) -> void:
 	_horn = 0
+	_aim_grace = 0
 	_punch = 0
 	focus = p
 	_height = Terrain.height(p)+1
@@ -43,8 +46,15 @@ func follow(p: Vector2, dt: float, aiming: bool, shake := Vector2.ZERO) -> void:
 	_horn = maxf(0,_horn-dt)
 	var amount := smoothstep(0,0.78,_horn) if not aiming else 0.0
 	var goal := p + (_target-p).limit_length(8.0)*amount*0.30
-	var target_size := maxf(22,preferred) if aiming else lerpf(preferred,maxf(20.0,preferred),amount)
-	var k := 1.0-exp(-dt*10.0)
+	# Separate the framing hold from the Horn lead. A quick recast should
+	# not start two opposite zooms. A landing must still be framed at once.
+	_aim_grace = 0.085 if aiming else maxf(0.0,_aim_grace-dt)
+	var target_size := maxf(22,preferred) if _aim_grace>0 else lerpf(preferred,maxf(20.0,preferred),amount)
+	if not aiming and _aim_grace>0:
+		target_size = minf(size,target_size)
+	# A normal walk stays damped. Catch up faster if a dash jumps ahead.
+	var follow_rate := lerpf(11.0,20.0,smoothstep(0.7,3.0,focus.distance_to(goal)))
+	var k := 1.0-exp(-dt*follow_rate)
 	focus = focus.lerp(goal,k)
 	_height = lerpf(_height,Terrain.height(focus)+1.0,1-exp(-dt*5.0))
 	# Smoothly take up the recoil without altering the chosen zoom.

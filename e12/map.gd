@@ -4,17 +4,21 @@ const Terrain = preload("res://e12/terrain.gd")
 const Batch = preload("res://e12/land/batch.gd")
 const Paving = preload("res://e12/land/paving.gd")
 
-var noise_atlas: Texture2D
+var noise_atlas: ImageTexture
+static var _source: Image
 
 func build(field) -> void:
-	var grain := FastNoiseLite.new()
-	grain.seed = 512
-	grain.frequency = 0.026
-	grain.noise_type = FastNoiseLite.TYPE_SIMPLEX_SMOOTH
-	grain.fractal_octaves = 5
-	var atlas := grain.get_seamless_image(384,384)
-	atlas.generate_mipmaps()
-	noise_atlas = ImageTexture.create_from_image(atlas)
+	# Source is deterministic and shared across restarts. Keep one 192 KiB
+	# mip chain in CPU memory and one GPU texture per active arena.
+	if not _source:
+		var grain := FastNoiseLite.new()
+		grain.seed = 512
+		grain.frequency = 0.026
+		grain.noise_type = FastNoiseLite.TYPE_SIMPLEX_SMOOTH
+		grain.fractal_octaves = 5
+		_source = grain.get_seamless_image(384,384)
+		_source.generate_mipmaps()
+	noise_atlas = ImageTexture.create_from_image(_source)
 	var earth := Batch.new()
 	var stream := Batch.new()
 	_landscape(earth,stream)
@@ -23,6 +27,21 @@ func build(field) -> void:
 	var road := Paving.new()
 	road.build(field)
 	road.bake(self,"Starford causeways",preload("res://e12/land/stone.gdshader"),noise_atlas)
+
+func apply_quality(_detail: int, _shadows: int, textures: int) -> void:
+	var span := Vector4i(128,192,288,384)[clampi(textures,0,3)]
+	if not noise_atlas or noise_atlas.get_width()==span:
+		return
+	if span==384:
+		noise_atlas.set_image(_source)
+		return
+	# Resize from the original on every change, retaining the same shared
+	# ImageTexture object across all ground, river and foliage materials.
+	var image := _source.duplicate() as Image
+	image.clear_mipmaps()
+	image.resize(span,span,Image.INTERPOLATE_BILINEAR)
+	image.generate_mipmaps()
+	noise_atlas.set_image(image)
 
 func _wear(p: Vector2) -> float:
 	# Camp trails running through the gaps in the enclosing rock ridges.

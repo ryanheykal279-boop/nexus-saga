@@ -1,12 +1,14 @@
 extends "res://e12/match.gd"
-## The battlefield, combat, VFX, input router and finale stay in E12.
+## The battlefield, combat, VFX and finale stay in E12.
 const Prefs = preload("res://e13/prefs.gd")
 const Locale = preload("res://e12/ui/locale.gd")
 const SHELL := "res://e13/main.tscn"
+var drive := Vector2.ZERO
 var overlay
 var deaths := 0
 
 func _ready() -> void:
+	pad = preload("res://e13/combat/input.gd").new()
 	# Replace only the two unattached view objects made by the base script.
 	ui.free()
 	ui = preload("res://e13/hud.gd").new()
@@ -15,7 +17,28 @@ func _ready() -> void:
 	super()
 	sim.aim.auto_target = Prefs.auto_aim
 
+func motion_axis(dt: float) -> Vector2:
+	# Physics-time ramp. No inertia across a dash, interruption or spawn.
+	var input := pad.axis()
+	if not sim.can_act() or (input.is_zero_approx() and sim.aim.slot>=0):
+		drive = Vector2.ZERO
+	else:
+		# Snap the old component away on a reversal. This avoids one or
+		# two frames of running towards danger before turning to escape.
+		if drive.dot(input)<0:
+			drive = Vector2.ZERO
+		var rate := 24.0 if drive.length_squared()>input.length_squared() else 16.0
+		drive = drive.move_toward(input,rate*dt)
+	return drive
+
+func arrive() -> void:
+	drive = Vector2.ZERO
+	super()
+
 func action(code: String) -> void:
+	# Never let a braking tail move the origin of a stationary cast.
+	if code in ["death","F","S"] or (code!="impact" and pad.axis().is_zero_approx()):
+		drive = Vector2.ZERO
 	if code=="death":
 		deaths += 1
 	super(code)
@@ -42,6 +65,7 @@ func navigate(route: String) -> void:
 func pause_game(on: bool) -> void:
 	if changing or sim.ended or overlay:
 		return
+	drive = Vector2.ZERO
 	pad.clear(sim.aim)
 	get_tree().paused = on
 	ui.queue_redraw()
@@ -98,7 +122,9 @@ func command_key(e: InputEventKey) -> bool:
 			match e.keycode:
 				KEY_P: pause_game(true)
 				KEY_ESCAPE:
-					if sim.aim.slot>=0 or pad.basic_held:
+					if sim.aim.slot>=0:
+						sim.aim.cancel()
+					elif pad.basic_held:
 						pad.clear(sim.aim)
 					else:
 						pause_game(true)

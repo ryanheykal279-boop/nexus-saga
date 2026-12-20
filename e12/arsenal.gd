@@ -4,6 +4,10 @@ const LURE := 7.0
 const HORN_DELAY := 0.55
 const DASH_TIME := 0.2
 var shots := []
+# Free list only limits idle memory. Never drop live projectiles.
+const STORED_SHOTS := 16
+var _available: Array[Dictionary] = []
+var _unlocked := {}
 var traps := []
 var zones := []
 var dash := {}
@@ -18,8 +22,15 @@ func fire(w, spec: Dictionary, goal: Vector2, lock: Dictionary) -> void:
 	match spec.code:
 		"A","E","P":
 			# Only a basic attack homes. A lob always travels to its selected endpoint.
-			shots.append({p=p, from=p, goal=goal, lock=lock if spec.code=="A" else {},
-				code=spec.code, speed=24.0 if spec.code=="A" else 15.0, radius=spec.size})
+			var shot: Dictionary = {} if _available.is_empty() else _available.pop_back()
+			shot.p = p
+			shot.from = p
+			shot.goal = goal
+			shot.lock = lock if spec.code=="A" else _unlocked
+			shot.code = spec.code
+			shot.speed = 24.0 if spec.code=="A" else 15.0
+			shot.radius = spec.size
+			shots.append(shot)
 		"Q":
 			if traps.size()==2:
 				traps.pop_front()
@@ -86,6 +97,11 @@ func step(w, dt: float) -> void:
 			w.feedback.emit("A","hit",s.p)
 		else:
 			w.feedback.emit("A","miss",s.p)
+		# Retire only once all impact callbacks have finished. In particular,
+		# do not retain the victim, its path or parent state in the free list.
+		s.lock = _unlocked
+		if _available.size()<STORED_SHOTS:
+			_available.append(s)
 	for i in range(traps.size()-1,-1,-1):
 		var t: Dictionary = traps[i]
 		t.time -= dt

@@ -17,6 +17,13 @@ const STAR := 1
 const SHARD := 2
 const FLAG := 3
 
+# The default reproduces the E12 composition. Other tiers adjust the density
+# of decorative layers only, keeping cast silhouettes, range and timing.
+const DENSITY := [0.55,0.78,1.0,1.22]
+const GRID := [4,5,6,7]
+const SWAG := [4,5,6,8]
+var quality := 2
+var _layouts := {}
 var game
 var cam: Camera3D
 var cut := BATCH.new()
@@ -32,6 +39,16 @@ var seal_count := 0
 var dash_from := Vector2.ZERO
 var dash_to := Vector2.ZERO
 var dash_tail := 0.0
+
+func apply_quality(value: int) -> void:
+	value = clampi(value,0,3)
+	if quality == value:
+		return
+	quality = value
+	# Positions and radii are unchanged. Re-tessellate active marks once.
+	for node in seals:
+		if node.has_meta("stamp"):
+			node.remove_meta("stamp")
 
 func setup(scene) -> void:
 	game = scene.sim
@@ -63,6 +80,7 @@ func setup(scene) -> void:
 	add_child(echo)
 	echo.get_node("Selection").hide()
 	echo.hide()
+	echo.process_mode = Node.PROCESS_MODE_DISABLED
 	echo.scale = Vector3.ONE*1.18
 	glass.shader = preload("fx/echo.gdshader")
 	ECHO_MESH.prepare(echo,glass)
@@ -100,24 +118,44 @@ func _prop(shape: Mesh) -> MeshInstance3D:
 func _point(p: Vector2,h := 0.0) -> Vector3:
 	return Vector3(p.x,GROUND.height(p)+h,p.y)
 
-func _grid(p: Vector2,r: float) -> ArrayMesh:
-	# Tessellate across the riverbanks instead of clipping a flat decal into the slope.
-	var n := clampi(ceili(r*6),8,34)
-	var verts := PackedVector3Array()
+func _layout(n: int) -> Array:
+	# A seal changes elevation with the ground, not topology. Reuse the
+	# same index and UV buffers for simultaneous marks and later casts.
+	if _layouts.has(n):
+		return _layouts[n]
 	var uv := PackedVector2Array()
 	var indices := PackedInt32Array()
-	for y in range(n+1):
-		for x in range(n+1):
-			var d := (Vector2(x,y)/n-Vector2.ONE*0.5)*2.46
-			uv.push_back(d)
-			verts.push_back(_point(p+r*d,0.105))
+	uv.resize((n+1)*(n+1))
+	indices.resize(n*n*6)
+	for y in n+1:
+		for x in n+1:
+			var i := y*(n+1)+x
+			uv[i] = (Vector2(x,y)/n-Vector2.ONE*0.5)*2.46
 			if x<n and y<n:
-				var i := y*(n+1)+x
-				indices.append_array(PackedInt32Array([i,i+1,i+n+1,i+1,i+n+2,i+n+1]))
+				var j := (y*n+x)*6
+				indices[j] = i
+				indices[j+1] = i+1
+				indices[j+2] = i+n+1
+				indices[j+3] = i+1
+				indices[j+4] = i+n+2
+				indices[j+5] = i+n+1
+	_layouts[n] = [uv,indices]
+	return _layouts[n]
+
+func _grid(p: Vector2,r: float) -> ArrayMesh:
+	# The riverbank needs more than a flat projection. Even Low retains
+	# four subdivisions per metre and a minimum 8x8 grid.
+	var n := clampi(ceili(r*GRID[quality]),8,40)
+	var layout := _layout(n)
+	var uv: PackedVector2Array = layout[0]
+	var verts := PackedVector3Array()
+	verts.resize(uv.size())
+	for i in uv.size():
+		verts[i] = _point(p+r*uv[i],0.105)
 	var arrays := []
 	arrays.resize(Mesh.ARRAY_MAX)
 	arrays[Mesh.ARRAY_VERTEX] = verts
-	arrays[Mesh.ARRAY_INDEX] = indices
+	arrays[Mesh.ARRAY_INDEX] = layout[1]
 	arrays[Mesh.ARRAY_TEX_UV] = uv
 	var grid := ArrayMesh.new()
 	grid.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays)
@@ -149,7 +187,10 @@ func update(dt: float) -> void:
 			crowns[i].visible = i<arsenal.traps.size()
 			if crowns[i].visible:
 				_trap(arsenal.traps[i],crowns[i])
-		echo.visible = not arsenal.echo.is_empty()
+		var active: bool = not arsenal.echo.is_empty()
+		if echo.visible != active:
+			echo.visible = active
+			echo.process_mode = Node.PROCESS_MODE_INHERIT if active else Node.PROCESS_MODE_DISABLED
 		if echo.visible:
 			_mirror(arsenal.echo)
 		giant.hide()
@@ -204,7 +245,7 @@ func _projectile(s: Dictionary) -> void:
 	var split: bool = s.code=="E"
 	var basic: bool = s.code=="A"
 	var c := PINK if game.jester else SKY
-	for i in ([-1,0,1] if split else [0]):
+	for i in range(-1 if split else 0,2 if split else 1):
 		var offset: float = i
 		var pos := Vector3.ZERO
 		for j in range(5,-1,-1):
@@ -272,7 +313,7 @@ func _burst(e: Dictionary) -> void:
 	var flash := 1.0-smoothstep(0,0.68,t)
 	glow.sprite(p,e.r*1.47,Color(c,flash))
 	cut.sprite(p,e.r*0.83*flash,CREAM,STAR,t)
-	var count := 28 if big else (7 if basic else 14)
+	var count := roundi((28 if big else (7 if basic else 14))*DENSITY[quality])
 	for i in count:
 		var angle := i*TAU/count+0.3+(t*1.83 if e.code=="F" else t*0.14)
 		var dir := Vector2.from_angle(angle)
@@ -326,8 +367,10 @@ func _zone(z: Dictionary) -> void:
 	# Eight swags, each spanning the interval between two floating gold finials.
 	var rise := smoothstep(0,0.44,age)*fade
 	var previous := Vector3.ZERO
-	for i in 49:
-		var a := i*TAU/48
+	var stride: int = SWAG[quality]
+	var flags := stride*8
+	for i in flags+1:
+		var a := i*TAU/flags
 		var dir := Vector2.from_angle(a)
 		var end := _point(z.p+dir*z.radius,0.16+(0.57+0.31*cos(8*a)+0.068*sin(2*a+age*4))*rise)
 		if i>0:
@@ -336,12 +379,13 @@ func _zone(z: Dictionary) -> void:
 			var flag := PINK if i%2==0 else (VIOLET if i%3 else GOLD)
 			var length := (0.21+0.06*sin(i+age*4))*rise
 			cut.quad(center-cam.basis.y*length,(end-previous)*0.4,cam.basis.y*length,Color(flag,0.87*fade),FLAG)
-		if i%6==0 and i<48:
+		if i%stride==0 and i<flags:
 			cut.sprite(end,0.36*rise,CREAM,STAR)
 			glow.sprite(end,0.62,Color(GOLD,0.49*rise))
 		previous = end
-	for i in 16:
-		var angle := TAU*i/16+age*0.41
+	var confetti := roundi(16*DENSITY[quality])
+	for i in confetti:
+		var angle := TAU*i/confetti+age*0.41
 		var p := _point(z.p+Vector2.from_angle(angle)*z.radius*0.82,0.66+0.34*sin(age*4+i))
 		cut.sprite(p,0.23*rise,CREAM if i%3 else PINK,CARD if i%2 else STAR,sin(i+age*2),0.69)
 

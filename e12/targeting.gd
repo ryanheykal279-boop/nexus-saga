@@ -13,6 +13,10 @@ func begin(w, i: int, pointer: int, at: Vector2, keyboard := false) -> bool:
 	return false
 
 func update(w, pointer: int, at: Vector2, inside := true) -> void:
+	# A released thumb outside the stick, blocked mana or a lost target
+	# must not leave the last valid landing marker stuck on the ground.
+	if pointer==owner and slot>=0:
+		offset = Vector2.ZERO
 	super(w,pointer,at,inside)
 	if pointer==owner and slot>=0:
 		if valid and dragged and not world_cursor:

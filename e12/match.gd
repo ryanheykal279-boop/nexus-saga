@@ -9,6 +9,8 @@ const EVENTS := {"A":"basic","Q":"trap_cast","E":"card_cast","F":"dash","R":"hor
 # Empty by default. Only founder-supplied recordings belong here.
 @export var spawn_voice: AudioStream
 @export var win_voice: AudioStream
+var map := preload("res://e12/map.gd").new()
+var wild := preload("res://e12/wild.gd").new()
 var sim := preload("res://e12/battle.gd").new()
 var pad := preload("res://e11/input.gd").new()
 var camera := preload("res://e12/camera.gd").new()
@@ -27,10 +29,8 @@ var recoil := 0.0
 @onready var actors = $Actors
 
 func _ready() -> void:
-	var map := preload("res://e12/map.gd").new()
 	add_child(map)
 	map.build(sim.field)
-	var wild := preload("res://e12/wild.gd").new()
 	add_child(wild)
 	wild.build(sim.field,map.noise_atlas)
 	add_child(camera)
@@ -75,6 +75,7 @@ func cue(recording: AudioStream, placeholder: String) -> void:
 		sound.channels[placeholder].play()
 
 func arrive() -> void:
+	drive = Vector2.ZERO
 	pad.clear(sim.aim)
 	camera.arrive(sim.hero.p)
 	cue(spawn_voice,"mark" if jester else "zone")
@@ -148,13 +149,16 @@ func _physics_process(dt: float) -> void:
 	if hitstop>0:
 		hitstop = maxf(0,hitstop-dt)
 		return
-	sim.step(dt,pad.axis())
+	sim.step(dt,motion_axis(dt))
 	if sim.ended:
 		return
 	if sim.aim.slot>=0:
 		update_aim()
 	if pad.basic_held:
 		sim.basic()
+
+func motion_axis(_dt: float) -> Vector2:
+	return pad.axis()
 
 func update_aim() -> void:
 	var pos := pad.last
@@ -186,15 +190,25 @@ func ground(at: Vector2) -> Vector2:
 	return origin+slope*y
 
 func lock_at(at: Vector2) -> void:
-	var closest := 52.0
-	sim.locked = {}
+	# A tap can land on the visible body or on its health bar. Prefer
+	# the current lock on near ties, but never expand its hit region.
+	var closest := INF
+	var selected := {}
+	var current := int(sim.locked.get("id",-1))
 	for u in sim.units:
 		if u.team==0 or u.hp<=0 or not sim.visible_enemy(u):
 			continue
-		var d: float = ui.project(u.p,1.0).distance_to(at)
+		var body: Vector2 = ui.project(u.p,1.0)
+		var anchor := camera.unproject_position(actors.anchor(u))
+		var d := at.distance_to(Geometry2D.get_closest_point_to_segment(at,body,anchor))
+		if d>52:
+			continue
+		if current==u.id:
+			d -= 6.0
 		if d<closest:
 			closest = d
-			sim.locked = u
+			selected = u
+	sim.locked = selected
 
 func zoom_by(delta: int) -> void:
 	if not sim.ended:

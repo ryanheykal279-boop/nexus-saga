@@ -1,0 +1,35 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS game boot discovers pinned hero rows
+PASS unknown id returns caller fallback
+PASS no packs required
+PASS core/identity ZIP, ABI and payload SHA-256
+PASS heroes/hana ZIP, ABI and payload SHA-256
+PASS heroes/marisa ZIP, ABI and payload SHA-256
+PASS skins/wardrobe ZIP, ABI and payload SHA-256
+PASS maps/lanes ZIP, ABI and payload SHA-256
+PASS voice/slots ZIP, ABI and payload SHA-256
+PASS hd_textures/skyline ZIP, ABI and payload SHA-256
+PASS cinematics/chapters ZIP, ABI and payload SHA-256
+PASS PNG decoded into a real Godot Texture2D
+PASS E13 portrait dimensions fit
+PASS oversized PNG rejected before decoding
+PASS non-image cannot be read as image
+PASS path input rejected
+PASS unknown category rejected
+PASS rejected schema = 99
+PASS rejected min_abi = 15
+PASS rejected max_abi = 13
+PASS rejected version = 0
+PASS rejected asset = hana.gd
+PASS rejected asset = ../hana.png
+PASS rejected bytes = 33554433
+PASS reject path in archive name
+PASS installed local copy verified
+PASS post-verification same-size corruption rejected
+PASS truncation rejected before ZIP open
+PASS trusted metadata mismatch rejected
+PASS one broken shard cannot disable another
+PASS rescan recovers clean content
+PASS 40 virtual shards total 1,280 MiB in index only, no data allocation
+E14 CONTENT PASS checks=32

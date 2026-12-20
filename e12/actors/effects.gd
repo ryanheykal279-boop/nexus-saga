@@ -6,6 +6,48 @@ const MIST = preload("res://e12/actors/mist.gdshader")
 const LIMIT = 192
 const Y = Vector3.UP
 const Z = Vector3.BACK
+# In compatibility mode, shared mesh/material pairs still cost one draw per
+# MeshInstance3D. Keep one transform stream per visible team and part.
+class Instances extends MultiMeshInstance3D:
+	var used := 0
+	func _init(shape: Mesh, paint: Material, limit: int) -> void:
+		multimesh = MultiMesh.new()
+		multimesh.transform_format = MultiMesh.TRANSFORM_3D
+		multimesh.mesh = shape
+		multimesh.instance_count = limit
+		multimesh.visible_instance_count = 0
+		material_override = paint
+		cast_shadow = SHADOW_CASTING_SETTING_OFF
+
+	func submit(pose: Transform3D) -> void:
+		multimesh.set_instance_transform(used,pose)
+		used += 1
+
+	func commit() -> void:
+		if multimesh.visible_instance_count != used:
+			multimesh.visible_instance_count = used
+
+var parts := [{},{}]
+var groups: Array[Instances] = []
+var contacts: Instances
+var _recycled: Array[Dictionary] = []
+var _half := Vector2.ZERO
+var _camera := Vector3.ZERO
+
+func part(team: int, shape: Mesh) -> Instances:
+	if not parts[team].has(shape):
+		# Both boots share the same stream. Above capacity the actor
+		# uses its own meshes instead of losing a part of its silhouette.
+		var bucket := Instances.new(shape,dyes[team],64)
+		add_child(bucket)
+		parts[team][shape] = bucket
+		groups.append(bucket)
+	return parts[team][shape]
+
+func on_screen(point: Vector3, margin: float) -> bool:
+	var offset := point-_camera
+	return absf(view_basis.x.dot(offset)) < _half.x+margin and absf(view_basis.y.dot(offset)) < _half.y+margin
+
 var pool: Array[MeshInstance3D] = []
 var active := 0
 var debris := []
@@ -49,6 +91,8 @@ func setup(materials: Array) -> void:
 	dim = accent(.18)
 	soft = QuadMesh.new()
 	ground = PlaneMesh.new()
+	contacts = Instances.new(ground,shade,LIMIT)
+	add_child(contacts)
 	var f := Forge.new()
 	f.tube(Vector3.ZERO,Z,.077,.042,f.LIGHT,5,1,f.HOT)
 	f.tube(Vector3.UP*.088,Z+Y*.088,.015,.002,f.HUE,4)
@@ -90,11 +134,16 @@ func take(mesh: Mesh, mat: Material, at: Vector3, size: float, axes := Basis.IDE
 	active += 1
 
 func begin(cam: Camera3D, dt: float) -> void:
+	for group in groups:
+		group.used = 0
+	contacts.used = 0
 	view_basis = cam.basis
+	_camera = cam.position
 	var center := cam.position-cam.basis.z*(cam.position.y/cam.basis.z.y)
 	focus = Vector2(center.x,center.z)
 	var screen := cam.get_viewport().get_visible_rect().size
-	reach = Vector2(cam.size*screen.x/screen.y*.52,cam.size*.74)+Vector2(4,5)
+	_half = screen * (cam.size*0.5/maxf(1,screen.y))
+	reach = _half * Vector2(1.04,1.48)+Vector2(4,5)
 	active = 0
 	for i in range(debris.size()-1,-1,-1):
 		var e: Dictionary = debris[i]
@@ -102,6 +151,7 @@ func begin(cam: Camera3D, dt: float) -> void:
 		var t: float = e.age/(.89 if e.heavy else .47)
 		if t>1:
 			debris.remove_at(i)
+			_recycled.append(e)
 			continue
 		var scale: float = e.scale*(1-smoothstep(.48,1.0,t))
 		for j in (14 if e.heavy else 6):
@@ -114,6 +164,10 @@ func begin(cam: Camera3D, dt: float) -> void:
 		glow(e.p,e.team,2.3*scale*(1-t))
 
 func finish() -> void:
+	for group in groups:
+		group.commit()
+	contacts.commit()
+	contacts.used = 0
 	for i in range(active,pool.size()):
 		if not pool[i].visible:
 			break
@@ -125,14 +179,27 @@ func in_view(p: Vector2) -> bool:
 func disintegrate(p: Vector3,y: float,team: int,kind: String) -> void:
 	if debris.size()>=16 or not in_view(Vector2(p.x,p.z)):
 		return
-	debris.append({p=p,floor=y,age=0.0,team=team,heavy=kind=="tower",scale=1.46 if kind in ["tower","guardian"] else .69})
+	var piece: Dictionary = {} if _recycled.is_empty() else _recycled.pop_back()
+	piece.p = p
+	piece.floor = y
+	piece.age = 0.0
+	piece.team = team
+	piece.heavy = kind=="tower"
+	piece.scale = 1.46 if kind in ["tower","guardian"] else .69
+	debris.append(piece)
 
 func glow(p: Vector3,team: int,size: float) -> void:
 	take(soft,glows[team],p,size,view_basis)
 
 func contact(point: Vector3, r: float) -> void:
 	var axes := Basis(Y,.78).scaled_local(Vector3(.83,1,1.42))
-	take(ground,shade,point+Vector3(.33*r,.083,.31*r),r*1.49,axes)
+	var center := point+Vector3(.33*r,.083,.31*r)
+	if not on_screen(center,r*2.5):
+		return
+	if contacts.used < LIMIT:
+		contacts.submit(Transform3D(axes.scaled(Vector3.ONE*r*1.49),center))
+	else:
+		take(ground,shade,center,r*1.49,axes)
 
 func line(start: Vector3, end: Vector3, team: int, size: float) -> void:
 	var d := end-start

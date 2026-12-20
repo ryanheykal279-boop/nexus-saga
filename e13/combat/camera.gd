@@ -16,6 +16,7 @@ func finish() -> void:
 func follow(p: Vector2,dt: float,aiming: bool,shake := Vector2.ZERO) -> void:
 	if Prefs.reduced:
 		_horn = 0
+		_aim_grace = 0
 		_punch = 0
 		aiming = false
 		shake = Vector2.ZERO

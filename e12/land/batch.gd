@@ -70,10 +70,13 @@ func bake(parent: Node3D, label: String, program: Shader, grain: Texture2D) -> v
 	var material := ShaderMaterial.new()
 	material.shader = program
 	material.set_shader_parameter("grain",grain)
+	# Tight tiles around the densely tessellated river, broader batches
+	# for the analytically placed lane trim and sparse outer backdrop.
+	var tile := 18.0 if label=="Starford causeways" else 12.0
 	var cells := {}
 	for i in range(0,indices.size(),3):
 		var v := points[indices[i]]
-		var key := Vector2i(clampi(roundi(v.x/18),-3,3),clampi(roundi(v.z/20),-2,2))
+		var key := Vector2i(clampi(roundi(v.x/tile),-5,5),clampi(roundi(v.z/tile),-3,3))
 		if not cells.has(key):
 			cells[key] = Cell.new()
 		var dest: Cell = cells[key]

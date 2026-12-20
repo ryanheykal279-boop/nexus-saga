@@ -20,6 +20,8 @@ var hp_anchor: Node3D
 var origin: Node3D
 var destruction: Node3D
 var meshes: Array[MeshInstance3D] = []
+var _groups := []
+var _instanced := false
 var current_hit: Material
 var strike_point := Vector3.ZERO
 var phase := 0.0
@@ -83,6 +85,11 @@ func configure(visuals, u: Dictionary, scene_key: String) -> void:
 		if kind in ["ranged","melee"]:
 			for s in [-1,1]:
 				legs.append(mount("Boot%d"%s,visuals.geometry(kind,"Boot"),Vector3(.116*s,.551,0)))
+	# Keep the animated pivots, team appearance and the replacement API.
+	# Only the original, opaque minion parts are safe to instance.
+	if u.minion and slots.is_empty() and not visuals.team_materials.has(team):
+		for part in meshes:
+			_groups.append(visuals.effects.part(team,part.mesh))
 	origin = marker("ProjectileOrigin",muzzle)
 	hp_anchor = marker("HPAnchor",Y*h)
 	destruction = marker("DestructionVFX",center)
@@ -110,6 +117,22 @@ func flash(mat: Material) -> void:
 	for n in meshes:
 		n.material_overlay = mat
 
+func _instance_parts(enabled: bool) -> void:
+	if enabled:
+		for group in _groups:
+			# Leave space for both mirrored boots even on the last actor.
+			if group.used+2 > group.multimesh.instance_count:
+				enabled = false
+				break
+	if enabled:
+		var pose := transform
+		for i in meshes.size():
+			_groups[i].submit(pose * meshes[i].transform)
+	if enabled != _instanced:
+		_instanced = enabled
+		for part in meshes:
+			part.visible = not enabled
+
 func present(u: Dictionary, floor_y: float, age: float, dt: float, fx) -> void:
 	var travel := Vector2(position.x,position.z).distance_to(u.p)
 	var lift := 1.65*sin(PI*u.air/1.5)
@@ -122,6 +145,10 @@ func present(u: Dictionary, floor_y: float, age: float, dt: float, fx) -> void:
 	if whole and whole.has_method("present"):
 		whole.present(u,age,dt)
 	if not fx.in_view(u.p):
+		# Let the renderer handle distant meshes individually. They will
+		# still be present if the camera cuts to the core during a finale.
+		if _instanced:
+			_instance_parts(false)
 		return
 	var floor_point := Vector3(u.p.x,floor_y,u.p.y)
 	fx.contact(floor_point,u.radius*1.31)
@@ -168,6 +195,9 @@ func present(u: Dictionary, floor_y: float, age: float, dt: float, fx) -> void:
 		if legs:
 			legs[0].rotation.x = gait*.56
 			legs[1].rotation.x = -gait*.56
+	if not _groups.is_empty():
+		# Draw hit overlays individually until the flash has faded.
+		_instance_parts(current_hit==null and fx.on_screen(position+Y*0.85,1.4))
 	if prep>0:
 		if team==2:
 			strike_point = Vector3(u.aim_at.x,floor_y+.61,u.aim_at.y)

@@ -4,6 +4,7 @@ extends MeshInstance3D
 var batch := ImmediateMesh.new()
 var brush := ShaderMaterial.new()
 var writing := false
+var submitted := 0
 var right := Vector3.RIGHT
 var up := Vector3.UP
 
@@ -18,6 +19,7 @@ func begin(camera: Camera3D) -> void:
 	right = camera.basis.x
 	up = camera.basis.y
 	writing = false
+	submitted = 0
 
 func finish() -> void:
 	if writing:
@@ -28,6 +30,9 @@ func _point(v: Vector3,x: float,y: float) -> void:
 	batch.surface_add_vertex(v)
 
 func quad(p: Vector3,x: Vector3,y: Vector3,c: Color,kind := 0) -> void:
+	if c.a<=0.0 or x.is_zero_approx() or y.is_zero_approx():
+		return
+	submitted += 1
 	if not writing:
 		batch.surface_begin(Mesh.PRIMITIVE_TRIANGLES,brush)
 		writing = true

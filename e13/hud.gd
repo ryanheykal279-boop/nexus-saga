@@ -5,6 +5,7 @@ const ANCHORS := [Vector2(139,135),Vector2(312,113),Vector2(322,257),Vector2(243
 var active_tool := -1
 var tool_left := 0.0
 var zoom_left := 0.0
+var hit_confirm := 0.0
 
 func _ready() -> void:
 	super()
@@ -12,11 +13,18 @@ func _ready() -> void:
 	texture_filter = TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	accent = ROSE if scene.jester else ICE
 
+func feedback(code: String, result: String, point: Vector2) -> void:
+	super(code,result,point)
+	# Confirm a basic attack on impact, not on button press.
+	if code=="A" and result=="hit":
+		hit_confirm = 0.16
+
 func _process(dt: float) -> void:
 	if get_tree().paused:
 		queue_redraw()
 		return
 	super(dt)
+	hit_confirm = maxf(0,hit_confirm-dt)
 	tool_left = maxf(0,tool_left-dt)
 	zoom_left = maxf(0,zoom_left-dt)
 
@@ -77,6 +85,9 @@ func resources() -> void:
 		bar(at,165,19,hp if i==0 else w.mana/500,danger if i==0 else ICE,0)
 		draw_rect(Rect2(at-Vector2(83,10),Vector2(166,20)),Color(INK,0.23))
 		label(text,at,15)
+	if w.hero.hit>0 and hp>0:
+		var pulse := 0.64 if Prefs.reduced else float(w.hero.hit)
+		draw_rect(Rect2(p+Vector2(77,31),Vector2(168,22)),Color(RED,pulse),false,3)
 	if hp<0.25 and hp>0:
 		var alpha := 0.40 if Prefs.reduced else 0.34+0.14*sin(w.age*7)
 		draw_rect(Rect2(Vector2.ZERO,size),Color(RED,alpha),false,16)
@@ -165,6 +176,9 @@ func skill(i: int) -> void:
 		aura(b,r+38,Color(tint,0.8))
 		draw_arc(b,r+9,0,TAU,70,tint,2.5,true)
 	super(i)
+	if i==0 and hit_confirm>0:
+		var pulse := 0.70 if Prefs.reduced else hit_confirm/0.16
+		draw_arc(b,r+4,0,TAU,44,Color(WHITE,pulse),3.0,true)
 	if ready_now and i!=0:
 		star(b+Vector2.UP*(r+3),7,tint)
 		if i==4:

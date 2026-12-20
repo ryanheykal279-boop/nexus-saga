@@ -16,8 +16,19 @@ func act(id: String) -> void:
 			queue_redraw()
 			return
 		"lang0", "lang1", "lang2": GameLocale.language = int(id.right(1))
+		"preset0", "preset1", "preset2", "preset3":
+			Prefs.set_preset(int(id.right(1)))
+		"diag0", "diag1": Prefs.diagnostics = id == "diag1"
+		"scale-", "scale+":
+			var level := step(id, Prefs.SCALES.find(Prefs.resolution))
+			Prefs.resolution = Prefs.SCALES[level]
+		"shadow-", "shadow+": Prefs.shadows = step(id, Prefs.shadows)
+		"texture-", "texture+": Prefs.textures = step(id, Prefs.textures)
+		"detail-", "detail+": Prefs.detail = step(id, Prefs.detail)
+		"vfx-", "vfx+": Prefs.vfx = step(id, Prefs.vfx)
 		"msaa0": Prefs.msaa = Viewport.MSAA_DISABLED
 		"msaa1": Prefs.msaa = Viewport.MSAA_2X
+		"msaa2": Prefs.msaa = Viewport.MSAA_4X
 		"cap30", "cap60": Prefs.fps = int(id.right(2))
 		"motion0", "motion1": Prefs.reduced = id == "motion1"
 		"quieter", "louder":
@@ -67,7 +78,7 @@ func paint() -> void:
 	match app.route:
 		"settings":
 			seal(center, "gear", "NEXUS SAGA")
-			var info := str(Prefs.fps) + " FPS  ·  " + ("MSAA 2×" if Prefs.msaa else "MSAA " + off())
+			var info := "%s   ·   %d FPS   ·   MSAA %s" % [preset_name(), Prefs.fps, aa_label()]
 			section(start, "graphics", "eye", titles.graphics, info)
 			section(start + Vector2(0, 154), "audio", "sound", titles.audio, sound_level())
 			section(start + Vector2(0, 308), "language", "globe", titles.language, LANGUAGE_NAMES[GameLocale.language])
@@ -78,8 +89,7 @@ func paint() -> void:
 				section(start + Vector2(0, 154 * index), "lang" + str(index), ["MS", "EN", "JA"][index],
 					LANGUAGE_NAMES[index], names[index] if index != GameLocale.language else l("Dipilih", "Selected", "選択中"), index == GameLocale.language)
 		"graphics":
-			seal(center, "eye", str(Prefs.fps) + " FPS")
-			graphics(start)
+			graphics(origin)
 		"audio":
 			seal(center, "sound", sound_level())
 			audio(start)
@@ -128,25 +138,71 @@ func section(at: Vector2, id: String, glyph: String, title: String, value: Strin
 	else:
 		icon("right", at + Vector2(619, 63), 13, ink)
 
-func graphics(at: Vector2) -> void:
-	var rows := [
-		[l("Had kadar bingkai", "Frame rate limit", "フレームレート上限"),
-			l("30 FPS menjimatkan bateri.", "30 FPS uses less power.", "30 FPSで消費電力を抑える。"),
-			"cap30", "30 FPS", "cap60", "60 FPS", Prefs.fps == 60],
-		["MSAA", l("Licinkan tepi objek 3D.", "Smooth 3D edges.", "3Dの輪郭を滑らかにする。"),
-			"msaa0", off(), "msaa1", "2×", Prefs.msaa == Viewport.MSAA_2X],
-		[l("Kurangkan gerakan", "Reduce motion", "動きを減らす"),
-			l("Hadkan gerakan kamera.", "Limit camera motion.", "カメラの動きを抑える。"),
-			"motion0", off(), "motion1", l("Hidup", "On", "オン"), Prefs.reduced],
-	]
-	for i in rows.size():
-		var p := at + Vector2(0, i * 154)
-		var row: Array = rows[i]
-		panel(Rect2(p, Vector2(678, 126)))
-		tx(row[0], p + Vector2(30, 45), 24, WHITE, 0, false, 315)
-		tx(row[1], p + Vector2(30, 84), 18, MUTED, 0, false, 315)
-		btn(row[2], Rect2(p + Vector2(358, 32), Vector2(140, 62)), row[3], "normal" if row[6] else "active")
-		btn(row[4], Rect2(p + Vector2(510, 32), Vector2(140, 62)), row[5], "active" if row[6] else "normal")
+func step(id: String, current: int) -> int:
+	return clampi(current + (1 if id.ends_with("+") else -1), 0, 3)
+
+func level_name(index: int) -> String:
+	return [l("Rendah", "Low", "低"), l("Sederhana", "Medium", "中"),
+		l("Tinggi", "High", "高"), l("Ultra", "Ultra", "最高")][index]
+
+func preset_name() -> String:
+	var base := level_name(Prefs.preset)
+	return base + " · " + l("Suai", "Custom", "カスタム") if Prefs.customized() else base
+
+func aa_label() -> String:
+	return [off(), "2×", "4×"][Prefs.msaa]
+
+func quality_row(p: Vector2, id: String, label: String, value: String, level: int) -> void:
+	tx(label, p + Vector2(24, 30), 21, WHITE, 0, false, 234)
+	btn(id + "-", Rect2(p + Vector2(274, 0), Vector2(64, 60)), "",
+		"disabled" if level == 0 else "normal", "left")
+	btn(id + "+", Rect2(p + Vector2(490, 0), Vector2(64, 60)), "",
+		"disabled" if level == 3 else "normal", "right")
+	tx(value, p + Vector2(414, 23), 20, CYAN, 1, false, 142)
+	for j in 4:
+		draw_rect(Rect2(p + Vector2(363 + j * 26, 46), Vector2(23, 3)), CYAN if j <= level else Color("395776"))
+
+func choices(p: Vector2, label: String, ids: Array, names: Array, selected: int) -> void:
+	tx(label, p + Vector2(24, 32), 21, WHITE, 0, false, 222)
+	var width := 300.0 / ids.size()
+	for i in ids.size():
+		btn(ids[i], Rect2(p + Vector2(262 + i * width, 0), Vector2(width-8, 64)),
+			names[i], "active" if i == selected else "normal")
+
+func graphics(origin: Vector2) -> void:
+	var selected := preset_name()
+	tx(selected, Vector2(size.x - 54, 62), 23, GOLD, 2, true, 375)
+	for i in 4:
+		var active := i == Prefs.preset
+		var r := Rect2(origin + Vector2(52 + 298 * i, 134), Vector2(282, 68))
+		btn("preset" + str(i), r, level_name(i), "gold" if active else "normal", "check" if active else "")
+	var left := origin + Vector2(52, 226)
+	var right := origin + Vector2(650, 226)
+	for p: Vector2 in [left, right]:
+		panel(Rect2(p, Vector2(578, 454)), Color("071529ee"), Color("42647c"), 14)
+		var heading := l("Dunia 3D", "3D world", "3D環境") if p == left else l("Paparan", "Display", "表示")
+		star(p + Vector2(33, 33), 8)
+		tx(heading, p + Vector2(56, 33), 24, GOLD, 0, true)
+		line(p + Vector2(24, 62), p + Vector2(554, 62), Color(GOLD, 0.35))
+	var scale_index := Prefs.SCALES.find(Prefs.resolution)
+	quality_row(left + Vector2(0, 78), "scale", l("Resolusi 3D", "3D resolution", "3D解像度"),
+		"%d%%" % roundi(Prefs.resolution * 100), scale_index)
+	quality_row(left + Vector2(0, 152), "shadow", l("Bayang", "Shadows", "影"),
+		level_name(Prefs.shadows), Prefs.shadows)
+	quality_row(left + Vector2(0, 226), "texture", l("Tekstur medan", "World textures", "環境テクスチャ"),
+		level_name(Prefs.textures), Prefs.textures)
+	quality_row(left + Vector2(0, 300), "detail", l("Perincian medan", "World detail", "環境の詳細"),
+		level_name(Prefs.detail), Prefs.detail)
+	quality_row(left + Vector2(0, 374), "vfx", l("Kesan visual", "Visual effects", "エフェクト"),
+		level_name(Prefs.vfx), Prefs.vfx)
+	var switch := [off(), l("Hidup", "On", "オン")]
+	choices(right + Vector2(0, 86), l("Had bingkai", "Frame limit", "フレーム上限"),
+		["cap30", "cap60"], ["30 FPS", "60 FPS"], int(Prefs.fps == 60))
+	choices(right + Vector2(0, 177), "MSAA", ["msaa0", "msaa1", "msaa2"], [off(), "2×", "4×"], Prefs.msaa)
+	choices(right + Vector2(0, 268), l("Kurangkan gerakan", "Reduce motion", "動きを減らす"),
+		["motion0", "motion1"], switch, int(Prefs.reduced))
+	choices(right + Vector2(0, 359), l("Diagnostik", "Diagnostics", "パフォーマンス表示"),
+		["diag0", "diag1"], switch, int(Prefs.diagnostics))
 
 func audio(at: Vector2) -> void:
 	panel(Rect2(at, Vector2(678, 434)))
