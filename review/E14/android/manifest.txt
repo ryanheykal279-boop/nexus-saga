@@ -1,0 +1,11 @@
+package: name='com.neoframestudio.nexussaga' versionCode='114' versionName='0.14.0-debug' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+application-label:'Nexus Saga'
+application-debuggable
+native-code: 'arm64-v8a'
+      A: android:glEsVersion(0x01010281)=(type 0x11)0x30000
+        A: android:screenOrientation(0x0101001e)=(type 0x10)0x0
+        A: android:name(0x01010003)="com.godot.game.GodotAppLauncher" (Raw: "com.godot.game.GodotAppLauncher")
+            A: android:name(0x01010003)="android.intent.action.MAIN" (Raw: "android.intent.action.MAIN")
+            A: android:name(0x01010003)="android.intent.category.LAUNCHER" (Raw: "android.intent.category.LAUNCHER")
