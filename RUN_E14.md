@@ -1,6 +1,6 @@
 # NEXUS SAGA · E14 · Panduan Android
 
-[Muat turun APK ARM64](release/E14/NEXUS-SAGA-E14-arm64-debug.apk) · [Semak SHA-256](release/E14/SHA256SUMS) · [Ujian data permainan](review/E14/android/packed.log)
+[Muat turun APK ARM64](https://raw.githubusercontent.com/ryanheykal279-boop/nexus-saga/d29b25cb9c58149a16b1ce42b532802a0d163cfb/release/E14/NEXUS-SAGA-E14-arm64-debug.apk) · [Semak SHA-256](release/E14/SHA256SUMS) · [Ujian data permainan](review/E14/android/packed.log)
 
 Gunakan telefon Android 7.0 atau lebih baharu dengan pemproses `arm64-v8a` dan OpenGL ES 3.0. Binaan debug ini untuk ujian dalaman NEOFRAME STUDIO. Permainan solo boleh dimainkan tanpa rangkaian atau pek tambahan.
 

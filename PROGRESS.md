@@ -1,3 +1,26 @@
+# NEXUS SAGA · E14 · Technical Foundation
+
+**NEOFRAME STUDIO · Semakan founder** · Godot 4.7.2 · Android debug 114
+
+[Muat turun APK ARM64](https://raw.githubusercontent.com/ryanheykal279-boop/nexus-saga/d29b25cb9c58149a16b1ce42b532802a0d163cfb/release/E14/NEXUS-SAGA-E14-arm64-debug.apk) · [Pemasangan](RUN_E14.md) · [Laporan E14](PHASE_E14_REPORT.md) · [Galeri Godot](review/E14/) · [Audit produksi](NEXUS_SAGA_PRODUCTION_READINESS.md)
+
+E14 dipulihkan pada cabang phase-014-mobile-performance-foundation. APK disahkan dalam Cloud. Prestasi Android fizikal dan kestabilan letupan Mirror Feint masih memerlukan ujian.
+
+| Checkpoint | Hasil |
+|---|---|
+| bc7110e | Pemulihan pertama selepas E13 9147989 |
+| f985a0d | A · Profil rujukan |
+| 32fa760 | B · Marisa, medan dan penggunaan semula |
+| f8af02e | C · Kawalan dan kamera |
+| bcef41e | D · Grafik |
+| b7cd2f0 | E · Pek luar talian |
+| 93cd7f1 | F · Diagnostik |
+| 5cbc10a | G · Pemulihan bukti regresi dan audit |
+| d29b25c | G · APK dan pengesahan data |
+| [e14-arm64-debug](https://github.com/ryanheykal279-boop/nexus-saga/releases/tag/e14-arm64-debug) | Laporan akhir dan manifes |
+
+## Arkib E13 · Rekod pada waktu keluaran
+
 # Nexus Saga · E13 · NeoFrame
 
 **Semakan founder.** Cabang `phase-013-neoframe-ui-system` berasaskan E12 `6f866ac0436cc118de12908e6f19d5ab4bdf21ad`. [Rujukan dilindungi](review/E13/protected-refs.txt) kekal. E14 belum dimulakan.

@@ -46,3 +46,17 @@
 - **Enjin dan komponen.** Sahkan notis Godot serta kebergantungan pihak ketiga untuk templat Android yang benar-benar digunakan. Pautkan setiap entri daftar kepada sumber, pencipta, bukti kebenaran, skop penggunaan, atribusi dan lokasi dalam binaan. Lesen fon tidak meliputi aset lain.
 
 Founder perlu menetapkan sama ada skop keluaran pertama kekal solo atau merangkumi permainan dalam talian. Jika skopnya solo, rekodkan keputusan menangguhkan ciri dalam talian secara eksplisit. Status sistem yang belum dilaksanakan kekal sehingga bukti baharu diperoleh.
+
+## Hala tuju rasmi founder
+
+| Fasa | Skop diluluskan |
+|---|---|
+| E14 | Technical Foundation |
+| E15 | Premium Anime Map |
+| E16 | Advanced Animation and Combat |
+| E17 | Intelligent AI Bots |
+| E18 | Complete MOBA Match |
+| E19 | Multiplayer Foundation |
+| E20 | Final Vertical Slice and Production Approval |
+
+Semakan ini berhenti pada E14. Lima sistem FUNCTIONAL, enam PROTOTYPE dan dua NOT STARTED. Tiada sistem bertaraf PRODUCTION READY atau VERIFIED. E15 belum bermula. Official Production P01 hanya boleh bermula selepas E20 melepasi penilaian kesediaan produksi dan founder memberikan kelulusan.

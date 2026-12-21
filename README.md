@@ -1,3 +1,13 @@
+# NEXUS SAGA · E14 · Technical Foundation
+
+**NEOFRAME STUDIO · Semakan founder** · Godot 4.7.2 · Android debug 114
+
+[Muat turun APK ARM64](https://raw.githubusercontent.com/ryanheykal279-boop/nexus-saga/d29b25cb9c58149a16b1ce42b532802a0d163cfb/release/E14/NEXUS-SAGA-E14-arm64-debug.apk) · [Pemasangan](RUN_E14.md) · [Laporan E14](PHASE_E14_REPORT.md) · [Galeri Godot](review/E14/) · [Audit produksi](NEXUS_SAGA_PRODUCTION_READINESS.md)
+
+E14 dipulihkan pada cabang phase-014-mobile-performance-foundation. APK disahkan dalam Cloud. Prestasi Android fizikal dan kestabilan letupan Mirror Feint masih memerlukan ujian.
+
+## Arkib E13 · Rekod pada waktu keluaran
+
 # Nexus Saga
 
 **NEOFRAME STUDIO · E13 · Godot 4.7.2 · Android ARM64**
@@ -12,7 +22,7 @@ Binaan untuk semakan founder. Ujian dijalankan dalam Cloud. Pemasangan dan prest
 
 ## Arkib E12
 
-Arahan di bahagian ini untuk checkpoint E12. Gunakan [panduan E13](RUN_E13.md) bagi cabang semasa.
+Arahan di bahagian ini untuk checkpoint E12. Gunakan [panduan E13](RUN_E13.md) bagi E13.
 
 **NEOFRAME STUDIO · E12 · Godot 4.7.2 · Android ARM64**
 
