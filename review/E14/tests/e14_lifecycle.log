@@ -1,0 +1,55 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Apply quality after pause marisa
+PASS Gait at 0.38
+PASS Gait at 0.85
+PASS Gait at 0.52
+PASS Gait at 0.43
+PASS Gait at 0.0
+PASS Apply quality after pause hana
+PASS Hana gameplay LOD at 14
+PASS Hana gameplay LOD at 25
+PASS Hana gameplay LOD at 29
+PASS Latest requested arena
+cycle=0 nodes=3 orphan=0 static=79834316 delta=0
+PASS Node baseline restored
+PASS Apply quality after pause marisa
+PASS Gait at 0.38
+PASS Gait at 0.85
+PASS Gait at 0.52
+PASS Gait at 0.43
+PASS Gait at 0.0
+PASS Apply quality after pause hana
+PASS Hana gameplay LOD at 14
+PASS Hana gameplay LOD at 25
+PASS Hana gameplay LOD at 29
+PASS Latest requested arena
+cycle=1 nodes=3 orphan=0 static=79839990 delta=5674
+PASS Node baseline restored
+PASS Apply quality after pause marisa
+PASS Gait at 0.38
+PASS Gait at 0.85
+PASS Gait at 0.52
+PASS Gait at 0.43
+PASS Gait at 0.0
+PASS Apply quality after pause hana
+PASS Hana gameplay LOD at 14
+PASS Hana gameplay LOD at 25
+PASS Hana gameplay LOD at 29
+PASS Latest requested arena
+cycle=2 nodes=3 orphan=0 static=79840990 delta=6674
+PASS Node baseline restored
+PASS Apply quality after pause marisa
+PASS Gait at 0.38
+PASS Gait at 0.85
+PASS Gait at 0.52
+PASS Gait at 0.43
+PASS Gait at 0.0
+PASS Apply quality after pause hana
+PASS Hana gameplay LOD at 14
+PASS Hana gameplay LOD at 25
+PASS Hana gameplay LOD at 29
+PASS Latest requested arena
+cycle=3 nodes=3 orphan=0 static=79846248 delta=11932
+PASS Node baseline restored
+LIFECYCLE failures=0

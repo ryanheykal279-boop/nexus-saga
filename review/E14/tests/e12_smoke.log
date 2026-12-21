@@ -1,0 +1,25 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Hero Select loads both previews
+PASS Marisa spawn starts
+PASS Joystick moves Marisa after arrival and releases
+PASS Marisa ability identities and slot order
+PASS E aims before release
+PASS Aim cancels beyond the ring without mana or cooldown
+PASS Q Hidden Trap places a crown
+PASS Trap applies stun and first mark
+PASS E Splitting Dynamite launches
+PASS Dynamite applies second mark
+PASS Marisa loaded, mirror hidden before F
+PASS F Mirror Feint dashes and leaves a 25% HP clone at the cast origin
+Visible skinned geometry (surfaces, vertices, indices) hero (245, 99810, 516882) clone (29, 99810, 516882)
+PASS Visible glass clone retains Marisa geometry on a separate animated rig
+PASS Clone destruction hides the mesh and bursts for 300 damage, slow, root and third mark
+PASS R Horn of Catastrophe shows horn, HONK calls and Fat Clown before impact
+PASS Horn impact launches target and activates Carnival
+PASS Crimson core destruction ends combat and starts finale
+PASS Base shatters
+PASS Victory panel unlocked
+PASS Restart resets Marisa and core
+PASS Hana loads with original Strike, Pulse, Step and Restore kit and no clone
+E12 FINAL SMOKE PASS

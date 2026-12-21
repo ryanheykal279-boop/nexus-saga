@@ -1,0 +1,8 @@
+$ adb devices -l
+List of devices attached
+
+$ command -v emulator
+emulator not found on PATH
+absent /tmp/e11/sdk/emulator/emulator
+absent /tmp/e11/sdk/system-images
+absent /dev/kvm

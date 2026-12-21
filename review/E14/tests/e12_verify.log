@@ -1,0 +1,73 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Hero Select has both previews
+PASS BM default
+PASS touch switches to EN
+PASS touch switches to JA
+PASS Japanese controls open
+PASS touch selects Marisa
+PASS Marisa rig loaded
+PASS JA retained in match
+PASS in-match language wraps back to BM
+PASS hero-specific arrival and particle layers for marisa
+PASS spawn protects HP, motion and skill input
+PASS hero descends and scales into view
+PASS arrival clears and hero is grounded
+PASS joystick moves while second finger holds trap preview
+PASS releasing joystick preserves aim
+PASS release places one crown at preview
+PASS cooldown blocks repeated cast
+PASS swipe outside cancel radius
+PASS OS cancelled touch costs nothing
+PASS escape cancels held cast
+PASS trap hit reaches HUD and removes crown
+PASS tap locks enemy and attack tracks target
+PASS held attack repeats after cooldown
+PASS tap empty ground unlocks
+PASS desktop mouse launches dynamite
+PASS empty impact reports a miss
+PASS dead actor deactivated
+PASS next siege reuses pooled actor with full life
+PASS touch zoom out
+PASS touch zoom in
+PASS zoom clamped to 29.0
+PASS zoom clamped to 14.0
+PASS hero and structure heights in frustum at both zoom limits
+Maximum sampled terrain round-trip error (m) 0.00024795532227
+PASS ground cursor matches river, banks, lanes and bases within 1 cm
+PASS manual keyboard cursor previews clipped dash and camera widens
+PASS dash stops at preview without wall clipping
+PASS first wave populates all six lane formations
+PASS melee, ranged and siege have distinct meshes
+PASS wisp, elite and guardian have distinct meshes
+PASS living units have visible actors, overhead anchors and projectile origins
+PASS enemy tower threat and charging crystal
+PASS tower hit follows charge
+PASS damaged tower shows fractures
+PASS destroyed tower hidden and passable
+PASS guardian telegraph is active before attack
+PASS guardian strike costs health and mana
+PASS Horn camera leads toward delayed landing
+PASS Horn hit applies hitstop, recoil, airborne and HUD confirmation
+PASS simulation pauses during hitstop
+PASS airborne guardian above Carnival zone
+PASS fallen hero hidden until respawn
+PASS respawn replays arrival with camera reset
+PASS minions, trap, projectile, dash and mirror live before base destruction
+PASS one victory freezes simulation and clears combat effects
+PASS fracture anticipation locks keyboard and touch navigation
+PASS Crimson core replaced by 42 instanced shards in camera focus
+PASS victory panel outlasts shatter effect
+PASS restart resets Marisa match state
+PASS defeat shatters the Azure base even during spawn
+PASS defeat panel returns to Hero Select
+PASS Hana mesh loads with original three-skill kit
+PASS hero-specific arrival and particle layers for hana
+PASS spawn protects HP, motion and skill input
+PASS hero descends and scales into view
+PASS arrival clears and hero is grounded
+PASS Hana Restore touch
+PASS Hana Pulse projectile
+PASS Hana Step lands without mirror
+PASS match menu returns Hana to selection
+E12 scene checks=69 failures=[]

@@ -1,0 +1,37 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Basic attack releases target and returns a spent shot
+PASS Reused Splitting Dynamite has the new path and no homing reference
+PASS Active ordnance is independent above the free-list limit
+PASS Retained projectile storage plateaus at capacity
+PASS All expired flash records are recycled
+PASS 32 melee actors use three streams for 128 animated parts
+PASS Overflow actors keep their complete individual meshes
+PASS Ground contacts share one stream
+PASS Hit switches to the original overlay path
+PASS Pool entries restore mesh visibility and forget the last target and hit state
+PASS Unused streams have zero visible instances
+PASS Hidden minion doesn't submit geometry from an earlier lifetime
+PASS Off-screen fallback discards the hit overlay and keeps ordinary meshes
+PASS Minion presenter returned to a clean batch after pool reuse
+PASS Death debris has a fixed simultaneous cap
+PASS Retired debris storage is reusable
+PASS Debris takes a recycled record
+PASS Live Mirror Feint retains the animated clone and seal
+PASS Hidden clone stops processing after burst
+PASS Horn, giant and crown remain visible together
+PASS Tier 0 keeps trap, carnival and burst projections
+PASS Tier 0 reuses unchanged terrain projection
+PASS Tier 1 keeps trap, carnival and burst projections
+PASS Changing to tier 1 refreshes an already active projection
+PASS Tier 1 reuses unchanged terrain projection
+PASS Tier 2 keeps trap, carnival and burst projections
+PASS Changing to tier 2 refreshes an already active projection
+PASS Tier 2 reuses unchanged terrain projection
+PASS Tier 3 keeps trap, carnival and burst projections
+PASS Changing to tier 3 refreshes an already active projection
+PASS Tier 3 reuses unchanged terrain projection
+Submitted quads per tier [154, 173, 193, 229]
+PASS Decorative density scales across all four tiers
+PASS Clone and pooled streams freed with scene
+E14 POOL checks=33 failures=0

@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+llvmpipe (LLVM 19.1.7, 256 bits)
+horn size=(1280, 720) draws=589.0 primitives=301152.0 textures=33035787.0 video=74896551.0
+preset=0 scale=0.64999997615814 MSAA=0 atlas=128 camera=[X: (1.0, 0.0, 0.0), Y: (0.0, 0.559193, -0.829038), Z: (0.0, 0.829038, 0.559193), O: (2.7, 32.30343, 9.249331)] time=15.7000000000001
+low size=(1280, 720) draws=566.0 primitives=254017.0 textures=21266108.0 video=63148332.0
+preset=1 scale=0.80000001192093 MSAA=0 atlas=192 camera=[X: (1.0, 0.0, 0.0), Y: (0.0, 0.559193, -0.829038), Z: (0.0, 0.829038, 0.559193), O: (2.7, 32.30343, 9.249331)] time=15.7000000000001
+medium size=(1280, 720) draws=570.0 primitives=257204.0 textures=22903653.0 video=64799365.0
+preset=2 scale=1.0 MSAA=1 atlas=288 camera=[X: (1.0, 0.0, 0.0), Y: (0.0, 0.559193, -0.829038), Z: (0.0, 0.829038, 0.559193), O: (2.7, 32.30343, 9.249331)] time=15.7000000000001
+high size=(1280, 720) draws=574.0 primitives=260746.0 textures=32992097.0 video=74901609.0
+preset=3 scale=1.0 MSAA=2 atlas=384 camera=[X: (1.0, 0.0, 0.0), Y: (0.0, 0.559193, -0.829038), Z: (0.0, 0.829038, 0.559193), O: (2.7, 32.30343, 9.249331)] time=15.7000000000001
+ultra size=(1280, 720) draws=578.0 primitives=262740.0 textures=47823717.0 video=89754205.0
+diagnostics size=(1280, 720) draws=580.0 primitives=262842.0 textures=47954789.0 video=89885277.0
+settings size=(1280, 720) draws=224.0 primitives=2246.0 textures=34611388.0 video=58480876.0
+lobby size=(1280, 720) draws=667.0 primitives=196627.0 textures=42635452.0 video=75035808.0
+PRESET REVIEW PASS
