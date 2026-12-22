@@ -16,3 +16,9 @@ The interrupted session left ten Blender source modules and Cycles studies. Ther
 Saved the new `checkpoints/VULCAN_V01_C02.blend`. The C01 mesh remains intact in its own checkpoint. The working copy received fitted core and spine inlays, tapered intercostal plates, branching heat seams, a smoothed abdominal contour, a tighter cowl, interleaved deltoid covers and three additional crown locks with a fine wisp. The hand webs, facial features, sash, torn panels and greaves remain editable. See `validation/C02.json` for the file hash and the second-process topology audit.
 
 Continue from C02 for packed textures, lighting, final renders and GLB. To reproduce only this refinement in an empty output tree, open C01 with Blender and run `source/refine_v01.py -- intermediate.blend`, then open the intermediate and run `source/contour.py`. Neither stage will replace an existing output.
+
+## C03 · Material checkpoint
+
+Saved and reopened `checkpoints/VULCAN_V01_C03.blend`. All 644 character mesh objects have a repeat UV. Four original 512 × 512 grain maps are packed. The validation record in `validation/C03.json` includes the packed image SHA-256 values. The source .blend has no required external file. The material group `V01 • Magma intensity` exposes a shared HEAT control separate from the iris.
+
+Start the finishing pass with C03. Retain the existing neutral pose and keep review-only lights, floor and cameras out of the GLB. See the latest section for subsequent progress.
