@@ -28,3 +28,9 @@ Start the finishing pass with C03. Retain the existing neutral pose and keep rev
 Open `models/VULCAN_V01_WRATH.blend` in Blender 4.3.2. This is the saved finishing pass from C03. The throat now has fitted branching seams and closed islands have outward winding. The Studio collection holds a separate sweep, base, camera and lights for review only. The static `models/VULCAN_V01_WRATH.glb` includes eight body regions. It has been reimported into a separate Blender process, with its 173,325 triangles, 26 materials and four images intact. The preview exporter translates legacy Multiply nodes in the disposable export copy because the stock exporter omitted pigment factors on its first pass.
 
 At this checkpoint the final plates were rendering. To continue, inspect `review` first. For each missing plate, run `blender -b models/VULCAN_V01_WRATH.blend --python-exit-code 1 -P source/plates.py -- review front` from this directory, substituting the missing name from `source/plates.py`. Existing plates are protected. Do not rebuild the character. Verify every image, audit reports and recovery archive before requesting founder review.
+
+## C05 · Turnaround
+
+Front, back, left, right and three-quarter renders were inspected at this checkpoint. Both continuous arm shells contact their mantle, plates, torso and hand at rest. `validation/contacts.json` records those eight tests. `validation/triangle_match.json` compares oriented triangle positions and material identities with the reimported GLB at 0.001 mm precision. Both signatures match.
+
+If interrupted here, preserve these five files and finish only missing plates from C04 instructions. The remaining names at this checkpoint were `face_closeup`, `hand_closeup` and `moba_camera`. Proceed to the archive check only after all eight are present.

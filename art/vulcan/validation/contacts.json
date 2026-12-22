@@ -1,0 +1,38 @@
+{
+  "R": {
+    "hand": {
+      "object": "Anatomy • Hand.R",
+      "connected_shells": 1,
+      "non_manifold_edges": 0
+    },
+    "arm": {
+      "object": "Arm | deltoid to carpus · R",
+      "connected_shells": 1,
+      "non_manifold_edges": 0
+    },
+    "seats": {
+      "arm_to_hand": true,
+      "arm_to_mantle": true,
+      "arm_to_torso": true,
+      "arm_to_plates": true
+    }
+  },
+  "L": {
+    "hand": {
+      "object": "Anatomy • Hand.L",
+      "connected_shells": 1,
+      "non_manifold_edges": 0
+    },
+    "arm": {
+      "object": "Arm | deltoid to carpus · L",
+      "connected_shells": 1,
+      "non_manifold_edges": 0
+    },
+    "seats": {
+      "arm_to_hand": true,
+      "arm_to_mantle": true,
+      "arm_to_torso": true,
+      "arm_to_plates": true
+    }
+  }
+}
