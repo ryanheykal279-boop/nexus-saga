@@ -22,3 +22,9 @@ Continue from C02 for packed textures, lighting, final renders and GLB. To repro
 Saved and reopened `checkpoints/VULCAN_V01_C03.blend`. All 644 character mesh objects have a repeat UV. Four original 512 × 512 grain maps are packed. The validation record in `validation/C03.json` includes the packed image SHA-256 values. The source .blend has no required external file. The material group `V01 • Magma intensity` exposes a shared HEAT control separate from the iris.
 
 Start the finishing pass with C03. Retain the existing neutral pose and keep review-only lights, floor and cameras out of the GLB. See the latest section for subsequent progress.
+
+## C04 · Editable model and preview
+
+Open `models/VULCAN_V01_WRATH.blend` in Blender 4.3.2. This is the saved finishing pass from C03. The throat now has fitted branching seams and closed islands have outward winding. The Studio collection holds a separate sweep, base, camera and lights for review only. The static `models/VULCAN_V01_WRATH.glb` includes eight body regions. It has been reimported into a separate Blender process, with its 173,325 triangles, 26 materials and four images intact. The preview exporter translates legacy Multiply nodes in the disposable export copy because the stock exporter omitted pigment factors on its first pass.
+
+At this checkpoint the final plates were rendering. To continue, inspect `review` first. For each missing plate, run `blender -b models/VULCAN_V01_WRATH.blend --python-exit-code 1 -P source/plates.py -- review front` from this directory, substituting the missing name from `source/plates.py`. Existing plates are protected. Do not rebuild the character. Verify every image, audit reports and recovery archive before requesting founder review.

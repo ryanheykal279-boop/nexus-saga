@@ -1,0 +1,153 @@
+{
+  "file": "VULCAN_V01_WRATH.glb",
+  "sha256": "467658da783bd256e8c3d51fad9e5c08eab5c61e6e98d9ab52b6591608b14d2b",
+  "bytes": 12369576,
+  "blender": "4.3.2",
+  "glb": {
+    "asset": {
+      "generator": "Khronos glTF Blender I/O v4.3.47",
+      "version": "2.0"
+    },
+    "binary_bytes": 12302348,
+    "buffer_views": 300,
+    "extensions": [
+      "KHR_materials_emissive_strength",
+      "KHR_materials_specular"
+    ],
+    "nodes": 8,
+    "meshes": 8,
+    "primitives": 74,
+    "triangles": 173325,
+    "materials": 26,
+    "used_material_names": [
+      "V01 • basalt",
+      "V01 • cloth",
+      "V01 • cloth_dark",
+      "V01 • cloth_light",
+      "V01 • cloth_mid",
+      "V01 • core",
+      "V01 • edge",
+      "V01 • ember",
+      "V01 • eye",
+      "V01 • gold",
+      "V01 • hair",
+      "V01 • hair_dark",
+      "V01 • hair_glint",
+      "V01 • hair_light",
+      "V01 • hair_shade",
+      "V01 • ink",
+      "V01 • iris",
+      "V01 • lava",
+      "V01 • obsidian",
+      "V01 • onyx",
+      "V01 • scoria",
+      "V01 • skin",
+      "V01 • skin_dark",
+      "V01 • skin_light",
+      "V01 • steel",
+      "V01 • white"
+    ],
+    "emissive_strength": {
+      "V01 • ember": 1.75,
+      "V01 • lava": 5.5,
+      "V01 • gold": 10,
+      "V01 • core": 18,
+      "V01 • iris": 1,
+      "V01 • white": 2.4000000953674316
+    },
+    "textures": 18,
+    "embedded_images": [
+      {
+        "name": "Wrath_Cinder_skin",
+        "mime": "image/png",
+        "bytes": 649964,
+        "sha256": "9aec2065b847238f7a4a29fac3c38640311db1076422123bf2d1c0cef1a05a07"
+      },
+      {
+        "name": "Wrath_Vesicular_glass",
+        "mime": "image/png",
+        "bytes": 653663,
+        "sha256": "51f2aa3894019f0c32b15b7d0bc81bb7f3894d2ecb4895580784d0d116c52324"
+      },
+      {
+        "name": "Wrath_Ash_twill",
+        "mime": "image/png",
+        "bytes": 664162,
+        "sha256": "a8d4b58b42b3ec939f3fd72c2acf85064c05974bdd8b5d677805c70b34302a2f"
+      },
+      {
+        "name": "Wrath_Silver_filament",
+        "mime": "image/png",
+        "bytes": 649363,
+        "sha256": "58c03ee399326da6e98716d6f43fbe1a1716a63c7967108660f5bc0e0ebc988c"
+      }
+    ],
+    "animation_clips": 0,
+    "skins": 0,
+    "cameras": 0,
+    "lights": 0
+  },
+  "reimport": {
+    "mesh_objects": 8,
+    "triangles": 173325,
+    "vertices": 270163,
+    "bounds_xyz_m": {
+      "min": [
+        -0.40948623418807983,
+        -0.13387928903102875,
+        0.0
+      ],
+      "max": [
+        0.40737268328666687,
+        0.3109292984008789,
+        1.8830511569976807
+      ]
+    },
+    "material_names": [
+      "V01 • basalt",
+      "V01 • cloth",
+      "V01 • cloth_dark",
+      "V01 • cloth_light",
+      "V01 • cloth_mid",
+      "V01 • core",
+      "V01 • edge",
+      "V01 • ember",
+      "V01 • eye",
+      "V01 • gold",
+      "V01 • hair",
+      "V01 • hair_dark",
+      "V01 • hair_glint",
+      "V01 • hair_light",
+      "V01 • hair_shade",
+      "V01 • ink",
+      "V01 • iris",
+      "V01 • lava",
+      "V01 • obsidian",
+      "V01 • onyx",
+      "V01 • scoria",
+      "V01 • skin",
+      "V01 • skin_dark",
+      "V01 • skin_light",
+      "V01 • steel",
+      "V01 • white"
+    ],
+    "loaded_images_px": {
+      "Wrath_Ash_twill": [
+        512,
+        512
+      ],
+      "Wrath_Cinder_skin": [
+        512,
+        512
+      ],
+      "Wrath_Vesicular_glass": [
+        512,
+        512
+      ],
+      "Wrath_Silver_filament": [
+        512,
+        512
+      ]
+    }
+  }
+}
