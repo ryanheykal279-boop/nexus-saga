@@ -34,3 +34,9 @@ At this checkpoint the final plates were rendering. To continue, inspect `review
 Front, back, left, right and three-quarter renders were inspected at this checkpoint. Both continuous arm shells contact their mantle, plates, torso and hand at rest. `validation/contacts.json` records those eight tests. `validation/triangle_match.json` compares oriented triangle positions and material identities with the reimported GLB at 0.001 mm precision. Both signatures match.
 
 If interrupted here, preserve these five files and finish only missing plates from C04 instructions. The remaining names at this checkpoint were `face_closeup`, `hand_closeup` and `moba_camera`. Proceed to the archive check only after all eight are present.
+
+## C06 · Founder review package
+
+All eight Blender plates have been rendered and examined. Model editing for V01 stops here. For review open `models/VULCAN_V01_WRATH.blend`, not an earlier checkpoint. [Technical report](PHASE_V01_REPORT.md) · [Visual review](VISUAL_COMPARISON.md) · [Known issues](KNOWN_ISSUES_V01.md) · [Recovery procedure](RECOVERY.md).
+
+For interrupted publication only, verify the inner manifest and the external ZIP checksum, extract the archive in an empty directory and reopen both model formats. Check the remote branch and download the exact archive again. Keep V02, rigging, animation, skills and game integration paused pending founder approval.
